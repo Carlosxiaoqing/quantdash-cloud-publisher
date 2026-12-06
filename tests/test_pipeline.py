@@ -40,6 +40,25 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(len({a['source_key'] for a in batch if a['platform'] != 'tencent-cloud'}), 1)
         self.assertTrue(next(a for a in batch if a['platform'] == 'tencent-cloud')['source_key'].startswith('腾讯云:'))
 
+    def test_one_time_batch_is_four_groups_fourteen_articles(self):
+        cfg = {**self.cfg, 'publish_slots': ['test-180000']}
+        plan, inputs = p.build_plan('2026-12-06', cfg, self.sources, set(), test=True)
+        self.assertEqual(len(plan['articles']), 14)
+        self.assertEqual(len(inputs), 8)
+        value = self.articles()['articles'][:14]
+        for a, expected in zip(value, plan['articles']):
+            a['article_id'] = expected['article_id']
+        self.assertEqual(len(p.validate_articles(plan, value)), 14)
+
+    def test_test_batch_sources_are_reserved_and_preview_is_not(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            p.write_json(root / 'output/2026-12-06/test-180000/plan.json', self.plan)
+            p.write_json(root / 'output/2026-12-07/preview/plan.json', {'articles': [{'source_key': 'unused-preview'}]})
+            used = p.collect_used(root, {'source_keys': []})
+            self.assertIn('Sheet2:h0', used)
+            self.assertNotIn('unused-preview', used)
+
     def test_used_and_duplicate_source_exclusion(self):
         self.sources['Sheet2'].insert(1, copy.deepcopy(self.sources['Sheet2'][0]))
         plan, _ = p.build_plan('2026-12-07', self.cfg, self.sources, {'Sheet2:h0', '腾讯云:h0'})

@@ -23,7 +23,7 @@ def run(payload):
     if account != expected:
         raise ValueError('Account/platform mismatch')
     date, slot = payload['date'], payload['slot']
-    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date) or slot not in ('13:00', '15:00'):
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date) or not (slot in ('13:00', '15:00') or re.fullmatch(r'test-\d{6}', slot)):
         raise ValueError('Invalid date or slot')
     if a['article_id'] != f'{date}_{slot.replace(":", "")}_{group}_{platform}':
         raise ValueError('Article identity mismatch')

@@ -74,8 +74,9 @@ def load_sources(book):
     return sources
 
 
-def build_plan(date, cfg, sources, used):
+def build_plan(date, cfg, sources, used, test=False):
     date = date_value(date)
+    needed = 4 if test else 8
     queues = {}
     for sheet in ('腾讯云', 'Sheet2'):
         seen = set(used)
@@ -84,8 +85,8 @@ def build_plan(date, cfg, sources, used):
             if source['source_key'] not in seen:
                 queue.append(source)
                 seen.add(source['source_key'])
-        if len(queue) < 8:
-            raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need 8; no reuse')
+        if len(queue) < needed:
+            raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need {needed}; no reuse')
         queues[sheet] = iter(queue)
     assignments, inputs, articles = [], {}, []
     for slot in cfg['publish_slots']:
@@ -103,14 +104,18 @@ def build_plan(date, cfg, sources, used):
                                  'account_id': account_id(platform, group),
                                  'source_key': source['source_key'], 'source_row': source['row'],
                                  'source_sheet': source['sheet'], 'source_title': source['title']})
-    if len(articles) != 28:
-        raise ValueError(f'Expected 28 articles, got {len(articles)}')
-    return {'date': date, 'timezone': cfg['timezone'], 'assignments': assignments, 'articles': articles}, inputs
+    count = 14 if test else 28
+    if len(articles) != count:
+        raise ValueError(f'Expected {count} articles, got {len(articles)}')
+    return {'date': date, 'kind': 'test' if test else 'daily', 'expected_articles': count,
+            'timezone': cfg['timezone'], 'assignments': assignments, 'articles': articles}, inputs
 
 
 def collect_used(root, legacy):
     used = set(legacy.get('source_keys', []))
-    for file in sorted((root / 'output').glob('*/plan.json')):
+    for file in sorted((root / 'output').rglob('plan.json')):
+        if 'preview' in file.relative_to(root / 'output').parts:
+            continue
         plan = read_json(file)
         used.update(a['source_key'] for a in plan['articles'])
     return used
@@ -148,17 +153,28 @@ def import_history(root, source_csv):
     return {'status': 'history_imported', 'verified_records': len(records), 'unique_source_keys': len(set(keys))}
 
 
-def prepare(root, date, preview=False):
+def batch_directory(root, date, batch=None):
+    day = root / 'output' / date_value(date)
+    if batch:
+        if not re.fullmatch(r'test-\d{6}', batch):
+            raise ValueError('Invalid test batch id')
+        return day / batch
+    return day
+
+
+def prepare(root, date, preview=False, batch=None):
     date = date_value(date)
-    day = root / 'output' / date
+    day = batch_directory(root, date, batch)
     if (day / 'plan.json').exists():
         return {'status': 'restored_existing_plan', 'file': str(day / 'plan.json')}
     cfg = read_json(root / 'config/workflow.json')
+    if batch:
+        cfg = {**cfg, 'publish_slots': [batch]}
     legacy = read_json(root / 'data/legacy_usage.json')
     if not preview and not (cfg['history_migrated'] and legacy.get('complete')):
         raise ValueError('Legacy history not migrated; use --preview for a non-reserving proposal')
     sources = load_sources(root / 'data/source_articles.xlsx')
-    plan, inputs = build_plan(date, cfg, sources, collect_used(root, legacy))
+    plan, inputs = build_plan(date, cfg, sources, collect_used(root, legacy), test=bool(batch))
     out = day / ('preview' if preview else '')
     write_json(out / 'plan.json', plan)
     write_json(out / 'inputs.json', inputs)
@@ -169,8 +185,9 @@ def prepare(root, date, preview=False):
 def validate_articles(plan, value):
     articles = value.get('articles', []) if isinstance(value, dict) else value
     expected = {a['article_id']: a for a in plan['articles']}
-    if len(expected) != 28 or len(articles) != 28:
-        raise ValueError('A full day must contain exactly 28 articles')
+    count = 14 if plan.get('kind') == 'test' else 28
+    if len(expected) != count or len(articles) != count:
+        raise ValueError(f'This plan must contain exactly {count} articles')
     indexed, hashes = {}, set()
     for a in articles:
         aid = a.get('article_id')
@@ -198,10 +215,11 @@ def validate_articles(plan, value):
 
 
 def markdown(date, articles):
-    result = [f'# QuantDash {date} 每日文章合稿', '', '时区：Asia/Shanghai；共28篇。发布状态见同目录 receipts/，合稿生成不代表已经提交。', '']
+    result = [f'# QuantDash {date} 文章合稿', '', f'时区：Asia/Shanghai；共{len(articles)}篇。发布状态见同目录 receipts/，合稿生成不代表已经提交。', '']
     for group in 'ABCD':
         result += [f'## {group}组', '']
-        for number, slot in enumerate(('13:00', '15:00'), 1):
+        slots = list(dict.fromkeys(a['slot'] for a in articles))
+        for number, slot in enumerate(slots, 1):
             result += [f'### 第{number}篇 · {slot}', '']
             for a in articles:
                 if a['group'] != group or a['slot'] != slot:
@@ -231,8 +249,8 @@ def combined_body(body):
     return '\n'.join(lines)
 
 
-def render(root, date):
-    day = root / 'output' / date_value(date)
+def render(root, date, batch=None):
+    day = batch_directory(root, date, batch)
     plan = read_json(day / 'plan.json')
     articles = validate_articles(plan, read_json(day / 'articles.json'))
     write_json(day / 'validated.json', {'date': date, 'articles': articles})
@@ -264,15 +282,18 @@ def ssh_files():
         yield identity, known
 
 
-def publish(root, date, slot, commit=False):
+def publish(root, date, slot, commit=False, batch=None):
     cfg = read_json(root / 'config/workflow.json')
-    if slot not in cfg['publish_slots']:
+    if slot not in cfg['publish_slots'] and slot != batch:
         raise ValueError('Invalid slot')
     required = ('production_enabled', 'history_migrated', 'legacy_schedules_cut_over',
                 'cloud_schedule_verified', 'cloud_ssh_verified')
-    if commit and not all(cfg.get(k) for k in required):
+    test_authorized = batch and cfg.get('authorized_test_batch') == {'date': date, 'batch': batch}
+    if commit and batch and not test_authorized:
+        raise ValueError('This one-time test batch is not authorized')
+    if commit and not batch and not all(cfg.get(k) for k in required):
         raise ValueError('Production prerequisites incomplete: ' + ', '.join(k for k in required if not cfg.get(k)))
-    day = root / 'output' / date_value(date)
+    day = batch_directory(root, date, batch)
     # Revalidate source text each time; never trust a stale validated.json.
     articles = validate_articles(read_json(day / 'plan.json'), read_json(day / 'articles.json'))
     host = os.getenv('PUBLISH_SSH_HOST', '111.229.157.34')
@@ -318,11 +339,14 @@ def main():
     prep = sub.add_parser('prepare')
     prep.add_argument('--date', required=True, type=date_value)
     prep.add_argument('--preview', action='store_true')
+    prep.add_argument('--batch')
     rend = sub.add_parser('render')
     rend.add_argument('--date', required=True, type=date_value)
+    rend.add_argument('--batch')
     pub = sub.add_parser('publish')
     pub.add_argument('--date', required=True, type=date_value)
-    pub.add_argument('--slot', required=True, choices=['13:00', '15:00'])
+    pub.add_argument('--slot', required=True)
+    pub.add_argument('--batch')
     pub.add_argument('--commit', action='store_true')
     args = parser.parse_args()
     if args.command == 'inspect-sources':
@@ -331,11 +355,11 @@ def main():
     elif args.command == 'import-history':
         result = import_history(args.root, args.csv)
     elif args.command == 'prepare':
-        result = prepare(args.root, args.date, args.preview)
+        result = prepare(args.root, args.date, args.preview, args.batch)
     elif args.command == 'render':
-        result = render(args.root, args.date)
+        result = render(args.root, args.date, args.batch)
     else:
-        result = publish(args.root, args.date, args.slot, args.commit)
+        result = publish(args.root, args.date, args.slot, args.commit, args.batch)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
