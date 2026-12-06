@@ -1,0 +1,16 @@
+{
+  "checked_date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "automation_id": "6b152b3b4d988190b5c5022f8c57c67b",
+  "scheduled_for": "2026-12-06T17:45:00+08:00",
+  "schedule_created": true,
+  "manual_run_completed": true,
+  "automatic_trigger_verified": false,
+  "reported_execution_directory": "/workspace/scratch/561a2d0e3ab3",
+  "reported_readonly_outputs": {"python3 --version": "Python 3.12.16", "uname -s": "Linux"},
+  "published_environment_binding_verified": false,
+  "cloud_ssh_verified": false,
+  "public_articles_submitted_by_this_validation": 0,
+  "result_chat": "https://chatgpt.com/c/6b152b50-65b8-83ea-82b3-5d02282159f8",
+  "note": "首轮是立即运行，不冒称已验证17:45自动触发；模型报告缺少指定环境绑定工具，但云端终端可用。"
+}

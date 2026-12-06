@@ -1,0 +1,287 @@
+#!/usr/bin/env python3
+"""Deterministic planning, validation, rendering and SSH delivery. No model API."""
+import argparse
+import base64
+import contextlib
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shlex
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+NAMES = {'csdn': 'CSDN', 'tencent-cloud': '腾讯云开发者社区', 'zhihu': '知乎', 'juejin': '稀土掘金'}
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
+def write_json(path, value):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + '.tmp')
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    tmp.replace(path)
+
+
+def digest(text):
+    return hashlib.sha256(text.encode('utf-8')).hexdigest()
+
+
+def date_value(value):
+    return dt.date.fromisoformat(value).isoformat()
+
+
+def account_id(platform, group):
+    return ('tencent' if platform == 'tencent-cloud' else platform) + '_' + group.lower()
+
+
+def article_id(date, slot, group, platform):
+    return f'{date}_{slot.replace(":", "")}_{group}_{platform}'
+
+
+def load_sources(book):
+    import openpyxl
+    wb = openpyxl.load_workbook(book, read_only=True, data_only=True)
+    sources = {}
+    try:
+        for sheet in ('腾讯云', 'Sheet2'):
+            ws = wb[sheet]
+            head = next(ws.iter_rows(min_row=1, max_row=1, values_only=True))
+            if len(head) < 9 or head[0] != '使用状态' or head[1] != '原文标题' or head[8] != '原文全文_1':
+                raise ValueError(f'{sheet}: unexpected source columns')
+            rows = []
+            for row_num, values in enumerate(ws.iter_rows(min_row=2, values_only=True), 2):
+                if values[0] == 1 or str(values[0]).strip() == '1':
+                    continue
+                title = str(values[1] or '').strip()
+                body = str(values[8] or '').strip()
+                if not title or not body:
+                    continue
+                sha = str(values[7] or '').strip() or digest(body)
+                rows.append({'sheet': sheet, 'row': row_num, 'source_key': sheet + ':' + sha,
+                             'source_sha256': sha, 'body_sha256': digest(body),
+                             'title': title, 'body_markdown': body})
+            sources[sheet] = rows
+    finally:
+        wb.close()
+    return sources
+
+
+def build_plan(date, cfg, sources, used):
+    date = date_value(date)
+    queues = {}
+    for sheet in ('腾讯云', 'Sheet2'):
+        seen = set(used)
+        queue = []
+        for source in sources[sheet]:
+            if source['source_key'] not in seen:
+                queue.append(source)
+                seen.add(source['source_key'])
+        if len(queue) < 8:
+            raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need 8; no reuse')
+        queues[sheet] = iter(queue)
+    assignments, inputs, articles = [], {}, []
+    for slot in cfg['publish_slots']:
+        for group, platforms in cfg['groups'].items():
+            shared = next(queues['Sheet2'])
+            tencent = next(queues['腾讯云'])
+            for source in (shared, tencent):
+                inputs[source['source_key']] = source
+            assignments.append({'group': group, 'slot': slot,
+                                'sources': {'default': shared['source_key'], 'tencent-cloud': tencent['source_key']}})
+            for platform in platforms:
+                source = tencent if platform == 'tencent-cloud' else shared
+                articles.append({'article_id': article_id(date, slot, group, platform),
+                                 'group': group, 'slot': slot, 'platform': platform,
+                                 'account_id': account_id(platform, group),
+                                 'source_key': source['source_key'], 'source_row': source['row'],
+                                 'source_sheet': source['sheet'], 'source_title': source['title']})
+    if len(articles) != 28:
+        raise ValueError(f'Expected 28 articles, got {len(articles)}')
+    return {'date': date, 'timezone': cfg['timezone'], 'assignments': assignments, 'articles': articles}, inputs
+
+
+def collect_used(root, legacy):
+    used = set(legacy.get('source_keys', []))
+    for file in sorted((root / 'output').glob('*/plan.json')):
+        plan = read_json(file)
+        used.update(a['source_key'] for a in plan['articles'])
+    return used
+
+
+def prepare(root, date, preview=False):
+    date = date_value(date)
+    day = root / 'output' / date
+    if (day / 'plan.json').exists():
+        return {'status': 'restored_existing_plan', 'file': str(day / 'plan.json')}
+    cfg = read_json(root / 'config/workflow.json')
+    legacy = read_json(root / 'data/legacy_usage.json')
+    if not preview and not (cfg['history_migrated'] and legacy.get('complete')):
+        raise ValueError('Legacy history not migrated; use --preview for a non-reserving proposal')
+    sources = load_sources(root / 'data/source_articles.xlsx')
+    plan, inputs = build_plan(date, cfg, sources, collect_used(root, legacy))
+    out = day / ('preview' if preview else '')
+    write_json(out / 'plan.json', plan)
+    write_json(out / 'inputs.json', inputs)
+    return {'status': 'preview_only' if preview else 'planned', 'date': date,
+            'articles': len(plan['articles']), 'source_records': len(inputs), 'directory': str(out)}
+
+
+def validate_articles(plan, value):
+    articles = value.get('articles', []) if isinstance(value, dict) else value
+    expected = {a['article_id']: a for a in plan['articles']}
+    if len(expected) != 28 or len(articles) != 28:
+        raise ValueError('A full day must contain exactly 28 articles')
+    indexed, hashes = {}, set()
+    for a in articles:
+        aid = a.get('article_id')
+        if aid not in expected or aid in indexed:
+            raise ValueError(f'Unknown or duplicate article_id: {aid}')
+        for field in ('title', 'summary', 'body_markdown'):
+            if not isinstance(a.get(field), str) or not a[field].strip():
+                raise ValueError(f'{aid}: empty {field}')
+        body = a['body_markdown'].strip()
+        if len(body) < 1000 or len(a['summary']) > 200 or not 8 <= len(a['title']) <= 80:
+            raise ValueError(f'{aid}: invalid title, summary or body length')
+        fence = re.findall(r'^\s*(`{3,}|~{3,})', body, re.M)
+        if len(fence) % 2:
+            raise ValueError(f'{aid}: unclosed fenced code')
+        if re.search(r'\b(?:TODO|TBD|PLACEHOLDER)\b|待补充正文|此处填写正文', body, re.I):
+            raise ValueError(f'{aid}: placeholder content')
+        # Only deployment data from the plan can select an account or platform.
+        article = {**a, **expected[aid]}
+        article['content_sha256'] = digest(a['title'].strip() + '\n' + body)
+        if article['content_sha256'] in hashes:
+            raise ValueError(f'{aid}: duplicate title and body')
+        hashes.add(article['content_sha256'])
+        indexed[aid] = article
+    return [indexed[a['article_id']] for a in plan['articles']]
+
+
+def markdown(date, articles):
+    result = [f'# QuantDash {date} 每日文章合稿', '', '时区：Asia/Shanghai；共28篇。发布状态见同目录 receipts/，合稿生成不代表已经提交。', '']
+    for group in 'ABCD':
+        result += [f'## {group}组', '']
+        for number, slot in enumerate(('13:00', '15:00'), 1):
+            result += [f'### 第{number}篇 · {slot}', '']
+            for a in articles:
+                if a['group'] != group or a['slot'] != slot:
+                    continue
+                result += [f'<!-- article:{a["article_id"]} -->', f'#### {NAMES[a["platform"]]}', '',
+                           f'来源：{a["source_sheet"]} 第{a["source_row"]}行｜{a["source_title"]}', '',
+                           f'标题：{a["title"]}', '', f'摘要：{a["summary"]}', '', '正文：', '', a['body_markdown'].strip(), '', '---', '']
+    return '\n'.join(result)
+
+
+def render(root, date):
+    day = root / 'output' / date_value(date)
+    plan = read_json(day / 'plan.json')
+    articles = validate_articles(plan, read_json(day / 'articles.json'))
+    write_json(day / 'validated.json', {'date': date, 'articles': articles})
+    (day / 'articles.md').write_text(markdown(date, articles), encoding='utf-8')
+    return {'status': 'rendered', 'articles': len(articles), 'file': str(day / 'articles.md')}
+
+
+@contextlib.contextmanager
+def ssh_files():
+    with tempfile.TemporaryDirectory(prefix='quantdash-ssh-') as folder:
+        folder = Path(folder)
+        identity = os.getenv('PUBLISH_SSH_IDENTITY_FILE', '')
+        if not identity:
+            encoded = os.environ.get('PUBLISH_SSH_PRIVATE_KEY_B64')
+            if not encoded:
+                raise ValueError('Missing protected SSH identity configuration')
+            key = folder / 'identity'
+            key.write_bytes(base64.b64decode(encoded, validate=True))
+            key.chmod(0o600)
+            identity = str(key)
+        known = os.environ.get('PUBLISH_SSH_KNOWN_HOSTS_FILE', '')
+        if not known:
+            value = os.environ.get('PUBLISH_SSH_KNOWN_HOSTS')
+            if not value:
+                raise ValueError('Missing pinned SSH host key configuration')
+            hostfile = folder / 'known_hosts'
+            hostfile.write_text(value.rstrip() + '\n')
+            known = str(hostfile)
+        yield identity, known
+
+
+def publish(root, date, slot, commit=False):
+    cfg = read_json(root / 'config/workflow.json')
+    if slot not in cfg['publish_slots']:
+        raise ValueError('Invalid slot')
+    required = ('production_enabled', 'history_migrated', 'legacy_schedules_cut_over',
+                'cloud_schedule_verified', 'cloud_ssh_verified')
+    if commit and not all(cfg.get(k) for k in required):
+        raise ValueError('Production prerequisites incomplete: ' + ', '.join(k for k in required if not cfg.get(k)))
+    day = root / 'output' / date_value(date)
+    # Revalidate source text each time; never trust a stale validated.json.
+    articles = validate_articles(read_json(day / 'plan.json'), read_json(day / 'articles.json'))
+    host = os.getenv('PUBLISH_SSH_HOST', '111.229.157.34')
+    user = os.getenv('PUBLISH_SSH_USER', 'ubuntu')
+    port = os.getenv('PUBLISH_SSH_PORT', '22')
+    if not re.fullmatch(r'[A-Za-z0-9.-]+', host) or not re.fullmatch(r'[a-z_][a-z0-9_-]*', user) or not port.isdigit():
+        raise ValueError('Invalid SSH destination')
+    bridge = (root / 'scripts/remote_bridge.py').read_text()
+    command = shlex.join([cfg['remote_python'], '-c', bridge])
+    receipts = []
+    with ssh_files() as (identity, known):
+        ssh = ['ssh', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes',
+               '-o', 'ClearAllForwardings=yes', '-o', 'ConnectTimeout=10', '-o', f'UserKnownHostsFile={known}',
+               '-i', identity, '-p', port, f'{user}@{host}', command]
+        for article in articles:
+            if article['slot'] != slot:
+                continue
+            payload = {'article': article, 'date': date, 'slot': slot, 'commit': commit, 'remote_root': cfg['remote_root']}
+            try:
+                proc = subprocess.run(ssh, input=json.dumps(payload, ensure_ascii=False), text=True,
+                                      capture_output=True, timeout=600)
+                if proc.returncode:
+                    receipt = {'article_id': article['article_id'], 'status': 'failed_or_unknown',
+                               'exit_code': proc.returncode, 'detail': proc.stderr[-1800:]}
+                else:
+                    receipt = json.loads(proc.stdout)
+            except (subprocess.TimeoutExpired, json.JSONDecodeError) as exc:
+                receipt = {'article_id': article['article_id'], 'status': 'unknown', 'detail': type(exc).__name__}
+            # A timeout is never an instruction to repeat a final click.
+            receipt['checked_at'] = dt.datetime.now(dt.timezone.utc).isoformat()
+            write_json(day / 'receipts' / (article['article_id'] + '.json'), receipt)
+            receipts.append(receipt)
+    return {'date': date, 'slot': slot, 'commit': commit, 'receipts': receipts}
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--root', type=Path, default=ROOT)
+    sub = parser.add_subparsers(dest='command', required=True)
+    sub.add_parser('inspect-sources')
+    prep = sub.add_parser('prepare')
+    prep.add_argument('--date', required=True, type=date_value)
+    prep.add_argument('--preview', action='store_true')
+    rend = sub.add_parser('render')
+    rend.add_argument('--date', required=True, type=date_value)
+    pub = sub.add_parser('publish')
+    pub.add_argument('--date', required=True, type=date_value)
+    pub.add_argument('--slot', required=True, choices=['13:00', '15:00'])
+    pub.add_argument('--commit', action='store_true')
+    args = parser.parse_args()
+    if args.command == 'inspect-sources':
+        result = {k: {'eligible_before_history': len(v), 'first_row': v[0]['row'] if v else None}
+                  for k, v in load_sources(args.root / 'data/source_articles.xlsx').items()}
+    elif args.command == 'prepare':
+        result = prepare(args.root, args.date, args.preview)
+    elif args.command == 'render':
+        result = render(args.root, args.date)
+    else:
+        result = publish(args.root, args.date, args.slot, args.commit)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
+    main()

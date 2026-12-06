@@ -1,0 +1,56 @@
+# QuantDash 云端文章改写与发布
+
+本仓库承接用户在 2026-12-06 确认的自动发布流程：使用 ChatGPT 账号的 Codex 套餐额度改写现有原稿，输出每天 28 篇 Markdown 合稿，再调用腾讯云服务器已有的四个平台发布适配器，并回填真实结果。电脑睡眠或关机不应影响正式任务。
+
+## 已确认的业务规则
+
+时区统一为 `Asia/Shanghai`。每天两个发布时段：13:00、15:00。
+
+| 组 | CSDN | 腾讯云开发者社区 | 知乎 | 稀土掘金 | 每轮 |
+| --- | --- | --- | --- | --- | --- |
+| A | csdn_a | tencent_a | zhihu_a | juejin_a | 4 |
+| B | csdn_b | tencent_b | zhihu_b | juejin_b | 4 |
+| C | csdn_c | tencent_c | zhihu_c | 停用，不备稿、不发布 | 3 |
+| D | csdn_d | tencent_d | 停用，不备稿、不发布 | juejin_d，用户本次确认恢复 | 3 |
+
+每天合计 `(4+4+3+3)×2=28` 篇。每组每轮使用两份来源：腾讯云单独读取 Excel 的「腾讯云」表；其他启用平台共用「Sheet2」的一份标题与正文，各自改写。一天从每张表各取 8 条不同原稿，合计 16 条来源记录。先按 13:00 的 A/B/C/D，再按 15:00 的 A/B/C/D 分配；不打乱原始队列。素材不足时报告缺额，不复用旧稿凑数。
+
+素材在 `data/source_articles.xlsx`，它是用户原始 `工作簿1.xlsx` 的逐字节副本。列 A 为使用状态，B 为原标题，H 为来源哈希，I 为原文全文。A 为数字或文本 1、标题为空、正文为空的记录跳过。原文件不回写。另以 `data/legacy_usage.json` 和全部历史计划排除已交付来源。
+
+## 执行与输出
+
+1. 安装解析依赖：`python3 -m pip install -r requirements.txt`。
+2. 只读检查：`python3 scripts/pipeline.py inspect-sources`。
+3. 预览选题：`python3 scripts/pipeline.py prepare --date 2026-12-07 --preview`。迁移旧台账后，去掉 `--preview` 才能正式占题。
+4. 当前运行的云端 Codex 读取 `output/YYYY-MM-DD/inputs.json` 和 `prompts/`，直接改写，并写入 `articles.json`。不调用任何付费模型 API，也不使用服务器旧的自动写稿流程。
+5. 校验并合稿：`python3 scripts/pipeline.py render --date YYYY-MM-DD`。
+6. 先运行不提交的检查：`python3 scripts/pipeline.py publish --date YYYY-MM-DD --slot 13:00`。正式启用后加 `--commit`，15:00 同理。
+
+输出目录：
+
+```text
+output/YYYY-MM-DD/
+  plan.json       # 固定分配，重跑复用，保留来源行号和哈希
+  inputs.json     # 16 份源稿；同组同轮共享的来源只保存一次
+  articles.json   # 28 篇结构化成稿，发布的机器输入
+  articles.md     # 用户要求的一个 Markdown，按 A/B/C/D → 第1/2篇 → 平台排列
+  receipts/       # 按账号与时段保存服务端真实回执
+```
+
+每天的 `articles.md` 必须有 28 篇完整正文；草稿、空标题、占位符不得冒充完成。今天未为已发布的文章重新生成整批 28 篇；`output/2026-12-06/STATUS.md` 记录本次建库与验证状态。
+
+## 服务器与授权
+
+服务器：`ubuntu@111.229.157.34:22`。现有适配器在 `/home/ubuntu/pi-workspace/quantdash-daily-publisher/app`，Python 在 `/home/ubuntu/pi-workspace/.venv-playwright/bin/python`，账号会话留在服务器 `browser-profiles/<account_id>`。调用单篇 `prepare-draft → create-draft → publish-preflight → publish-draft`，不启用旧的 `run-cycle` 或旧生成模型。
+
+SSH 使用 `PUBLISH_SSH_IDENTITY_FILE` 或 `PUBLISH_SSH_PRIVATE_KEY_B64`，主机公钥使用 `PUBLISH_SSH_KNOWN_HOSTS_FILE` 或 `PUBLISH_SSH_KNOWN_HOSTS`。在云端环境的受保护配置中设置，真实值不得进入仓库、Markdown、日志或聊天。模板见 `.env.example`。出站 SSH 仍须符合云端网络策略；只配置私钥不等于网络已通，不关闭主机指纹校验，不绕过网络限制。
+
+## 当前验证状态与上线条件
+
+云端定时任务已创建；2026-12-06 的「立即运行」实测有 Linux 终端，运行了 Python 版本和系统名称检查。一次性定时触发测试设在北京时间 17:45。当前网页创建入口没有选择特定已发布环境的字段，后续需核实环境凭证如何进入定时执行；不能把一次默认云端终端运行当成指定环境绑定成功。
+
+正式自动发布默认关闭。上线前必须：验证自动定时触发、验证云端 SSH 和仓库访问、导入最新历史占用与提交回执、完成现有 DOT 任务的切换，最后填写 `config/workflow.json` 的完成状态。这些都是尚待实测的部署条件，不要求每篇文章重复审批。账号掉线、平台新增必填项、提交结果不明时，记录真实问题并停止该账号，其他账号继续。
+
+DOT 目前仍有 05:00 写稿、06:00 交稿、13:00/15:00 发布、20:00 复查任务，新系统启用前须处理唯一执行方，避免同时生成和重复发布。详见 `docs/CUTOVER.md`。
+
+完整背景和后续 AI 操作约定见 [AGENTS.md](AGENTS.md)，定时任务指令见 [docs/SCHEDULE.md](docs/SCHEDULE.md)。

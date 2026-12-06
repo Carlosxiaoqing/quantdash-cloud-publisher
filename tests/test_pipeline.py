@@ -1,0 +1,95 @@
+import copy
+import importlib.util
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('pipeline', ROOT / 'scripts/pipeline.py')
+p = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(p)
+
+
+class PipelineTests(unittest.TestCase):
+    def setUp(self):
+        self.cfg = p.read_json(ROOT / 'config/workflow.json')
+        self.sources = {s: [{'sheet': s, 'row': n + 2, 'source_key': f'{s}:h{n}',
+                            'source_sha256': f'h{n}', 'body_sha256': f'b{n}',
+                            'title': f'标题{n}', 'body_markdown': f'原始内容{n}'} for n in range(20)]
+                        for s in ('腾讯云', 'Sheet2')}
+        self.plan, self.inputs = p.build_plan('2026-12-07', self.cfg, self.sources, set())
+
+    def articles(self):
+        return {'articles': [{'article_id': a['article_id'], 'title': '数据校验完整技术文章' + str(i),
+                               'summary': '这是有内容的摘要。', 'body_markdown': ('完整技术说明。' * 170) + str(i)}
+                              for i, a in enumerate(self.plan['articles'])]}
+
+    def test_counts_and_disabled_accounts(self):
+        self.assertEqual(len(self.plan['articles']), 28)
+        self.assertEqual(len(self.inputs), 16)
+        ids = {a['account_id'] for a in self.plan['articles']}
+        self.assertNotIn('juejin_c', ids)
+        self.assertNotIn('zhihu_d', ids)
+        self.assertIn('juejin_d', ids)
+        for slot in ('13:00', '15:00'):
+            self.assertEqual(sum(a['slot'] == slot for a in self.plan['articles']), 14)
+
+    def test_shared_source_and_tencent_separation(self):
+        batch = [a for a in self.plan['articles'] if a['group'] == 'A' and a['slot'] == '13:00']
+        self.assertEqual(len({a['source_key'] for a in batch if a['platform'] != 'tencent-cloud'}), 1)
+        self.assertTrue(next(a for a in batch if a['platform'] == 'tencent-cloud')['source_key'].startswith('腾讯云:'))
+
+    def test_used_and_duplicate_source_exclusion(self):
+        self.sources['Sheet2'].insert(1, copy.deepcopy(self.sources['Sheet2'][0]))
+        plan, _ = p.build_plan('2026-12-07', self.cfg, self.sources, {'Sheet2:h0', '腾讯云:h0'})
+        self.assertEqual(len({a['source_key'] for a in plan['articles']}), 16)
+        self.assertFalse(any(a['source_key'].endswith(':h0') for a in plan['articles']))
+
+    def test_exhaustion_never_reuses(self):
+        self.sources['腾讯云'] = self.sources['腾讯云'][:7]
+        with self.assertRaisesRegex(ValueError, 'only 7'):
+            p.build_plan('2026-12-07', self.cfg, self.sources, set())
+
+    def test_restores_same_day_before_allocating(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            p.write_json(root / 'output/2026-12-07/plan.json', self.plan)
+            self.assertEqual(p.prepare(root, '2026-12-07')['status'], 'restored_existing_plan')
+
+    def test_reject_duplicate_article_id(self):
+        value = self.articles()
+        value['articles'][-1]['article_id'] = value['articles'][0]['article_id']
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            p.validate_articles(self.plan, value)
+
+    def test_reject_duplicate_bodies_and_short_articles(self):
+        value = self.articles()
+        value['articles'][-1].update({k: value['articles'][0][k] for k in ('title', 'body_markdown')})
+        with self.assertRaisesRegex(ValueError, 'duplicate title'):
+            p.validate_articles(self.plan, value)
+        value = self.articles()
+        value['articles'][0]['body_markdown'] = '不足'
+        with self.assertRaisesRegex(ValueError, 'length'):
+            p.validate_articles(self.plan, value)
+
+    def test_plan_owns_account_not_generated_content(self):
+        value = self.articles()
+        value['articles'][0]['account_id'] = 'csdn_d'
+        result = p.validate_articles(self.plan, value)
+        self.assertEqual(result[0]['account_id'], 'csdn_a')
+
+    def test_output_is_group_then_slot_order(self):
+        articles = p.validate_articles(self.plan, self.articles())
+        text = p.markdown('2026-12-07', articles)
+        self.assertEqual(text.count('<!-- article:'), 28)
+        self.assertLess(text.index('## A组'), text.index('## B组'))
+        self.assertLess(text.index('2026-12-07_1500_A_csdn'), text.index('2026-12-07_1300_B_csdn'))
+
+    def test_production_gate_precedes_network(self):
+        with self.assertRaisesRegex(ValueError, 'prerequisites'):
+            p.publish(ROOT, '2026-12-07', '13:00', True)
+
+
+if __name__ == '__main__':
+    unittest.main()

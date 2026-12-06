@@ -1,0 +1,12 @@
+{
+  "checked_date": "2026-12-06",
+  "cloud_test_chat": "https://chatgpt.com/c/6b152b50-65b8-83ea-82b3-5d02282159f8",
+  "cloud_terminal_available": true,
+  "ssh_connection_attempted": false,
+  "ssh_verified": false,
+  "reported_blocker": "云端测试模型报告当前网络允许列表不含111.229.157.34，因此未发起直连；它没有网络配置或指定环境绑定工具。不是实际SSH认证失败，也不是已取得banner。",
+  "private_key_environment_verified": false,
+  "next_step": "在可绑定配置的云端环境验证网络、SSH凭据和定时任务继承；必要时使用官方Tailscale TCP连接路径，不绕过代理。",
+  "local_ssh_previously_verified": true,
+  "production_enabled": false
+}
