@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 import re
 import shlex
+import shutil
 import subprocess
 import tempfile
 
@@ -282,6 +283,28 @@ def ssh_files():
         yield identity, known
 
 
+def ssh_command(identity, known, host, user, port, command):
+    ssh = ['ssh', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes',
+           '-o', 'ClearAllForwardings=yes', '-o', 'ConnectTimeout=10', '-o', f'UserKnownHostsFile={known}']
+    alias = os.getenv('PUBLISH_SSH_HOST_KEY_ALIAS', '')
+    if alias:
+        if not re.fullmatch(r'[A-Za-z0-9.-]+', alias):
+            raise ValueError('Invalid pinned SSH host alias')
+        ssh += ['-o', f'HostKeyAlias={alias}']
+    use_proxy = os.getenv('PUBLISH_SSH_USE_VPN_PROXY', 'false').lower()
+    if use_proxy not in ('true', 'false'):
+        raise ValueError('PUBLISH_SSH_USE_VPN_PROXY must be true or false')
+    if use_proxy == 'true':
+        socat = shutil.which('socat')
+        if not socat:
+            raise ValueError('socat is required for the configured Cloud VPN TCP proxy')
+        # The managed proxy enforces the VPN destination grant. Never use HTTP's
+        # public-internet listener to tunnel around that policy.
+        proxy = shlex.join([socat, '-', 'PROXY:proxy:%h:%p,proxyport=8088,resolve=0'])
+        ssh += ['-o', f'ProxyCommand={proxy}']
+    return ssh + ['-i', identity, '-p', port, f'{user}@{host}', command]
+
+
 def publish(root, date, slot, commit=False, batch=None):
     cfg = read_json(root / 'config/workflow.json')
     if slot not in cfg['publish_slots'] and slot != batch:
@@ -305,9 +328,7 @@ def publish(root, date, slot, commit=False, batch=None):
     command = shlex.join([cfg['remote_python'], '-c', bridge])
     receipts = []
     with ssh_files() as (identity, known):
-        ssh = ['ssh', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes',
-               '-o', 'ClearAllForwardings=yes', '-o', 'ConnectTimeout=10', '-o', f'UserKnownHostsFile={known}',
-               '-i', identity, '-p', port, f'{user}@{host}', command]
+        ssh = ssh_command(identity, known, host, user, port, command)
         for article in articles:
             if article['slot'] != slot:
                 continue

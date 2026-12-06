@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('pipeline', ROOT / 'scripts/pipeline.py')
@@ -115,6 +116,23 @@ class PipelineTests(unittest.TestCase):
     def test_production_gate_precedes_network(self):
         with self.assertRaisesRegex(ValueError, 'prerequisites'):
             p.publish(ROOT, '2026-12-07', '13:00', True)
+
+    def test_vpn_transport_retains_pinned_identity(self):
+        with patch.dict(p.os.environ, {'PUBLISH_SSH_USE_VPN_PROXY': 'true',
+                                      'PUBLISH_SSH_HOST_KEY_ALIAS': '111.229.157.34'}), \
+                patch.object(p.shutil, 'which', return_value='/usr/bin/socat'):
+            cmd = p.ssh_command('/secret/key', '/secret/hosts', '100.64.0.1', 'ubuntu', '22', 'true')
+        self.assertIn('StrictHostKeyChecking=yes', cmd)
+        self.assertIn('HostKeyAlias=111.229.157.34', cmd)
+        proxy = next(x for x in cmd if x.startswith('ProxyCommand='))
+        self.assertIn('proxyport=8088,resolve=0', proxy)
+        self.assertIn('ubuntu@100.64.0.1', cmd)
+
+    def test_vpn_proxy_missing_client_fails_before_ssh(self):
+        with patch.dict(p.os.environ, {'PUBLISH_SSH_USE_VPN_PROXY': 'true'}), \
+                patch.object(p.shutil, 'which', return_value=None):
+            with self.assertRaisesRegex(ValueError, 'socat is required'):
+                p.ssh_command('key', 'hosts', '100.64.0.1', 'ubuntu', '22', 'true')
 
 
 if __name__ == '__main__':
