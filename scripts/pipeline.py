@@ -3,6 +3,7 @@
 import argparse
 import base64
 import contextlib
+import csv
 import datetime as dt
 import hashlib
 import json
@@ -115,6 +116,38 @@ def collect_used(root, legacy):
     return used
 
 
+def import_history(root, source_csv):
+    """Reconcile delivered sources without modifying the original workbook."""
+    import openpyxl
+    with Path(source_csv).open(encoding='utf-8-sig', newline='') as handle:
+        records = list(csv.DictReader(handle))
+    wb = openpyxl.load_workbook(root / 'data/source_articles.xlsx', read_only=True, data_only=True)
+    try:
+        cells = {s: list(wb[s].iter_rows(values_only=True)) for s in ('腾讯云', 'Sheet2')}
+        keys = []
+        for record in records:
+            sheet, number, sha = record['工作表'], int(record['Excel行号']), record['哈希'].strip()
+            if sheet not in cells or number < 2 or number > len(cells[sheet]):
+                raise ValueError('Legacy history references a missing source row')
+            source = cells[sheet][number - 1]
+            expected = str(source[7] or '').strip() or digest(str(source[8] or '').strip())
+            if sha != expected:
+                raise ValueError(f'Legacy source hash mismatch: {sheet} row {number}')
+            keys.append(sheet + ':' + sha)
+    finally:
+        wb.close()
+    prior = read_json(root / 'data/legacy_usage.json')
+    prior['source_keys'] = sorted(set(prior.get('source_keys', [])) | set(keys))
+    prior['complete'] = True
+    prior['note'] = '已核对DOT截至2026-12-06的25条交付记录，加上原Excel A=1的已用记录；正式切换时须刷新新增交付。发布状态另存旧台账，不把交付当作已发布。'
+    prior['verified_records'] = len(records)
+    write_json(root / 'data/legacy_usage.json', prior)
+    cfg = read_json(root / 'config/workflow.json')
+    cfg['history_migrated'] = True
+    write_json(root / 'config/workflow.json', cfg)
+    return {'status': 'history_imported', 'verified_records': len(records), 'unique_source_keys': len(set(keys))}
+
+
 def prepare(root, date, preview=False):
     date = date_value(date)
     day = root / 'output' / date
@@ -175,8 +208,27 @@ def markdown(date, articles):
                     continue
                 result += [f'<!-- article:{a["article_id"]} -->', f'#### {NAMES[a["platform"]]}', '',
                            f'来源：{a["source_sheet"]} 第{a["source_row"]}行｜{a["source_title"]}', '',
-                           f'标题：{a["title"]}', '', f'摘要：{a["summary"]}', '', '正文：', '', a['body_markdown'].strip(), '', '---', '']
+                           f'标题：{a["title"]}', '', f'摘要：{a["summary"]}', '', '正文：', '', combined_body(a['body_markdown']), '', '---', '']
     return '\n'.join(result)
+
+
+def combined_body(body):
+    """Keep group headings above article headings, preserving code verbatim."""
+    lines, fence = [], None
+    for line in body.strip().splitlines():
+        marker = re.match(r'^\s*(`{3,}|~{3,})', line)
+        if marker:
+            kind = marker.group(1)[0]
+            if fence is None:
+                fence = kind
+            elif fence == kind:
+                fence = None
+        if fence is None and not marker:
+            heading = re.match(r'^(#{1,6})\s+(.*)$', line)
+            if heading:
+                line = '#' * min(6, len(heading.group(1)) + 3) + ' ' + heading.group(2)
+        lines.append(line)
+    return '\n'.join(lines)
 
 
 def render(root, date):
@@ -261,6 +313,8 @@ def main():
     parser.add_argument('--root', type=Path, default=ROOT)
     sub = parser.add_subparsers(dest='command', required=True)
     sub.add_parser('inspect-sources')
+    imp = sub.add_parser('import-history')
+    imp.add_argument('--csv', type=Path, required=True)
     prep = sub.add_parser('prepare')
     prep.add_argument('--date', required=True, type=date_value)
     prep.add_argument('--preview', action='store_true')
@@ -274,6 +328,8 @@ def main():
     if args.command == 'inspect-sources':
         result = {k: {'eligible_before_history': len(v), 'first_row': v[0]['row'] if v else None}
                   for k, v in load_sources(args.root / 'data/source_articles.xlsx').items()}
+    elif args.command == 'import-history':
+        result = import_history(args.root, args.csv)
     elif args.command == 'prepare':
         result = prepare(args.root, args.date, args.preview)
     elif args.command == 'render':

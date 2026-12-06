@@ -86,6 +86,13 @@ class PipelineTests(unittest.TestCase):
         self.assertLess(text.index('## A组'), text.index('## B组'))
         self.assertLess(text.index('2026-12-07_1500_A_csdn'), text.index('2026-12-07_1300_B_csdn'))
 
+    def test_combined_headings_do_not_change_code(self):
+        body = '## 方法\n```python\n# 保留代码注释\nprint(1)\n```\n### 说明'
+        rendered = p.combined_body(body)
+        self.assertTrue(rendered.startswith('##### 方法'))
+        self.assertIn('\n# 保留代码注释\n', rendered)
+        self.assertTrue(rendered.endswith('###### 说明'))
+
     def test_production_gate_precedes_network(self):
         with self.assertRaisesRegex(ValueError, 'prerequisites'):
             p.publish(ROOT, '2026-12-07', '13:00', True)

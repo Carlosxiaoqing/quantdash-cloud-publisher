@@ -1,17 +1,41 @@
 {
   "timezone": "Asia/Shanghai",
   "generation_time": "05:00",
-  "publish_slots": ["13:00", "15:00"],
+  "publish_slots": [
+    "13:00",
+    "15:00"
+  ],
   "review_time": "20:00",
   "groups": {
-    "A": ["csdn", "tencent-cloud", "zhihu", "juejin"],
-    "B": ["csdn", "tencent-cloud", "zhihu", "juejin"],
-    "C": ["csdn", "tencent-cloud", "zhihu"],
-    "D": ["csdn", "tencent-cloud", "juejin"]
+    "A": [
+      "csdn",
+      "tencent-cloud",
+      "zhihu",
+      "juejin"
+    ],
+    "B": [
+      "csdn",
+      "tencent-cloud",
+      "zhihu",
+      "juejin"
+    ],
+    "C": [
+      "csdn",
+      "tencent-cloud",
+      "zhihu"
+    ],
+    "D": [
+      "csdn",
+      "tencent-cloud",
+      "juejin"
+    ]
   },
-  "source_sheets": {"tencent-cloud": "腾讯云", "default": "Sheet2"},
+  "source_sheets": {
+    "tencent-cloud": "腾讯云",
+    "default": "Sheet2"
+  },
   "production_enabled": false,
-  "history_migrated": false,
+  "history_migrated": true,
   "legacy_schedules_cut_over": false,
   "cloud_schedule_verified": false,
   "cloud_ssh_verified": false,

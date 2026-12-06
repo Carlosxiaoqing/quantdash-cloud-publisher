@@ -21,7 +21,7 @@
 
 1. 安装解析依赖：`python3 -m pip install -r requirements.txt`。
 2. 只读检查：`python3 scripts/pipeline.py inspect-sources`。
-3. 预览选题：`python3 scripts/pipeline.py prepare --date 2026-12-07 --preview`。迁移旧台账后，去掉 `--preview` 才能正式占题。
+3. 预览选题：`python3 scripts/pipeline.py prepare --date 2026-12-07 --preview`。已核对导入DOT截至12月6日的25条已交付来源，正式切换时须刷新；去掉 `--preview` 才会正式占题。更新历史使用 `python3 scripts/pipeline.py import-history --csv data/legacy_sources_2026-12-06.csv`，会逐条核对原表哈希。
 4. 当前运行的云端 Codex 读取 `output/YYYY-MM-DD/inputs.json` 和 `prompts/`，直接改写，并写入 `articles.json`。不调用任何付费模型 API，也不使用服务器旧的自动写稿流程。
 5. 校验并合稿：`python3 scripts/pipeline.py render --date YYYY-MM-DD`。
 6. 先运行不提交的检查：`python3 scripts/pipeline.py publish --date YYYY-MM-DD --slot 13:00`。正式启用后加 `--commit`，15:00 同理。
@@ -49,7 +49,7 @@ SSH 使用 `PUBLISH_SSH_IDENTITY_FILE` 或 `PUBLISH_SSH_PRIVATE_KEY_B64`，主�
 
 云端定时任务已创建；2026-12-06 的「立即运行」实测有 Linux 终端，运行了 Python 版本和系统名称检查。一次性定时触发测试设在北京时间 17:45。当前网页创建入口没有选择特定已发布环境的字段，后续需核实环境凭证如何进入定时执行；不能把一次默认云端终端运行当成指定环境绑定成功。
 
-正式自动发布默认关闭。上线前必须：验证自动定时触发、验证云端 SSH 和仓库访问、导入最新历史占用与提交回执、完成现有 DOT 任务的切换，最后填写 `config/workflow.json` 的完成状态。这些都是尚待实测的部署条件，不要求每篇文章重复审批。账号掉线、平台新增必填项、提交结果不明时，记录真实问题并停止该账号，其他账号继续。
+正式自动发布默认关闭。历史来源已核对导入，旧发布台账也已保留。上线前必须：验证自动定时触发、验证云端 SSH 和仓库访问、刷新切换前新增历史、完成现有 DOT 任务的切换，最后填写 `config/workflow.json` 的完成状态。这些都是尚待实测的部署条件，不要求每篇文章重复审批。账号掉线、平台新增必填项、提交结果不明时，记录真实问题并停止该账号，其他账号继续。
 
 DOT 目前仍有 05:00 写稿、06:00 交稿、13:00/15:00 发布、20:00 复查任务，新系统启用前须处理唯一执行方，避免同时生成和重复发布。详见 `docs/CUTOVER.md`。
 
