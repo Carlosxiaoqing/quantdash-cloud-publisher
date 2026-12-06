@@ -37,7 +37,7 @@
   "production_enabled": false,
   "history_migrated": true,
   "legacy_schedules_cut_over": false,
-  "cloud_schedule_verified": false,
+  "cloud_schedule_verified": true,
   "cloud_ssh_verified": false,
   "remote_root": "/home/ubuntu/pi-workspace/quantdash-daily-publisher",
   "remote_python": "/home/ubuntu/pi-workspace/.venv-playwright/bin/python"

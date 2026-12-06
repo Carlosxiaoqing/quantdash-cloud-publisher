@@ -1,0 +1,30 @@
+{
+  "checked_date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "automation_id": "6b152b3b4d988190b5c5022f8c57c67b",
+  "scheduled_for": "2026-12-06T17:45:00+08:00",
+  "ui_status": "已完成",
+  "automatic_trigger_verified": true,
+  "independent_result_chat_id": "6b152fb5-7e2c-83ea-949a-8ed23fda06df",
+  "worker_thread_id": "6b152fb7-425c-83ea-b8ef-e378dc12c0d9",
+  "worker_host": "durable",
+  "worker_directory": "/workspace/scratch/02915dfec68c",
+  "worker_started_at": "2026-12-06T17:49:44+08:00",
+  "worker_completed_at": "2026-12-06T17:49:53+08:00",
+  "observed_start_delay_seconds": 284,
+  "command_records_verified": [
+    {"command": "python3 --version", "stdout": "Python 3.12.16", "exit_code": 0},
+    {"command": "uname -s", "stdout": "Linux", "exit_code": 0}
+  ],
+  "named_published_environment_bound": false,
+  "cloud_ssh_verified": false,
+  "private_repo_read_verified_in_manual_cloud_session": true,
+  "second_once_only_test": {
+    "id": "Automation_967173b5d55081918e6995c2a5a60020",
+    "name": "QuantDash 自动唤醒验证",
+    "ui_status": "已完成",
+    "note": "该次模型报告的执行时间早于其声称的计划时间，故不单独用作准时触发证据。"
+  },
+  "public_articles_submitted": 0,
+  "production_recurring_schedules_enabled": false
+}
