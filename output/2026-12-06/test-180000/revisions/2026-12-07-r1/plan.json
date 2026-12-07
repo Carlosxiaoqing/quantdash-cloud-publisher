@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-06",
+  "kind": "test",
+  "expected_articles": 14,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "test-180000",
+      "sources": {
+        "default": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
+        "tencent-cloud": "腾讯云:6f8c7cd01dad4619972cce56450ccc6dfc7926737964867a06b314865dc16db2"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "test-180000",
+      "sources": {
+        "default": "Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f",
+        "tencent-cloud": "腾讯云:c143d023dfdef994bc8f055a945b778ecd8ce335367d9fabdeb188e75be4fd66"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "test-180000",
+      "sources": {
+        "default": "Sheet2:9884a50d577d9c0ade32880a2f08cdd7387ac3bc9113f335669b1a8cdb847bb6",
+        "tencent-cloud": "腾讯云:2e2727060a1de124b195892beac2134de5c3931ce359d09dd1bd9d8847a5ebd7"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "test-180000",
+      "sources": {
+        "default": "Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da",
+        "tencent-cloud": "腾讯云:f947c900942528abef8fd320be360b1868b70a8abd33fcf0db609cb9952ff9d7"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-06_test-180000_A_csdn",
+      "group": "A",
+      "slot": "test-180000",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
+      "source_row": 34,
+      "source_sheet": "Sheet2",
+      "source_title": "AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF与权限边界"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_tencent-cloud",
+      "group": "A",
+      "slot": "test-180000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:6f8c7cd01dad4619972cce56450ccc6dfc7926737964867a06b314865dc16db2",
+      "source_row": 34,
+      "source_sheet": "腾讯云",
+      "source_title": "Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_zhihu",
+      "group": "A",
+      "slot": "test-180000",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
+      "source_row": 34,
+      "source_sheet": "Sheet2",
+      "source_title": "AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF与权限边界"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_juejin",
+      "group": "A",
+      "slot": "test-180000",
+      "platform": "juejin",
+      "account_id": "juejin_a",
+      "source_key": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
+      "source_row": 34,
+      "source_sheet": "Sheet2",
+      "source_title": "AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF与权限边界"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_csdn",
+      "group": "B",
+      "slot": "test-180000",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f",
+      "source_row": 35,
+      "source_sheet": "Sheet2",
+      "source_title": "efinance 和 Baostock 哪个好？两个免费 A 股数据库对比"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_tencent-cloud",
+      "group": "B",
+      "slot": "test-180000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:c143d023dfdef994bc8f055a945b778ecd8ce335367d9fabdeb188e75be4fd66",
+      "source_row": 35,
+      "source_sheet": "腾讯云",
+      "source_title": "AkShare 和 Tushare 哪个好？区别、场景与选型"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_zhihu",
+      "group": "B",
+      "slot": "test-180000",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f",
+      "source_row": 35,
+      "source_sheet": "Sheet2",
+      "source_title": "efinance 和 Baostock 哪个好？两个免费 A 股数据库对比"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_juejin",
+      "group": "B",
+      "slot": "test-180000",
+      "platform": "juejin",
+      "account_id": "juejin_b",
+      "source_key": "Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f",
+      "source_row": 35,
+      "source_sheet": "Sheet2",
+      "source_title": "efinance 和 Baostock 哪个好？两个免费 A 股数据库对比"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_csdn",
+      "group": "C",
+      "slot": "test-180000",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:9884a50d577d9c0ade32880a2f08cdd7387ac3bc9113f335669b1a8cdb847bb6",
+      "source_row": 36,
+      "source_sheet": "Sheet2",
+      "source_title": "用 Polars 快速分析 A 股 K 线：比 pandas 更快的列式处理"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_tencent-cloud",
+      "group": "C",
+      "slot": "test-180000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:2e2727060a1de124b195892beac2134de5c3931ce359d09dd1bd9d8847a5ebd7",
+      "source_row": 36,
+      "source_sheet": "腾讯云",
+      "source_title": "从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_zhihu",
+      "group": "C",
+      "slot": "test-180000",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:9884a50d577d9c0ade32880a2f08cdd7387ac3bc9113f335669b1a8cdb847bb6",
+      "source_row": 36,
+      "source_sheet": "Sheet2",
+      "source_title": "用 Polars 快速分析 A 股 K 线：比 pandas 更快的列式处理"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_csdn",
+      "group": "D",
+      "slot": "test-180000",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da",
+      "source_row": 37,
+      "source_sheet": "Sheet2",
+      "source_title": "用 OpenAI function calling 让模型查 A 股行情"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_tencent-cloud",
+      "group": "D",
+      "slot": "test-180000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:f947c900942528abef8fd320be360b1868b70a8abd33fcf0db609cb9952ff9d7",
+      "source_row": 37,
+      "source_sheet": "腾讯云",
+      "source_title": "从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_juejin",
+      "group": "D",
+      "slot": "test-180000",
+      "platform": "juejin",
+      "account_id": "juejin_d",
+      "source_key": "Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da",
+      "source_row": 37,
+      "source_sheet": "Sheet2",
+      "source_title": "用 OpenAI function calling 让模型查 A 股行情"
+    }
+  ]
+}

@@ -1,0 +1,1148 @@
+{
+  "created_at": "2026-12-07T15:30:40.206835+08:00",
+  "articles": 14,
+  "sources": 8,
+  "groups": {
+    "A": 4,
+    "B": 4,
+    "C": 3,
+    "D": 3
+  },
+  "python_blocks_syntax_checked": 34,
+  "bash_blocks_syntax_checked": 14,
+  "live_article_code_executed": false,
+  "source_and_workflow_unchanged": true,
+  "original_file_sha256": {
+    "output/2026-12-06/test-180000/plan.json": "d267d17b54dd5446d3ab79f5e8918e436c7750967c1c3a7e8658f51b7701d4a0",
+    "output/2026-12-06/test-180000/inputs.json": "703879ce2977e2e85cbd35f4287b33f066fd91128a4871f86e246cda01591f2e",
+    "output/2026-12-06/test-180000/articles.json": "ef6077c16801cc1cea7bca47d62c0ca7dede1cf15e17a221e1b586e08160fbc3",
+    "output/2026-12-06/test-180000/articles.md": "4492ccbf50ce097b49463d5a7b3d6b39edec1b7b43af17df2d84ee9defd82dd8",
+    "output/2026-12-06/test-180000/validated.json": "38e6b74cac0c0238e4b5f0af556212580af931b6756c92cd261c3e04d5281cc1",
+    "config/workflow.json": "48323f976e71092752d311d12c4327bf1abd792208e61c16416ef79c05013d3f",
+    "data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+  },
+  "reviews": [
+    {
+      "article_id": "2026-12-06_test-180000_A_csdn",
+      "source_sheet": "Sheet2",
+      "source_row": 34,
+      "source_chars": 2884,
+      "previous_chars": 1921,
+      "revision_chars": 3935,
+      "source_faq_count": 5,
+      "revision_faq_count": 5,
+      "headings": [
+        "为什么全市场扫描需要标的池",
+        "获取全 A 股与 ETF 快照",
+        "美股和港股的少量查询使用 symbols",
+        "universes 与 symbols 的选择表",
+        "快照字段与数值单位",
+        "关键坑与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "四个池": {
+          "present": true,
+          "checked_terms": [
+            "CN_Stock",
+            "CN_ETF",
+            "US_Stock",
+            "HK_Stock"
+          ]
+        },
+        "代码访问与跨市场": {
+          "present": true,
+          "checked_terms": [
+            "symbols",
+            "AAPL.US",
+            "00700.HK",
+            "600519.SH"
+          ]
+        },
+        "历史数量与频率": {
+          "present": true,
+          "checked_terms": [
+            "5578",
+            "1632",
+            "10次/分钟"
+          ]
+        },
+        "字段与单位": {
+          "present": true,
+          "checked_terms": [
+            "last_price",
+            "prev_close",
+            "ext.change_pct",
+            "ext.amplitude",
+            "ext.turnover_rate",
+            "0.03"
+          ]
+        },
+        "建议批量": {
+          "present": true,
+          "checked_terms": [
+            "20"
+          ]
+        },
+        "权限异常": {
+          "present": true,
+          "checked_terms": [
+            "PermissionError"
+          ]
+        },
+        "ETF与历史分析": {
+          "present": true,
+          "checked_terms": [
+            "ETF",
+            "历史"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_tencent-cloud",
+      "source_sheet": "腾讯云",
+      "source_row": 34,
+      "source_chars": 2255,
+      "previous_chars": 1688,
+      "revision_chars": 3238,
+      "source_faq_count": 4,
+      "revision_faq_count": 4,
+      "headings": [
+        "为什么同一段回测过一周就对不上",
+        "复权口径怎么选择",
+        "两种可复现做法及代码",
+        "关键坑与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "五种口径": {
+          "present": true,
+          "checked_terms": [
+            "none",
+            "forward",
+            "backward",
+            "forward_additive",
+            "backward_additive"
+          ]
+        },
+        "示例条件与数值": {
+          "present": true,
+          "checked_terms": [
+            "600519.SH",
+            "1000",
+            "1335.0",
+            "10238.85"
+          ]
+        },
+        "原始价与因子": {
+          "present": true,
+          "checked_terms": [
+            "ex_factors",
+            "ex_factor",
+            "timestamp",
+            "trade_date"
+          ]
+        },
+        "两种做法": {
+          "present": true,
+          "checked_terms": [
+            "方案 A",
+            "方案 B"
+          ]
+        },
+        "跨源与覆盖": {
+          "present": true,
+          "checked_terms": [
+            "Tushare",
+            "财务",
+            "参考"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_zhihu",
+      "source_sheet": "Sheet2",
+      "source_row": 34,
+      "source_chars": 2884,
+      "previous_chars": 1911,
+      "revision_chars": 3723,
+      "source_faq_count": 5,
+      "revision_faq_count": 5,
+      "headings": [
+        "为什么“能查美股”还不足以回答扫描需求",
+        "先看一个完整的整池查询",
+        "已有代码时，单独验证 symbols",
+        "五类问题，对应怎样的参数",
+        "拿到快照后，还要读懂哪些字段",
+        "使用时需要留意的边界",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "四个池": {
+          "present": true,
+          "checked_terms": [
+            "CN_Stock",
+            "CN_ETF",
+            "US_Stock",
+            "HK_Stock"
+          ]
+        },
+        "代码访问与跨市场": {
+          "present": true,
+          "checked_terms": [
+            "symbols",
+            "AAPL.US",
+            "00700.HK",
+            "600519.SH"
+          ]
+        },
+        "历史数量与频率": {
+          "present": true,
+          "checked_terms": [
+            "5578",
+            "1632",
+            "10次/分钟"
+          ]
+        },
+        "字段与单位": {
+          "present": true,
+          "checked_terms": [
+            "last_price",
+            "prev_close",
+            "ext.change_pct",
+            "ext.amplitude",
+            "ext.turnover_rate",
+            "0.03"
+          ]
+        },
+        "建议批量": {
+          "present": true,
+          "checked_terms": [
+            "20"
+          ]
+        },
+        "权限异常": {
+          "present": true,
+          "checked_terms": [
+            "PermissionError"
+          ]
+        },
+        "ETF与历史分析": {
+          "present": true,
+          "checked_terms": [
+            "ETF",
+            "历史"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_juejin",
+      "source_sheet": "Sheet2",
+      "source_row": 34,
+      "source_chars": 2884,
+      "previous_chars": 1893,
+      "revision_chars": 3587,
+      "source_faq_count": 5,
+      "revision_faq_count": 5,
+      "headings": [
+        "从扫描器的输入契约开始",
+        "建立整池快照入口",
+        "建立自选与跨市场代码入口",
+        "给调用场景和字段建立对应关系",
+        "扫描任务的运行边界",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "四个池": {
+          "present": true,
+          "checked_terms": [
+            "CN_Stock",
+            "CN_ETF",
+            "US_Stock",
+            "HK_Stock"
+          ]
+        },
+        "代码访问与跨市场": {
+          "present": true,
+          "checked_terms": [
+            "symbols",
+            "AAPL.US",
+            "00700.HK",
+            "600519.SH"
+          ]
+        },
+        "历史数量与频率": {
+          "present": true,
+          "checked_terms": [
+            "5578",
+            "1632",
+            "10次/分钟"
+          ]
+        },
+        "字段与单位": {
+          "present": true,
+          "checked_terms": [
+            "last_price",
+            "prev_close",
+            "ext.change_pct",
+            "ext.amplitude",
+            "ext.turnover_rate",
+            "0.03"
+          ]
+        },
+        "建议批量": {
+          "present": true,
+          "checked_terms": [
+            "20"
+          ]
+        },
+        "权限异常": {
+          "present": true,
+          "checked_terms": [
+            "PermissionError"
+          ]
+        },
+        "ETF与历史分析": {
+          "present": true,
+          "checked_terms": [
+            "ETF",
+            "历史"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_csdn",
+      "source_sheet": "Sheet2",
+      "source_row": 35,
+      "source_chars": 2477,
+      "previous_chars": 1691,
+      "revision_chars": 3428,
+      "source_faq_count": 5,
+      "revision_faq_count": 5,
+      "headings": [
+        "先弄清两种工具的定位",
+        "逐项对照",
+        "场景化选型",
+        "用 QuantDash 补充交易型行情",
+        "关键坑与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "工具与会话": {
+          "present": true,
+          "checked_terms": [
+            "Baostock",
+            "efinance",
+            "bs.login()"
+          ]
+        },
+        "历史和资金流": {
+          "present": true,
+          "checked_terms": [
+            "资金流",
+            "分钟",
+            "历史"
+          ]
+        },
+        "类型及维护": {
+          "present": true,
+          "checked_terms": [
+            "字符串",
+            "astype(float)",
+            "中文列",
+            "pip install -U efinance"
+          ]
+        },
+        "三项调用": {
+          "present": true,
+          "checked_terms": [
+            "klines.get",
+            "quotes.get",
+            "600519.SH",
+            "AAPL.US",
+            "count=60",
+            "count=5",
+            "backward"
+          ]
+        },
+        "能力边界": {
+          "present": true,
+          "checked_terms": [
+            "五档",
+            "多市场",
+            "财务",
+            "宏观"
+          ]
+        },
+        "跨源复权": {
+          "present": true,
+          "checked_terms": [
+            "复权",
+            "因子"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_tencent-cloud",
+      "source_sheet": "腾讯云",
+      "source_row": 35,
+      "source_chars": 2249,
+      "previous_chars": 1612,
+      "revision_chars": 3298,
+      "source_faq_count": 4,
+      "revision_faq_count": 4,
+      "headings": [
+        "它们本质上提供什么",
+        "逐项对比",
+        "按场景确定数据组合",
+        "交易型行情的代码示例",
+        "关键坑与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "三类来源": {
+          "present": true,
+          "checked_terms": [
+            "AkShare",
+            "Tushare",
+            "QuantDash"
+          ]
+        },
+        "权限与覆盖": {
+          "present": true,
+          "checked_terms": [
+            "积分",
+            "宏观",
+            "财务",
+            "龙虎榜",
+            "北向",
+            "研报"
+          ]
+        },
+        "五类字段": {
+          "present": true,
+          "checked_terms": [
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "amount"
+          ]
+        },
+        "示例三入口": {
+          "present": true,
+          "checked_terms": [
+            "count=250",
+            "forward",
+            "quotes.get",
+            "symbols",
+            "universes",
+            "CN_Stock"
+          ]
+        },
+        "维护与时效": {
+          "present": true,
+          "checked_terms": [
+            "pip install -U akshare",
+            "3秒",
+            "复权"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_zhihu",
+      "source_sheet": "Sheet2",
+      "source_row": 35,
+      "source_chars": 2477,
+      "previous_chars": 1702,
+      "revision_chars": 3374,
+      "source_faq_count": 5,
+      "revision_faq_count": 5,
+      "headings": [
+        "为什么“两个都免费”不能直接决定选型",
+        "把差异放在同一个任务里比较",
+        "三种常见组合方式",
+        "交易型行情如何补充进来",
+        "选型后仍然要处理的细节",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "工具与会话": {
+          "present": true,
+          "checked_terms": [
+            "Baostock",
+            "efinance",
+            "bs.login()"
+          ]
+        },
+        "历史和资金流": {
+          "present": true,
+          "checked_terms": [
+            "资金流",
+            "分钟",
+            "历史"
+          ]
+        },
+        "类型及维护": {
+          "present": true,
+          "checked_terms": [
+            "字符串",
+            "astype(float)",
+            "中文列",
+            "pip install -U efinance"
+          ]
+        },
+        "三项调用": {
+          "present": true,
+          "checked_terms": [
+            "klines.get",
+            "quotes.get",
+            "600519.SH",
+            "AAPL.US",
+            "count=60",
+            "count=5",
+            "backward"
+          ]
+        },
+        "能力边界": {
+          "present": true,
+          "checked_terms": [
+            "五档",
+            "多市场",
+            "财务",
+            "宏观"
+          ]
+        },
+        "跨源复权": {
+          "present": true,
+          "checked_terms": [
+            "复权",
+            "因子"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_juejin",
+      "source_sheet": "Sheet2",
+      "source_row": 35,
+      "source_chars": 2477,
+      "previous_chars": 1653,
+      "revision_chars": 3156,
+      "source_faq_count": 5,
+      "revision_faq_count": 5,
+      "headings": [
+        "从数据源职责划分开始",
+        "能力与适配成本对照",
+        "三种输入如何分工",
+        "接入 QuantDash 的最小示例",
+        "接入后的排查清单",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "工具与会话": {
+          "present": true,
+          "checked_terms": [
+            "Baostock",
+            "efinance",
+            "bs.login()"
+          ]
+        },
+        "历史和资金流": {
+          "present": true,
+          "checked_terms": [
+            "资金流",
+            "分钟",
+            "历史"
+          ]
+        },
+        "类型及维护": {
+          "present": true,
+          "checked_terms": [
+            "字符串",
+            "astype(float)",
+            "中文列",
+            "pip install -U efinance"
+          ]
+        },
+        "三项调用": {
+          "present": true,
+          "checked_terms": [
+            "klines.get",
+            "quotes.get",
+            "600519.SH",
+            "AAPL.US",
+            "count=60",
+            "count=5",
+            "backward"
+          ]
+        },
+        "能力边界": {
+          "present": true,
+          "checked_terms": [
+            "五档",
+            "多市场",
+            "财务",
+            "宏观"
+          ]
+        },
+        "跨源复权": {
+          "present": true,
+          "checked_terms": [
+            "复权",
+            "因子"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_csdn",
+      "source_sheet": "Sheet2",
+      "source_row": 36,
+      "source_chars": 3084,
+      "previous_chars": 2427,
+      "revision_chars": 3849,
+      "source_faq_count": 4,
+      "revision_faq_count": 4,
+      "headings": [
+        "为什么考虑使用 Polars",
+        "分步骤完成取数与计算",
+        "Polars 与 pandas 的使用场景对照",
+        "关键坑与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "转换依赖": {
+          "present": true,
+          "checked_terms": [
+            "polars",
+            "pyarrow",
+            "from_pandas"
+          ]
+        },
+        "四步API": {
+          "present": true,
+          "checked_terms": [
+            "select",
+            "rolling_mean(5)",
+            "klines.batch",
+            "group_by"
+          ]
+        },
+        "固定输入参数": {
+          "present": true,
+          "checked_terms": [
+            "600519.SH",
+            "000001.SZ",
+            "300750.SZ",
+            "count=120",
+            "max_workers=5",
+            "backward"
+          ]
+        },
+        "历史输出": {
+          "present": true,
+          "checked_terms": [
+            "9827.46",
+            "11355.54",
+            "10908.54"
+          ]
+        },
+        "排序与单位": {
+          "present": true,
+          "checked_terms": [
+            "sort(\"trade_date\")",
+            "volume",
+            "amount",
+            "手",
+            "美港股"
+          ]
+        },
+        "性能及惰性": {
+          "present": true,
+          "checked_terms": [
+            "pandas",
+            "LazyFrame",
+            "collect()"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_tencent-cloud",
+      "source_sheet": "腾讯云",
+      "source_row": 36,
+      "source_chars": 2664,
+      "previous_chars": 2167,
+      "revision_chars": 3523,
+      "source_faq_count": 3,
+      "revision_faq_count": 3,
+      "headings": [
+        "为什么考虑迁移，又有哪些内容不应一起迁走",
+        "接口对照表",
+        "前复权日线的代码迁移",
+        "全市场快照的调用变化",
+        "关键差异与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "接口对照": {
+          "present": true,
+          "checked_terms": [
+            "stock_zh_a_hist",
+            "stock_zh_a_hist_min_em",
+            "stock_zh_a_spot_em",
+            "stock_bid_ask_em",
+            "stock_info_a_code_name",
+            "depth.get",
+            "instruments.get"
+          ]
+        },
+        "复权与代码": {
+          "present": true,
+          "checked_terms": [
+            "600519.SH",
+            "600519",
+            "qfq",
+            "hfq",
+            "forward",
+            "backward"
+          ]
+        },
+        "示例时间与数量": {
+          "present": true,
+          "checked_terms": [
+            "20240101",
+            "20241231",
+            "count=250"
+          ]
+        },
+        "快照": {
+          "present": true,
+          "checked_terms": [
+            "CN_Stock",
+            "symbols",
+            "3秒"
+          ]
+        },
+        "字段与异常": {
+          "present": true,
+          "checked_terms": [
+            "trade_date",
+            "trade_time",
+            "volume",
+            "amount",
+            "401",
+            "403",
+            "429"
+          ]
+        },
+        "保留范围": {
+          "present": true,
+          "checked_terms": [
+            "宏观",
+            "另类",
+            "基本面"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_zhihu",
+      "source_sheet": "Sheet2",
+      "source_row": 36,
+      "source_chars": 3084,
+      "previous_chars": 2483,
+      "revision_chars": 3896,
+      "source_faq_count": 4,
+      "revision_faq_count": 4,
+      "headings": [
+        "为什么几十行数据常看不出框架差别",
+        "从同一份日线数据完成四步计算",
+        "哪种情况下继续 pandas，哪种情况下评估 Polars",
+        "容易忽略的计算边界",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "转换依赖": {
+          "present": true,
+          "checked_terms": [
+            "polars",
+            "pyarrow",
+            "from_pandas"
+          ]
+        },
+        "四步API": {
+          "present": true,
+          "checked_terms": [
+            "select",
+            "rolling_mean(5)",
+            "klines.batch",
+            "group_by"
+          ]
+        },
+        "固定输入参数": {
+          "present": true,
+          "checked_terms": [
+            "600519.SH",
+            "000001.SZ",
+            "300750.SZ",
+            "count=120",
+            "max_workers=5",
+            "backward"
+          ]
+        },
+        "历史输出": {
+          "present": true,
+          "checked_terms": [
+            "9827.46",
+            "11355.54",
+            "10908.54"
+          ]
+        },
+        "排序与单位": {
+          "present": true,
+          "checked_terms": [
+            "sort(\"trade_date\")",
+            "volume",
+            "amount",
+            "手",
+            "美港股"
+          ]
+        },
+        "性能及惰性": {
+          "present": true,
+          "checked_terms": [
+            "pandas",
+            "LazyFrame",
+            "collect()"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_csdn",
+      "source_sheet": "Sheet2",
+      "source_row": 37,
+      "source_chars": 3505,
+      "previous_chars": 2689,
+      "revision_chars": 5149,
+      "source_faq_count": 4,
+      "revision_faq_count": 4,
+      "headings": [
+        "function calling 的职责分工",
+        "分步骤实现",
+        "工具清单与返回形状",
+        "关键坑与注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "两个工具与Schema": {
+          "present": true,
+          "checked_terms": [
+            "get_last_price",
+            "get_daily_closes",
+            "required",
+            "parameters"
+          ]
+        },
+        "取数分发": {
+          "present": true,
+          "checked_terms": [
+            "dispatch",
+            "quotes.get",
+            "klines.get",
+            "backward"
+          ]
+        },
+        "默认数量与四舍五入": {
+          "present": true,
+          "checked_terms": [
+            "20",
+            "round(float",
+            "2)"
+          ]
+        },
+        "历史结果": {
+          "present": true,
+          "checked_terms": [
+            "1446.44",
+            "5条"
+          ]
+        },
+        "JSON和消息循环": {
+          "present": true,
+          "checked_terms": [
+            "json.loads",
+            "Chat Completions",
+            "Responses"
+          ]
+        },
+        "扩展工具": {
+          "present": true,
+          "checked_terms": [
+            "get_quote",
+            "scan_market",
+            "CN_Stock",
+            "top10"
+          ]
+        },
+        "权限与密钥": {
+          "present": true,
+          "checked_terms": [
+            "只读",
+            "QUANTDASH_API_KEY",
+            "下单",
+            "环境变量"
+          ]
+        },
+        "框架区别": {
+          "present": true,
+          "checked_terms": [
+            "LangChain"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_tencent-cloud",
+      "source_sheet": "腾讯云",
+      "source_row": 37,
+      "source_chars": 2699,
+      "previous_chars": 2139,
+      "revision_chars": 3715,
+      "source_faq_count": 3,
+      "revision_faq_count": 3,
+      "headings": [
+        "为什么要评估迁移范围",
+        "接口需求对照",
+        "复权日线的代码迁移",
+        "全 A 股快照的取数方式",
+        "关键差异与迁移注意事项",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "接口对照": {
+          "present": true,
+          "checked_terms": [
+            "pro.daily",
+            "ts.pro_bar",
+            "pro.stock_basic",
+            "depth.get",
+            "instruments.get"
+          ]
+        },
+        "代码与复权": {
+          "present": true,
+          "checked_terms": [
+            "600519.SH",
+            "000001.SZ",
+            "qfq",
+            "hfq",
+            "forward",
+            "backward",
+            "none",
+            "additive"
+          ]
+        },
+        "分钟周期": {
+          "present": true,
+          "checked_terms": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "60m"
+          ]
+        },
+        "数量和毫秒": {
+          "present": true,
+          "checked_terms": [
+            "100",
+            "10000",
+            "start_time",
+            "end_time",
+            "毫秒"
+          ]
+        },
+        "示例条件": {
+          "present": true,
+          "checked_terms": [
+            "20240101",
+            "20241231",
+            "count=250",
+            "CN_Stock",
+            "3秒"
+          ]
+        },
+        "基本面边界": {
+          "present": true,
+          "checked_terms": [
+            "财务三大表",
+            "龙虎榜",
+            "北向",
+            "公告",
+            "研报"
+          ]
+        },
+        "元数据": {
+          "present": true,
+          "checked_terms": [
+            "总股本",
+            "流通股本",
+            "涨跌停价"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_juejin",
+      "source_sheet": "Sheet2",
+      "source_row": 37,
+      "source_chars": 3505,
+      "previous_chars": 2717,
+      "revision_chars": 5356,
+      "source_faq_count": 4,
+      "revision_faq_count": 4,
+      "headings": [
+        "先划清模型与执行进程的职责",
+        "第一步：定义模型可以请求的能力",
+        "第二步：在应用里校验并执行行情调用",
+        "第三步：解析 JSON 并将结果回传给模型",
+        "可以怎样扩展工具清单",
+        "常见问题对应的实现检查",
+        "常见问题（FAQ）",
+        "小结",
+        "参考"
+      ],
+      "content_coverage_review": {
+        "两个工具与Schema": {
+          "present": true,
+          "checked_terms": [
+            "get_last_price",
+            "get_daily_closes",
+            "required",
+            "parameters"
+          ]
+        },
+        "取数分发": {
+          "present": true,
+          "checked_terms": [
+            "dispatch",
+            "quotes.get",
+            "klines.get",
+            "backward"
+          ]
+        },
+        "默认数量与四舍五入": {
+          "present": true,
+          "checked_terms": [
+            "20",
+            "round(float",
+            "2)"
+          ]
+        },
+        "历史结果": {
+          "present": true,
+          "checked_terms": [
+            "1446.44",
+            "5条"
+          ]
+        },
+        "JSON和消息循环": {
+          "present": true,
+          "checked_terms": [
+            "json.loads",
+            "Chat Completions",
+            "Responses"
+          ]
+        },
+        "扩展工具": {
+          "present": true,
+          "checked_terms": [
+            "get_quote",
+            "scan_market",
+            "CN_Stock",
+            "top10"
+          ]
+        },
+        "权限与密钥": {
+          "present": true,
+          "checked_terms": [
+            "只读",
+            "QUANTDASH_API_KEY",
+            "下单",
+            "环境变量"
+          ]
+        },
+        "框架区别": {
+          "present": true,
+          "checked_terms": [
+            "LangChain"
+          ]
+        }
+      },
+      "review_method": "Complete source and prompts read; module-by-module editorial review, supported by explicit term, FAQ, parameter and syntax checks. No live execution of article code.",
+      "publication_authorized": false
+    }
+  ]
+}
