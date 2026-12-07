@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-06_test-180000_B_juejin",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 161, in <module>\n  File \"<string>\", line 148, in run\n  File \"<string>\", line 105, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/publish-draft.stderr\n",
+  "checked_at": "2026-12-07T09:07:30.328536+00:00"
+}

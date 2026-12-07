@@ -1,0 +1,84 @@
+{
+  "revision_id": "2026-12-07-r1",
+  "batch_date": "2026-12-06",
+  "batch": "test-180000",
+  "created_at": "2026-12-07T15:30:40.206835+08:00",
+  "reason": "用户要求按原文与原提示词完整重新生成14篇，修正此前过度压缩和模块合并问题。",
+  "status": "awaiting_user_review",
+  "publication_authorized": false,
+  "production_enabled": false,
+  "original_article_ids_preserved": true,
+  "prior_manuscripts_and_receipts_preserved": true,
+  "changes": [
+    {
+      "article_id": "2026-12-06_test-180000_A_csdn",
+      "replaces_content_sha256": "a68442b544d716c60449e32dbc81de9bcdd0a689359d1bac59dc87ff18af3cc3",
+      "content_sha256": "285d9e61c1a80251e44ad4ad30f4cf144f72733093ec9d2d838ffdb4bc0369f2"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_tencent-cloud",
+      "replaces_content_sha256": "0cf82e5c8a2b2a3c18104cfcecc6756a501e5b438291ea683f9cf9eca20f1c89",
+      "content_sha256": "f03124561edc75c9d3c5d5faed3ef4e8b96beff25e9778c8194a5daf97b40d4e"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_zhihu",
+      "replaces_content_sha256": "a79d207660c94655e9651e01ad5c0b37945874d406fd91fb82cfaeabc593cf5b",
+      "content_sha256": "814ff1aec83dad56c07b30daddaaf14c979f0a1b375de173e510fc8cbfa21be3"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_juejin",
+      "replaces_content_sha256": "b56e86c94ac8ec5599c11d641bba6cc1793278ca5fc126f556c9a8e5a0b0bab3",
+      "content_sha256": "57d2b500ed4b1843cada33b199669769828da910a6dd0297fde41df62b5418e2"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_csdn",
+      "replaces_content_sha256": "708cf6096877329ca0331d0629d8ff842af843abc061a327b8d101eb3d21a8e8",
+      "content_sha256": "e194d68074e7771e66d10fffc34f1c2e7d60adb20642e26e6de0ae2b93366325"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_tencent-cloud",
+      "replaces_content_sha256": "b8128cd70eec4d5d21b78edce80723aee207f4d78ff72eb36c7bfdf3d455b4a5",
+      "content_sha256": "55799c1613bf426d3f87b533e53bf0baef1c900f3694f87825c7320ee45c97e5"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_zhihu",
+      "replaces_content_sha256": "878d6088c7f9c0809dda1ee304f0dc7cb00959e41a9e384dba1a4ed01ceb9623",
+      "content_sha256": "6a6da251c4812962bb4e46bb71c96624c9c1c3052f3a68ebebde20c4507357ca"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_juejin",
+      "replaces_content_sha256": "067dead3fd8dc68a6c659e509b33c871afc8fad1e16f538982acf1ae81042ef1",
+      "content_sha256": "686c1ed67b8fdf6754a6855f19f8e65fcb0291c4523e7b75fc22d1416024c644"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_csdn",
+      "replaces_content_sha256": "ad55d6f4e26fe1a18123eb583adc2c0a03c9e786714ce4edf1c7e8849561875e",
+      "content_sha256": "b4a5bdd585b26ab960a33ad0f7ab6a18fdf81fee18a01d3ea87e8ad17254faf6"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_tencent-cloud",
+      "replaces_content_sha256": "68b496bf3e8a2963e1a42687a5f926631c31dc28217e24ea226221553e97ed13",
+      "content_sha256": "0cc76010a27c9c926696d0206b9614fecb2c405be253c192cd11aa295b38d1f8"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_zhihu",
+      "replaces_content_sha256": "2d6e9a500d14cccbe8f8f681d6e7e60b60b889a56857b09ae7d5b79bf7b570e5",
+      "content_sha256": "6fa5b3ec8e72eace85a5cc134ef7879548eede623611daad1d8045b4585fb841"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_csdn",
+      "replaces_content_sha256": "62c880434a0fdb4bc0429b2ef5444418280a88f62724958a8df148681ff122c2",
+      "content_sha256": "ab0f9dde52651f617539354353c32ef38f93d3e650447a5aeb4dae4b69a4b061"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_tencent-cloud",
+      "replaces_content_sha256": "89d9c58edaca9edb552f0964dcb2361eb0350e36881516fb5a5ce31519ac5eaf",
+      "content_sha256": "ad61cf20d9e7f8f24dddd4ee7516c3a14e0378d53b72dae47a515685a03d5085"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_juejin",
+      "replaces_content_sha256": "263f2334bde5254fbc280ec16f8c41dbab8784906b51f6480f64d645c6b135c3",
+      "content_sha256": "649d0332afb336c3efccfabd1c898aafc5d99b6c845739e9bd80eedf1565b3c6"
+    }
+  ]
+}

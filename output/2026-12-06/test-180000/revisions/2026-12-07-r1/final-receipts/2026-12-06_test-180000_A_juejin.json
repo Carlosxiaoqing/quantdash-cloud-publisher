@@ -1,0 +1,190 @@
+{
+  "article_id": "2026-12-06_test-180000_A_juejin",
+  "account_id": "juejin_a",
+  "platform": "juejin",
+  "group": "A",
+  "title": "用 QuantDash 接入全市场快照：universes、symbols 与扫描器边界",
+  "content_sha256": "57d2b500ed4b1843cada33b199669769828da910a6dd0297fde41df62b5418e2",
+  "replaces_content_sha256": "b56e86c94ac8ec5599c11d641bba6cc1793278ca5fc126f556c9a8e5a0b0bab3",
+  "revision_id": "2026-12-07-r1",
+  "status": "rejected",
+  "public_url": "",
+  "edit_url": "https://juejin.cn/editor/drafts/7716442984905326635",
+  "final_button_clicked": true,
+  "detail": "发布请求已发出；该次后台诊断明确显示本篇未通过。现有适配器将该状态漏记为unknown。账号已在本流程暂停；没有重投。具体驳回理由未取得。",
+  "preflight_receipt": {
+    "article_id": "2026-12-06_test-180000_A_juejin",
+    "status": "ready_to_publish",
+    "result": {
+      "status": "ready_to_publish",
+      "remote_id": "7716442984905326635",
+      "edit_url": "https://juejin.cn/editor/drafts/7716442984905326635",
+      "settings": {
+        "checks": {
+          "summary": true,
+          "summary_length": true,
+          "category": true,
+          "tags": true,
+          "topics": true
+        },
+        "observed": {
+          "summary": "按扫描器的输入与输出组织整池和自选快照入口，完整保留 A 股、ETF、美股及港股权限对照，结合字段与运行边界说明如何接入和检查。",
+          "category": [
+            "后端"
+          ],
+          "tags": [
+            "后端",
+            "GitHub",
+            "API"
+          ],
+          "topics": [
+            "每日精选文章"
+          ]
+        }
+      },
+      "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090339-9b35709c-juejin-publish-preflight-20261207T090353Z.png",
+      "final_button_clicked": false,
+      "missing_tags": [],
+      "missing_topics": [],
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090339-9b35709c.json",
+      "sha256": "46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333",
+      "draft_settings_verified": false,
+      "draft_topics_verified": false,
+      "publish_session_settings_pending": false
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1",
+    "revision_id": "2026-12-07-r1",
+    "checked_at": "2026-12-07T09:03:53.803106+00:00"
+  },
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_A_juejin",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 161, in <module>\n  File \"<string>\", line 148, in run\n  File \"<string>\", line 105, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/publish-draft.stderr\n",
+    "checked_at": "2026-12-07T09:06:06.718495+00:00"
+  },
+  "native_receipt": {
+    "schema_version": 1,
+    "status": "publish_status_unknown",
+    "platform": "juejin",
+    "job_id": "juejin-20261207090339-9b35709c",
+    "remote_id": "7716442984905326635",
+    "edit_url": "https://juejin.cn/editor/drafts/7716442984905326635",
+    "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090339-9b35709c.md",
+    "sha256": "46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333",
+    "created_at": "2026-12-07T09:03:44.744702+00:00",
+    "publish_settings_apply_at_publish": true,
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "final_button_clicked": true,
+    "public_url": "",
+    "published_at": ""
+  },
+  "status_query": {
+    "account_id": "juejin_a",
+    "platform": "juejin",
+    "before_status": "publish_status_unknown",
+    "final_button_clicked": true,
+    "cli_exit_code": 0,
+    "cli_stdout": "{\n  \"status\": \"not_confirmed\",\n  \"remote_id\": \"7716442984905326635\",\n  \"public_url\": \"\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090339-9b35709c.json\"\n}\n",
+    "cli_stderr": "",
+    "checked_at": "2026-12-07T09:09:10.309481+00:00"
+  },
+  "rejection_diagnostic": [
+    {
+      "diagnostic_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/browser/juejin-publish-status-unknown-20261207T090602Z.json",
+      "page_url": "https://juejin.cn/creator/content/article/essays?status=all",
+      "title": "用 QuantDash 接入全市场快照：universes、symbols 与扫描器边界",
+      "title_present": true,
+      "target_context": "11)\n全部 (335)已发布 (333)审核中 (0)未通过 (2)\n未通过\n用 QuantDash 接入全市场快照：universes、symbols 与扫描器边界\n2026-12-07 17:05\n0展现\n·\n0阅读\n·\n0点赞\n·\n0评论\n·\n0收藏",
+      "response_fields": [
+        {
+          "status": 200,
+          "available_keys": [
+            "url",
+            "status"
+          ]
+        },
+        {
+          "status": 200,
+          "err_msg": "success",
+          "err_no": 0,
+          "available_keys": [
+            "url",
+            "status",
+            "err_no",
+            "err_msg"
+          ]
+        },
+        {
+          "status": 200,
+          "available_keys": [
+            "url",
+            "status"
+          ]
+        },
+        {
+          "status": 200,
+          "available_keys": [
+            "url",
+            "status"
+          ]
+        },
+        {
+          "status": 200,
+          "available_keys": [
+            "url",
+            "status"
+          ]
+        },
+        {
+          "status": 200,
+          "err_msg": "success",
+          "err_no": 0,
+          "available_keys": [
+            "url",
+            "status",
+            "err_no",
+            "err_msg"
+          ]
+        },
+        {
+          "status": 200,
+          "err_msg": "success",
+          "err_no": 0,
+          "available_keys": [
+            "url",
+            "status",
+            "err_no",
+            "err_msg"
+          ]
+        },
+        {
+          "status": 200,
+          "err_msg": "success",
+          "err_no": 0,
+          "available_keys": [
+            "url",
+            "status",
+            "err_no",
+            "err_msg"
+          ]
+        }
+      ]
+    }
+  ],
+  "rejection_reason_query": {
+    "account_id": "juejin_a",
+    "title": "用 QuantDash 接入全市场快照：universes、symbols 与扫描器边界",
+    "creator_status": "unknown",
+    "article_id": "7716374989847330852",
+    "target_context": "",
+    "hovered_target_status": false,
+    "new_text_after_hover": "",
+    "checked_at": "2026-12-07T09:10:59.959939+00:00"
+  },
+  "checked_at": "2026-12-07T09:09:10.309481+00:00"
+}

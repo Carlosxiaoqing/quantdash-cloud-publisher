@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-06",
+  "slot": "test-180000",
+  "commit": false,
+  "revision_id": "2026-12-07-r1",
+  "receipts": [
+    {
+      "article_id": "2026-12-06_test-180000_A_juejin",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "7716442984905326635",
+        "edit_url": "https://juejin.cn/editor/drafts/7716442984905326635",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "summary_length": true,
+            "category": true,
+            "tags": true,
+            "topics": true
+          },
+          "observed": {
+            "summary": "按扫描器的输入与输出组织整池和自选快照入口，完整保留 A 股、ETF、美股及港股权限对照，结合字段与运行边界说明如何接入和检查。",
+            "category": [
+              "后端"
+            ],
+            "tags": [
+              "后端",
+              "GitHub",
+              "API"
+            ],
+            "topics": [
+              "每日精选文章"
+            ]
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090339-9b35709c-juejin-publish-preflight-20261207T090353Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090339-9b35709c.json",
+        "sha256": "46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1",
+      "revision_id": "2026-12-07-r1",
+      "checked_at": "2026-12-07T09:03:53.803106+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_juejin",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "7716374989847298084",
+        "edit_url": "https://juejin.cn/editor/drafts/7716374989847298084",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "summary_length": true,
+            "category": true,
+            "tags": true,
+            "topics": true
+          },
+          "observed": {
+            "summary": "从数据管道职责出发安排历史、资金流和实时输入，比较免费库的能力与适配成本，给出行情调用和故障排查清单，明确字段与复权处理要求。",
+            "category": [
+              "后端"
+            ],
+            "tags": [
+              "后端",
+              "GitHub",
+              "API"
+            ],
+            "topics": [
+              "每日精选文章"
+            ]
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090357-2bac82fd-juejin-publish-preflight-20261207T090412Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090357-2bac82fd.json",
+        "sha256": "d78746e2479937fb1fd8831ddf24d66af23bc221b882cf2dab74771a14ed6470",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1",
+      "revision_id": "2026-12-07-r1",
+      "checked_at": "2026-12-07T09:04:12.581767+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_zhihu",
+      "status": "publish_controls_validated",
+      "result": {
+        "status": "publish_controls_validated",
+        "remote_id": "2113317945875096943",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2113317945875096943/edit",
+        "settings": {
+          "cover_added": false,
+          "question_query": "量化数据获取",
+          "selected_question": "",
+          "question_selection_skipped": true,
+          "question_skip_reason": "no_selectable_result",
+          "creation_declaration": "包含 AI 辅助创作 作者对内容负责",
+          "topics": [
+            "量化交易",
+            "股票数据"
+          ],
+          "missing_topics": [],
+          "question_control": "未选择",
+          "verified": true
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/browser/zhihu/zhihu-20261207090417-98b4cc71-zhihu-publish-preflight-20261207T090453Z.png",
+        "final_button_clicked": false,
+        "publish_session_settings_verified": true,
+        "publish_session_settings_persisted": false,
+        "missing_topics": [
+          "python"
+        ],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/remote-drafts/zhihu-20261207090417-98b4cc71.json",
+        "sha256": "2addac76d3e16bd2cf89b4c2729f2c01c37c0fafcabb162536351106d6bc8da5",
+        "draft_settings_verified": false,
+        "draft_topics_verified": true,
+        "publish_session_settings_pending": true,
+        "missing_tags": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1",
+      "revision_id": "2026-12-07-r1",
+      "checked_at": "2026-12-07T09:04:53.755990+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_juejin",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "7716442984905343019",
+        "edit_url": "https://juejin.cn/editor/drafts/7716442984905343019",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "summary_length": true,
+            "category": true,
+            "tags": true,
+            "topics": true
+          },
+          "observed": {
+            "summary": "通过应用层工具架构讲解 Schema、参数解析、只读 dispatch 和结果回传，区分已实现工具与扩展建议，保留代码、历史示例及四组常见问题。",
+            "category": [
+              "后端"
+            ],
+            "tags": [
+              "后端",
+              "GitHub",
+              "API"
+            ],
+            "topics": [
+              "每日精选文章"
+            ]
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090457-57ce4e77-juejin-publish-preflight-20261207T090511Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json",
+        "sha256": "78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1",
+      "revision_id": "2026-12-07-r1",
+      "checked_at": "2026-12-07T09:05:12.229185+00:00"
+    }
+  ]
+}

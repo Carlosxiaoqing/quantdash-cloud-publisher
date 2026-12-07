@@ -1,0 +1,107 @@
+{
+  "article_id": "2026-12-06_test-180000_D_juejin",
+  "account_id": "juejin_d",
+  "platform": "juejin",
+  "group": "D",
+  "title": "为模型接入只读行情工具：Schema、dispatch 与结果回传的完整骨架",
+  "content_sha256": "649d0332afb336c3efccfabd1c898aafc5d99b6c845739e9bd80eedf1565b3c6",
+  "replaces_content_sha256": "263f2334bde5254fbc280ec16f8c41dbab8784906b51f6480f64d645c6b135c3",
+  "revision_id": "2026-12-07-r1",
+  "status": "published",
+  "public_url": "https://juejin.cn/post/7716442984905424939",
+  "edit_url": "https://juejin.cn/editor/drafts/7716442984905343019",
+  "final_button_clicked": true,
+  "detail": "已由现有适配器只读回查确认公开。",
+  "preflight_receipt": {
+    "article_id": "2026-12-06_test-180000_D_juejin",
+    "status": "ready_to_publish",
+    "result": {
+      "status": "ready_to_publish",
+      "remote_id": "7716442984905343019",
+      "edit_url": "https://juejin.cn/editor/drafts/7716442984905343019",
+      "settings": {
+        "checks": {
+          "summary": true,
+          "summary_length": true,
+          "category": true,
+          "tags": true,
+          "topics": true
+        },
+        "observed": {
+          "summary": "通过应用层工具架构讲解 Schema、参数解析、只读 dispatch 和结果回传，区分已实现工具与扩展建议，保留代码、历史示例及四组常见问题。",
+          "category": [
+            "后端"
+          ],
+          "tags": [
+            "后端",
+            "GitHub",
+            "API"
+          ],
+          "topics": [
+            "每日精选文章"
+          ]
+        }
+      },
+      "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090457-57ce4e77-juejin-publish-preflight-20261207T090511Z.png",
+      "final_button_clicked": false,
+      "missing_tags": [],
+      "missing_topics": [],
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json",
+      "sha256": "78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906",
+      "draft_settings_verified": false,
+      "draft_topics_verified": false,
+      "publish_session_settings_pending": false
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1",
+    "revision_id": "2026-12-07-r1",
+    "checked_at": "2026-12-07T09:05:12.229185+00:00"
+  },
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_D_juejin",
+    "status": "reviewing",
+    "result": {
+      "status": "reviewing",
+      "remote_id": "7716442984905424939",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Juejin accepted the article and it is awaiting review; article_id=7716442984905424939"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1",
+    "revision_id": "2026-12-07-r1",
+    "checked_at": "2026-12-07T09:08:29.891058+00:00"
+  },
+  "native_receipt": {
+    "schema_version": 1,
+    "status": "published",
+    "platform": "juejin",
+    "job_id": "juejin-20261207090457-57ce4e77",
+    "remote_id": "7716442984905343019",
+    "edit_url": "https://juejin.cn/editor/drafts/7716442984905343019",
+    "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090457-57ce4e77.md",
+    "sha256": "78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906",
+    "created_at": "2026-12-07T09:05:03.276025+00:00",
+    "publish_settings_apply_at_publish": true,
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "final_button_clicked": true,
+    "public_url": "https://juejin.cn/post/7716442984905424939",
+    "published_at": "2026-12-07T09:09:27.356891+00:00"
+  },
+  "status_query": {
+    "account_id": "juejin_d",
+    "platform": "juejin",
+    "before_status": "reviewing",
+    "final_button_clicked": true,
+    "cli_exit_code": 0,
+    "cli_stdout": "{\n  \"status\": \"published\",\n  \"remote_id\": \"7716442984905424939\",\n  \"public_url\": \"https://juejin.cn/post/7716442984905424939\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json\",\n  \"verification\": \"live_public_page\"\n}\n",
+    "cli_stderr": "",
+    "checked_at": "2026-12-07T09:09:27.418803+00:00"
+  },
+  "rejection_diagnostic": [],
+  "rejection_reason_query": null,
+  "checked_at": "2026-12-07T09:09:27.418803+00:00"
+}

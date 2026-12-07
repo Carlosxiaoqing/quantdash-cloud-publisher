@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "slot": "test-180000",
+  "commit": true,
+  "revision_id": "2026-12-07-r1",
+  "receipts": [
+    {
+      "article_id": "2026-12-06_test-180000_A_juejin",
+      "status": "failed_or_unknown",
+      "exit_code": 1,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 161, in <module>\n  File \"<string>\", line 148, in run\n  File \"<string>\", line 105, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/publish-draft.stderr\n",
+      "checked_at": "2026-12-07T09:06:06.718495+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_juejin",
+      "status": "failed_or_unknown",
+      "exit_code": 1,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 161, in <module>\n  File \"<string>\", line 148, in run\n  File \"<string>\", line 105, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/publish-draft.stderr\n",
+      "checked_at": "2026-12-07T09:07:30.328536+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_zhihu",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "2113317945875096943",
+        "public_url": "https://zhuanlan.zhihu.com/p/2113317945875096943",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/remote-drafts/zhihu-20261207090417-98b4cc71.json",
+        "missing_tags": [],
+        "missing_topics": [
+          "python"
+        ]
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1",
+      "revision_id": "2026-12-07-r1",
+      "checked_at": "2026-12-07T09:08:09.261475+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_juejin",
+      "status": "reviewing",
+      "result": {
+        "status": "reviewing",
+        "remote_id": "7716442984905424939",
+        "public_url": "",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json",
+        "verification": "recovered_after_navigation",
+        "publish_warning": "Juejin accepted the article and it is awaiting review; article_id=7716442984905424939"
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1",
+      "revision_id": "2026-12-07-r1",
+      "checked_at": "2026-12-07T09:08:29.891058+00:00"
+    }
+  ]
+}

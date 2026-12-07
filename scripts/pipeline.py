@@ -307,7 +307,7 @@ def ssh_command(identity, known, host, user, port, command):
     return ssh + ['-i', identity, '-p', port, f'{user}@{host}', command]
 
 
-def publish(root, date, slot, commit=False, batch=None):
+def publish(root, date, slot, commit=False, batch=None, revision=None):
     cfg = read_json(root / 'config/workflow.json')
     if slot not in cfg['publish_slots'] and slot != batch:
         raise ValueError('Invalid slot')
@@ -319,8 +319,32 @@ def publish(root, date, slot, commit=False, batch=None):
     if commit and not batch and not all(cfg.get(k) for k in required):
         raise ValueError('Production prerequisites incomplete: ' + ', '.join(k for k in required if not cfg.get(k)))
     day = batch_directory(root, date, batch)
+    original_day = day
+    if revision:
+        if not batch or not re.fullmatch(r'\d{4}-\d{2}-\d{2}-r[1-9]\d*', revision):
+            raise ValueError('Invalid revision for one-time batch')
+        day = day / 'revisions' / revision
     # Revalidate source text each time; never trust a stale validated.json.
     articles = validate_articles(read_json(day / 'plan.json'), read_json(day / 'articles.json'))
+    if revision:
+        authorization = read_json(day / 'revision-manifest.json')
+        authorized_ids = authorization.get('authorized_article_ids', [])
+        hashes = authorization.get('approved_content_hashes', {})
+        if (authorization.get('publication_authorized') is not True
+                or authorization.get('revision_id') != revision
+                or authorization.get('batch_date') != date
+                or authorization.get('batch') != batch or not authorized_ids
+                or len(set(authorized_ids)) != len(authorized_ids)
+                or not set(authorized_ids).issubset({a['article_id'] for a in articles})):
+            raise ValueError('Explicit revision publication authorization does not match')
+        articles = [a for a in articles if a['article_id'] in authorized_ids]
+        for article in articles:
+            aid = article['article_id']
+            if hashes.get(aid) != article['content_sha256']:
+                raise ValueError(f'{aid}: revision content differs from approved hash')
+            prior = read_json(original_day / 'final-receipts' / (aid + '.json'))
+            if prior.get('status') not in ('failed', 'draft') or prior.get('final_button_clicked') is not False:
+                raise ValueError(f'{aid}: predecessor was submitted or uncertain; query only')
     host = os.getenv('PUBLISH_SSH_HOST', '111.229.157.34')
     user = os.getenv('PUBLISH_SSH_USER', 'ubuntu')
     port = os.getenv('PUBLISH_SSH_PORT', '22')
@@ -334,7 +358,19 @@ def publish(root, date, slot, commit=False, batch=None):
         for article in articles:
             if article['slot'] != slot:
                 continue
+            pause_file = root / 'config/account-pauses.json'
+            pauses = read_json(pause_file).get('accounts', {}) if pause_file.exists() else {}
+            paused = pauses.get(article['account_id'], {})
+            if paused.get('publication_blocked') is True:
+                receipt = {'article_id': article['article_id'], 'status': 'account_paused',
+                           'detail': paused.get('reason', 'Account paused after platform rejection'),
+                           'checked_at': dt.datetime.now(dt.timezone.utc).isoformat()}
+                write_json(day / 'receipts' / (article['article_id'] + '.json'), receipt)
+                receipts.append(receipt)
+                continue
             payload = {'article': article, 'date': date, 'slot': slot, 'commit': commit, 'remote_root': cfg['remote_root']}
+            if revision:
+                payload['revision_id'] = revision
             try:
                 proc = subprocess.run(ssh, input=json.dumps(payload, ensure_ascii=False), text=True,
                                       capture_output=True, timeout=600)
@@ -349,7 +385,7 @@ def publish(root, date, slot, commit=False, batch=None):
             receipt['checked_at'] = dt.datetime.now(dt.timezone.utc).isoformat()
             write_json(day / 'receipts' / (article['article_id'] + '.json'), receipt)
             receipts.append(receipt)
-    return {'date': date, 'slot': slot, 'commit': commit, 'receipts': receipts}
+    return {'date': date, 'slot': slot, 'commit': commit, 'revision_id': revision, 'receipts': receipts}
 
 
 def main():
@@ -371,6 +407,7 @@ def main():
     pub.add_argument('--slot', required=True)
     pub.add_argument('--batch')
     pub.add_argument('--commit', action='store_true')
+    pub.add_argument('--revision')
     args = parser.parse_args()
     if args.command == 'inspect-sources':
         result = {k: {'eligible_before_history': len(v), 'first_row': v[0]['row'] if v else None}
@@ -382,7 +419,7 @@ def main():
     elif args.command == 'render':
         result = render(args.root, args.date, args.batch)
     else:
-        result = publish(args.root, args.date, args.slot, args.commit, args.batch)
+        result = publish(args.root, args.date, args.slot, args.commit, args.batch, args.revision)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

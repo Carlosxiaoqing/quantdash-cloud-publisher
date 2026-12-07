@@ -1,0 +1,214 @@
+{
+  "juejin_a": {
+    "exists": true,
+    "native_receipts": [
+      {
+        "schema_version": 1,
+        "status": "publish_status_unknown",
+        "platform": "juejin",
+        "job_id": "juejin-20261207090339-9b35709c",
+        "remote_id": "7716442984905326635",
+        "edit_url": "https://juejin.cn/editor/drafts/7716442984905326635",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090339-9b35709c.md",
+        "sha256": "46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333",
+        "created_at": "2026-12-07T09:03:44.744702+00:00",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "final_button_clicked": true,
+        "public_url": "",
+        "published_at": ""
+      }
+    ],
+    "bridge_state": {
+      "sha256": "57d2b500ed4b1843cada33b199669769828da910a6dd0297fde41df62b5418e2",
+      "prepared": {
+        "status": "draft_prepared",
+        "job_id": "juejin-20261207090339-9b35709c",
+        "platform": "juejin",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090339-9b35709c.md",
+        "sha256": "46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333"
+      },
+      "phase": "committing",
+      "draft": {
+        "status": "draft",
+        "remote_id": "7716442984905326635",
+        "edit_url": "https://juejin.cn/editor/drafts/7716442984905326635",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090339-9b35709c.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": []
+      }
+    },
+    "prepare-draft.stdout": "{\n  \"status\": \"draft_prepared\",\n  \"job_id\": \"juejin-20261207090339-9b35709c\",\n  \"platform\": \"juejin\",\n  \"local_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090339-9b35709c.md\",\n  \"sha256\": \"46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333\"\n}\n",
+    "create-draft.stdout": "{\n  \"status\": \"draft\",\n  \"remote_id\": \"7716442984905326635\",\n  \"edit_url\": \"https://juejin.cn/editor/drafts/7716442984905326635\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090339-9b35709c.json\",\n  \"publish_settings_apply_at_publish\": true,\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": false,\n  \"publish_session_settings_pending\": false,\n  \"missing_tags\": [],\n  \"missing_topics\": []\n}\n",
+    "publish-preflight.stdout": "{\n  \"status\": \"ready_to_publish\",\n  \"remote_id\": \"7716442984905326635\",\n  \"edit_url\": \"https://juejin.cn/editor/drafts/7716442984905326635\",\n  \"settings\": {\n    \"checks\": {\n      \"summary\": true,\n      \"summary_length\": true,\n      \"category\": true,\n      \"tags\": true,\n      \"topics\": true\n    },\n    \"observed\": {\n      \"summary\": \"按扫描器的输入与输出组织整池和自选快照入口，完整保留 A 股、ETF、美股及港股权限对照，结合字段与运行边界说明如何接入和检查。\",\n      \"category\": [\n        \"后端\"\n      ],\n      \"tags\": [\n        \"后端\",\n        \"GitHub\",\n        \"API\"\n      ],\n      \"topics\": [\n        \"每日精选文章\"\n      ]\n    }\n  },\n  \"screenshot\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090339-9b35709c-juejin-publish-preflight-20261207T090552Z.png\",\n  \"final_button_clicked\": false,\n  \"missing_tags\": [],\n  \"missing_topics\": [],\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090339-9b35709c.json\",\n  \"sha256\": \"46b0e9a80aa2e9386c589c4cda29272b1690559425f7fb7b5211a688976ce333\",\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": false,\n  \"publish_session_settings_pending\": false\n}\n",
+    "publish-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Juejin sent a publish request but publication is unknown; last_url=https://juejin.cn/creator/content/article/essays?status=all; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/revisions/2026-12-07-r1/artifacts/browser/juejin-publish-status-unknown-20261207T090602Z.json\"\n}\n"
+  },
+  "juejin_b": {
+    "exists": true,
+    "native_receipts": [
+      {
+        "schema_version": 1,
+        "status": "publish_status_unknown",
+        "platform": "juejin",
+        "job_id": "juejin-20261207090357-2bac82fd",
+        "remote_id": "7716374989847298084",
+        "edit_url": "https://juejin.cn/editor/drafts/7716374989847298084",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090357-2bac82fd.md",
+        "sha256": "d78746e2479937fb1fd8831ddf24d66af23bc221b882cf2dab74771a14ed6470",
+        "created_at": "2026-12-07T09:04:03.170282+00:00",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "final_button_clicked": true,
+        "public_url": "",
+        "published_at": ""
+      }
+    ],
+    "bridge_state": {
+      "sha256": "686c1ed67b8fdf6754a6855f19f8e65fcb0291c4523e7b75fc22d1416024c644",
+      "prepared": {
+        "status": "draft_prepared",
+        "job_id": "juejin-20261207090357-2bac82fd",
+        "platform": "juejin",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090357-2bac82fd.md",
+        "sha256": "d78746e2479937fb1fd8831ddf24d66af23bc221b882cf2dab74771a14ed6470"
+      },
+      "phase": "committing",
+      "draft": {
+        "status": "draft",
+        "remote_id": "7716374989847298084",
+        "edit_url": "https://juejin.cn/editor/drafts/7716374989847298084",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090357-2bac82fd.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": []
+      }
+    },
+    "prepare-draft.stdout": "{\n  \"status\": \"draft_prepared\",\n  \"job_id\": \"juejin-20261207090357-2bac82fd\",\n  \"platform\": \"juejin\",\n  \"local_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090357-2bac82fd.md\",\n  \"sha256\": \"d78746e2479937fb1fd8831ddf24d66af23bc221b882cf2dab74771a14ed6470\"\n}\n",
+    "create-draft.stdout": "{\n  \"status\": \"draft\",\n  \"remote_id\": \"7716374989847298084\",\n  \"edit_url\": \"https://juejin.cn/editor/drafts/7716374989847298084\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090357-2bac82fd.json\",\n  \"publish_settings_apply_at_publish\": true,\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": false,\n  \"publish_session_settings_pending\": false,\n  \"missing_tags\": [],\n  \"missing_topics\": []\n}\n",
+    "publish-preflight.stdout": "{\n  \"status\": \"ready_to_publish\",\n  \"remote_id\": \"7716374989847298084\",\n  \"edit_url\": \"https://juejin.cn/editor/drafts/7716374989847298084\",\n  \"settings\": {\n    \"checks\": {\n      \"summary\": true,\n      \"summary_length\": true,\n      \"category\": true,\n      \"tags\": true,\n      \"topics\": true\n    },\n    \"observed\": {\n      \"summary\": \"从数据管道职责出发安排历史、资金流和实时输入，比较免费库的能力与适配成本，给出行情调用和故障排查清单，明确字段与复权处理要求。\",\n      \"category\": [\n        \"后端\"\n      ],\n      \"tags\": [\n        \"后端\",\n        \"GitHub\",\n        \"API\"\n      ],\n      \"topics\": [\n        \"每日精选文章\"\n      ]\n    }\n  },\n  \"screenshot\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090357-2bac82fd-juejin-publish-preflight-20261207T090614Z.png\",\n  \"final_button_clicked\": false,\n  \"missing_tags\": [],\n  \"missing_topics\": [],\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090357-2bac82fd.json\",\n  \"sha256\": \"d78746e2479937fb1fd8831ddf24d66af23bc221b882cf2dab74771a14ed6470\",\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": false,\n  \"publish_session_settings_pending\": false\n}\n",
+    "publish-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Juejin sent a publish request but publication is unknown; last_url=https://juejin.cn/creator/content/article/essays?status=all; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/revisions/2026-12-07-r1/artifacts/browser/juejin-publish-status-unknown-20261207T090726Z.json\"\n}\n"
+  },
+  "zhihu_c": {
+    "exists": true,
+    "native_receipts": [
+      {
+        "schema_version": 1,
+        "status": "published",
+        "platform": "zhihu",
+        "job_id": "zhihu-20261207090417-98b4cc71",
+        "remote_id": "2113317945875096943",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2113317945875096943/edit",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/pending/zhihu-20261207090417-98b4cc71.md",
+        "sha256": "2addac76d3e16bd2cf89b4c2729f2c01c37c0fafcabb162536351106d6bc8da5",
+        "created_at": "2026-12-07T09:04:36.747661+00:00",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": true,
+        "publish_session_settings_pending": true,
+        "missing_tags": [],
+        "missing_topics": [
+          "python"
+        ],
+        "final_button_clicked": true,
+        "public_url": "https://zhuanlan.zhihu.com/p/2113317945875096943",
+        "published_at": "2026-12-07T09:08:09.096720+00:00"
+      }
+    ],
+    "bridge_state": {
+      "sha256": "6fa5b3ec8e72eace85a5cc134ef7879548eede623611daad1d8045b4585fb841",
+      "prepared": {
+        "status": "draft_prepared",
+        "job_id": "zhihu-20261207090417-98b4cc71",
+        "platform": "zhihu",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/pending/zhihu-20261207090417-98b4cc71.md",
+        "sha256": "2addac76d3e16bd2cf89b4c2729f2c01c37c0fafcabb162536351106d6bc8da5"
+      },
+      "phase": "published",
+      "draft": {
+        "status": "draft",
+        "remote_id": "2113317945875096943",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2113317945875096943/edit",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/remote-drafts/zhihu-20261207090417-98b4cc71.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": true,
+        "publish_session_settings_pending": true,
+        "missing_tags": [],
+        "missing_topics": [
+          "python"
+        ]
+      }
+    },
+    "prepare-draft.stdout": "{\n  \"status\": \"draft_prepared\",\n  \"job_id\": \"zhihu-20261207090417-98b4cc71\",\n  \"platform\": \"zhihu\",\n  \"local_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/pending/zhihu-20261207090417-98b4cc71.md\",\n  \"sha256\": \"2addac76d3e16bd2cf89b4c2729f2c01c37c0fafcabb162536351106d6bc8da5\"\n}\n",
+    "create-draft.stdout": "{\n  \"status\": \"draft\",\n  \"remote_id\": \"2113317945875096943\",\n  \"edit_url\": \"https://zhuanlan.zhihu.com/p/2113317945875096943/edit\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/remote-drafts/zhihu-20261207090417-98b4cc71.json\",\n  \"publish_settings_apply_at_publish\": true,\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": true,\n  \"publish_session_settings_pending\": true,\n  \"missing_tags\": [],\n  \"missing_topics\": [\n    \"python\"\n  ]\n}\n",
+    "publish-preflight.stdout": "{\n  \"status\": \"publish_controls_validated\",\n  \"remote_id\": \"2113317945875096943\",\n  \"edit_url\": \"https://zhuanlan.zhihu.com/p/2113317945875096943/edit\",\n  \"settings\": {\n    \"cover_added\": false,\n    \"question_query\": \"量化数据获取\",\n    \"selected_question\": \"\",\n    \"question_selection_skipped\": true,\n    \"question_skip_reason\": \"no_selectable_result\",\n    \"creation_declaration\": \"包含 AI 辅助创作 作者对内容负责\",\n    \"topics\": [\n      \"量化交易\",\n      \"股票数据\"\n    ],\n    \"missing_topics\": [],\n    \"question_control\": \"未选择\",\n    \"verified\": true\n  },\n  \"screenshot\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/browser/zhihu/zhihu-20261207090417-98b4cc71-zhihu-publish-preflight-20261207T090749Z.png\",\n  \"final_button_clicked\": false,\n  \"publish_session_settings_verified\": true,\n  \"publish_session_settings_persisted\": false,\n  \"missing_topics\": [\n    \"python\"\n  ],\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/remote-drafts/zhihu-20261207090417-98b4cc71.json\",\n  \"sha256\": \"2addac76d3e16bd2cf89b4c2729f2c01c37c0fafcabb162536351106d6bc8da5\",\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": true,\n  \"publish_session_settings_pending\": true,\n  \"missing_tags\": []\n}\n",
+    "publish-draft.stdout": "{\n  \"status\": \"published\",\n  \"remote_id\": \"2113317945875096943\",\n  \"public_url\": \"https://zhuanlan.zhihu.com/p/2113317945875096943\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/revisions/2026-12-07-r1/artifacts/remote-drafts/zhihu-20261207090417-98b4cc71.json\",\n  \"missing_tags\": [],\n  \"missing_topics\": [\n    \"python\"\n  ]\n}\n"
+  },
+  "juejin_d": {
+    "exists": true,
+    "native_receipts": [
+      {
+        "schema_version": 1,
+        "status": "published",
+        "platform": "juejin",
+        "job_id": "juejin-20261207090457-57ce4e77",
+        "remote_id": "7716442984905343019",
+        "edit_url": "https://juejin.cn/editor/drafts/7716442984905343019",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090457-57ce4e77.md",
+        "sha256": "78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906",
+        "created_at": "2026-12-07T09:05:03.276025+00:00",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "final_button_clicked": true,
+        "public_url": "https://juejin.cn/post/7716442984905424939",
+        "published_at": "2026-12-07T09:09:27.356891+00:00"
+      }
+    ],
+    "bridge_state": {
+      "sha256": "649d0332afb336c3efccfabd1c898aafc5d99b6c845739e9bd80eedf1565b3c6",
+      "prepared": {
+        "status": "draft_prepared",
+        "job_id": "juejin-20261207090457-57ce4e77",
+        "platform": "juejin",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090457-57ce4e77.md",
+        "sha256": "78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906"
+      },
+      "phase": "reviewing",
+      "draft": {
+        "status": "draft",
+        "remote_id": "7716442984905343019",
+        "edit_url": "https://juejin.cn/editor/drafts/7716442984905343019",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": []
+      }
+    },
+    "prepare-draft.stdout": "{\n  \"status\": \"draft_prepared\",\n  \"job_id\": \"juejin-20261207090457-57ce4e77\",\n  \"platform\": \"juejin\",\n  \"local_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/pending/juejin-20261207090457-57ce4e77.md\",\n  \"sha256\": \"78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906\"\n}\n",
+    "create-draft.stdout": "{\n  \"status\": \"draft\",\n  \"remote_id\": \"7716442984905343019\",\n  \"edit_url\": \"https://juejin.cn/editor/drafts/7716442984905343019\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json\",\n  \"publish_settings_apply_at_publish\": true,\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": false,\n  \"publish_session_settings_pending\": false,\n  \"missing_tags\": [],\n  \"missing_topics\": []\n}\n",
+    "publish-preflight.stdout": "{\n  \"status\": \"ready_to_publish\",\n  \"remote_id\": \"7716442984905343019\",\n  \"edit_url\": \"https://juejin.cn/editor/drafts/7716442984905343019\",\n  \"settings\": {\n    \"checks\": {\n      \"summary\": true,\n      \"summary_length\": true,\n      \"category\": true,\n      \"tags\": true,\n      \"topics\": true\n    },\n    \"observed\": {\n      \"summary\": \"通过应用层工具架构讲解 Schema、参数解析、只读 dispatch 和结果回传，区分已实现工具与扩展建议，保留代码、历史示例及四组常见问题。\",\n      \"category\": [\n        \"后端\"\n      ],\n      \"tags\": [\n        \"后端\",\n        \"GitHub\",\n        \"API\"\n      ],\n      \"topics\": [\n        \"每日精选文章\"\n      ]\n    }\n  },\n  \"screenshot\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/browser/juejin-20261207090457-57ce4e77-juejin-publish-preflight-20261207T090816Z.png\",\n  \"final_button_clicked\": false,\n  \"missing_tags\": [],\n  \"missing_topics\": [],\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json\",\n  \"sha256\": \"78339c84d425acd81d436fbed685bb7983904a771417301a9ccf0d707e75c906\",\n  \"draft_settings_verified\": false,\n  \"draft_topics_verified\": false,\n  \"publish_session_settings_pending\": false\n}\n",
+    "publish-draft.stdout": "{\n  \"status\": \"reviewing\",\n  \"remote_id\": \"7716442984905424939\",\n  \"public_url\": \"\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/revisions/2026-12-07-r1/artifacts/remote-drafts/juejin-20261207090457-57ce4e77.json\",\n  \"verification\": \"recovered_after_navigation\",\n  \"publish_warning\": \"Juejin accepted the article and it is awaiting review; article_id=7716442984905424939\"\n}\n"
+  }
+}

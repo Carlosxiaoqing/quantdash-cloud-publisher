@@ -1,0 +1,64 @@
+{
+  "juejin_a": {
+    "bridge_state": null,
+    "native_receipts": [],
+    "revision_directories": [
+      "2026-12-07-r1"
+    ]
+  },
+  "juejin_b": {
+    "bridge_state": null,
+    "native_receipts": [],
+    "revision_directories": [
+      "2026-12-07-r1"
+    ]
+  },
+  "juejin_d": {
+    "bridge_state": null,
+    "native_receipts": [],
+    "revision_directories": [
+      "2026-12-07-r1"
+    ]
+  },
+  "zhihu_c": {
+    "bridge_state": {
+      "sha256": "2d6e9a500d14cccbe8f8f681d6e7e60b60b889a56857b09ae7d5b79bf7b570e5",
+      "prepared": {
+        "status": "draft_prepared",
+        "job_id": "zhihu-20261207060153-b748b9d6",
+        "platform": "zhihu",
+        "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/artifacts/pending/zhihu-20261207060153-b748b9d6.md",
+        "sha256": "be9e6aa96488ae52b5ee5bf32a4a20350ae4bd637bca45fc565bc67a135f536c"
+      },
+      "phase": "committing",
+      "draft": {
+        "status": "draft",
+        "remote_id": "2113272043529565851",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2113272043529565851/edit",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/artifacts/remote-drafts/zhihu-20261207060153-b748b9d6.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": true,
+        "publish_session_settings_pending": true,
+        "missing_tags": [],
+        "missing_topics": [
+          "股票数据",
+          "python"
+        ]
+      }
+    },
+    "native_receipts": [
+      {
+        "status": "draft",
+        "remote_id": "2113272043529565851",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2113272043529565851/edit",
+        "final_button_clicked": false,
+        "public_url": ""
+      }
+    ],
+    "revision_directories": [
+      "2026-12-07-r1"
+    ]
+  },
+  "zhihu_adapter_sha256": "3b4126b72fc583246d043d47db0a9be84aac9e2803db8fe65436267386c5aecc"
+}

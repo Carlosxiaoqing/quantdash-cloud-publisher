@@ -4,7 +4,7 @@
   "batch": "test-180000",
   "created_at": "2026-12-07T15:30:40.206835+08:00",
   "reason": "用户要求按原文与原提示词完整重新生成14篇，修正此前过度压缩和模块合并问题。",
-  "status": "awaiting_user_review",
+  "status": "targeted_submission_completed_with_rejections",
   "publication_authorized": false,
   "production_enabled": false,
   "original_article_ids_preserved": true,
@@ -80,5 +80,21 @@
       "replaces_content_sha256": "263f2334bde5254fbc280ec16f8c41dbab8784906b51f6480f64d645c6b135c3",
       "content_sha256": "649d0332afb336c3efccfabd1c898aafc5d99b6c845739e9bd80eedf1565b3c6"
     }
-  ]
+  ],
+  "authorized_article_ids": [
+    "2026-12-06_test-180000_A_juejin",
+    "2026-12-06_test-180000_B_juejin",
+    "2026-12-06_test-180000_C_zhihu",
+    "2026-12-06_test-180000_D_juejin"
+  ],
+  "approved_content_hashes": {
+    "2026-12-06_test-180000_A_juejin": "57d2b500ed4b1843cada33b199669769828da910a6dd0297fde41df62b5418e2",
+    "2026-12-06_test-180000_B_juejin": "686c1ed67b8fdf6754a6855f19f8e65fcb0291c4523e7b75fc22d1416024c644",
+    "2026-12-06_test-180000_C_zhihu": "6fa5b3ec8e72eace85a5cc134ef7879548eede623611daad1d8045b4585fb841",
+    "2026-12-06_test-180000_D_juejin": "649d0332afb336c3efccfabd1c898aafc5d99b6c845739e9bd80eedf1565b3c6"
+  },
+  "authorization_note": "用户在本会话确认先处理掘金摘要与知乎问题关联两项，并查看真实反馈；仅限此前明确未提交的掘金A/B/D、知乎C四篇修订稿。",
+  "authorized_at": "2026-12-07T09:03:35.171854+00:00",
+  "authorization_consumed_at": "2026-12-07T09:12:42.507771+00:00",
+  "result_file": "publication-result.json"
 }

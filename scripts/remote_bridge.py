@@ -10,6 +10,42 @@ import subprocess
 import sys
 
 
+def assert_revision_eligible(account_root, revision_root, previous_sha256):
+    """Keep every prior receipt; permit only a proven unsubmitted predecessor."""
+    if not re.fullmatch(r'[0-9a-f]{64}', previous_sha256 or ''):
+        raise ValueError('Missing previous content hash for explicit revision')
+    state_path = account_root / 'bridge-state.json'
+    prior = json.loads(state_path.read_text()) if state_path.exists() else {}
+    native = [json.loads(f.read_text()) for f in (account_root / 'artifacts/remote-drafts').glob('*.json')]
+    if any(r.get('final_button_clicked') is not False or r.get('status') != 'draft' for r in native):
+        raise ValueError('Previous article was submitted or is uncertain; query only')
+    phase = prior.get('phase')
+    if phase in ('creating_draft', 'published', 'reviewing', 'publish_status_unknown'):
+        raise ValueError('Previous bridge state is not eligible for a new submission')
+    if phase == 'committing':
+        error_path = account_root / 'publish-draft.stderr'
+        error = json.loads(error_path.read_text()) if error_path.exists() else {}
+        if (not native or account_root.name != 'zhihu_c'
+                or error.get('message') != 'Zhihu question search returned no selectable result'):
+            raise ValueError('Previous commit is ambiguous; query only')
+    if prior:
+        actual = prior.get('sha256')
+    else:
+        if native:
+            raise ValueError('Native receipt has no bridge state; reconcile first')
+        old_article = account_root / 'article.json'
+        if not old_article.exists():
+            raise ValueError('Missing predecessor article; cannot verify revision')
+        old = json.loads(old_article.read_text())
+        actual = hashlib.sha256((old['title'].strip() + '\n' + old['body_markdown'].strip()).encode()).hexdigest()
+    if actual != previous_sha256:
+        raise ValueError('Previous content hash differs from the approved revision')
+    for sibling in (account_root / 'revisions').glob('*'):
+        if sibling != revision_root and ((sibling / 'bridge-state.json').exists()
+                or any((sibling / 'artifacts/remote-drafts').glob('*.json'))):
+            raise ValueError('Another revision already has durable state; reconcile first')
+
+
 def run(payload):
     a = payload['article']
     platform, account = a['platform'], a['account_id']
@@ -33,8 +69,11 @@ def run(payload):
     profile = base / 'browser-profiles' / account
     if not profile.is_dir():
         raise ValueError('Existing account profile is missing; will not create or log in')
-    root = base / 'app/artifacts/cloud-publisher' / date / slot.replace(':', '-') / account
-    root.mkdir(parents=True, exist_ok=True)
+    account_root = base / 'app/artifacts/cloud-publisher' / date / slot.replace(':', '-') / account
+    revision = payload.get('revision_id')
+    if revision and not re.fullmatch(r'\d{4}-\d{2}-\d{2}-r[1-9]\d*', revision):
+        raise ValueError('Invalid explicit revision id')
+    root = account_root / 'revisions' / revision if revision else account_root
     lock_file = (base / 'data/locks' / (platform + '.lock')).open('a+')
     fcntl.flock(lock_file, fcntl.LOCK_EX | fcntl.LOCK_NB)
     env = dict(os.environ)
@@ -67,6 +106,19 @@ def run(payload):
         return json.loads(proc.stdout)
 
     try:
+        if revision:
+            assert_revision_eligible(account_root, root, a.get('replaces_content_sha256'))
+        root.mkdir(parents=True, exist_ok=True)
+        if revision:
+            revision_file = root / 'revision.json'
+            revision_value = {'article_id': a['article_id'], 'revision_id': revision,
+                              'previous_sha256': a['replaces_content_sha256'], 'sha256': sha}
+            if revision_file.exists() and json.loads(revision_file.read_text()) != revision_value:
+                raise ValueError('Existing revision manifest differs; stop')
+            if not revision_file.exists():
+                revision_file.write_text(json.dumps(revision_value, ensure_ascii=False, indent=2))
+        if not state and any((root / 'artifacts/remote-drafts').glob('*.json')):
+            raise ValueError('Native receipt exists without bridge state; reconcile first')
         if not state:
             shutil.copytree(base / 'app/platforms' / platform, root / 'platforms' / platform, dirs_exist_ok=True)
             (root / 'article.json').write_text(json.dumps({k: a[k] for k in ('title', 'summary', 'body_markdown')}, ensure_ascii=False))
@@ -99,7 +151,7 @@ def run(payload):
         else:
             result = cli('publish-preflight', '--platform', platform, '--url', url)
         return {'article_id': a['article_id'], 'status': result.get('status', 'unknown'), 'result': result,
-                'server_receipt_directory': str(root)}
+                'server_receipt_directory': str(root), 'revision_id': revision}
     finally:
         fcntl.flock(lock_file, fcntl.LOCK_UN)
         lock_file.close()
