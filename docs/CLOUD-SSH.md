@@ -40,3 +40,12 @@ python3 scripts/pipeline.py publish --date 2026-12-06 --batch test-180000 --slot
 脚本按账号保留服务器持久收据，未知提交仅查询，不能再次点击。逐篇核对草稿/已提交/审核中/已公开/失败/未知，不混报。完成后提交receipts到仓库。
 
 最后用正式云端定时触发验证凭据和网络继承，暂停重叠的旧DOT任务，才启用每日13:00/15:00各14篇。云端任务启动有延迟，不能承诺秒级准点。
+
+## 2026-12-07 接入进展
+
+- 用户已自行Connect服务器。真实状态为Running，Tailscale IPv4为100.119.224.76，MagicDNS为quantdash-publisher.taila1beb7.ts.net。
+- 发布专用SSH公钥指纹：SHA256:+hTiDgds3q/uQARfUL6zY8bQTLxk49wgqvEfqrtpXiw。服务器authorized_keys已核验该公钥只有一条，带restrict与from=100.64.0.0/10。现有登录密钥保留。
+- 云端草稿已填入六项公开连接参数（主机公钥、目标地址、用户名、端口、VPN代理开关、HostKeyAlias）。SSH私钥及Tailscale认证密钥仍待用户在设置填写。
+- 云端已安装socat 1.8.0.3，校验Debian包SHA-256，15项测试通过；安装脚本和启动说明已保存、读回。
+- 拟建tag:codex-publisher，仅管理员分配；将默认全互通收窄为成员访问自己设备、该标签仅访问100.119.224.76的tcp:22，保留已有成员SSH规则并增加允许/拒绝测试。自动审批要求这项具体策略变更的当场确认；原ACL未改变，确认卡待回复。不能把总体授权推定为已通过该审批。
+- 旧设置页刷新也被自动审批拦截（担心两项草稿变更丢失），保留原页后在新页读回相同草稿，没有丢弃设置。
