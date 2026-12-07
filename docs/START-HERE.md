@@ -1,0 +1,52 @@
+# 新会话先读：QuantDash 当前上下文
+
+更新：2026-12-07，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+
+## 当前目标与用户授权
+
+用户已确认后续固定11账号，按完整14篇重写标准写作；授权本次使用新主题生成11篇并执行最终提交；要求每天13:00/15:00各11篇、每天22篇。2026-12-07用户明确答复：旧DOT写稿及13:00/15:00发布任务已全部停用。这是用户确认，未登录或联系DOT，也未修改DOT任务。
+
+| 组 | CSDN | 腾讯云 | 知乎 | 每轮 |
+| --- | --- | --- | --- | --- |
+| A | csdn_a | tencent_a | zhihu_a | 3 |
+| B | csdn_b | tencent_b | zhihu_b | 3 |
+| C | csdn_c | tencent_c | zhihu_c | 3 |
+| D | csdn_d | tencent_d | 停用 | 2 |
+
+全部掘金A/B/C/D永久停用，不备稿、不创建草稿、不提交、不重投；旧计划也会拦截。历史稿件、平台文章、草稿与收据保留。知乎D继续停用。不能根据旧文档“恢复掘金D”重新开启。
+
+## 固定写作与素材规则
+
+完整标准见 [CONTENT-STANDARD.md](CONTENT-STANDARD.md)。参照的是完整14篇修订稿，位置为 `output/2026-12-06/test-180000/revisions/2026-12-07-r1/`，不是初始短稿。不重新压缩为千字简述，也不强行套统一模板。保留来源全部技术模块、代码、表格、边界和FAQ，分别写平台版本。新稿发布需要与哈希绑定的quality-review通过记录。
+
+素材表在 `data/source_articles.xlsx`，两表为「腾讯云」和「Sheet2」，B列原标题、I列全文、H来源标识、A=1已用。原表不回写。腾讯云单独取其工作表；同组同轮CSDN/知乎共享Sheet2源，各自完整改写。每天两轮占用每表8份，共16份来源；单轮11篇占每表4份，共8份。
+
+已用标题见 `data/SOURCE-USAGE.md`；全量数据见 `data/source_usage.csv` / `.json`。来源一经占用或生成，未发布、失败、审核驳回及未知也不再用于新选题。plan及来源哈希是排重依据，台账还对已用标题规范化去重。`scripts/sync_source_usage.py` 负责恢复与更新，绝不只看发布成功记录。
+
+## 批次和真实结果在哪里
+
+- 原始14篇：`output/2026-12-06/test-180000/`。历史稿件和收据保持不动，勿重跑publish。
+- 完整14篇修订：同目录下 `revisions/2026-12-07-r1/`。其中只实发过4篇修订：掘金A/B被后台明确驳回、掘金D当时公开、知乎C公开；其他10篇修订未替换线上旧文。完整结果见该目录 `PUBLICATION-RESULT.md` / `publication-result.json`，修订授权已关闭，未知只查、驳回不重投。
+- 本次新主题11篇：`output/2026-12-07/test-190000/`。来源为两张表第38–41行，共8条。A DuckDB/滚动Beta，B LangChain/布林带，C批量快照/BRAR，D vectorbt/海龟。没有复用第34–37行的上一批素材。
+- 本轮文章与检查：`articles.md`、`articles.json`、`validated.json`、`QUALITY-REVIEW.md`、`quality-review.json`。完整稿正文4197–6105字符，共48组FAQ、44个Python语法检查和11个Shell语法检查，没有执行文章中的联网代码。
+- 实发进度与最终结果：先读本轮 `STATUS.md`、`PUBLICATION-RESULT.md` 和 `publication-result.json`（若仍未生成，说明尚在执行，不能凭计划推断完成），再核对 `receipts/`、`receipt-history/`、`publication-evidence/`、`final-receipts/`。
+
+## SSH、既有适配器与重跑保护
+
+选定Cloud配置版本已与最新发布版本一致，2026-12-07实际验收通过。目标 `ubuntu@100.119.224.76:22`，使用受管Tailscale TCP CONNECT `proxy:8088`，严格 `HostKeyAlias=111.229.157.34`。公钥与指纹见CLOUD-SSH.md，不接受新指纹、不关校验。私钥仅从受保护变量读取，不打印或提交。
+
+服务器根目录 `/home/ubuntu/pi-workspace/quantdash-daily-publisher`，Python `/home/ubuntu/pi-workspace/.venv-playwright/bin/python`。既有账号profile全部存在。发布调用本仓库pipeline与remote_bridge，复用服务器适配器；不跑旧run-cycle/生成模型，不接管浏览器重写点击流。
+
+每篇远端持久状态在 `app/artifacts/cloud-publisher/<日期>/<时段或批次>/<账号>/`。`creating_draft`、`committing`、已点击最终提交或结果未知，只查询状态，不能重复创建或再次点发布。审核驳回不自动重投。知乎已修复：没有合适问题时关闭关联问题弹窗、继续直接提交，不因无匹配停在草稿；搜索UI错误、实际必填项和平台拒绝仍记录真实错误。
+
+## 自动任务与执行边界
+
+计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；如果文件尚未生成，表示任务仍在设置，不能声称已启用。任务启动可能有延迟，不承诺秒级准点。
+
+`production_enabled=false` 保留；本轮仅由匹配日期及批次的 `authorized_test_batch` 授权。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
+
+每次自动运行获取仓库main最新文件，恢复而不重抽今日计划，先保存生成结果再发布。写稿失败不能用提纲凑数；账号掉线、新必填项、拒绝、未知均保存证据与缺额。不联系DOT、不调用付费模型API、不新开掘金账号。只对成功收据写成功，公开状态必须有可核实证据。
+
+## 仓库持续同步
+
+每轮更新：计划/来源 → 完整稿与quality-review → 真实收据 → 素材台账 → STATUS/最终结果 → Git提交和正常推送。不force push，不覆盖他人变更。推送失败需保留本地成果并报告，不能说已同步。后续会话依赖这些md和真实JSON，不凭聊天摘要重建状态。

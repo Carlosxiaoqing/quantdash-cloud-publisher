@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic planning, validation, rendering and SSH delivery. No model API."""
 import argparse
+import ast
 import base64
 import contextlib
 import csv
@@ -118,11 +119,24 @@ def build_plan(date, cfg, sources, used, test=False):
 
 def collect_used(root, legacy):
     used = set(legacy.get('source_keys', []))
+    titles = set()
+    canonical = lambda value: re.sub(r'[\W_]+', '', value.casefold().replace('alphafeed', 'quantdash'))
+    ledger = root / 'data/source_usage.json'
+    if ledger.exists():
+        for row in read_json(ledger).get('records', []):
+            if row.get('used'):
+                used.add(row['source_key'])
+                titles.add(canonical(row['title']))
     for file in sorted((root / 'output').rglob('plan.json')):
         if 'preview' in file.relative_to(root / 'output').parts:
             continue
         plan = read_json(file)
         used.update(a['source_key'] for a in plan['articles'])
+        titles.update(canonical(a['source_title']) for a in plan['articles'] if a.get('source_title'))
+    book = root / 'data/source_articles.xlsx'
+    if book.exists() and titles:
+        for rows in load_sources(book).values():
+            used.update(a['source_key'] for a in rows if canonical(a['title']) in titles)
     return used
 
 
@@ -261,9 +275,53 @@ def render(root, date, batch=None):
     day = batch_directory(root, date, batch)
     plan = read_json(day / 'plan.json')
     articles = validate_articles(plan, read_json(day / 'articles.json'))
+    verify_content_review(root, day, date, articles)
     write_json(day / 'validated.json', {'date': date, 'articles': articles})
     (day / 'articles.md').write_text(markdown(date, articles), encoding='utf-8')
     return {'status': 'rendered', 'articles': len(articles), 'file': str(day / 'articles.md')}
+
+
+def verify_content_review(root, day, date, articles):
+    """Require a hash-bound editorial review for new content; preserve archived batches."""
+    policy = read_json(root / 'config/workflow.json').get('content_quality', {})
+    if not policy.get('required_from') or date < policy['required_from']:
+        return
+    report = read_json(day / 'quality-review.json')
+    if report.get('standard') != policy['standard'] or report.get('status') != 'passed':
+        raise ValueError('Content review does not match the approved writing standard')
+    inputs = read_json(day / 'inputs.json')
+    reviews = {r['article_id']: r for r in report.get('reviews', [])}
+    if len(reviews) != len(articles):
+        raise ValueError('Content review must cover every article')
+    for article in articles:
+        aid = article['article_id']
+        review = reviews.get(aid, {})
+        source = inputs[article['source_key']]
+        body = article['body_markdown']
+        expected_faq = len(re.findall(r'^Q：', source['body_markdown'], re.M))
+        questions = re.findall(r'^\*\*Q：(\d+)\. .+?\*\*\n\n\*\*A：\*\* .+', body, re.M)
+        headings = re.findall(r'^## (\d+)\. (.+)$', body, re.M)
+        if (review.get('content_sha256') != article['content_sha256']
+                or review.get('source_body_sha256') != digest(source['body_markdown'])
+                or review.get('editorial_status') != 'passed'
+                or not review.get('coverage') or not review.get('technical_notes')):
+            raise ValueError(f'{aid}: missing or stale editorial coverage review')
+        if (not body.startswith('**一句话回答：**')
+                or [int(n) for n, _ in headings] != list(range(1, len(headings) + 1))
+                or not all(any(token in title for _, title in headings) for token in ('FAQ', '小结', '参考'))
+                or [int(n) for n in questions] != list(range(1, expected_faq + 1))
+                or len(re.findall(r'^\*\*A：\*\*', body, re.M)) != expected_faq):
+            raise ValueError(f'{aid}: incomplete structure or FAQ coverage')
+        if len(body) < len(source['body_markdown']) * 0.9:
+            raise ValueError(f'{aid}: source has been substantially compressed; review required')
+        if re.search(r'原文|原作者|原测试|改编|母稿|采集|AlphaFeed|alphafeed|ALPHAFEED|Starter', body):
+            raise ValueError(f'{aid}: editorial or obsolete product text remains')
+        blocks = re.findall(r'^```([^\n]*)\n(.*?)^```\s*$', body, re.M | re.S)
+        for language, code in blocks:
+            if language == 'python':
+                ast.parse(code)
+            elif language != 'bash':
+                raise ValueError(f'{aid}: unsupported or unspecified code language')
 
 
 @contextlib.contextmanager
@@ -319,10 +377,17 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
     required = ('production_enabled', 'history_migrated', 'legacy_schedules_cut_over',
                 'cloud_schedule_verified', 'cloud_ssh_verified')
     test_authorized = batch and cfg.get('authorized_test_batch') == {'date': date, 'batch': batch}
+    recurring = cfg.get('recurring_authorization', {})
+    recurring_authorized = (not batch and recurring.get('enabled') is True
+                            and date >= recurring.get('start_date', '9999-12-31')
+                            and recurring.get('timezone') == cfg['timezone']
+                            and recurring.get('groups') == cfg['groups']
+                            and recurring.get('slots') == cfg['publish_slots'])
     if commit and batch and not test_authorized:
         raise ValueError('This one-time test batch is not authorized')
-    if commit and not batch and not all(cfg.get(k) for k in required):
-        raise ValueError('Production prerequisites incomplete: ' + ', '.join(k for k in required if not cfg.get(k)))
+    gates = required[1:] if recurring_authorized else required
+    if commit and not batch and not all(cfg.get(k) for k in gates):
+        raise ValueError('Production prerequisites incomplete: ' + ', '.join(k for k in gates if not cfg.get(k)))
     day = batch_directory(root, date, batch)
     original_day = day
     if revision:
@@ -331,6 +396,14 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
         day = day / 'revisions' / revision
     # Revalidate source text each time; never trust a stale validated.json.
     articles = validate_articles(read_json(day / 'plan.json'), read_json(day / 'articles.json'), cfg.get('disabled_platforms', []))
+    verify_content_review(root, day, date, articles)
+    if recurring_authorized:
+        expected_ids = {article_id(date, s, g, platform)
+                        for s in cfg['publish_slots'] for g, platforms in cfg['groups'].items()
+                        for platform in platforms}
+        if ({a['article_id'] for a in articles} != expected_ids
+                or any(a['account_id'] != account_id(a['platform'], a['group']) for a in articles)):
+            raise ValueError('Daily plan differs from the exact recurring publication authorization')
     if revision:
         authorization = read_json(day / 'revision-manifest.json')
         authorized_ids = authorization.get('authorized_article_ids', [])

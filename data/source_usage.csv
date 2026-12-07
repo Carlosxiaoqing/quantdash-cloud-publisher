@@ -1,0 +1,355 @@
+﻿工作表,Excel行号,原标题,是否已使用,可用于新选题,使用原因,批次,文章ID,账号,发布状态,来源标识
+腾讯云,2,股票代码格式对照：各数据源代码转 AlphaFeed,已使用,否,original_used_mark,,,,,腾讯云:ad999a60c9b951f942fab65c08283198edc976be4808c566134201d05dc994cf
+腾讯云,3,Telegram Bot 股票到价提醒：AlphaFeed 轮询 + sendMessage,已使用,否,original_used_mark,,,,,腾讯云:c0781ae8f971cfe4606c98363d683ea221551225451b80e5d58cc6fd20063bf7
+腾讯云,4,新浪财经 / 东方财富股票接口不稳、被限？稳定替代方案,已使用,否,original_used_mark,,,,,腾讯云:b5088d332b8368f4cba20433359af74fcebdd876a757f33715fce5a0769786e9
+腾讯云,5,天勤 tqsdk 能做 A 股行情吗？期货强项与股票数据选型,已使用,否,original_used_mark,,,,,腾讯云:b0d6b665ec875fa8059f97613d04edbd7080522b6379632e049f11c898caceb7
+腾讯云,6,用 Gradio 做一个查股票的网页,已使用,否,original_used_mark,,,,,腾讯云:08e6dc8ae7fe632d012035e8de5cf5a61eda2082e3f5d2f90c3b7c2adfded3e3
+腾讯云,7,A 股到价提醒机器人：AlphaFeed + 飞书/钉钉 Webhook,已使用,否,original_used_mark,,,,,腾讯云:40ab2fc45a1382db1f52ef94d601820437e594177dcd60d46348125649273337
+腾讯云,8,Dify / Coze 低代码 Agent 怎么接 A 股行情？,已使用,否,original_used_mark,,,,,腾讯云:bfc25d2933c87c4134fe32e7ab9e7c346f0927041949591ac25384a8e7b996a2
+腾讯云,9,用 Streamlit 搭一个实时自选股看板,已使用,否,original_used_mark,,,,,腾讯云:170cb322b369dcbe5c5b128b05b927c747c7668c35ba076686c3ff345f0d12ae
+腾讯云,10,AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF 与权限边界,已使用,否,original_used_mark,,,,,腾讯云:00279979bccfe28c97d37117dd4d532b01d8bfe84e48f530c73bbb9446b697a2
+腾讯云,11,efinance 和 Baostock 哪个好？两个免费 A 股数据库对比,已使用,否,original_used_mark,,,,,腾讯云:b09885010953167f186a91ec691493b57c997967e424c6b23ce11c191975d33e
+腾讯云,12,用 Polars 快速分析 A 股 K 线：比 pandas 更快的列式处理,已使用,否,original_used_mark,,,,,腾讯云:ae3298fe7f34c744089057cc79ac9798a073f0343b6b10d8b48913aaa7bc51a4
+腾讯云,13,用 OpenAI function calling 让模型查 A 股行情,已使用,否,original_used_mark,,,,,腾讯云:5feea3867e702a0a22232fcb9d35b4396bbe01c25ff3562e36a02ce54ac96e74
+腾讯云,14,把 AlphaFeed 封装成 LangChain 工具：让 Agent 自己查 A 股行情,已使用,否,original_used_mark,,,,,腾讯云:3371446f531ca8a8a87222d7ab8d6fef994c75f0a0f96741ae6e1626a7ea2417
+腾讯云,15,一次取多只实时行情：quotes.get(symbols=[...]) 批量快照,已使用,否,original_used_mark,,,,,腾讯云:a46a5d42490bbb61e9d74fb3da8c5d96cfb62fd0768400fc4a168371b73001b4
+腾讯云,16,给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测,已使用,否,original_used_mark,,,,,腾讯云:c718e2d61eb717cc8ff74ab01b43b896a9d76c1271824d3e97d563828793c7e4
+腾讯云,17,雪球 / pysnowball 取数不稳？A 股行情 API 替代方案,已使用,否,original_used_mark,,,,,腾讯云:82051e69533548150df9cb2199cc53f4c474cae30bd9e24614d15191925797d1
+腾讯云,18,depth.get 五档盘口字段全解：bid/ask 价量数组怎么读,已使用,否,original_used_mark,,,,,腾讯云:3e4619410f0e0ced3564a2f9d5d6e71f5ee09206d7ff956481d12e858d717858
+腾讯云,19,给 backtrader 接 A 股数据：用 AlphaFeed 喂 PandasData,已使用,否,original_used_mark,,,,,腾讯云:0667b167cfbb78b6dac5a56d1a816179dd86d63180208eb169d6a8b524ab7bda
+腾讯云,20,vnpy 用什么数据源？A 股历史行情接入与 BarData 映射,已使用,否,original_used_mark,,,,,腾讯云:e23baf78cd89d4754200ca1c17bb4bbef86e2c7d2b8f6e8f8465542433574083
+腾讯云,21,A 股数据质量校验：停牌、一字板、跳空缺口与异常值,已使用,否,legacy_delivered,,,,,腾讯云:1cf4ee6427e7954cbf47ab5acedc1fa02880256561e6c6ec86c99ed68714fa61
+腾讯云,22,用 instruments 取涨跌停价与最小变动价位（tick_size）,已使用,否,legacy_delivered,,,,,腾讯云:8a0b9f273fa5bf40c2f0faf036c1202e474e858c36f85db4ad15472d544ff00c
+腾讯云,23,美股/港股字段差异：K 线 amount=0 怎么处理,已使用,否,legacy_delivered,,,,,腾讯云:e5e44fa605027029dc972141396919b115acc265d1877cbf314ee60bdea0e2d3
+腾讯云,24,quotes 字段全解：涨跌幅、振幅、换手率的口径与单位,已使用,否,legacy_delivered,,,,,腾讯云:20a74e62d3b46ec039049d151d3282cdf068857b49764108d84036d70930890f
+腾讯云,25,盘中放量异动实时扫描：全市场快照 + 时间折算量比,已使用,否,legacy_delivered,,,,,腾讯云:82b641fcda1a10cde7d74c5f781adfa9b89f0d52f9f60e35c347b0a3a3695796
+腾讯云,26,按主板/科创/创业/北交分板扫描选股,已使用,否,legacy_delivered,,,,,腾讯云:f28541591b395cd79584de34165380d514965e2b08bb61d33fff2ebe266ad5a6
+腾讯云,27,多条件组合选股管道：量价 + 市值一步步筛,已使用,否,legacy_delivered,,,,,腾讯云:2c32eda0d98197217d774b80ce5f55e679f152094978dc4d7af0452c5e908af5
+腾讯云,28,聚宽 / 米筐试用到期后用什么？本地量化数据替代方案,已使用,否,legacy_delivered,,,,,腾讯云:c3727bd8ca0667626637967f022936208db8da14834f94e362f5ed7dc13c97ca
+腾讯云,29,通达信接口（pytdx）替代付费数据源靠谱吗？,已使用,否,legacy_delivered,,,,,腾讯云:6518c59d52c9e6fbd3a566aa59c1d51287d345a7ff1031d19624c1f4d5572086
+腾讯云,30,efinance 和 AkShare 怎么选？区别、场景与稳定替代,已使用,否,legacy_delivered,,,,,腾讯云:ed436062b6e5edf0ae158ce5337a5c988fd2884ebe12e07d7c683753212d9d17
+腾讯云,31,yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案,已使用,否,legacy_delivered,,,,,腾讯云:dd99553c2a3c774710a4e0d765214a1bac10667f824ce0367fd3dbfc738114f1
+腾讯云,32,把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流,已使用,否,legacy_delivered,,,,,腾讯云:55b2b2526ecb70f86d4463350827ca224eb9b510725de21f7ae5077bbb6dd35b
+腾讯云,33,baostock vs Tushare：哪个免费股票数据 API 更好用？,已使用,否,legacy_delivered,,,,,腾讯云:5d9f6251ca948631f89d12c4fac38d484dbf587340ae4b3bf42936f2a26bfa37
+腾讯云,34,Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_A_tencent-cloud;2026-12-06_test-180000_A_tencent-cloud,tencent_a;tencent_a,published;not_submitted,腾讯云:6f8c7cd01dad4619972cce56450ccc6dfc7926737964867a06b314865dc16db2
+腾讯云,35,AkShare 和 Tushare 哪个好？区别、场景与选型,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_B_tencent-cloud;2026-12-06_test-180000_B_tencent-cloud,tencent_b;tencent_b,published;not_submitted,腾讯云:c143d023dfdef994bc8f055a945b778ecd8ce335367d9fabdeb188e75be4fd66
+腾讯云,36,从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_C_tencent-cloud;2026-12-06_test-180000_C_tencent-cloud,tencent_c;tencent_c,published;not_submitted,腾讯云:2e2727060a1de124b195892beac2134de5c3931ce359d09dd1bd9d8847a5ebd7
+腾讯云,37,从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_D_tencent-cloud;2026-12-06_test-180000_D_tencent-cloud,tencent_d;tencent_d,published;not_submitted,腾讯云:f947c900942528abef8fd320be360b1868b70a8abd33fcf0db609cb9952ff9d7
+腾讯云,38,如何用 Python 计算滚动 Beta（时变 Beta）？,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_A_tencent-cloud,tencent_a,not_submitted,腾讯云:5014aac8764bdc8e20fff8938c16cda7ea8b2c925b58728d2a66a3a54af8def7
+腾讯云,39,如何用 Python 回测布林带突破策略？,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_B_tencent-cloud,tencent_b,not_submitted,腾讯云:a8d5b55f86ea5a67c92257156fcacfd6ba2404e08c77c993e14dae4699219d18
+腾讯云,40,如何用 Python 计算 BRAR 情绪指标（AR/BR）？,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_C_tencent-cloud,tencent_c,not_submitted,腾讯云:d95dc67fafefe0cd4c291d6140e74096a702e2a76d4c94e31ab5d825b66a7371
+腾讯云,41,如何用 Python 回测海龟交易法则？,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_D_tencent-cloud,tencent_d,not_submitted,腾讯云:5f4bc100142f299aac7d92203c8a26ec4d1d596442150c3b416d85720051b7e0
+腾讯云,42,AlphaFeed Python SDK 怎么安装和鉴权？,未使用,是,,,,,,腾讯云:d8310b70cb0447501d0db7c25c2fd0d4a4315d42f650286bd5fdbd25ed34f19d
+腾讯云,43,如何用 Python 计算 VR 成交量变异率指标？,未使用,是,,,,,,腾讯云:2074e3ccac2a3028229cb50821a59dbb62001fd2b7d8402598f29c08e7cd6bce
+腾讯云,44,如何用 Python 计算 DPO 去趋势价格振荡器？,未使用,是,,,,,,腾讯云:5d2d646d56e51a1c8f30a2080b20290fe5fbc8c194d8fb061216e95515ef2b2f
+腾讯云,45,如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用）,未使用,是,,,,,,腾讯云:e66779ebfea3885cd76083f06e0fdf3f809c416973974ad3f59453e80c2af63e
+腾讯云,46,如何用 Python 回测动量轮动策略？,未使用,是,,,,,,腾讯云:944aa10d4d6c8ffa54bc44ec80789db36b14c24035429a0358940c93c6e59544
+腾讯云,47,如何用 Python 计算 EMV 简易波动指标？,未使用,是,,,,,,腾讯云:02dc773651e1132e2f8729d0b72a09d9417239e680d4fbba27d741a24cf05bfa
+腾讯云,48,如何用 Python 回测抛物线 SAR 翻转策略？,未使用,是,,,,,,腾讯云:74c6cc3866c4cc4414a95b4573376b6b38c9010c23ad0a44c6355c3c19cff13a
+腾讯云,49,AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位）,未使用,是,,,,,,腾讯云:59e43644702163681ca471c2f706937172e86bf720a91583b78961f8e66f3752
+腾讯云,50,如何用 Python 计算 BBI 多空指标？,未使用,是,,,,,,腾讯云:c7434539038e3bd125c59651a4a86748bc914f54a9fef49318391a2768dcac2e
+腾讯云,51,AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）,未使用,是,,,,,,腾讯云:a28de03f2fad6f5c1b9e206b46dcec7dbff1c4658b5c2e939db2546a7df34c24
+腾讯云,52,如何用 Python 回测 KDJ 金叉死叉策略？,未使用,是,,,,,,腾讯云:f95ae8a6f37e9bf9cb5135258d16bda6b07f8ebc1b102d8afd560937a38ab5c3
+腾讯云,53,如何用 Python 计算 DMA 平行线差指标？,未使用,是,,,,,,腾讯云:97b10cd2266be2de2081a1c6a300a591a07b02258d3db157a2aec42ce3b13490
+腾讯云,54,如何把 A 股行情高效存成 Parquet/Feather？,未使用,是,,,,,,腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684
+腾讯云,55,AlphaFeed 支持哪些 K 线周期？period 参数怎么传？,未使用,是,,,,,,腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8
+腾讯云,56,批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速,未使用,是,,,,,,腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54
+腾讯云,57,如何用 Python 自动识别股票的支撑位与压力位？,未使用,是,,,,,,腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb
+腾讯云,58,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,未使用,是,,,,,,腾讯云:15157a593b8c94cf84cb0ae45982b5c91f3cde1bd70a09cfb8bd6c3492eeaae5
+腾讯云,59,如何用 Python 计算 ROC 变动率指标做动量分析？,未使用,是,,,,,,腾讯云:4a362db8610beba61796c2034ba9c04839ede19ccab4bee1108c86638dc95801
+腾讯云,60,如何用 Python 统计 A 股连续涨停（几连板）？,未使用,是,,,,,,腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f
+腾讯云,61,A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python 怎么统一处理沪深京港美股代码？,未使用,是,,,,,,腾讯云:1c00c8276e909ccf407480d4fd7cad666c618696fe2a1e4b082bf0b5a89875c4
+腾讯云,62,如何用 Python 做均线粘合选股？（多头发散前的变盘候选）,未使用,是,,,,,,腾讯云:2b49df5d120b100f8f634527b757c89ee091f2f863aeaee0b1152d0733b86ffe
+腾讯云,63,如何用 Python 检测 MACD 顶背离/底背离？（价格新高而 DIF 不新高）,未使用,是,,,,,,腾讯云:b72d8f1b90d8b31bd988b9c7f468e2ce6967a02da48ceb72ba7b25826eb93212
+腾讯云,64,如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）,未使用,是,,,,,,腾讯云:4869cef24815e8da59b8babed270985c56d64862e60f2eda44678c7ae9f5715c
+腾讯云,65,如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）,未使用,是,,,,,,腾讯云:830e684003a8be041e073d8593e0b691c745cc6a45bef6575dbe1231610b74ea
+腾讯云,66,如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）,未使用,是,,,,,,腾讯云:a1a2c6067d0216fbb1bb4adb7cd861d72e9aada13be25c1c92a803199720bed2
+腾讯云,67,如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）,未使用,是,,,,,,腾讯云:9ceb022b19d544fc2c492028e1bb9a0d098e85e428dc39d5f9f3110a89662e6c
+腾讯云,68,如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）,未使用,是,,,,,,腾讯云:02640d3b31663918280f14479718b854db9fbd34590ff755ba6059307065072d
+腾讯云,69,如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比）,未使用,是,,,,,,腾讯云:4375c2ad5c3b302e9558b2369e93e18b572efa96bf9eeb7af648c82c72bb2c74
+腾讯云,70,"如何用 Python 分析股票收益率分布？（偏度、峰度与""尖峰厚尾""）",未使用,是,,,,,,腾讯云:faa4e4628dbb57af7863727d776178d85e9e52f568e240051f8ff2b7f9d63ad1
+腾讯云,71,如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）,未使用,是,,,,,,腾讯云:a28d27f39908d7f01aba13980ba5355348d75d6d21ef9112551f83cad5146a03
+腾讯云,72,如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）,未使用,是,,,,,,腾讯云:38fc06663f5217bcb41ef585deb506bcd89d81cd22bf955d7ed4d419bd6529e9
+腾讯云,73,如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现）,未使用,是,,,,,,腾讯云:e75684b81ff1a2707225228d37faa55fe1d094c0ab62518e118d5ce02b486e06
+腾讯云,74,如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）,未使用,是,,,,,,腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284
+腾讯云,75,如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）,未使用,是,,,,,,腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692
+腾讯云,76,如何用 Python 回测 RSI 超卖反弹策略？（RSI<30 买入的真实收益与陷阱）,未使用,是,,,,,,腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e
+腾讯云,77,如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）,未使用,是,,,,,,腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50
+腾讯云,78,如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）,未使用,是,,,,,,腾讯云:29cc126f757f5fc9081552b0cdc94601b866f0d7cbfd976c3784a218c71a2bb8
+腾讯云,79,如何用 Python 筛选均线多头排列的股票？（MA5>MA10>MA20>MA60 全市场选股）,未使用,是,,,,,,腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7
+腾讯云,80,如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）,未使用,是,,,,,,腾讯云:c951cf9303b9744b6dda9a378fce74afd31396a9200bdfbd976a73edc0dcdc9b
+腾讯云,81,如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF）,未使用,是,,,,,,腾讯云:8d7f7e58c5e6d459345f52c5037864922ea9a4d9135ea46e7a2a07e891e2a14c
+腾讯云,82,本地 A股量化数据库怎么设计？（方便做因子计算的表结构）,未使用,是,,,,,,腾讯云:6b36bcf9cb4cdbcd7b2f76b57e514e9faf3107d01a3a3ad3c4be65a7893f3890
+腾讯云,83,A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证）,未使用,是,,,,,,腾讯云:9244e0588462e677e9d5bf175cac391a153df3f19b390041236a87dd4e60a795
+腾讯云,84,复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？,未使用,是,,,,,,腾讯云:77146f0a57b94e3ba37645f7fb18029a8a542496362c9454c056fd1c50069b33
+腾讯云,85,爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK）,未使用,是,,,,,,腾讯云:96fc8c9a4eb691bfc7dd2c8384055518bf2ba4bf60f4c07f85dbf41169dd7aec
+腾讯云,86,每天收盘怎么拿全 A 涨跌停 + 成交额排行？（最简方案）,未使用,是,,,,,,腾讯云:80c1f109405f09bdaae6c48b9dbfaa8c0b4be1ad66f7bc882679635afa7ac093
+腾讯云,87,A股历史分钟线和当日分时数据怎么拿？（1m/5m/15m + Python 代码）,未使用,是,,,,,,腾讯云:06544ca764f029a5307c983ada139172e05ce0030e8186b1e68bb93678335e3f
+腾讯云,88,A股分钟级和 Level-2 数据，个人有正规 API 能买吗？多少钱？,未使用,是,,,,,,腾讯云:4ce6ac2de4e4a3da0f4116e46f5698a3d9e38542e0e830345e365104474be405
+腾讯云,89,A股数据 API 免费还是付费？（个人预算年 1000 内怎么选）,未使用,是,,,,,,腾讯云:1d67fa7c33e0d2ebf94bb38166c9f31f984fff622c1b4e585a48f6954105b6cd
+腾讯云,90,A股实时行情 API 个人能申请吗？延迟、合规、免费实时靠谱吗？,未使用,是,,,,,,腾讯云:422eb921b7aa927a9835488c6cb25c43890414b24e81765fd03a04880fc437a4
+腾讯云,91,A股数据源和 API 怎么选？（2026 全景选型指南 + 决策树）,未使用,是,,,,,,腾讯云:0c725cd245fe353ba2d82da345327039bdee52a87a5120e4f8bf07fa2a8f8436
+腾讯云,92,如何用 Python 计算 ADX 判断趋势强弱？（区分趋势市与震荡市）,未使用,是,,,,,,腾讯云:09e66ba171299968228e9623fbb2ee914f76ec7f8dd9681efda7a897e96f655c
+腾讯云,93,如何用 Python 做 RSI 超卖选股？（全市场筛 RSI<30 的抄底候选）,未使用,是,,,,,,腾讯云:eafb23aa84c5e698257b31318a977890712c574539c4dc461bcac9a2f356746d
+腾讯云,94,如何用 Python 计算 A 股涨停价/跌停价与最小变动价位？（含创业板科创板20%）,未使用,是,,,,,,腾讯云:5395285e49fd551f834549d3b29683e42f376131d7abfe05b9d98a9b6ba52e9d
+腾讯云,95,如何用 Python 把 A 股行情批量导出到 Excel/CSV？（多股票多 Sheet）,未使用,是,,,,,,腾讯云:a39ea94b9e83e818ba10d5c92340cda0432a1614dd001c7182424196672c8282
+腾讯云,96,如何用 Python 计算已实现波动率（Realized Volatility）？用分钟线更准,未使用,是,,,,,,腾讯云:0f92589d4728e1986f7180fae626b297313bd19ace70574faf6d264d5c56fa6e
+腾讯云,97,如何用 Python 自建一个股票指数？（流通市值加权 vs 等权，自选股篮子）,未使用,是,,,,,,腾讯云:983194c8cf78be3dbd158f39b4be979624b596ddb53caf0c38687c7d28cba12c
+腾讯云,98,如何用 Python 回测布林带均值回归策略？（跌破下轨买入·回中轨止盈）,未使用,是,,,,,,腾讯云:94202e9c4c62843c885901f771f67d41b9574f6c7c8b6a262b17974a0c33644d
+腾讯云,99,如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）,未使用,是,,,,,,腾讯云:7d697ea44c3eee01083c01c23464d95918df5babd4516a5c13cc2387ebca0afc
+腾讯云,100,如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）,未使用,是,,,,,,腾讯云:7907eb84bf6c6fc2e94d1af56347cf1fa3e35b764121b58aa2708efd6e18cdc2
+腾讯云,101,如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势,未使用,是,,,,,,腾讯云:e345fec64b1f7bfdaf54f098174dfb1696c9dc25e4c9e943be583c0611ffa6b4
+腾讯云,102,配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）,未使用,是,,,,,,腾讯云:028c28f45754fbbc3704c141fd03dc3bb8db9b11f156e3c0298c0fd31a54d0e6
+腾讯云,103,如何用 Python 做量价分析？放量突破与 OBV 量价背离识别,未使用,是,,,,,,腾讯云:a11833b7ed278c59c56fb588226699383d98093f90b1cb59f5ff2683825f9a33
+腾讯云,104,如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票,未使用,是,,,,,,腾讯云:efc75242daaa9f083381434cb79749ae6367f0d1eae7b802742e16613322729d
+腾讯云,105,网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）,未使用,是,,,,,,腾讯云:65f5638a4ba681d9f790fd16a8a71ce17969a4cf4c314a8f5c38d41c450c1fe4
+腾讯云,106,不用 SDK 也能取 A 股数据：AlphaFeed REST API 用 cURL/HTTP 直连教程,未使用,是,,,,,,腾讯云:d930c3bb7c729fb934ad6d1d005aab4995b508b8bb21ec5da239f284da696f21
+腾讯云,107,如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？,未使用,是,,,,,,腾讯云:6de760d9e228f50af7987084abfef5453e8fa622f626537090c3368daa82872a
+腾讯云,108,A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值,未使用,是,,,,,,腾讯云:41894c158674d91f049b02cc76f4e8fe9c4560163b7100ad9ab5eecb53f16aed
+腾讯云,109,如何用 Python 算多只股票的相关性矩阵与组合波动率？,未使用,是,,,,,,腾讯云:e7319fa1b2a6dc0ff8c3e6c1f6009f317e7653c06b0174661d197b781f6b0f42
+腾讯云,110,如何用 Python 监控 A 股涨停跌停与封板/炸板？,未使用,是,,,,,,腾讯云:cf3798867289d4698419d9b498beda0b384095e4b120e0913b0bb08c5b098cf5
+腾讯云,111,如何用 Python 获取全部 A 股代码列表与基础信息？,未使用,是,,,,,,腾讯云:8b81144abaf81bef274b06fe158a329d5ce3110b5144c9b0c4fb312046c13b37
+腾讯云,112,如何对齐 A 股/美股/港股的交易日历做跨市场分析？,未使用,是,,,,,,腾讯云:b4a8510dc0aac9de1e158e4c7f31a84a977d500ed006898dfcf6be0054d0c362
+腾讯云,113,如何用 Python 做多因子打分选股？,未使用,是,,,,,,腾讯云:39701a06b53a5fe236705b863072400f4bdedd3ad66f332b52e004330d312d03
+腾讯云,114,如何存原始价+除权因子，随时复现前复权价？,未使用,是,,,,,,腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf
+腾讯云,115,如何用 Python 自动生成每日 A 股市场复盘报告？,未使用,是,,,,,,腾讯云:bcd957ca4900991dd73ccb36f7cd075afd519374e1b703223d329965a65022f4
+腾讯云,116,如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）,未使用,是,,,,,,腾讯云:20258a0358ddf7df76ec4e988cc3aa91e1ab09c733db4cb09c46d190a042a4fc
+腾讯云,117,调用行情 API 遇到限频（429）怎么办？Python 重试与异常处理最佳实践,未使用,是,,,,,,腾讯云:71d1e6e49e9229d761a2daf1b4167beb547875472852b648ac125b735916af6a
+腾讯云,118,如何用 Python 做 A 股全市场扫描选股？（多条件筛选实战）,未使用,是,,,,,,腾讯云:1577518b68779dbccebe8a2880a7f95c815cc2814d870867b0754a2b7a0b8791
+腾讯云,119,如何用一套代码同时获取 A 股、美股、港股数据？,未使用,是,,,,,,腾讯云:75fdc2f36f58fe40e55521d9bbdd43782c530e160a58bc0becf1920c560c0d38
+腾讯云,120,如何获取股票的日内分时数据做盘中分析？（分钟级）,未使用,是,,,,,,腾讯云:fc7155a12de34c6b5c2cabe7b667dfdee78700c0e146158eadf51dcd88f22334
+腾讯云,121,如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口）,未使用,是,,,,,,腾讯云:ea3e3055024216c5d13b1a9e603d2bf50bdd86784293b0e6d135d24f5240a890
+腾讯云,122,如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准）,未使用,是,,,,,,腾讯云:7427914b4832e34220e61f1c916e8db6823ce62c1f486a5e5bf12af014f15bfb
+腾讯云,123,如何用换手率和振幅做 A 股选股？（Python 实战）,未使用,是,,,,,,腾讯云:d3bb10cf56205d5706c5609c5c3b8b2c472fc2d24503c06427b1beabbd4e4267
+腾讯云,124,如何用 Python 做一个实时自选股监控脚本？,未使用,是,,,,,,腾讯云:23e6b33b31a5877499b5be40dbeb502e0752ad816696d2ab60b82c14768285f2
+腾讯云,125,如何用 Python 写一个均线策略回测？（附避免未来函数的正确姿势）,未使用,是,,,,,,腾讯云:1e69f7dd59f94055d11968f783e3720e9dcf772092e2d824647072aa9fc69e71
+腾讯云,126,如何用 Python 计算股票的收益率、波动率和最大回撤？,未使用,是,,,,,,腾讯云:27e460c57c82100b9c10fe543c01aac7cd5b3fe260283c57fd093f35302b2d13
+腾讯云,127,如何用 Python 计算 MA、MACD、RSI、布林带？（不依赖 TA-Lib）,未使用,是,,,,,,腾讯云:1606ef8050719feba601986d814a98e17bf85aa98561de06f1d132943abf4dbb
+腾讯云,128,如何用 Python 获取 A 股历史 K 线数据？（前复权/后复权详解）,未使用,是,,,,,,腾讯云:cb29d4bbf8f8cf6717dbb04f1c12491a7a5f880ca6bfebcf1a6709fb69650907
+腾讯云,129,选择 A 股行情 API 前，先核对这 10 个问题,未使用,是,,,,,,腾讯云:b02735b0ab227ad616b099913a56838a14ac1d31f225ee0b61be1093ff15c656
+腾讯云,130,量化数据接口哪个好？别先看价格，先做这份 30 分钟验收,未使用,是,,,,,,腾讯云:21d3bcee54cb712974b311b862c88fa612dcb5b9c60b65a302afcf5246223418
+腾讯云,131,Python 获取 A 股实时行情：从安装到全市场 DataFrame,未使用,是,,,,,,腾讯云:49c12f8a91258ff8215137e519cfcc6c9b4820c1caee19c7aced57b7446420bd
+腾讯云,132,A股股票数据 API 怎么选？量化开发者的 7 项检查清单,未使用,是,,,,,,腾讯云:5ffbdd2f85b6586d0448f9ba56a598d063081ee1529d9adecb8afaa5a9eff9b0
+腾讯云,133,想用 AI 写量化策略？先给它一个好用的数据接口,未使用,是,,,,,,腾讯云:b5db561fb429a3fb42cd07a9474ba51cb3f85c11255bdb4ebba8020080b6bcf2
+腾讯云,134,不装 TA-Lib，用 Python 从零计算 6 个常用股票技术指标（附完整代码）,未使用,是,,,,,,腾讯云:afe834fa1d885d7b9292acb5ca3d8f3de17f7a9bb0f8a1925173bef84ce74dd8
+腾讯云,135,周末花 10 分钟，用 Python 自动复盘上周 A 股行情,未使用,是,,,,,,腾讯云:12443e4d9cf9700835ca5f0e9d1ab5c4ca4a5e87a108c7d890e3316492a488bd
+腾讯云,136,Python 批量获取几百只股票的历史 K 线，最快的方法是什么？,未使用,是,,,,,,腾讯云:a946ed0d63b3e5d782d1be98e72478f31a3e82b884b2a715799bc5470f5892c6
+腾讯云,137,2026 年用 Python 获取 A 股股票数据的 3 种方式（附完整代码）,未使用,是,,,,,,腾讯云:eb7e8e8fb22d75d407ec94da252bf059b89b2e51309b0b7d0335b813f59ebb2d
+腾讯云,138,从 Excel 手动选股到 Python 自动化：一个散户的进化路径,未使用,是,,,,,,腾讯云:f60da835e5acaa7a7b035777f49b7e58e0f6598cb026dc0bd4fdd4d7f31fdbf2
+腾讯云,139,你的量化脚本要跑一年不挂，数据源该怎么选？6 条生产级评估标准,未使用,是,,,,,,腾讯云:e75eb448c6fbb54897ebcf37b72fabb51e20a954c117aa25649913409a48f3a9
+腾讯云,140,同一个选股任务，用 akshare、Tushare、AlphaFeed 各实现一遍——代码量差了多少？,未使用,是,,,,,,腾讯云:c47b427aa2547211e9b879735129e0609ffd50ab1907b5d804105ca311b2e79a
+腾讯云,141,做量化选股到底需要什么数据？先理清需求，再选数据源,未使用,是,,,,,,腾讯云:b7eeb4e89169c2efef519fc537165543f499f98100905b2ba126b0963809bfcb
+腾讯云,142,还在手动维护股票代码列表？你的 Python 选股脚本可能已经漏了几百只票,未使用,是,,,,,,腾讯云:d63dca86b7ee0cd32919d0b59e16df658eb22325de5cb20c56387b947677b217
+腾讯云,143,你的 Python 量化脚本为什么总在关键时刻挂掉：数据接口稳定性才是量化的地基,未使用,是,,,,,,腾讯云:457077bae095a789db2a5b3dff61df4322a15635e4597c9b79f8124da1e7c2a6
+腾讯云,144,用股票分时数据捕捉尾盘异动：最后 30 分钟的量价信号最值得看,未使用,是,,,,,,腾讯云:f6a337edc656de0b3da497660144503107f00e9e115503078a5e1f8cdbd3e788
+腾讯云,145,A股日线看不出方向？用 Python 多周期 K 线做共振选股，趋势一目了然,未使用,是,,,,,,腾讯云:0cb65dd9ddacf76ee173c7f3a761fe61d99b0f61c27d6b12cdeff7bdc8000927
+腾讯云,146,每天收盘后 5 分钟，用 Python 扫出A股全市场量价异动,未使用,是,,,,,,腾讯云:a7ac9ecd2a168b1a6db1bbf1fe057367c3fafbb12bb044ece2b090d1d7f3a0a1
+腾讯云,147,量化数据的 batch 接口有多好用？从 1 只到 500 只，批量拉数据的正确姿势,未使用,是,,,,,,腾讯云:b12dd5e39ee35ad913043bb15ef15de0f27732e3236ddebd178dbebe4bc97423
+腾讯云,148,你的策略回测很赚钱，实盘为什么亏？7 个陷阱逐个拆解,未使用,是,,,,,,腾讯云:b90201a8c92aaf7dc1cf08cfc9cef4b18639e104d92b3d4be4b8318a327ccd3f
+腾讯云,149,2026 年用 Python 获取 A 股实时行情数据，最稳的方案是什么？,未使用,是,,,,,,腾讯云:0a3d201b2ddf6f7d883f6da347c4600df02028a1f8f69991f6a4a163a3d830df
+腾讯云,150,A 股、美股、港股到底谁影响谁？用 Python 做一次跨市场相关性分析,未使用,是,,,,,,腾讯云:ac65078ec52a8d75ee36263475463279f8253809974ef6cfbe572a4969a777ab
+腾讯云,151,大盘到底强不强？用 Python 做一个市场温度计,未使用,是,,,,,,腾讯云:5c7d88cb45bda6bc7e26a4edb23a80d7aa48d82fdf34d4fd37efdef3a9166894
+腾讯云,152,散户为什么总是亏钱？我用 Python 模拟了 5 种典型操作，答案很残酷,未使用,是,,,,,,腾讯云:335b82917248af67355c43e10beab150a91f3d8fa19ba8a09dcf5293358e7948
+腾讯云,153,"回测了 A 股 10 年的""追涨停""策略，结果可能和你想的不一样",未使用,是,,,,,,腾讯云:716f3b5c131eb5ef07b4ebcd036d348c58f60e007252213ca51afc43ef17e7d0
+腾讯云,154,我用 Python 自动生成每日复盘报告，每天收盘后 3 分钟出结果,未使用,是,,,,,,腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db
+腾讯云,155,用 Python 做多因子选股：从单一指标到因子打分体系,未使用,是,,,,,,腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730
+腾讯云,156,用 Python + backtrader 做专业级策略回测,未使用,是,,,,,,腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417
+腾讯云,157,用 Python 做日内分时分析：VWAP、量价分布与盘中节奏,未使用,是,,,,,,腾讯云:7f7d1ecbe02672d3e4947892bedc59bac0cc8e3a787b426800e4b7de92134ed6
+腾讯云,158,使用 Python 获取A股五档盘口数据分析流动性与主力行为,未使用,是,,,,,,腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825
+腾讯云,159,一套代码跑遍 A 股、美股、港股：Python 跨市场量化实战,未使用,是,,,,,,腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d
+腾讯云,160,用 Python 做 A 股全市场扫描选股：从 5000+ 只股票中筛出值得关注的标的,未使用,是,,,,,,腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3
+腾讯云,161,ETF 轮动策略：普通人也能理解的多资产量化入门,未使用,是,,,,,,腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e
+腾讯云,162,给自己搭一个量化研究工作台：AlphaFeed 管数据，Codex 管代码,未使用,是,,,,,,腾讯云:4cc39937f516ed5bcce2a47ec348c30ce97499c0af5a27a5461f351d20e22572
+腾讯云,163,用 Python 写一个A股盘中行情监控器：从实时行情到异动提醒,未使用,是,,,,,,腾讯云:03d4782673de24d3d6549232be6c538c4fe2817b750c14d95a0b6575a4d6a883
+腾讯云,164,AlphaFeed、akshare、efinance、Tushare 怎么选？从量化数据工程角度聊聊,未使用,是,,,,,,腾讯云:5be79e7b7c2ea5a8f66c73eda6874e44255bf77deaec8d154e14b8bcc2f5e6e5
+腾讯云,165,不会写量化代码？试试 Codex，让它帮你写策略,未使用,是,,,,,,腾讯云:cf69e7ca912061295a0453cfe5e30dbbf757047305bbed60bc751c924a674262
+腾讯云,166,如何从 0 到 1 跑一个可复现的量化策略,未使用,是,,,,,,腾讯云:fdfdb0da664928be74bcbf40e6f89f87335bf23de95c022f812bcf7ee97bcbc1
+腾讯云,167,被 akshare 限流逼疯之后，我找到了一个能跑全市场的数据方案,未使用,是,,,,,,腾讯云:d5586b8d5393ca750346bd03a8aa14e45bd7e3766c3e2c75aa0117aa14eecd80
+腾讯云,168,A 股量化数据怎么获取？爬虫和 API 两条路的优劣分析,未使用,是,,,,,,腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9
+腾讯云,169,Python 实现 A 股全市场涨跌幅排行和强势股自动筛选,未使用,是,,,,,,腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244
+腾讯云,170,Python 量化入门：用 pandas 处理 A 股 K 线数据并计算技术指标,未使用,是,,,,,,腾讯云:bb0c5de7e61dbe918801eca4c64cc761d83fbd721c0db85a80b4a988b038b844
+Sheet2,2,如何用 Python 计算涡旋指标（Vortex Indicator）判断趋势方向？,已使用,否,original_used_mark,,,,,Sheet2:802fae509020157b95f5976db5ee781dadb1cfac6fc8e0c54a698ae90c1062c4
+Sheet2,3,AlphaFeed 的时间戳是什么时区？（毫秒 UTC 换算 + 交易时段）,已使用,否,original_used_mark,,,,,Sheet2:b7b7c85199f43b0d394a2f9e8301f2e0decfe5bf375124a4d3102454f38ebeb0
+Sheet2,4,用 Docker 部署自建行情数据服务（AlphaFeed + FastAPI）,已使用,否,original_used_mark,,,,,Sheet2:bb2aa0857c02b451c3dd0fb73ac72bf3ad1d86b53884fe68dcb7cedd63dfa9a1
+Sheet2,5,股票代码格式对照：各数据源代码转 AlphaFeed,已使用,否,original_used_mark,,,,,Sheet2:b70efca2a3a4a3e25958ae4a7b03a6391f83da1c276a2d5f4132d35a3442fcb4
+Sheet2,6,用 pandas-ta 给 A 股算技术指标（配合 AlphaFeed）,已使用,否,original_used_mark,,,,,Sheet2:18244c60ef6f9ebd2100149c9ead1fcf7ed3117f418c86a73bca542588ffafba
+Sheet2,7,如何用 Python 计算估波曲线（Coppock Curve）判断长期底部？,已使用,否,original_used_mark,,,,,Sheet2:c91bf912eeddc781dc2c1f1318deb1e0267caae5325c06b5fac30a55c63494bf
+Sheet2,8,Telegram Bot 股票到价提醒：AlphaFeed 轮询 + sendMessage,已使用,否,original_used_mark,,,,,Sheet2:f3c726e6fcc654dcf99e3f69e9397ab0bd0950caddc00bd47264d43687bba6eb
+Sheet2,9,掘金量化（myquant/gm）要不要配独立数据 API？,已使用,否,original_used_mark,,,,,Sheet2:e33c71b5957c10c89e71e658534f647a1e056995aaaee7457f780b252d151529
+Sheet2,10,用 Gradio 做一个查股票的网页,已使用,否,original_used_mark,,,,,Sheet2:cc5c96ec731b7005ca38fd8494f6e21298607eeea9dd24efbf042819bda21570
+Sheet2,11,quotes 实时价和 klines 最新收盘价为什么对不上？,已使用,否,original_used_mark,,,,,Sheet2:66b02179611bfcc11cfc367c78675d9c50906a50dd2fe5994fac04618141b616
+Sheet2,12,如何用 Python 计算考夫曼自适应均线 KAMA？,已使用,否,original_used_mark,,,,,Sheet2:cff7f618741ab746ae40f580dec5ec1bc8a0cf1ce188b266e7c61c50d8626b50
+Sheet2,13,Dify / Coze 低代码 Agent 怎么接 A 股行情？,已使用,否,original_used_mark,,,,,Sheet2:1953c149c4e28108ee7c8095fe3f87d600eeab851875bf236acee31254feb707
+Sheet2,14,如何用 Python 计算 Hurst 指数判断「趋势还是均值回归」？,已使用,否,original_used_mark,,,,,Sheet2:e89975e1eead9c6a4b093dc40a8832493dc31d0ca2d7d963f35cea53ea4b5fe2
+Sheet2,15,用 Streamlit 搭一个实时自选股看板,已使用,否,original_used_mark,,,,,Sheet2:c1391baf5742d37b1b661caca48ccffab471d3dc227c9c9558f9be687a1e8845
+Sheet2,16,如何用 Python 计算特雷诺比率（Treynor Ratio）？,已使用,否,original_used_mark,,,,,Sheet2:d976df11c627c2a0827cc6cce281521c4e741f9139ee4644d65d87082708b7e5
+Sheet2,17,如何用 Python 计算 ASI 振动升降指标（不用 TA-Lib）？,已使用,否,original_used_mark,,,,,Sheet2:7ef8d678be1dbdfafd69ca6b7894fd53b689e0c2fe396a770c35987217a3c4b3
+Sheet2,18,如何用 Python 检测 RSI 底背离/顶背离？,已使用,否,original_used_mark,,,,,Sheet2:7c0e0e70d3be3a487998c9fd06ae3afa4b3144b8f015d29061a230b3ab5b6ee9
+Sheet2,19,加了止损止盈，回测结果会变好吗？,已使用,否,original_used_mark,,,,,Sheet2:3991b1eab38b96e3e65e2daf6691ce20473b831c03d2e17be2d7582991a45e63
+Sheet2,20,如何用 Python 计算盈亏痛苦比（Gain-to-Pain Ratio）？,已使用,否,original_used_mark,,,,,Sheet2:1d512a83a043b98f110dce42cf41950152cf168ec50b96d501c26f870de5ab0a
+Sheet2,21,如何用 Python 回测 CCI 超买超卖反转策略？,已使用,否,original_used_mark,,,,,Sheet2:2e4782a282389e61cd69e0fd2a4752245ca04a235e469b92d0bd23f744590942
+Sheet2,22,如何用 Python 计算上行/下行捕获率？,已使用,否,legacy_delivered,,,,,Sheet2:d5fbb835e28faf3c792b871ef2df9cadc3fc66ffe7b97648d146b1cb744a6fd6
+Sheet2,23,如何用 Python 计算 Omega 比率？,已使用,否,legacy_delivered,,,,,Sheet2:6aaed30ed91bfc497ccc46a6113347ea51cd5a3adc75744e7c55358c310d3049
+Sheet2,24,如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口）,已使用,否,legacy_delivered,,,,,Sheet2:4ee4e9e8ab2ca14561809289fc839b0481830fa8dec20c35af8abd51af87f31f
+Sheet2,25,如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准）,已使用,否,legacy_delivered,,,,,Sheet2:30a0d311a5565720db6b7271b3b90d8206528396d43fd5f0727713f320e61d0d
+Sheet2,26,如何用换手率和振幅做 A 股选股？（Python 实战）,已使用,否,legacy_delivered,,,,,Sheet2:67a2ed956be51641a2186b3e64994aff0c4a87f8a64485533611631903d81264
+Sheet2,27,如何用 Python 做 ETF 动量轮动？（全市场 ETF 扫描 + 定时监控）,已使用,否,legacy_delivered,,,,,Sheet2:75ee6a37e6a1f1cbf04c84de575037c88646ac7149ee709150adef26baded708
+Sheet2,28,不会写量化代码？把 AlphaFeed 数据源告诉 AI（Codex/Claude），让它帮你写策略,已使用,否,legacy_delivered,,,,,Sheet2:75ce19d11d510deec733d400a39a5e3a3bbf0a5068c8c4c9da7705ccdfdc4e7e
+Sheet2,29,A 股量化数据接口怎么选？Tushare、AkShare、baostock 与 AlphaFeed 对比,已使用,否,legacy_delivered,,,,,Sheet2:b063b7b57cfd40e8fa28c9759bd33976b913b9915a5aa2c4a1810d43d44df3bf
+Sheet2,30,如何用 Python 自动生成每日 A 股市场复盘报告？,已使用,否,legacy_delivered,,,,,Sheet2:8770a371b084998a34ce7de7aed79c4d9e57f931c648fadfc62aab0bb427892f
+Sheet2,31,如何用 Python 计算 MA、MACD、RSI、布林带？（不依赖 TA-Lib）,已使用,否,legacy_delivered,,,,,Sheet2:734c57e515abc12c27cbe3d593adf8add1ae98d43f0ed6aed45275106a732067
+Sheet2,32,如何用 Python 计算股票的收益率、波动率和最大回撤？,已使用,否,legacy_delivered,,,,,Sheet2:8b6a202ac19a05804ab3fb74b63eec76fc65dd62508bfd1e89b5c47c04cf6e22
+Sheet2,33,如何用 Python 做一个实时自选股监控脚本？,已使用,否,legacy_delivered,,,,,Sheet2:90aad64da4e9bb8b7ed39de79449c5bcf0e7a765c80c5017ff1c5a9d487c21f1
+Sheet2,34,AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF与权限边界,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_A_csdn;2026-12-06_test-180000_A_zhihu;2026-12-06_test-180000_A_juejin;2026-12-06_test-180000_A_csdn;2026-12-06_test-180000_A_zhihu;2026-12-06_test-180000_A_juejin,csdn_a;zhihu_a;juejin_a;csdn_a;zhihu_a;juejin_a,published;unknown;failed;not_submitted;not_submitted;rejected,Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b
+Sheet2,35,efinance 和 Baostock 哪个好？两个免费 A 股数据库对比,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_B_csdn;2026-12-06_test-180000_B_zhihu;2026-12-06_test-180000_B_juejin;2026-12-06_test-180000_B_csdn;2026-12-06_test-180000_B_zhihu;2026-12-06_test-180000_B_juejin,csdn_b;zhihu_b;juejin_b;csdn_b;zhihu_b;juejin_b,submitted;published;failed;not_submitted;not_submitted;rejected,Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f
+Sheet2,36,用 Polars 快速分析 A 股 K 线：比 pandas 更快的列式处理,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_C_csdn;2026-12-06_test-180000_C_zhihu;2026-12-06_test-180000_C_csdn;2026-12-06_test-180000_C_zhihu,csdn_c;zhihu_c;csdn_c;zhihu_c,submitted;draft;not_submitted;published,Sheet2:9884a50d577d9c0ade32880a2f08cdd7387ac3bc9113f335669b1a8cdb847bb6
+Sheet2,37,用 OpenAI function calling 让模型查 A 股行情,已使用,否,planned_or_generated,output/2026-12-06/test-180000;output/2026-12-06/test-180000/revisions/2026-12-07-r1,2026-12-06_test-180000_D_csdn;2026-12-06_test-180000_D_juejin;2026-12-06_test-180000_D_csdn;2026-12-06_test-180000_D_juejin,csdn_d;juejin_d;csdn_d;juejin_d,submitted;failed;not_submitted;published,Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da
+Sheet2,38,用 DuckDB 存查 A 股 K 线：零服务、SQL 直接分析,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_A_csdn;2026-12-07_test-190000_A_zhihu,csdn_a;zhihu_a,ready_to_publish;not_submitted,Sheet2:038ef718e253b05a35e7009a23aba7809344afef5c0d7da5a7ce913f38e87cc1
+Sheet2,39,把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_B_csdn;2026-12-07_test-190000_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:a9de119555f23cce3dc9c2d7bf6508ac78b557a1a57019e2c488a6f608ffd17a
+Sheet2,40,一次取多只实时行情：quotes.get(symbols=[...]) 批量快照,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_C_csdn;2026-12-07_test-190000_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf
+Sheet2,41,给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测,已使用,否,planned_or_generated,output/2026-12-07/test-190000,2026-12-07_test-190000_D_csdn,csdn_d,not_submitted,Sheet2:393dd2bafa343bfb1cfda089b6366642d9540f6b9e1db22ad4d558700711aaee
+Sheet2,42,depth.get 五档盘口字段全解：bid/ask 价量数组怎么读,未使用,是,,,,,,Sheet2:20f4c8d90701c265fbbe1825041166354f012656f1d3022c8aaee797640b4d40
+Sheet2,43,给 backtrader 接 A 股数据：用 AlphaFeed 喂PandasData,未使用,是,,,,,,Sheet2:a1253f4ed98d1444e9d62c9551cc1bc3e39a8e00bc580f2c39e6b14a2a19d37e
+Sheet2,44,vnpy 用什么数据源？A 股历史行情接入与 BarData 映射,未使用,是,,,,,,Sheet2:7a1246502f3a266223b4c8aced76fe76ad7115e8925697b40b86a104a8c7740a
+Sheet2,45,A 股数据质量校验：停牌、一字板、跳空缺口与异常值,未使用,是,,,,,,Sheet2:b3f16b559998af5141263b9e26507b704ed1d75f8307355f73e63e491d8b49df
+Sheet2,46,5 种复权口径怎么选：含加法复权（additive）全解,未使用,是,,,,,,Sheet2:034d910bf76f0554f05c7866881c5cc144d5f5390430e2961229acadba676ecd
+Sheet2,47,用 instruments 取涨跌停价与最小变动价位（tick_size）,未使用,是,,,,,,Sheet2:e92c25a381cff46c0bace1831ef155c4b0c4024c24f86949af05a22fb1199d97
+Sheet2,48,美股/港股字段差异：K 线 amount=0 怎么处理,未使用,是,,,,,,Sheet2:d00eb35e919c33bc6db7add64007104893d1406c0970d3b712bfd9184480c076
+Sheet2,49,quotes 字段全解：涨跌幅、振幅、换手率的口径与单位,未使用,是,,,,,,Sheet2:7fa9c3a1f9bcd0c9a4cbd1d959d567083da329140d191af2b2d7f8475db4bf2a
+Sheet2,50,盘中放量异动实时扫描：全市场快照 + 时间折算量比,未使用,是,,,,,,Sheet2:68a3dff41e6c9e3a35d688cfbeb0023c83910ca200f6cd5bd3be53e3daddd506
+Sheet2,51,按主板/科创/创业/北交分板扫描选股,未使用,是,,,,,,Sheet2:1edca4a039fbc4c18faac2bf853927d354341a4029f1500c0da009f3e339d2dd
+Sheet2,52,多条件组合选股管道：量价 + 市值一步步筛,未使用,是,,,,,,Sheet2:9b472e66606fc7611842a4ab311d3dd00828b6ed285645cd6a3074e62d2ca200
+Sheet2,53,聚宽 / 米筐试用到期后用什么？本地量化数据替代方案,未使用,是,,,,,,Sheet2:77e39ff26b4a53f96e289a7e7e239f48ad8b4affbfc83e4a9e868a2b66f3ea11
+Sheet2,54,通达信接口（pytdx）替代付费数据源靠谱吗？,未使用,是,,,,,,Sheet2:2f52b88c43ef1227448b040674c89c250e88638193378b90b6a9c7f7775cd371
+Sheet2,55,efinance 和 AkShare 怎么选？区别、场景与稳定替代,未使用,是,,,,,,Sheet2:7874a371745b0ed52c197b48945d4547af591930fa87d89b9554bc55372d062b
+Sheet2,56,2026 Python 股票数据接口选型指南（横评 + 决策树）,未使用,是,,,,,,Sheet2:8d1ab2019d04a2e968319fcf5ea8d84a884e31edff1b488f9d57c7e14d1d2482
+Sheet2,57,用 Cursor / Windsurf + AlphaFeed 做量化：AI IDE 实操与数据契约,未使用,是,,,,,,Sheet2:238681fc820e715f91222c19ee08ffc57dee9900bfeba5c5e30f7aca8a0a8092
+Sheet2,58,让 AI Agent 自动收盘复盘：定时取全市场数据 + 生成复盘,未使用,是,,,,,,Sheet2:a2a2490e87c29ad73a60c4221181b8fed1681a48488cc2a07b5db6d40528218f
+Sheet2,59,yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案,未使用,是,,,,,,Sheet2:5e160b14b5878d766c89cab57f565a2333ec659c355e158b9b6ca2cd7d3005a3
+Sheet2,60,A 股 Agent 用什么数据源？把 AlphaFeed 封装成 MCP/工具给 AI 用,未使用,是,,,,,,Sheet2:537d75e3082f8adfdcad64c1f1709b8b4407d977f7641ffd63881175d4757bfb
+Sheet2,61,自然语言描述选股/策略 → AI 生成可跑代码（基于 AlphaFeed）,未使用,是,,,,,,Sheet2:516544127830af0fa0b9f94eb2a9010667871eb7b6b340ea8c6f9a0d01b10afe
+Sheet2,62,把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流,未使用,是,,,,,,Sheet2:5dedd15e603a0d5da06993626b0f23aed54305182a211af79c1dad212238d573
+Sheet2,63,baostock vs Tushare：哪个免费股票数据 API 更好用？,未使用,是,,,,,,Sheet2:378335b466184c42b518fffa1aa82b0f36672f63db54282a3fbc4a2c14027910
+Sheet2,64,AkShare 和 Tushare 哪个好？区别、场景与选型,未使用,是,,,,,,Sheet2:25f9a71e9549ec48cf8a701ee206297ddda7248189e58c1c45b4fce2a5cf6bfc
+Sheet2,65,Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法,未使用,是,,,,,,Sheet2:3de858c198111bac32d89e2c374ff854329b6a7ef9d82c369025323c96ff39e0
+Sheet2,66,AkShare 报错 / 返回空 DataFrame 怎么修？,未使用,是,,,,,,Sheet2:ba96623bd1e43abf25bca91f8e6c8697a5eab884a3ead6443e1d0aa98cd3e942
+Sheet2,67,Tushare 限频 / 每分钟调用超限（429）怎么办？,未使用,是,,,,,,Sheet2:0410c7dd8814afa8e6c864d220ff5a286f6f426a09946c1c6489615d9a4a343c
+Sheet2,68,Tushare 积分不够用怎么办？注册即用的替代方案,未使用,是,,,,,,Sheet2:7ac779cfbab61d082c437b8bbfe8b69cecec21d73cd0d8ed5f83429d5d157c18
+Sheet2,69,一个接口取 A 股+美股+港股：多市场数据方案对比,未使用,是,,,,,,Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f
+Sheet2,70,A 股实时行情 API 哪个好？主流数据源实时能力横向对比,未使用,是,,,,,,Sheet2:a39cb3cc2b7f6b575aa1382c6442404ae347502a56a9a6d1edf12c40222e6524
+Sheet2,71,从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南,未使用,是,,,,,,Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94
+Sheet2,72,从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南,未使用,是,,,,,,Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94
+Sheet2,73,从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南,未使用,是,,,,,,Sheet2:e48bd47096c54f3fd84af618a0ffa9e9a0cb408383f8b9af1737b7d2b2a00690
+Sheet2,74,从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南,未使用,是,,,,,,Sheet2:6b3b9096e1a0d35522e09813e21cc6dc653e8c669842a1bb308f553d5279285f
+Sheet2,75,如何用 Python 做 MACD 金叉全市场选股？,未使用,是,,,,,,Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e
+Sheet2,76,如何用 Python 筛选「缩量企稳」的股票？,未使用,是,,,,,,Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37
+Sheet2,77,如何用 Python 计算信息比率（IR）和跟踪误差？,未使用,是,,,,,,Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c
+Sheet2,78,如何用 Python 计算 VaR 和 CVaR（在险价值）？,未使用,是,,,,,,Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7
+Sheet2,79,如何用 Python 算因子 IC（信息系数）？,未使用,是,,,,,,Sheet2:0d54b51b0713e9e08f3b42425d80a317c389dfa3d6e4c9deb1034f45509b228a
+Sheet2,80,如何用 Python 计算溃疡指数（Ulcer Index）？,未使用,是,,,,,,Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090
+Sheet2,81,如何用 Python 计算蔡金资金流 CMF 指标？,未使用,是,,,,,,Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d
+Sheet2,82,如何用 Python 把 K 线重采样成任意周期？,未使用,是,,,,,,Sheet2:34d859c0eed1060ad2d74e5c32979641a523eddf8a23f810280cc02225c0817b
+Sheet2,83,如何用 Python 筛选创 52 周新低的股票？,未使用,是,,,,,,Sheet2:6998a937f95271cd03d6e555d4e13a8c017c21a5f8bcebbbe53a1b04b1dc0329
+Sheet2,84,如何用 Python 画波动率锥（Volatility Cone）？,未使用,是,,,,,,Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4
+Sheet2,85,如何用 Python 筛选今日跳空高开/低开的股票？,未使用,是,,,,,,Sheet2:2fe0d1dffcc1b86c0ad687a43cfd6c649aafe73c70b84636b287484422e7f20b
+Sheet2,86,如何用 Python 计算滚动夏普比率？,未使用,是,,,,,,Sheet2:55642ce6fb47f670c35318499e9f4080b831849755e0d42c46f4623809a7a2c5
+Sheet2,87,如何用 Python 按日期区间获取 A 股 K 线？,未使用,是,,,,,,Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321
+Sheet2,88,如何用 Python 判断一只股票“追涨”还是“抄底”更有效？,未使用,是,,,,,,Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d
+Sheet2,89,如何用 Python 算最大回撤和回撤恢复期？,未使用,是,,,,,,Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246
+Sheet2,90,如何用 Python 获取上证指数、沪深300、中证500 等指数行情？,未使用,是,,,,,,Sheet2:4c9dfee854401b67db4b8682a7286269e03dc81a3a47ae0880ce9deca3338545
+Sheet2,91,如何用 Python 给双均线策略加趋势过滤减少假信号？,未使用,是,,,,,,Sheet2:9de4bdbf35da01e0d7bf402a39c08cb7bff6361c1063a8ec342f37bcbe68c27b
+Sheet2,92,如何用 Python 定时在收盘后自动更新 A 股数据？,未使用,是,,,,,,Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b
+Sheet2,93,如何用 Python 计算滚动 Beta（时变 Beta）？,未使用,是,,,,,,Sheet2:521211def7995d61641f39563faa0b0cd85f6963511e657eeb1156895dce21a5
+Sheet2,94,如何用 Python 回测布林带突破策略？,未使用,是,,,,,,Sheet2:6de8c91449918ba731dfc5a7f1ce26cbe7df947bba137a5ca88a607b94cc84a0
+Sheet2,95,如何用 Python计算 CR能量指标（中间意愿指标）？,未使用,是,,,,,,Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2
+Sheet2,96,如何用 Python 把多只股票对齐成一张宽表？,未使用,是,,,,,,Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e
+Sheet2,97,如何用 Python 把多只股票对齐成一张宽表？,未使用,是,,,,,,Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e
+Sheet2,98,如何用 Python 计算BRAR 情绪指标（AR/BR）？,未使用,是,,,,,,Sheet2:5d5291c26c24896a0a128f9c42aa9a8ae96f8f3678ead24ae1be97412f904541
+Sheet2,99,如何用 Python 回测海龟交易法则？,未使用,是,,,,,,Sheet2:d567ff7a08a6b9e3714aa4f5273e6263b52e92563f6d3953627f0ffc35be115b
+Sheet2,100,如何用 Python 计算 VR 成交量变异率指标？,未使用,是,,,,,,Sheet2:0d6c3cc8d774486e88d75a025cd59a021692882c089769d4fcebdd67e0c10e22
+Sheet2,101,如何用 Python 筛选连续上涨（N 连阳）的股票？,未使用,是,,,,,,Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692
+Sheet2,102,如何用 Python 计算索提诺比率和卡玛比率？,未使用,是,,,,,,Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778
+Sheet2,103,如何用 Python 计算 DPO 去趋势价格振荡器？,未使用,是,,,,,,Sheet2:5db8382de177bd7c1c1dab925bc48ea8c731438bb404513566390a9ee7c29689
+Sheet2,104,如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用）,未使用,是,,,,,,Sheet2:ca8aca9ba3cb3004fec5e77216fa31a0a22e8f89eccd1806eb516c7ac55a9586
+Sheet2,105,如何用 Python 回测动量轮动策略？,未使用,是,,,,,,Sheet2:7ed29eb0b95d5a022e3db871959511b418570a774c4914778a7a042846d93105
+Sheet2,106,如何用 Python 回测抛物线 SAR 翻转策略？,未使用,是,,,,,,Sheet2:b2704545c6cbebb839edb74c10c34bde603ffbd0c12fc0f90e842ee566540f07
+Sheet2,107,AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位）,未使用,是,,,,,,Sheet2:9247d690df63420fd4e00bf138931d534b65acaf4797ac1511d8374787267295
+Sheet2,108,如何用 Python 计算 BBI 多空指标？,未使用,是,,,,,,Sheet2:c0f7bca4fc3ca165202bb02266a83a57209ede896131742cae938c7db37c095d
+Sheet2,109,AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）,未使用,是,,,,,,Sheet2:e7b89044084ceb400e28ca8a4a720907f1e518c2635e213bbac70af6973ea98b
+Sheet2,110,如何用 Python 回测 KDJ 金叉死叉策略？,未使用,是,,,,,,Sheet2:367e7645853d6f0e0165d8103d6ee0800b30291431439e77d4ad33e0e8dcf9b7
+Sheet2,111,如何用 Python 计算 DMA 平行线差指标？,未使用,是,,,,,,Sheet2:1b37e6c6e77d3650d837a1b965b484f74b34a403257edcedcda1d43faba66256
+Sheet2,112,如何用 Python 计算 TRIX 三重指数平滑均线指标？,未使用,是,,,,,,Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845
+Sheet2,113,如何把 A 股行情高效存成 Parquet/Feather？,未使用,是,,,,,,Sheet2:b14aaf5601e85ccf41302edc46461fc28601ec333ba1dba4a9b3fce86ae21bbc
+Sheet2,114,AlphaFeed 支持哪些 K 线周期？period参数怎么传？,未使用,是,,,,,,Sheet2:3578024f6f6bbcbbff2ae0b7bca913a6021a63a176b6c5f6a23fea758f6cb835
+Sheet2,115,批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速,未使用,是,,,,,,Sheet2:3bc3be34f9393b3cb6994681c1c8e0cbae2e6892c5b1f10ee2d0b433471cf3ca
+Sheet2,116,如何用 Python 自动识别股票的支撑位与压力位？,未使用,是,,,,,,Sheet2:a5f35ff25847c97aee3e37c5ebe47b6721fab132ea4dc28e65fb4c0d6c92b038
+Sheet2,117,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,未使用,是,,,,,,Sheet2:f58d1dbfe31eb2c6394ca95106cb12a07823e3e184c304f4894d84fda095dc7e
+Sheet2,118,如何用 Python 计算 ROC 变动率指标做动量分析？,未使用,是,,,,,,Sheet2:9707e58d36f9926bee83e94cea9ad219b3d3304b7152873f53909abaff4b784f
+Sheet2,119,如何用 Python 统计 A 股连续涨停（几连板）？,未使用,是,,,,,,Sheet2:cd956dec8099abe57015ea688fcdaab2d97239d6bd45b53035c2c6c38e184388
+Sheet2,120,A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python怎么统一处理沪深京港美股代码？,未使用,是,,,,,,Sheet2:a4b1ece783461ce4a299286798b7f1505dbe21a91ac2a045b3ba8dd652ef1d36
+Sheet2,121,如何用 Python 做均线粘合选股？（多头发散前的变盘候选）,未使用,是,,,,,,Sheet2:2ccae66587fce84003dcd66c332a5a31948dc50057755989e57e9cf2f0bdc0ca
+Sheet2,122,如何用 Python 检测MACD顶背离/底背离？（价格新高而DIF 不新高）,未使用,是,,,,,,Sheet2:63e717459f6db763163cb94cf47edfa778787e362659afb2a9933725b9a4b5e6
+Sheet2,123,如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）,未使用,是,,,,,,Sheet2:9c38ff7875156903a2407e18a7e6e477703568956a01a0df47b38dc6427f43ab
+Sheet2,124,如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）,未使用,是,,,,,,Sheet2:ef246cac3db7041b81d345e98f1c1b5ea11c849a2de1ec7e7e9dbdc0efe595c1
+Sheet2,125,如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）,未使用,是,,,,,,Sheet2:a6545ff3904e9c41dc91d516cedfe34002cb1ba8e4b54ba302f0e6480a5c48da
+Sheet2,126,如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）,未使用,是,,,,,,Sheet2:7051280e451f9c9f3645f5d82a276c657d034f4999a034afdade1eaeb5d5d7bd
+Sheet2,127,如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）,未使用,是,,,,,,Sheet2:98d09bd7d02b5f93230fd9696b5fbca241f695096a80cb705248644d2463abdf
+Sheet2,128,如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比）,未使用,是,,,,,,Sheet2:3819cd975bb7254e242eaf73b18fb887788b3b54b7b0263390fb8526e31793f2
+Sheet2,129,如何用 Python 做乖离率（BIAS）选股？（全市场筛负乖离超跌股）,未使用,是,,,,,,Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de
+Sheet2,130,如何用 Python 分析股票收益率分布？（偏度、峰度与“尖峰厚尾“）,未使用,是,,,,,,Sheet2:22e37be61e912d43c7c8292f9105cb9e0e84f3deaae394f03885e20a0d84ae1f
+Sheet2,131,如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）,未使用,是,,,,,,Sheet2:ae7a36aabf5deed9379606486813367a25c26b71e8b882dec4771753271a9625
+Sheet2,132,如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）,未使用,是,,,,,,Sheet2:4e1f2ef196202045377a6923352afe550393b0dbdff5d4c8fa25fb5dd9a342ed
+Sheet2,133,如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现）,未使用,是,,,,,,Sheet2:c548068271b28b803e7008bc708bae5e669ac136dce570005df23b54ab0ace1c
+Sheet2,134,如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）,未使用,是,,,,,,Sheet2:0b62596f5ac50f09ff0199646b66fd5d2d407bf555f120b44e0c59b979c4e43c
+Sheet2,135,如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）,未使用,是,,,,,,Sheet2:592486ce5992737c0f2ada68dc8961c669ed83b1aab686bd59df1430c25c0220
+Sheet2,136,如何用 Python 回测 RSI 超卖反弹策略？（RSI＜30 买入的真实收益与陷阱）,未使用,是,,,,,,Sheet2:54272555cf6841562a65c62b7d1e812db88bcf1c29617f3185e69de0fd045fe8
+Sheet2,137,如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）,未使用,是,,,,,,Sheet2:b1d7a1cdc36784b9b37f81b1e6cffa270ca7073528377a52a861feffcf0d0048
+Sheet2,138,如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）,未使用,是,,,,,,Sheet2:bf0d4e81a1a10cb3b3fbff17e227285fbca9c18a7914f75812270af9e1808778
+Sheet2,139,如何用 Python 筛选均线多头排列的股票？（MA5＞MA10＞MA20＞MA60 全市场选股）,未使用,是,,,,,,Sheet2:738f57ac78b5f66d175068434c4f2143ef82a17570da9356fdd396b9ebc5590c
+Sheet2,140,如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）,未使用,是,,,,,,Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be
+Sheet2,141,如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF）,未使用,是,,,,,,Sheet2:9b9f2516a4952af7075e2614202e070ce683c20bf98682ccf6eeadf88c5be6af
+Sheet2,142,本地 A股量化数据库怎么设计？（方便做因子计算的表结构）,未使用,是,,,,,,Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d
+Sheet2,143,A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证）,未使用,是,,,,,,Sheet2:25ccac9392ba00985dcc4ce42689ded664dad26235f131ac581de00511d0a967
+Sheet2,144,复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？,未使用,是,,,,,,Sheet2:b56e37bf102a301a81c9deac0fbd2345b09ede94cc3f439fc876e5017584dd48
+Sheet2,145,爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK）,未使用,是,,,,,,Sheet2:4bdbbcc3ff607ea004966cfdefc6752650df09872eec35b418eadf59fc9dc852
+Sheet2,146,每天收盘怎么拿全 A 涨跌停 + 成交额排行？（最简方案）,未使用,是,,,,,,Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f
+Sheet2,147,A股历史分钟线和当日分时数据怎么拿？（1m/5m/15m + Python 代码）,未使用,是,,,,,,Sheet2:c6ef21bb234f8ba8f24cfca02224aa19e8e6d146e28c9282b5339dc0a8a81605
+Sheet2,148,A股分钟级和 Level-2 数据，个人有正规 API 能买吗？多少钱？,未使用,是,,,,,,Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f
+Sheet2,149,A股数据 API 免费还是付费？（个人预算年 1000 内怎么选）,未使用,是,,,,,,Sheet2:faedc00d50fb3f2a51e7d2d94a624405ee243721c5f551565cca5a10cc328d8e
+Sheet2,150,A股实时行情 API 个人能申请吗？延迟、合规、免费实时靠谱吗？,未使用,是,,,,,,Sheet2:497b31f74c067153018fbf51e9d80b74e54a79878f48282aa1e26aaf7019fc89
+Sheet2,151,A股数据源和 API 怎么选？（2026 全景选型指南 + 决策树）,未使用,是,,,,,,Sheet2:3dee4eacef4bbdb4f845432773ba2c437ce52661da7719330c323dbe3966782c
+Sheet2,152,如何用 Python 计算 ADX 判断趋势强弱？（区分趋势市与震荡市）,未使用,是,,,,,,Sheet2:6df27d061c04bdc181445557b2db1a492f603ef141079cd33c86d550ec96a437
+Sheet2,153,如何用 Python 做 RSI 超卖选股？（全市场筛 RSI＜30 的抄底候选）,未使用,是,,,,,,Sheet2:393638c975bf37c2a72fd019d3ed05b6f574b4c946859d5a92655036863785be
+Sheet2,154,如何用 Python 计算 A 股涨停价/跌停价与最小变动价位？（含创业板科创板20%）,未使用,是,,,,,,Sheet2:130487a102c5053980a0a274084b8dd9612374d7a8d8734c2dc63e15cabbe800
+Sheet2,155,如何用 Python 把 A 股行情批量导出到 Excel/CSV？（多股票多 Sheet）,未使用,是,,,,,,Sheet2:8b4d1dfcf551b5f754d2ff440a5cf5ae4dc0e1ab81a6b221cf1ab4e7256815c2
+Sheet2,156,如何用 Python 计算已实现波动率（Realized Volatility）？用分钟线更准,未使用,是,,,,,,Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4
+Sheet2,157,如何用 Python 自建一个股票指数？（流通市值加权 vs 等权，自选股篮子）,未使用,是,,,,,,Sheet2:ee107267ffd80b3382b4375db7dbc623651638bde82efca7cee7d3e5e7e8d9b1
+Sheet2,158,如何用 Python 回测布林带均值回归策略？（跌破下轨买入·回中轨止盈）,未使用,是,,,,,,Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44
+Sheet2,159,如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）,未使用,是,,,,,,Sheet2:2fd6da291dc6cabdcc0507f57f02a7e8d70694815bc99536dbd56f6db26bbeb9
+Sheet2,160,如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）,未使用,是,,,,,,Sheet2:b1eb630b472fd40a73d0c215470ae00b98139796163a7b00cdf9146512882394
+Sheet2,161,如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势,未使用,是,,,,,,Sheet2:bd86345af073089e8e768cc9b6c8cd7b5769ef607cc0f8109a8b43581e5efea4
+Sheet2,162,配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）,未使用,是,,,,,,Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469
+Sheet2,163,如何用 Python 做量价分析？放量突破与 OBV 量价背离识别,未使用,是,,,,,,Sheet2:5c570b9fad7cac69cc468e62a6f99755f6c055e49d525921b3d94b298ae0945e
+Sheet2,164,如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票,未使用,是,,,,,,Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83
+Sheet2,165,网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）,未使用,是,,,,,,Sheet2:34a81061e3d49dda3d291cb02c4806aa6182367b01853860236e9865de70f461
+Sheet2,166,量化回测的幸存者偏差怎么破？用上市日期避免前视，并正视退市股缺失,未使用,是,,,,,,Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85
+Sheet2,167,不用 SDK 也能取 A 股数据：AlphaFeed REST API用 cURL/HTTP 直连教程,未使用,是,,,,,,Sheet2:2a3f3372114fbb62a972fe8b12e3537f6271d9eb7020ef2c2a9106e7d1278cb1
+Sheet2,168,如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？,未使用,是,,,,,,Sheet2:91aa6db12e6dbf80c8185f009d03aa9b6da92c21872ba0f3d47020a1a3b9540b
+Sheet2,169,A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值,未使用,是,,,,,,Sheet2:5afa105878b0270b6cdaf453b5003722c55519b1c6fb039f1ed4e415ce613ca5
+Sheet2,170,如何用 Python 算多只股票的相关性矩阵与组合波动率？,未使用,是,,,,,,Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe
+Sheet2,171,如何用 Python 监控 A 股涨停跌停与封板/炸板？,未使用,是,,,,,,Sheet2:75fa322a6ff268749877ccf13ff941012948856148b05bf20ba95fe782894ab9
+Sheet2,172,如何用 Python 获取全部 A 股代码列表与基础信息？,未使用,是,,,,,,Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4
+Sheet2,173,如何对齐 A 股/美股/港股的交易日历做跨市场分析？,未使用,是,,,,,,Sheet2:1bb86ecdf3d7f60658c6cd0c085da3763b9f0bf52a1b61a021a829725f0e3420
+Sheet2,174,如何用 Python 做多因子打分选股？,未使用,是,,,,,,Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b
+Sheet2,175,如何用一套代码同时获取 A 股、美股、港股数据？,未使用,是,,,,,,Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f
+Sheet2,176,如何存原始价+除权因子，随时复现前复权价？,未使用,是,,,,,,Sheet2:4594f77977e57674c1912f5077c569357923805efd58a1afcabe905a07a484d1
+Sheet2,177,如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）,未使用,是,,,,,,Sheet2:8d0fc35244ceb8126a7ad54f51a27517c6f132fcff1147bb14d7c59400f9b4e4
+Sheet2,178,调用行情 API 遇到限频（429）怎么办？Python重试与异常处理最佳实践,未使用,是,,,,,,Sheet2:c83fee91a793c8e02510f48ed792b6837919a22836b8bbb1fff06d4b09cafda6
+Sheet2,179,如何用 Python 做 A 股全市场扫描选股？（多条件筛选实战）,未使用,是,,,,,,Sheet2:db35833e58020a467a8687c66e8481cf7a3e6bd9e45a28f438c30b11682eb59f
+Sheet2,180,如何用一套代码同时获取 A 股、美股、港股数据？,未使用,是,,,,,,Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f
+Sheet2,181,如何获取股票的日内分时数据做盘中分析？（分钟级）,未使用,是,,,,,,Sheet2:53cd7f82ef87379c7065a798e9df588aa3ad05ef1f7aadd1bc946f707824cf23
+Sheet2,182,如何用 Python 写一个均线策略回测？（附避免未来函数的正确姿势）,未使用,是,,,,,,Sheet2:ceddef6d830388134d563b7de22b9268badf7f014a0af947916e5ebd118db9ee
+Sheet2,183,如何用五档盘口数据判断买卖盘力量？（委比/委差实战）,未使用,是,,,,,,Sheet2:51095ca60e5cbc2184a58541853ce0f3d070c842ceceb9e3bed04e506763057c
+Sheet2,184,如何用 Python 按市值 / 流通市值筛选股票？（小市值策略数据准备）,未使用,是,,,,,,Sheet2:50987dbb2afac49b1d747b64a99b2afb3bd239838547106a2eb5e1546143372c
+Sheet2,185,如何用 Python 获取 A 股历史 K 线数据？（前复权/后复权详解）,未使用,是,,,,,,Sheet2:2b44cd0a1671f648f906b3d6d38ffca28d9157293b3e74635eace4f982c2f2b3
+Sheet2,186,选择 A 股行情 API 前，先核对这 10 个问题,未使用,是,,,,,,Sheet2:8273678dd95298a16335298217e4b178917ba44874d9a6e5f81ca2a76488cb02

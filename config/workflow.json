@@ -33,16 +33,54 @@
   },
   "production_enabled": false,
   "history_migrated": true,
-  "legacy_schedules_cut_over": false,
+  "legacy_schedules_cut_over": true,
   "cloud_schedule_verified": true,
-  "cloud_ssh_verified": false,
+  "cloud_ssh_verified": true,
   "authorized_test_batch": {
-    "date": "2026-12-06",
-    "batch": "test-180000"
+    "date": "2026-12-07",
+    "batch": "test-190000"
   },
   "remote_root": "/home/ubuntu/pi-workspace/quantdash-daily-publisher",
   "remote_python": "/home/ubuntu/pi-workspace/.venv-playwright/bin/python",
   "disabled_platforms": [
     "juejin"
-  ]
+  ],
+  "content_quality": {
+    "standard": "full-source-r1",
+    "required_from": "2026-12-07",
+    "reference_batch": "output/2026-12-06/test-180000/revisions/2026-12-07-r1/",
+    "document": "docs/CONTENT-STANDARD.md"
+  },
+  "recurring_authorization": {
+    "enabled": true,
+    "start_date": "2026-12-08",
+    "timezone": "Asia/Shanghai",
+    "groups": {
+      "A": [
+        "csdn",
+        "tencent-cloud",
+        "zhihu"
+      ],
+      "B": [
+        "csdn",
+        "tencent-cloud",
+        "zhihu"
+      ],
+      "C": [
+        "csdn",
+        "tencent-cloud",
+        "zhihu"
+      ],
+      "D": [
+        "csdn",
+        "tencent-cloud"
+      ]
+    },
+    "slots": [
+      "13:00",
+      "15:00"
+    ],
+    "authorized_by": "用户于2026-12-07要求每日13:00/15:00各11篇；确认旧DOT写稿及发布任务已全部停用。",
+    "scope": "固定11账号、每日两轮22篇；不启用服务器旧生成器；全部掘金和知乎D禁止。"
+  }
 }

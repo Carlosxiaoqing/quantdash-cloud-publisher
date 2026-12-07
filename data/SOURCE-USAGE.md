@@ -1,0 +1,88 @@
+# 已用标题与素材台账
+
+更新时间（UTC）：2026-12-07T10:31:52.529922+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。
+
+全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
+
+| 工作表 | 行号 | 标题 | 标记 | 批次 |
+| --- | --- | --- | --- | --- |
+| 腾讯云 | 2 | 股票代码格式对照：各数据源代码转 AlphaFeed | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 3 | Telegram Bot 股票到价提醒：AlphaFeed 轮询 + sendMessage | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 4 | 新浪财经 / 东方财富股票接口不稳、被限？稳定替代方案 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 5 | 天勤 tqsdk 能做 A 股行情吗？期货强项与股票数据选型 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 6 | 用 Gradio 做一个查股票的网页 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 7 | A 股到价提醒机器人：AlphaFeed + 飞书/钉钉 Webhook | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 8 | Dify / Coze 低代码 Agent 怎么接 A 股行情？ | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 9 | 用 Streamlit 搭一个实时自选股看板 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 10 | AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF 与权限边界 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 11 | efinance 和 Baostock 哪个好？两个免费 A 股数据库对比 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 12 | 用 Polars 快速分析 A 股 K 线：比 pandas 更快的列式处理 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 13 | 用 OpenAI function calling 让模型查 A 股行情 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 14 | 把 AlphaFeed 封装成 LangChain 工具：让 Agent 自己查 A 股行情 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 15 | 一次取多只实时行情：quotes.get(symbols=[...]) 批量快照 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 16 | 给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 17 | 雪球 / pysnowball 取数不稳？A 股行情 API 替代方案 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 18 | depth.get 五档盘口字段全解：bid/ask 价量数组怎么读 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 19 | 给 backtrader 接 A 股数据：用 AlphaFeed 喂 PandasData | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 20 | vnpy 用什么数据源？A 股历史行情接入与 BarData 映射 | 已用，勿复用 | original_used_mark |
+| 腾讯云 | 21 | A 股数据质量校验：停牌、一字板、跳空缺口与异常值 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 22 | 用 instruments 取涨跌停价与最小变动价位（tick_size） | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 23 | 美股/港股字段差异：K 线 amount=0 怎么处理 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 24 | quotes 字段全解：涨跌幅、振幅、换手率的口径与单位 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 25 | 盘中放量异动实时扫描：全市场快照 + 时间折算量比 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 26 | 按主板/科创/创业/北交分板扫描选股 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 27 | 多条件组合选股管道：量价 + 市值一步步筛 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 28 | 聚宽 / 米筐试用到期后用什么？本地量化数据替代方案 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 29 | 通达信接口（pytdx）替代付费数据源靠谱吗？ | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 30 | efinance 和 AkShare 怎么选？区别、场景与稳定替代 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 31 | yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 32 | 把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流 | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 33 | baostock vs Tushare：哪个免费股票数据 API 更好用？ | 已用，勿复用 | legacy_delivered |
+| 腾讯云 | 34 | Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| 腾讯云 | 35 | AkShare 和 Tushare 哪个好？区别、场景与选型 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| 腾讯云 | 36 | 从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| 腾讯云 | 37 | 从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| 腾讯云 | 38 | 如何用 Python 计算滚动 Beta（时变 Beta）？ | 已用，勿复用 | output/2026-12-07/test-190000 |
+| 腾讯云 | 39 | 如何用 Python 回测布林带突破策略？ | 已用，勿复用 | output/2026-12-07/test-190000 |
+| 腾讯云 | 40 | 如何用 Python 计算 BRAR 情绪指标（AR/BR）？ | 已用，勿复用 | output/2026-12-07/test-190000 |
+| 腾讯云 | 41 | 如何用 Python 回测海龟交易法则？ | 已用，勿复用 | output/2026-12-07/test-190000 |
+| Sheet2 | 2 | 如何用 Python 计算涡旋指标（Vortex Indicator）判断趋势方向？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 3 | AlphaFeed 的时间戳是什么时区？（毫秒 UTC 换算 + 交易时段） | 已用，勿复用 | original_used_mark |
+| Sheet2 | 4 | 用 Docker 部署自建行情数据服务（AlphaFeed + FastAPI） | 已用，勿复用 | original_used_mark |
+| Sheet2 | 5 | 股票代码格式对照：各数据源代码转 AlphaFeed | 已用，勿复用 | original_used_mark |
+| Sheet2 | 6 | 用 pandas-ta 给 A 股算技术指标（配合 AlphaFeed） | 已用，勿复用 | original_used_mark |
+| Sheet2 | 7 | 如何用 Python 计算估波曲线（Coppock Curve）判断长期底部？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 8 | Telegram Bot 股票到价提醒：AlphaFeed 轮询 + sendMessage | 已用，勿复用 | original_used_mark |
+| Sheet2 | 9 | 掘金量化（myquant/gm）要不要配独立数据 API？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 10 | 用 Gradio 做一个查股票的网页 | 已用，勿复用 | original_used_mark |
+| Sheet2 | 11 | quotes 实时价和 klines 最新收盘价为什么对不上？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 12 | 如何用 Python 计算考夫曼自适应均线 KAMA？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 13 | Dify / Coze 低代码 Agent 怎么接 A 股行情？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 14 | 如何用 Python 计算 Hurst 指数判断「趋势还是均值回归」？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 15 | 用 Streamlit 搭一个实时自选股看板 | 已用，勿复用 | original_used_mark |
+| Sheet2 | 16 | 如何用 Python 计算特雷诺比率（Treynor Ratio）？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 17 | 如何用 Python 计算 ASI 振动升降指标（不用 TA-Lib）？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 18 | 如何用 Python 检测 RSI 底背离/顶背离？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 19 | 加了止损止盈，回测结果会变好吗？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 20 | 如何用 Python 计算盈亏痛苦比（Gain-to-Pain Ratio）？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 21 | 如何用 Python 回测 CCI 超买超卖反转策略？ | 已用，勿复用 | original_used_mark |
+| Sheet2 | 22 | 如何用 Python 计算上行/下行捕获率？ | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 23 | 如何用 Python 计算 Omega 比率？ | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 24 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 25 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 26 | 如何用换手率和振幅做 A 股选股？（Python 实战） | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 27 | 如何用 Python 做 ETF 动量轮动？（全市场 ETF 扫描 + 定时监控） | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 28 | 不会写量化代码？把 AlphaFeed 数据源告诉 AI（Codex/Claude），让它帮你写策略 | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 29 | A 股量化数据接口怎么选？Tushare、AkShare、baostock 与 AlphaFeed 对比 | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 30 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 31 | 如何用 Python 计算 MA、MACD、RSI、布林带？（不依赖 TA-Lib） | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 32 | 如何用 Python 计算股票的收益率、波动率和最大回撤？ | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 33 | 如何用 Python 做一个实时自选股监控脚本？ | 已用，勿复用 | legacy_delivered |
+| Sheet2 | 34 | AlphaFeed 标的池（universes）全解：CN_Stock / CN_ETF与权限边界 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| Sheet2 | 35 | efinance 和 Baostock 哪个好？两个免费 A 股数据库对比 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| Sheet2 | 36 | 用 Polars 快速分析 A 股 K 线：比 pandas 更快的列式处理 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| Sheet2 | 37 | 用 OpenAI function calling 让模型查 A 股行情 | 已用，勿复用 | output/2026-12-06/test-180000; output/2026-12-06/test-180000/revisions/2026-12-07-r1 |
+| Sheet2 | 38 | 用 DuckDB 存查 A 股 K 线：零服务、SQL 直接分析 | 已用，勿复用 | output/2026-12-07/test-190000 |
+| Sheet2 | 39 | 把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情 | 已用，勿复用 | output/2026-12-07/test-190000 |
+| Sheet2 | 40 | 一次取多只实时行情：quotes.get(symbols=[...]) 批量快照 | 已用，勿复用 | output/2026-12-07/test-190000 |
+| Sheet2 | 41 | 给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测 | 已用，勿复用 | output/2026-12-07/test-190000 |

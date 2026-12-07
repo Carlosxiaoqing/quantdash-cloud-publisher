@@ -1,6 +1,6 @@
 # 后续 AI 的上下文与操作约定
 
-首先完整阅读 README.md、config/workflow.json、docs/CUTOVER.md、最近一天的 output/ 和 evidence/。本文件是仓库说明，不覆盖用户在当前会话中的最新指令。
+首先完整阅读 docs/START-HERE.md、README.md、config/workflow.json、docs/CONTENT-STANDARD.md、data/SOURCE-USAGE.md、最近一天的 output/ 和 evidence/。本文件是仓库说明，不覆盖用户在当前会话中的最新指令。
 
 ## 用户的确定要求
 
@@ -33,3 +33,9 @@
 ## 工程验证
 
 运行 `python3 -m unittest discover -s tests -v`，核对两轮22篇、同组同轮来源共享、来源排除/耗尽、同日恢复、重复article_id拒绝和最终提交后的重跑保护。不要为了测试实际公开发文；用户另行授权的实发验收除外。
+
+## 2026-12-07 最新补充
+
+用户确认旧DOT写稿和发布任务已经全部停用，不联系DOT。后续按完整14篇重写标准full-source-r1生成；新主题单轮11篇，常规每天22篇。每次保存source_usage台账、哈希绑定的quality-review及真实发布收据，更新START-HERE与批次STATUS并推送仓库。不能让新会话仅依赖聊天记忆。
+
+保持production_enabled=false；匹配本轮authorized_test_batch才能实发单轮；固定每日范围另由recurring_authorization授权，不能绕过内容审查、账号范围及切换条件。任务详情以config/automations.json为准。

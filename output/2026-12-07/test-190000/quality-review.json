@@ -1,0 +1,211 @@
+{
+  "standard": "full-source-r1",
+  "status": "passed",
+  "reviewed_at": "2026-12-07T10:29:30.357317+00:00",
+  "reference_batch": "2026-12-06/test-180000/revisions/2026-12-07-r1",
+  "source_records": 8,
+  "articles": 11,
+  "python_blocks_syntax_checked": 44,
+  "bash_blocks_syntax_checked": 11,
+  "live_article_code_executed": false,
+  "reviews": [
+    {
+      "article_id": "2026-12-07_test-190000_A_csdn",
+      "content_sha256": "d7f48b838d6f971e995f019424e395290e1f6963868366fdf408b9cd3105d4f5",
+      "source_body_sha256": "488dcd07422c3834e31150b146188f69449f841a5f4b7436702b21c451844cdc",
+      "source_chars": 3319,
+      "article_chars": 4517,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "DataFrame注册与复制建表",
+        "聚合过滤及历史60/10015.36/11350.94/27示例",
+        "MA5排序与预热",
+        "Parquet与三种存储方案",
+        "多证券分组、单位、权限及四项FAQ"
+      ],
+      "technical_notes": "说明DuckDB窗口初始不足五行的行为；移除DuckDB不支持更新的绝对说法；历史输出未重新执行，后复权仍需版本留档。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_A_tencent-cloud",
+      "content_sha256": "433a864a219fdd2c3788348d6d3d96835c32d112fcfb0b846c42173f2084ba49",
+      "source_body_sha256": "220d76323351b35393d27b3c00be14d0d0bc7e9fa409beb4ba1dd81fc3982e95",
+      "source_chars": 3208,
+      "article_chars": 5003,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "个股与指数前复权500根输入",
+        "对齐价格和收益区间",
+        "Beta公式、60/120窗口、参数表",
+        "最近/静态/区间对照",
+        "四证券批量、缺样本与四项FAQ"
+      ],
+      "technical_notes": "纠正Beta大于1等同总波动更大的表述；处理零方差与空样本，统一单只及批量的收益起止区间，解释停牌对齐影响。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_A_zhihu",
+      "content_sha256": "d3098e545bb0d2696d302e83abdc3305dcf195adaf75dc1eba0718da84dcfef3",
+      "source_body_sha256": "488dcd07422c3834e31150b146188f69449f841a5f4b7436702b21c451844cdc",
+      "source_chars": 3319,
+      "article_chars": 4217,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "DataFrame注册与复制建表",
+        "聚合过滤及历史60/10015.36/11350.94/27示例",
+        "MA5排序与预热",
+        "Parquet与三种存储方案",
+        "多证券分组、单位、权限及四项FAQ"
+      ],
+      "technical_notes": "说明DuckDB窗口初始不足五行的行为；移除DuckDB不支持更新的绝对说法；历史输出未重新执行，后复权仍需版本留档。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_B_csdn",
+      "content_sha256": "d3fb73b82fc1e25b87cba4551f9d2af1bc9fcff7f7183208a524f7f658f43ab5",
+      "source_body_sha256": "88049d756e78773c5c4d3899644b1008d46c5461948c9ea675457ffeafc381e9",
+      "source_chars": 3174,
+      "article_chars": 4811,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "两个只读工具、默认20、后复权与两位小数",
+        "invoke调用和历史1480.0",
+        "bind_tools与执行循环区别",
+        "五工具清单/扩展能力",
+        "限速、环境密钥、计算、MCP和五项FAQ"
+      ],
+      "technical_notes": "工具调用不保证模型永无幻觉；增加空结果、代码后缀、数量与排序校验，绑定示意不冒充完整Agent，未创建模型或调用模型API。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_B_tencent-cloud",
+      "content_sha256": "2037446486af8b6b20869d445eba01ba511d21090f7f289c7ed1bdfa0cfa1037",
+      "source_body_sha256": "bb53ce7cb55ffec2e67f1aa46acb37618776dba4510e0983c8e6bb4dfe641f60",
+      "source_chars": 3330,
+      "article_chars": 5128,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根前复权、N20/K2与ddof0",
+        "突破和回归两种状态机",
+        "移位、开盘收益、0.0013费用",
+        "统一基准/样本末尾/绩效",
+        "参数假突破、A股限制与四项FAQ"
+      ],
+      "technical_notes": "统一策略及基准开盘区间；排除无下一开盘的尾行，计入首笔及末期费用；用真实入场次数代替变化总数除二。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_B_zhihu",
+      "content_sha256": "fe05c726dd95db583209c2b6ab578771301737d411de4844785a7459b166691f",
+      "source_body_sha256": "88049d756e78773c5c4d3899644b1008d46c5461948c9ea675457ffeafc381e9",
+      "source_chars": 3174,
+      "article_chars": 4509,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "两个只读工具、默认20、后复权与两位小数",
+        "invoke调用和历史1480.0",
+        "bind_tools与执行循环区别",
+        "五工具清单/扩展能力",
+        "限速、环境密钥、计算、MCP和五项FAQ"
+      ],
+      "technical_notes": "工具调用不保证模型永无幻觉；增加空结果、代码后缀、数量与排序校验，绑定示意不冒充完整Agent，未创建模型或调用模型API。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_C_csdn",
+      "content_sha256": "7b54c8b20af3cbdb12c44d2c6850d4065b6096423dada02a87865f5a95218150",
+      "source_body_sha256": "2cdacbc4ef4371d0b0aad9a36bf77e86138a263f00c927e88387f5bc5aa691e5",
+      "source_chars": 2765,
+      "article_chars": 4405,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "五证券混传、列表返回",
+        "DataFrame与历史2x18",
+        "symbol索引、缺失、20只分块",
+        "自选/整池及历史5577行",
+        "价格/成交/比例单位、时间与五项FAQ"
+      ],
+      "technical_notes": "价格按市场币种解释；历史行数、列数、延迟和频率不作为永久保证，不宣称SDK必定自动切换POST；缺失不补零。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_C_tencent-cloud",
+      "content_sha256": "c741931245b62216803966e680f80c1abb9d11cb33702383a4ef37f5c54f59b6",
+      "source_body_sha256": "4d63a575beb4f37b7a03f8072fb8a80c871b87e81b7961ecb309a9784a9f14a5",
+      "source_chars": 3081,
+      "article_chars": 4897,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根前复权日线",
+        "AR/BR公式及负值截断",
+        "26窗口与零分母/预热",
+        "经验区间、AR70候选与五证券60根批量",
+        "成对解释、阈值边界与四项FAQ"
+      ],
+      "technical_notes": "加入零分母检查，说明BR多一行预热；70是筛选阈值，与50偏低参考不同；保留经验阈值的非交易属性。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_C_zhihu",
+      "content_sha256": "debb94fa5451d0aaad7c24e51f0d91e55e13249ade387f24e7ef57cce8f92544",
+      "source_body_sha256": "2cdacbc4ef4371d0b0aad9a36bf77e86138a263f00c927e88387f5bc5aa691e5",
+      "source_chars": 2765,
+      "article_chars": 4197,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "五证券混传、列表返回",
+        "DataFrame与历史2x18",
+        "symbol索引、缺失、20只分块",
+        "自选/整池及历史5577行",
+        "价格/成交/比例单位、时间与五项FAQ"
+      ],
+      "technical_notes": "价格按市场币种解释；历史行数、列数、延迟和频率不作为永久保证，不宣称SDK必定自动切换POST；缺失不补零。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_D_csdn",
+      "content_sha256": "64a79e7a1a9ed10c13384a5d17e2e3ff3352f82d344ea3c14c23b669089594a9",
+      "source_body_sha256": "a57baec7ca55210fca6f47b6db317e0a693a507326335ec642817f44084f6532",
+      "source_chars": 3166,
+      "article_chars": 4652,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "120根后复权与datetime索引",
+        "MA10/30、初始100000和0.0003费用",
+        "历史0.1293与同收盘/次开盘区别",
+        "三证券批量max_workers5与宽表",
+        "成本、年化、A股限制和四项FAQ"
+      ],
+      "technical_notes": "明确同收盘接口演示的局限；增加移位信号及开盘执行版本；后复权不等于历史永不修订，freq不自动保证正确年化。"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_D_tencent-cloud",
+      "content_sha256": "f83af2243366af0f8357d89ae06f0859ca92b69332bf49f7c38b21b53bc5b9a2",
+      "source_body_sha256": "f6ea1e974ed36260ef6d6cda1969e287c28da9c4eeccf7a7d7cc37834fb99875",
+      "source_chars": 3982,
+      "article_chars": 6105,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "800根前复权、TR/20日N与20/10滞后通道",
+        "1000000/1%/2N数量及100股取整",
+        "0.5N、4单位、0.0013费用",
+        "完整事件循环、资金限制与绩效",
+        "简化规则、成交边界与四项FAQ"
+      ],
+      "technical_notes": "明确为简化模型，非经典海龟逐条复刻；加入现金限制和退出优先，解释动态N、开盘止损、复权账本及未实现成交规则。"
+    }
+  ]
+}

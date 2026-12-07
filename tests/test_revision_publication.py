@@ -87,6 +87,7 @@ class TargetedRevisionPublicationTests(unittest.TestCase):
         self.root = Path(self.tmp.name);self.date='2026-12-06';self.batch='test-180000';self.revision='2026-12-07-r1'
         # Exercise the archived fourteen-article authorization independently of current policy.
         cfg=p.read_json(ROOT/'config/workflow.json')
+        cfg['authorized_test_batch']={'date':self.date,'batch':self.batch}
         cfg['disabled_platforms']=[]
         for group in ('A','B','D'):cfg['groups'][group].append('juejin')
         p.write_json(self.root/'config/workflow.json',cfg)

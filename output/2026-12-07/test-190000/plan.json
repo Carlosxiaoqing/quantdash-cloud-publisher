@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-07",
+  "kind": "test",
+  "expected_articles": 11,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "test-190000",
+      "sources": {
+        "default": "Sheet2:038ef718e253b05a35e7009a23aba7809344afef5c0d7da5a7ce913f38e87cc1",
+        "tencent-cloud": "腾讯云:5014aac8764bdc8e20fff8938c16cda7ea8b2c925b58728d2a66a3a54af8def7"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "test-190000",
+      "sources": {
+        "default": "Sheet2:a9de119555f23cce3dc9c2d7bf6508ac78b557a1a57019e2c488a6f608ffd17a",
+        "tencent-cloud": "腾讯云:a8d5b55f86ea5a67c92257156fcacfd6ba2404e08c77c993e14dae4699219d18"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "test-190000",
+      "sources": {
+        "default": "Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf",
+        "tencent-cloud": "腾讯云:d95dc67fafefe0cd4c291d6140e74096a702e2a76d4c94e31ab5d825b66a7371"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "test-190000",
+      "sources": {
+        "default": "Sheet2:393dd2bafa343bfb1cfda089b6366642d9540f6b9e1db22ad4d558700711aaee",
+        "tencent-cloud": "腾讯云:5f4bc100142f299aac7d92203c8a26ec4d1d596442150c3b416d85720051b7e0"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-07_test-190000_A_csdn",
+      "group": "A",
+      "slot": "test-190000",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:038ef718e253b05a35e7009a23aba7809344afef5c0d7da5a7ce913f38e87cc1",
+      "source_row": 38,
+      "source_sheet": "Sheet2",
+      "source_title": "用 DuckDB 存查 A 股 K 线：零服务、SQL 直接分析"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_A_tencent-cloud",
+      "group": "A",
+      "slot": "test-190000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:5014aac8764bdc8e20fff8938c16cda7ea8b2c925b58728d2a66a3a54af8def7",
+      "source_row": 38,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 计算滚动 Beta（时变 Beta）？"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_A_zhihu",
+      "group": "A",
+      "slot": "test-190000",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:038ef718e253b05a35e7009a23aba7809344afef5c0d7da5a7ce913f38e87cc1",
+      "source_row": 38,
+      "source_sheet": "Sheet2",
+      "source_title": "用 DuckDB 存查 A 股 K 线：零服务、SQL 直接分析"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_B_csdn",
+      "group": "B",
+      "slot": "test-190000",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:a9de119555f23cce3dc9c2d7bf6508ac78b557a1a57019e2c488a6f608ffd17a",
+      "source_row": 39,
+      "source_sheet": "Sheet2",
+      "source_title": "把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_B_tencent-cloud",
+      "group": "B",
+      "slot": "test-190000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:a8d5b55f86ea5a67c92257156fcacfd6ba2404e08c77c993e14dae4699219d18",
+      "source_row": 39,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测布林带突破策略？"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_B_zhihu",
+      "group": "B",
+      "slot": "test-190000",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:a9de119555f23cce3dc9c2d7bf6508ac78b557a1a57019e2c488a6f608ffd17a",
+      "source_row": 39,
+      "source_sheet": "Sheet2",
+      "source_title": "把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_C_csdn",
+      "group": "C",
+      "slot": "test-190000",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf",
+      "source_row": 40,
+      "source_sheet": "Sheet2",
+      "source_title": "一次取多只实时行情：quotes.get(symbols=[...]) 批量快照"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_C_tencent-cloud",
+      "group": "C",
+      "slot": "test-190000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:d95dc67fafefe0cd4c291d6140e74096a702e2a76d4c94e31ab5d825b66a7371",
+      "source_row": 40,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 计算 BRAR 情绪指标（AR/BR）？"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_C_zhihu",
+      "group": "C",
+      "slot": "test-190000",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf",
+      "source_row": 40,
+      "source_sheet": "Sheet2",
+      "source_title": "一次取多只实时行情：quotes.get(symbols=[...]) 批量快照"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_D_csdn",
+      "group": "D",
+      "slot": "test-190000",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:393dd2bafa343bfb1cfda089b6366642d9540f6b9e1db22ad4d558700711aaee",
+      "source_row": 41,
+      "source_sheet": "Sheet2",
+      "source_title": "给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测"
+    },
+    {
+      "article_id": "2026-12-07_test-190000_D_tencent-cloud",
+      "group": "D",
+      "slot": "test-190000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:5f4bc100142f299aac7d92203c8a26ec4d1d596442150c3b416d85720051b7e0",
+      "source_row": 41,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测海龟交易法则？"
+    }
+  ]
+}
