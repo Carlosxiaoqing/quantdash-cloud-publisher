@@ -1,0 +1,181 @@
+{
+  "note": "相似度辅助编辑判断，不单独证明题目相同或不同。当前保留固定计划，按新增实质信息区分写作重点。",
+  "sources": [
+    {
+      "source_key": "Sheet2:034d910bf76f0554f05c7866881c5cc144d5f5390430e2961229acadba676ecd",
+      "sheet": "Sheet2",
+      "row": 46,
+      "title": "5 种复权口径怎么选：含加法复权（additive）全解",
+      "nearest_prior_title": "quotes 实时价和 klines 最新收盘价为什么对不上？",
+      "nearest_prior_sheet": "Sheet2",
+      "nearest_prior_row": 11,
+      "prose_fourgram_jaccard": 0.082,
+      "prose_sequence_similarity": 0.201
+    },
+    {
+      "source_key": "腾讯云:d8310b70cb0447501d0db7c25c2fd0d4a4315d42f650286bd5fdbd25ed34f19d",
+      "sheet": "腾讯云",
+      "row": 42,
+      "title": "AlphaFeed Python SDK 怎么安装和鉴权？",
+      "nearest_prior_title": "yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 31,
+      "prose_fourgram_jaccard": 0.119,
+      "prose_sequence_similarity": 0.284
+    },
+    {
+      "source_key": "Sheet2:8d1ab2019d04a2e968319fcf5ea8d84a884e31edff1b488f9d57c7e14d1d2482",
+      "sheet": "Sheet2",
+      "row": 56,
+      "title": "2026 Python 股票数据接口选型指南（横评 + 决策树）",
+      "nearest_prior_title": "AkShare 和 Tushare 哪个好？区别、场景与选型",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 35,
+      "prose_fourgram_jaccard": 0.166,
+      "prose_sequence_similarity": 0.396
+    },
+    {
+      "source_key": "腾讯云:2074e3ccac2a3028229cb50821a59dbb62001fd2b7d8402598f29c08e7cd6bce",
+      "sheet": "腾讯云",
+      "row": 43,
+      "title": "如何用 Python 计算 VR 成交量变异率指标？",
+      "nearest_prior_title": "如何用 Python 计算 BRAR 情绪指标（AR/BR）？",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 40,
+      "prose_fourgram_jaccard": 0.284,
+      "prose_sequence_similarity": 0.599
+    },
+    {
+      "source_key": "Sheet2:238681fc820e715f91222c19ee08ffc57dee9900bfeba5c5e30f7aca8a0a8092",
+      "sheet": "Sheet2",
+      "row": 57,
+      "title": "用 Cursor / Windsurf + AlphaFeed 做量化：AI IDE 实操与数据契约",
+      "nearest_prior_title": "一次取多只实时行情：quotes.get(symbols=[...]) 批量快照",
+      "nearest_prior_sheet": "Sheet2",
+      "nearest_prior_row": 40,
+      "prose_fourgram_jaccard": 0.091,
+      "prose_sequence_similarity": 0.226
+    },
+    {
+      "source_key": "腾讯云:5d2d646d56e51a1c8f30a2080b20290fe5fbc8c194d8fb061216e95515ef2b2f",
+      "sheet": "腾讯云",
+      "row": 44,
+      "title": "如何用 Python 计算 DPO 去趋势价格振荡器？",
+      "nearest_prior_title": "如何用 Python 计算 BRAR 情绪指标（AR/BR）？",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 40,
+      "prose_fourgram_jaccard": 0.198,
+      "prose_sequence_similarity": 0.417
+    },
+    {
+      "source_key": "Sheet2:a2a2490e87c29ad73a60c4221181b8fed1681a48488cc2a07b5db6d40528218f",
+      "sheet": "Sheet2",
+      "row": 58,
+      "title": "让 AI Agent 自动收盘复盘：定时取全市场数据 + 生成复盘",
+      "nearest_prior_title": "一次取多只实时行情：quotes.get(symbols=[...]) 批量快照",
+      "nearest_prior_sheet": "Sheet2",
+      "nearest_prior_row": 40,
+      "prose_fourgram_jaccard": 0.085,
+      "prose_sequence_similarity": 0.274
+    },
+    {
+      "source_key": "腾讯云:e66779ebfea3885cd76083f06e0fdf3f809c416973974ad3f59453e80c2af63e",
+      "sheet": "腾讯云",
+      "row": 45,
+      "title": "如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用）",
+      "nearest_prior_title": "如何用 Python 计算 BRAR 情绪指标（AR/BR）？",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 40,
+      "prose_fourgram_jaccard": 0.106,
+      "prose_sequence_similarity": 0.222
+    },
+    {
+      "source_key": "Sheet2:537d75e3082f8adfdcad64c1f1709b8b4407d977f7641ffd63881175d4757bfb",
+      "sheet": "Sheet2",
+      "row": 60,
+      "title": "A 股 Agent 用什么数据源？把 AlphaFeed 封装成 MCP/工具给 AI 用",
+      "nearest_prior_title": "把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情",
+      "nearest_prior_sheet": "Sheet2",
+      "nearest_prior_row": 39,
+      "prose_fourgram_jaccard": 0.113,
+      "prose_sequence_similarity": 0.288
+    },
+    {
+      "source_key": "腾讯云:944aa10d4d6c8ffa54bc44ec80789db36b14c24035429a0358940c93c6e59544",
+      "sheet": "腾讯云",
+      "row": 46,
+      "title": "如何用 Python 回测动量轮动策略？",
+      "nearest_prior_title": "如何用 Python 回测布林带突破策略？",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 39,
+      "prose_fourgram_jaccard": 0.134,
+      "prose_sequence_similarity": 0.293
+    },
+    {
+      "source_key": "Sheet2:516544127830af0fa0b9f94eb2a9010667871eb7b6b340ea8c6f9a0d01b10afe",
+      "sheet": "Sheet2",
+      "row": 61,
+      "title": "自然语言描述选股/策略 → AI 生成可跑代码（基于 AlphaFeed）",
+      "nearest_prior_title": "AkShare 和 Tushare 哪个好？区别、场景与选型",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 35,
+      "prose_fourgram_jaccard": 0.087,
+      "prose_sequence_similarity": 0.221
+    },
+    {
+      "source_key": "腾讯云:02dc773651e1132e2f8729d0b72a09d9417239e680d4fbba27d741a24cf05bfa",
+      "sheet": "腾讯云",
+      "row": 47,
+      "title": "如何用 Python 计算 EMV 简易波动指标？",
+      "nearest_prior_title": "如何用 Python 计算 BRAR 情绪指标（AR/BR）？",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 40,
+      "prose_fourgram_jaccard": 0.256,
+      "prose_sequence_similarity": 0.526
+    },
+    {
+      "source_key": "Sheet2:ba96623bd1e43abf25bca91f8e6c8697a5eab884a3ead6443e1d0aa98cd3e942",
+      "sheet": "Sheet2",
+      "row": 66,
+      "title": "AkShare 报错 / 返回空 DataFrame 怎么修？",
+      "nearest_prior_title": "yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 31,
+      "prose_fourgram_jaccard": 0.08,
+      "prose_sequence_similarity": 0.183
+    },
+    {
+      "source_key": "腾讯云:74c6cc3866c4cc4414a95b4573376b6b38c9010c23ad0a44c6355c3c19cff13a",
+      "sheet": "腾讯云",
+      "row": 48,
+      "title": "如何用 Python 回测抛物线 SAR 翻转策略？",
+      "nearest_prior_title": "如何用 Python 回测布林带突破策略？",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 39,
+      "prose_fourgram_jaccard": 0.26,
+      "prose_sequence_similarity": 0.464
+    },
+    {
+      "source_key": "Sheet2:0410c7dd8814afa8e6c864d220ff5a286f6f426a09946c1c6489615d9a4a343c",
+      "sheet": "Sheet2",
+      "row": 67,
+      "title": "Tushare 限频 / 每分钟调用超限（429）怎么办？",
+      "nearest_prior_title": "如何用 Python 计算股票的收益率、波动率和最大回撤？",
+      "nearest_prior_sheet": "Sheet2",
+      "nearest_prior_row": 32,
+      "prose_fourgram_jaccard": 0.066,
+      "prose_sequence_similarity": 0.181
+    },
+    {
+      "source_key": "腾讯云:59e43644702163681ca471c2f706937172e86bf720a91583b78961f8e66f3752",
+      "sheet": "腾讯云",
+      "row": 49,
+      "title": "AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位）",
+      "nearest_prior_title": "把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流",
+      "nearest_prior_sheet": "腾讯云",
+      "nearest_prior_row": 32,
+      "prose_fourgram_jaccard": 0.13,
+      "prose_sequence_similarity": 0.26
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-07T21:11:19.273240+00:00",
-  "articles": 3,
+  "reviewed_at": "2026-12-07T21:17:25.128077+00:00",
+  "articles": 6,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 9,
-  "bash_blocks_syntax_checked": 6,
+  "python_blocks_syntax_checked": 21,
+  "bash_blocks_syntax_checked": 9,
   "live_article_code_executed": false,
   "reviews": [
     {
@@ -65,6 +65,66 @@
         "四组FAQ完整覆盖"
       ],
       "technical_notes": "区分乘法比例与加法金额关系，不把后复权等同永不修订或前复权一概等同前视；保留全部历史样本且未执行联网示例。"
+    },
+    {
+      "article_id": "2026-12-08_1300_B_csdn",
+      "content_sha256": "536e97210ecbb16e92708f8d0a526cc6aed0b76c8fb4eeb8fe80277b4ad7ca64",
+      "source_body_sha256": "5b70f16f3ecc06cbfe7038d70e2bfa10ecf33158af20c789d4b2605b3218d10c",
+      "source_sheet": "Sheet2",
+      "source_row": 56,
+      "source_chars": 3569,
+      "article_chars": 4755,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "Tushare/AkShare/Baostock/efinance/QuantDash五方九维比较",
+        "按数据类型分配来源的决策树",
+        "120根日线、单只快照、CN_Stock历史5576行、三证券20根max_workers=5、tick_size/limit_up/limit_down",
+        "五种复权末价历史1331.45/10211.63/8296.27",
+        "财务/龙虎榜/北向/研报/指数成分/L2及美港amount边界、四组FAQ"
+      ],
+      "technical_notes": "第三方能力按公开定位表述，不保证当前性能或套餐；删除绝对稳定与免费承诺，保留全部历史数值但未执行联网；与较早两工具比较稿区分为五类数据职责、决策路径及五项能力验收。"
+    },
+    {
+      "article_id": "2026-12-08_1300_B_tencent-cloud",
+      "content_sha256": "2a9337010436a267866a5a6d0e88bb2d9b5c0b03178d0c40fc81a61d158d1f70",
+      "source_body_sha256": "9fc82ae6e4607328cccbe4d6600c2e5691cd01684d2d3dc634b18a518d4e204c",
+      "source_sheet": "腾讯云",
+      "source_row": 43,
+      "source_chars": 3043,
+      "article_chars": 4667,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根前复权日线与日期排序",
+        "VR=(U+0.5F)/(D+0.5F)*100，26日窗口",
+        "40/80/160/350参考阈值及无效值",
+        "五证券60根、VR<=60观察清单",
+        "OBV/量比区别、6日均线及四组FAQ"
+      ],
+      "technical_notes": "首条方向未知不算有效零量，需27根价格形成26个分类观测；分母零返回NaN；统一区间边界，不从量能推断参与者身份或确定买卖结论。"
+    },
+    {
+      "article_id": "2026-12-08_1300_B_zhihu",
+      "content_sha256": "94f06c009088c158e7c666bdbe8ebdaa21e1b742b44c4576b032fbd75094877b",
+      "source_body_sha256": "5b70f16f3ecc06cbfe7038d70e2bfa10ecf33158af20c789d4b2605b3218d10c",
+      "source_sheet": "Sheet2",
+      "source_row": 56,
+      "source_chars": 3569,
+      "article_chars": 4513,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "Tushare/AkShare/Baostock/efinance/QuantDash五方九维比较",
+        "按数据类型分配来源的决策树",
+        "120根日线、单只快照、CN_Stock历史5576行、三证券20根max_workers=5、tick_size/limit_up/limit_down",
+        "五种复权末价历史1331.45/10211.63/8296.27",
+        "财务/龙虎榜/北向/研报/指数成分/L2及美港amount边界、四组FAQ"
+      ],
+      "technical_notes": "第三方能力按公开定位表述，不保证当前性能或套餐；删除绝对稳定与免费承诺，保留全部历史数值但未执行联网；与较早两工具比较稿区分为五类数据职责、决策路径及五项能力验收。"
     }
   ]
 }
