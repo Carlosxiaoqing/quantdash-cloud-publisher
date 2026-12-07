@@ -1,12 +1,14 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-07T21:17:25.128077+00:00",
-  "articles": 6,
+  "reviewed_at": "2026-12-07T21:40:44.527838+00:00",
+  "articles": 14,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 21,
-  "bash_blocks_syntax_checked": 9,
+  "python_blocks_syntax_checked": 51,
+  "bash_blocks_syntax_checked": 17,
+  "json_blocks_syntax_checked": 2,
+  "text_blocks_preserved": 3,
   "live_article_code_executed": false,
   "reviews": [
     {
@@ -125,6 +127,166 @@
         "财务/龙虎榜/北向/研报/指数成分/L2及美港amount边界、四组FAQ"
       ],
       "technical_notes": "第三方能力按公开定位表述，不保证当前性能或套餐；删除绝对稳定与免费承诺，保留全部历史数值但未执行联网；与较早两工具比较稿区分为五类数据职责、决策路径及五项能力验收。"
+    },
+    {
+      "article_id": "2026-12-08_1300_C_csdn",
+      "content_sha256": "441db377195dcc8c2e1a60e7e68a061232276f853224fdfcb645aac6e21509e8",
+      "source_body_sha256": "cf47a0042c746a030dfb4858bac51ef8583a0c9c5c26443f3f7b6e633926f0bc",
+      "source_sheet": "Sheet2",
+      "source_row": 57,
+      "source_chars": 2514,
+      "article_chars": 4224,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "完整规则文件内容与两款IDE机制边界",
+        "QuantDash行情、所有契约字段及五种证券后缀",
+        "250根前复权与MA20任务说明",
+        "t收盘到t+1开盘、shift正负用途",
+        "小样验证、成本依赖权限与四组FAQ"
+      ],
+      "technical_notes": "不保证规则必被加载或模型必遵守；不把CN_Stock当沪深300成分；统一信号/执行日索引，避免双重移位；人工审查不限于前视问题，未运行IDE或联网示例。"
+    },
+    {
+      "article_id": "2026-12-08_1300_C_tencent-cloud",
+      "content_sha256": "661b6fda819f938b32f8d0545cde4892e65a2b60bbda45ddf936449223fbec56",
+      "source_body_sha256": "67d70c5196b282f860f762a359a979c441ca9934899c3571ff57a1150198a969",
+      "source_sheet": "腾讯云",
+      "source_row": 44,
+      "source_chars": 2583,
+      "article_chars": 4362,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根前复权日线与排序",
+        "n=20/k=11标准close.shift(k)-SMA及close-SMA.shift(k)变体",
+        "非居中/居中shift(-k)的可得时点",
+        "严格负转正间隔和80/20历史分位",
+        "预热、参数、四组FAQ"
+      ],
+      "technical_notes": "发现位移方向定义冲突，针对性核对pandas-ta-classic固定提交3eb1834c的DPO实现；采用滞后价格减当前均线，并保留旧算法为明确变体；居中仅用于回顾，分位不回填历史策略。证据在technical-references/dpo-definition.json。"
+    },
+    {
+      "article_id": "2026-12-08_1300_C_zhihu",
+      "content_sha256": "5ef1827eb6419038c0b532aad1659f8685915eb68dec492bd88a193b6a4f5c75",
+      "source_body_sha256": "cf47a0042c746a030dfb4858bac51ef8583a0c9c5c26443f3f7b6e633926f0bc",
+      "source_sheet": "Sheet2",
+      "source_row": 57,
+      "source_chars": 2514,
+      "article_chars": 4127,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "完整规则文件内容与两款IDE机制边界",
+        "QuantDash行情、所有契约字段及五种证券后缀",
+        "250根前复权与MA20任务说明",
+        "t收盘到t+1开盘、shift正负用途",
+        "小样验证、成本依赖权限与四组FAQ"
+      ],
+      "technical_notes": "不保证规则必被加载或模型必遵守；不把CN_Stock当沪深300成分；统一信号/执行日索引，避免双重移位；人工审查不限于前视问题，未运行IDE或联网示例。"
+    },
+    {
+      "article_id": "2026-12-08_1300_D_csdn",
+      "content_sha256": "2de21ddc02b32a1eca90f49c2935e376bdc24d53c487a43280929fe33a56fb3a",
+      "source_body_sha256": "b52ee91c72a298004fdc29a503044b08b820a470fd6ba83fb03d29f0f9d2b328",
+      "source_sheet": "Sheet2",
+      "source_row": 58,
+      "source_chars": 2749,
+      "article_chars": 5140,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "CN_Stock整池、ext.change_pct小数、历史5577行",
+        "本地涨跌平与±0.0995近似及前5榜单",
+        "15:10触发与真实交易日/数据日期验证",
+        "结构化统计交叙述模块、JSON落盘",
+        "10%/20%/5%制度差异、instruments限价与四组FAQ"
+      ],
+      "technical_notes": "缺失涨跌幅单列，不把工作日当交易日或请求日期当行情日期；10%阈值不称精确涨跌停；只构造提示和存档函数，未调用模型或创建定时器；与早期纯统计题区分为Agent叙述约束和可审计事实链路。"
+    },
+    {
+      "article_id": "2026-12-08_1300_D_tencent-cloud",
+      "content_sha256": "67fd67d4cf0f5717f4a3a9531671d671ff7844302af970174f61fedf2d1d14c9",
+      "source_body_sha256": "5dc3c3ff19e56393ecac1971a31bf7fe62ab54f08bb54d96b3dafd28ec893988",
+      "source_sheet": "腾讯云",
+      "source_row": 45,
+      "source_chars": 3616,
+      "article_chars": 6066,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "symbol/period/adjust/count完整键与请求日",
+        "12/24h有效期、0强刷、Parquet/pyarrow",
+        "两次调用计时与equals校验",
+        "三证券批量只取不存在或过期项",
+        "复权修订、磁盘清理、快照盘口限制与五组FAQ"
+      ],
+      "technical_notes": "修复批量只看存在而忽略TTL的问题，加入跨日键隔离、负年龄失效及原子替换；不说历史永不变、固定提速或保证零请求；未执行联网或磁盘缓存示例。"
+    },
+    {
+      "article_id": "2026-12-08_1500_A_csdn",
+      "content_sha256": "996725bcf42e3020e7fe9e5d1d0cc14e0f8bbc1af5c076ea3481ae72b9f87ba6",
+      "source_body_sha256": "8f0066fd618d914050c3d7b75c3077359b75aacec66a68fa5b105e29ff2d333e",
+      "source_sheet": "Sheet2",
+      "source_row": 60,
+      "source_chars": 3597,
+      "article_chars": 5588,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "默认60根前复权摘要、日期/rows/close/窗口百分比/MA20",
+        "快照last_price/prev_close/timestamp及元数据symbol/name/exchange/type",
+        "框架中立JSON输入约束和只读分发表",
+        "可选CN_Stock扫描、规模与频率及财务消息边界",
+        "四组FAQ完整覆盖"
+      ],
+      "technical_notes": "区分中间schema与原生MCP注册，不称完整或官方server；对MA20增加业务最小请求20、空样本与非JSON数字处理；协议官方路径本次不可读取，未杜撰注册字段或部署实现；与旧两函数示例区分为三类摘要及输出契约。"
+    },
+    {
+      "article_id": "2026-12-08_1500_A_tencent-cloud",
+      "content_sha256": "da57f3db4c63f0f200159ffef83d2b8320c368ef794f845d7a744e065c7e8399",
+      "source_body_sha256": "bb1e8664963e75459a7d8c00b4dd51ed189c840f179a98af7f172f918f852c1c",
+      "source_sheet": "腾讯云",
+      "source_row": 46,
+      "source_chars": 3711,
+      "article_chars": 6224,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "五只ETF、500根前复权开收盘宽表",
+        "LOOKBACK60、TOP_N2、月末决策与下一开盘",
+        "连续携带持仓保留隔夜收益、FEE0.0006近似交易金额",
+        "同起点按资金等权基准，非原始价格平均",
+        "缺失、候选池、参数稳健性、成交约束及四组FAQ"
+      ],
+      "technical_notes": "修复月度分段漏掉隔夜收益、原始价格均值冒充等权基准、集合变化成本忽略权重漂移的问题；费用按费前目标近似，使用可分割份额并明确未实现整手与精确税费，不填绩效数字。"
+    },
+    {
+      "article_id": "2026-12-08_1500_A_zhihu",
+      "content_sha256": "bcce3e580e26ff89ad659b0f6695924b49095ce67f6b0904ce10fe03d24a3591",
+      "source_body_sha256": "8f0066fd618d914050c3d7b75c3077359b75aacec66a68fa5b105e29ff2d333e",
+      "source_sheet": "Sheet2",
+      "source_row": 60,
+      "source_chars": 3597,
+      "article_chars": 5521,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "默认60根前复权摘要、日期/rows/close/窗口百分比/MA20",
+        "快照last_price/prev_close/timestamp及元数据symbol/name/exchange/type",
+        "框架中立JSON输入约束和只读分发表",
+        "可选CN_Stock扫描、规模与频率及财务消息边界",
+        "四组FAQ完整覆盖"
+      ],
+      "technical_notes": "区分中间schema与原生MCP注册，不称完整或官方server；对MA20增加业务最小请求20、空样本与非JSON数字处理；协议官方路径本次不可读取，未杜撰注册字段或部署实现；与旧两函数示例区分为三类摘要及输出契约。"
     }
   ]
 }

@@ -5,6 +5,7 @@ import ast
 import collections
 import datetime as dt
 import itertools
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -16,7 +17,7 @@ def checkpoint(root,date):
     day=root/'output'/p.date_value(date)
     plan=p.read_json(day/'plan.json');inputs=p.read_json(day/'inputs.json')
     editorial=p.read_json(day/'editorial-input.json')
-    articles=[];reviews=[];python_blocks=shell_blocks=0
+    articles=[];reviews=[];python_blocks=shell_blocks=json_blocks=text_blocks=0
     for expected in plan['articles']:
         aid=expected['article_id'];key=aid.split('_',1)[1]
         file=day/'manuscripts'/(key+'.md')
@@ -33,6 +34,8 @@ def checkpoint(root,date):
                 result=subprocess.run(['bash','-n'],input=code,text=True,capture_output=True)
                 if result.returncode:raise ValueError(f'{key}: shell syntax failed')
                 shell_blocks+=1
+            elif language=='json':json.loads(code);json_blocks+=1
+            elif language=='text':text_blocks+=1
             else:raise ValueError(f'{key}: unspecified code language')
         source=inputs[expected['source_key']]
         if meta.get('editorial_status')!='passed' or not meta.get('coverage') or not meta.get('technical_notes'):
@@ -52,6 +55,7 @@ def checkpoint(root,date):
             'reviewed_at':dt.datetime.now(dt.timezone.utc).isoformat(),'articles':len(articles),
             'expected_articles':plan['expected_articles'],'source_records':len(inputs),
             'python_blocks_syntax_checked':python_blocks,'bash_blocks_syntax_checked':shell_blocks,
+            'json_blocks_syntax_checked':json_blocks,'text_blocks_preserved':text_blocks,
             'live_article_code_executed':False,'reviews':reviews}
     p.write_json(day/'quality-review.json',report)
     if complete:

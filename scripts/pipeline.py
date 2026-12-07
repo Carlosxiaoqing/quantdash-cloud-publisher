@@ -344,7 +344,9 @@ def verify_content_review(root, day, date, articles):
         for language, code in blocks:
             if language == 'python':
                 ast.parse(code)
-            elif language != 'bash':
+            elif language == 'json':
+                json.loads(code)
+            elif language not in ('bash','text'):
                 raise ValueError(f'{aid}: unsupported or unspecified code language')
 
 

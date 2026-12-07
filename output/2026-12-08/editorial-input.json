@@ -67,5 +67,101 @@
       "OBV/量比区别、6日均线及四组FAQ"
     ],
     "technical_notes": "首条方向未知不算有效零量，需27根价格形成26个分类观测；分母零返回NaN；统一区间边界，不从量能推断参与者身份或确定买卖结论。"
+  },
+  "1300_C_csdn": {
+    "summary": "完整给出 AI IDE 项目数据契约、字段验证和 MA20 信号移位，解释规则加载、证券身份、执行时点与人工审查的边界。",
+    "editorial_status": "passed",
+    "coverage": [
+      "完整规则文件内容与两款IDE机制边界",
+      "QuantDash行情、所有契约字段及五种证券后缀",
+      "250根前复权与MA20任务说明",
+      "t收盘到t+1开盘、shift正负用途",
+      "小样验证、成本依赖权限与四组FAQ"
+    ],
+    "technical_notes": "不保证规则必被加载或模型必遵守；不把CN_Stock当沪深300成分；统一信号/执行日索引，避免双重移位；人工审查不限于前视问题，未运行IDE或联网示例。"
+  },
+  "1300_C_zhihu": {
+    "summary": "从生成代码如何验收切入，保留完整行情契约、单只250根取数及信号示意，区分项目规则、执行证据和成本与时序审查。",
+    "editorial_status": "passed",
+    "coverage": [
+      "完整规则文件内容与两款IDE机制边界",
+      "QuantDash行情、所有契约字段及五种证券后缀",
+      "250根前复权与MA20任务说明",
+      "t收盘到t+1开盘、shift正负用途",
+      "小样验证、成本依赖权限与四组FAQ"
+    ],
+    "technical_notes": "不保证规则必被加载或模型必遵守；不把CN_Stock当沪深300成分；统一信号/执行日索引，避免双重移位；人工审查不限于前视问题，未运行IDE或联网示例。"
+  },
+  "1300_C_tencent-cloud": {
+    "summary": "核对并区分 DPO 标准公式、滞后均线变体和居中展示，保留20日与11期参数、零轴间隔、80/20分位及预热和时间边界。",
+    "editorial_status": "passed",
+    "coverage": [
+      "250根前复权日线与排序",
+      "n=20/k=11标准close.shift(k)-SMA及close-SMA.shift(k)变体",
+      "非居中/居中shift(-k)的可得时点",
+      "严格负转正间隔和80/20历史分位",
+      "预热、参数、四组FAQ"
+    ],
+    "technical_notes": "发现位移方向定义冲突，针对性核对pandas-ta-classic固定提交3eb1834c的DPO实现；采用滞后价格减当前均线，并保留旧算法为明确变体；居中仅用于回顾，分位不回填历史策略。证据在technical-references/dpo-definition.json。"
+  },
+  "1300_D_csdn": {
+    "summary": "完整拆分复盘触发、行情统计、受约束文字和存档，保留全A快照、涨跌平与前5榜单，明确交易日、样本缺失和近似涨跌停边界。",
+    "editorial_status": "passed",
+    "coverage": [
+      "CN_Stock整池、ext.change_pct小数、历史5577行",
+      "本地涨跌平与±0.0995近似及前5榜单",
+      "15:10触发与真实交易日/数据日期验证",
+      "结构化统计交叙述模块、JSON落盘",
+      "10%/20%/5%制度差异、instruments限价与四组FAQ"
+    ],
+    "technical_notes": "缺失涨跌幅单列，不把工作日当交易日或请求日期当行情日期；10%阈值不称精确涨跌停；只构造提示和存档函数，未调用模型或创建定时器；与早期纯统计题区分为Agent叙述约束和可审计事实链路。"
+  },
+  "1300_D_tencent-cloud": {
+    "summary": "完整实现参数及请求日缓存键、12小时有效期、单只和批量读穿透、原子Parquet写入，说明强刷、缺项、复权修订与离线快照边界。",
+    "editorial_status": "passed",
+    "coverage": [
+      "symbol/period/adjust/count完整键与请求日",
+      "12/24h有效期、0强刷、Parquet/pyarrow",
+      "两次调用计时与equals校验",
+      "三证券批量只取不存在或过期项",
+      "复权修订、磁盘清理、快照盘口限制与五组FAQ"
+    ],
+    "technical_notes": "修复批量只看存在而忽略TTL的问题，加入跨日键隔离、负年龄失效及原子替换；不说历史永不变、固定提速或保证零请求；未执行联网或磁盘缓存示例。"
+  },
+  "1500_A_csdn": {
+    "summary": "完整封装日线摘要、快照和证券元数据三类工具，保留60根前复权、MA20及JSON输入约束，说明框架接入、只读分发和缺失值。",
+    "editorial_status": "passed",
+    "coverage": [
+      "默认60根前复权摘要、日期/rows/close/窗口百分比/MA20",
+      "快照last_price/prev_close/timestamp及元数据symbol/name/exchange/type",
+      "框架中立JSON输入约束和只读分发表",
+      "可选CN_Stock扫描、规模与频率及财务消息边界",
+      "四组FAQ完整覆盖"
+    ],
+    "technical_notes": "区分中间schema与原生MCP注册，不称完整或官方server；对MA20增加业务最小请求20、空样本与非JSON数字处理；协议官方路径本次不可读取，未杜撰注册字段或部署实现；与旧两函数示例区分为三类摘要及输出契约。"
+  },
+  "1500_A_zhihu": {
+    "summary": "从 Agent 需要何种证据展开三工具的数据契约，完整展示函数、schema和允许名单，区分普通函数、中间描述与实际协议服务。",
+    "editorial_status": "passed",
+    "coverage": [
+      "默认60根前复权摘要、日期/rows/close/窗口百分比/MA20",
+      "快照last_price/prev_close/timestamp及元数据symbol/name/exchange/type",
+      "框架中立JSON输入约束和只读分发表",
+      "可选CN_Stock扫描、规模与频率及财务消息边界",
+      "四组FAQ完整覆盖"
+    ],
+    "technical_notes": "区分中间schema与原生MCP注册，不称完整或官方server；对MA20增加业务最小请求20、空样本与非JSON数字处理；协议官方路径本次不可读取，未杜撰注册字段或部署实现；与旧两函数示例区分为三类摘要及输出契约。"
+  },
+  "1500_A_tencent-cloud": {
+    "summary": "完整实现60日动量、月末前2排名及下一开盘轮动，用连续持仓和近似交易金额费用修正月度拼接，并与同起点等权持有比较。",
+    "editorial_status": "passed",
+    "coverage": [
+      "五只ETF、500根前复权开收盘宽表",
+      "LOOKBACK60、TOP_N2、月末决策与下一开盘",
+      "连续携带持仓保留隔夜收益、FEE0.0006近似交易金额",
+      "同起点按资金等权基准，非原始价格平均",
+      "缺失、候选池、参数稳健性、成交约束及四组FAQ"
+    ],
+    "technical_notes": "修复月度分段漏掉隔夜收益、原始价格均值冒充等权基准、集合变化成本忽略权重漂移的问题；费用按费前目标近似，使用可分割份额并明确未实现整手与精确税费，不填绩效数字。"
   }
 }
