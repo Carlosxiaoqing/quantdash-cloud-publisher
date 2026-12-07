@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:11:30.144052+00:00",
+  "updated_at": "2026-12-07T21:12:16.551580+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -661,11 +661,21 @@
       "title": "AlphaFeed Python SDK 怎么安装和鉴权？",
       "source_key": "腾讯云:d8310b70cb0447501d0db7c25c2fd0d4a4315d42f650286bd5fdbd25ed34f19d",
       "source_body_sha256": "092f87f52d7e8fcf24f822b9acb15aa7a1d6d26208b6c3552449fd68b68fd8b2",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-08",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -673,11 +683,21 @@
       "title": "如何用 Python 计算 VR 成交量变异率指标？",
       "source_key": "腾讯云:2074e3ccac2a3028229cb50821a59dbb62001fd2b7d8402598f29c08e7cd6bce",
       "source_body_sha256": "9fc82ae6e4607328cccbe4d6600c2e5691cd01684d2d3dc634b18a518d4e204c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -685,11 +705,21 @@
       "title": "如何用 Python 计算 DPO 去趋势价格振荡器？",
       "source_key": "腾讯云:5d2d646d56e51a1c8f30a2080b20290fe5fbc8c194d8fb061216e95515ef2b2f",
       "source_body_sha256": "67d70c5196b282f860f762a359a979c441ca9934899c3571ff57a1150198a969",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -697,11 +727,21 @@
       "title": "如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用）",
       "source_key": "腾讯云:e66779ebfea3885cd76083f06e0fdf3f809c416973974ad3f59453e80c2af63e",
       "source_body_sha256": "5dc3c3ff19e56393ecac1971a31bf7fe62ab54f08bb54d96b3dafd28ec893988",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -709,11 +749,21 @@
       "title": "如何用 Python 回测动量轮动策略？",
       "source_key": "腾讯云:944aa10d4d6c8ffa54bc44ec80789db36b14c24035429a0358940c93c6e59544",
       "source_body_sha256": "bb1e8664963e75459a7d8c00b4dd51ed189c840f179a98af7f172f918f852c1c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -721,11 +771,21 @@
       "title": "如何用 Python 计算 EMV 简易波动指标？",
       "source_key": "腾讯云:02dc773651e1132e2f8729d0b72a09d9417239e680d4fbba27d741a24cf05bfa",
       "source_body_sha256": "594532036ff0dd9a5ff6379cbda747a95db01353799d94046920e7f32093890b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -733,11 +793,21 @@
       "title": "如何用 Python 回测抛物线 SAR 翻转策略？",
       "source_key": "腾讯云:74c6cc3866c4cc4414a95b4573376b6b38c9010c23ad0a44c6355c3c19cff13a",
       "source_body_sha256": "a6c0c4a010b9a68718f407b1a7bee1da1c4c89f02bd8da7f94b95d10e9f61489",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -745,11 +815,21 @@
       "title": "AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位）",
       "source_key": "腾讯云:59e43644702163681ca471c2f706937172e86bf720a91583b78961f8e66f3752",
       "source_body_sha256": "d830bf6982c763dedbdbb8bb392ecc196601d0798bc8e9083ba7a7f8e684a552",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3036,11 +3116,28 @@
       "title": "5 种复权口径怎么选：含加法复权（additive）全解",
       "source_key": "Sheet2:034d910bf76f0554f05c7866881c5cc144d5f5390430e2961229acadba676ecd",
       "source_body_sha256": "01327428847fc8ddf6e65420daf2e136ae997e67448158f3f461922f6b216410",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-08",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-08_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-08",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3174,11 +3271,28 @@
       "title": "2026 Python 股票数据接口选型指南（横评 + 决策树）",
       "source_key": "Sheet2:8d1ab2019d04a2e968319fcf5ea8d84a884e31edff1b488f9d57c7e14d1d2482",
       "source_body_sha256": "5b70f16f3ecc06cbfe7038d70e2bfa10ecf33158af20c789d4b2605b3218d10c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-08_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3186,11 +3300,28 @@
       "title": "用 Cursor / Windsurf + AlphaFeed 做量化：AI IDE 实操与数据契约",
       "source_key": "Sheet2:238681fc820e715f91222c19ee08ffc57dee9900bfeba5c5e30f7aca8a0a8092",
       "source_body_sha256": "cf47a0042c746a030dfb4858bac51ef8583a0c9c5c26443f3f7b6e633926f0bc",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-08_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3198,11 +3329,21 @@
       "title": "让 AI Agent 自动收盘复盘：定时取全市场数据 + 生成复盘",
       "source_key": "Sheet2:a2a2490e87c29ad73a60c4221181b8fed1681a48488cc2a07b5db6d40528218f",
       "source_body_sha256": "b52ee91c72a298004fdc29a503044b08b820a470fd6ba83fb03d29f0f9d2b328",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3224,11 +3365,28 @@
       "title": "A 股 Agent 用什么数据源？把 AlphaFeed 封装成 MCP/工具给 AI 用",
       "source_key": "Sheet2:537d75e3082f8adfdcad64c1f1709b8b4407d977f7641ffd63881175d4757bfb",
       "source_body_sha256": "8f0066fd618d914050c3d7b75c3077359b75aacec66a68fa5b105e29ff2d333e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-08_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3236,11 +3394,28 @@
       "title": "自然语言描述选股/策略 → AI 生成可跑代码（基于 AlphaFeed）",
       "source_key": "Sheet2:516544127830af0fa0b9f94eb2a9010667871eb7b6b340ea8c6f9a0d01b10afe",
       "source_body_sha256": "e3d3b7455d3814714426f6dafcdae67e1e91175dff0aa1e49ff6add0ef11d833",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-08_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3304,11 +3479,28 @@
       "title": "AkShare 报错 / 返回空 DataFrame 怎么修？",
       "source_key": "Sheet2:ba96623bd1e43abf25bca91f8e6c8697a5eab884a3ead6443e1d0aa98cd3e942",
       "source_body_sha256": "1ba4fc2614812723c4fffbf9988d6a39417a09b8b2c967266275b3cda4d9da46",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-08_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3316,11 +3508,21 @@
       "title": "Tushare 限频 / 每分钟调用超限（429）怎么办？",
       "source_key": "Sheet2:0410c7dd8814afa8e6c864d220ff5a286f6f426a09946c1c6489615d9a4a343c",
       "source_body_sha256": "0e53165f5766b3ee5d3020eb033777c2aab99f26aed5f493757356f4d43bdf47",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-08_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-08",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3724,11 +3926,13 @@
       "title": "如何用 Python 计算 VR 成交量变异率指标？",
       "source_key": "Sheet2:0d6c3cc8d774486e88d75a025cd59a021692882c089769d4fcebdd67e0c10e22",
       "source_body_sha256": "725b087c32674772190f7e547907c31942846f08da403ace66cdca06d148b983",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3760,11 +3964,13 @@
       "title": "如何用 Python 计算 DPO 去趋势价格振荡器？",
       "source_key": "Sheet2:5db8382de177bd7c1c1dab925bc48ea8c731438bb404513566390a9ee7c29689",
       "source_body_sha256": "33f021d4187c95b43f9988f6f62e33e8440a0b61f9924d963a906693b300a0db",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3772,11 +3978,13 @@
       "title": "如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用）",
       "source_key": "Sheet2:ca8aca9ba3cb3004fec5e77216fa31a0a22e8f89eccd1806eb516c7ac55a9586",
       "source_body_sha256": "644894754ffd65a13c95587b4db16c8ef8efad1faa0d53aaa8c3feac8e5e4aff",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3784,11 +3992,13 @@
       "title": "如何用 Python 回测动量轮动策略？",
       "source_key": "Sheet2:7ed29eb0b95d5a022e3db871959511b418570a774c4914778a7a042846d93105",
       "source_body_sha256": "fa9fc46723ecbe53c8fc85fca767fc3244d31f71819686b578da0c2660707662",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3796,11 +4006,13 @@
       "title": "如何用 Python 回测抛物线 SAR 翻转策略？",
       "source_key": "Sheet2:b2704545c6cbebb839edb74c10c34bde603ffbd0c12fc0f90e842ee566540f07",
       "source_body_sha256": "5618a33fc8c7f1bc0f22a48185c2df00ba066da2f6958813a6c219fa27407c36",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3808,11 +4020,13 @@
       "title": "AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位）",
       "source_key": "Sheet2:9247d690df63420fd4e00bf138931d534b65acaf4797ac1511d8374787267295",
       "source_body_sha256": "de41c2d93aab44683eaac100abbfcb460b3ab27eb8464b28c801734f34a83972",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",

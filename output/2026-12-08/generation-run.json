@@ -1,0 +1,21 @@
+{
+  "automation_id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+  "scheduled_local_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "observed_task_entry_utc": "2026-12-07T21:00:40+00:00",
+  "environment_version_matches_latest_published": true,
+  "mode": "generation_only",
+  "production_enabled": false,
+  "loaded_file_sha256": {
+    "AGENTS.md": "b34019e268d1bc89314540465cd4e17edd50c8c4d527bbdb1b71321759f03b26",
+    "README.md": "6a7bc7a1d375b496ec466ba6f0d18e216852673875f57d504a0511004767e197",
+    "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "docs/START-HERE.md": "73a2df6798eab5311ef60834002d0b7a50193612aee1a00f38f708cd110f28b5",
+    "docs/CONTENT-STANDARD.md": "8702960ffdfb106cf77d5b88d2c29cc8a73aa9e58deb787ad730e7c0513f8c93",
+    "data/SOURCE-USAGE.md": "633d3a9c681f4ba68ab306470fc572811aff405fce485cb21d8fec88f81c0ae8",
+    "prompts/two-platforms.md": "43858360a877a562a11b32074e43977678e50fc57a066cdc8a2a0fbfc1928be8",
+    "prompts/tencent-cloud.md": "641d9b8591a18cca241186de1def34f4dd38e2bccd30706c7bfee146656f7da1"
+  },
+  "plan_sha256": "296344bb6447ce18bed860c7e4bea0d0b0112947c9d4c8c2c81574609415872d",
+  "status": "in_progress"
+}

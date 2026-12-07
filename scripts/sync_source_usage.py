@@ -23,7 +23,10 @@ def sync(root, marked_workbook=None):
         if 'preview' in file.relative_to(root / 'output').parts:
             continue
         folder = file.parent
-        generated = (folder / 'articles.json').exists()
+        generated_ids = set()
+        if (folder / 'articles.json').exists():
+            value=p.read_json(folder/'articles.json')
+            generated_ids={a['article_id'] for a in (value.get('articles',[]) if isinstance(value,dict) else value)}
         final = {f.stem:p.read_json(f) for f in (folder / 'final-receipts').glob('*.json')}
         receipts = {f.stem:p.read_json(f) for f in (folder / 'receipts').glob('*.json')}
         for article in p.read_json(file)['articles']:
@@ -32,7 +35,7 @@ def sync(root, marked_workbook=None):
             history.setdefault(article['source_key'], []).append({
                 'article_id':aid, 'account_id':article['account_id'],
                 'batch_path':str(folder.relative_to(root)),
-                'article_status':'generated' if generated else 'reserved',
+                'article_status':'generated' if aid in generated_ids else 'reserved',
                 'publication_status':receipt.get('status','not_submitted'),
             })
     wb = openpyxl.load_workbook(book)

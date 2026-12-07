@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Save reviewed manuscripts incrementally; never generate text or contact a platform."""
+import argparse
+import ast
+import collections
+import datetime as dt
+import itertools
+from pathlib import Path
+import re
+import subprocess
+
+import pipeline as p
+
+
+def checkpoint(root,date):
+    day=root/'output'/p.date_value(date)
+    plan=p.read_json(day/'plan.json');inputs=p.read_json(day/'inputs.json')
+    editorial=p.read_json(day/'editorial-input.json')
+    articles=[];reviews=[];python_blocks=shell_blocks=0
+    for expected in plan['articles']:
+        aid=expected['article_id'];key=aid.split('_',1)[1]
+        file=day/'manuscripts'/(key+'.md')
+        if not file.exists():continue
+        meta=editorial[key]
+        title,body=file.read_text().strip().split('\n\n',1)
+        if not title.startswith('# '):raise ValueError(f'{key}: title missing')
+        raw={'article_id':aid,'title':title[2:],'body_markdown':body,'summary':meta['summary']}
+        single={**plan,'expected_articles':1,'articles':[expected]}
+        article=p.validate_articles(single,{'articles':[raw]})[0]
+        for language,code in re.findall(r'^```([^\n]*)\n(.*?)^```\s*$',body,re.M|re.S):
+            if language=='python':ast.parse(code);python_blocks+=1
+            elif language=='bash':
+                result=subprocess.run(['bash','-n'],input=code,text=True,capture_output=True)
+                if result.returncode:raise ValueError(f'{key}: shell syntax failed')
+                shell_blocks+=1
+            else:raise ValueError(f'{key}: unspecified code language')
+        source=inputs[expected['source_key']]
+        if meta.get('editorial_status')!='passed' or not meta.get('coverage') or not meta.get('technical_notes'):
+            raise ValueError(f'{key}: editorial review missing')
+        articles.append(raw)
+        reviews.append({'article_id':aid,'content_sha256':article['content_sha256'],
+                        'source_body_sha256':p.digest(source['body_markdown']),
+                        'source_sheet':expected['source_sheet'],'source_row':expected['source_row'],
+                        'source_chars':len(source['body_markdown']),'article_chars':len(body),
+                        'source_faq_count':len(re.findall(r'^Q：',source['body_markdown'],re.M)),
+                        'article_faq_count':len(re.findall(r'^\*\*Q：',body,re.M)),
+                        'editorial_status':'passed','coverage':meta['coverage'],
+                        'technical_notes':meta['technical_notes']})
+    complete=len(articles)==plan['expected_articles']
+    p.write_json(day/'articles.json',{'date':date,'status':'complete' if complete else 'in_progress','articles':articles})
+    report={'standard':'full-source-r1','status':'passed' if complete else 'in_progress',
+            'reviewed_at':dt.datetime.now(dt.timezone.utc).isoformat(),'articles':len(articles),
+            'expected_articles':plan['expected_articles'],'source_records':len(inputs),
+            'python_blocks_syntax_checked':python_blocks,'bash_blocks_syntax_checked':shell_blocks,
+            'live_article_code_executed':False,'reviews':reviews}
+    p.write_json(day/'quality-review.json',report)
+    if complete:
+        validated=p.validate_articles(plan,{'articles':articles})
+        def prose(body):
+            body=re.sub(r'```.*?```','',body,flags=re.S)
+            return {x.strip() for x in body.split('\n\n') if len(x.strip())>45 and not x.lstrip().startswith(('|','#','-','['))}
+        for a,b in itertools.combinations(validated,2):
+            if a['group']==b['group'] and a['slot']==b['slot'] and a['platform']!='tencent-cloud' and b['platform']!='tencent-cloud':
+                if prose(a['body_markdown'])&prose(b['body_markdown']):raise ValueError(f'{a["article_id"]}: reused prose paragraph')
+        p.verify_content_review(root,day,date,validated)
+        p.render(root,date)
+    rows=['# '+date+' 内容检查点','',f'完整稿 {len(articles)}/{plan["expected_articles"]} 篇；状态：'+('已完成内容复核' if complete else '生成中，不能发布')+'。',
+          '',f'Python语法检查{python_blocks}块，Shell语法检查{shell_blocks}块。未执行文章中的联网命令或模型调用。',
+          '', '| 文章ID | 来源字符 | 正文字符 | FAQ 来源/正文 |','| --- | --- | --- | --- |']
+    for r in reviews:rows.append(f"| {r['article_id']} | {r['source_chars']} | {r['article_chars']} | {r['source_faq_count']}/{r['article_faq_count']} |")
+    rows+=['','## 技术复核记录']
+    for r in reviews:rows.append(f"- {r['article_id']}：{r['technical_notes']}")
+    (day/'QUALITY-REVIEW.md').write_text('\n'.join(rows)+'\n')
+    completed_ids={a['article_id'] for a in articles}
+    pending=[a['article_id'] for a in plan['articles'] if a['article_id'] not in completed_ids]
+    (day/'STATUS.md').write_text('# '+date+' 自动生成状态\n\n'+f'完整稿{len(articles)}/{plan["expected_articles"]}篇。'+('整批内容验收通过。' if complete else '尚未完成，不得发布。')+'\n\n本任务只生成归档，没有创建平台草稿，没有提交文章。production_enabled=false。完整正文、来源及哈希见articles.json/quality-review.json；原Excel不回写。\n\n'+('待完成：\n\n'+'\n'.join('- '+x for x in pending) if pending else '合稿：articles.md；内容验收：QUALITY-REVIEW.md。')+'\n')
+    return {'status':'complete' if complete else 'in_progress','articles':len(articles),'expected':plan['expected_articles'],'python_blocks':python_blocks,'shell_blocks':shell_blocks}
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('--date',required=True);parser.add_argument('--root',type=Path,default=p.ROOT)
+    args=parser.parse_args();print(checkpoint(args.root,args.date))

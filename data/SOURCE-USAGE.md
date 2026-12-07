@@ -1,6 +1,6 @@
 # 已用标题与素材台账
 
-更新时间（UTC）：2026-12-07T11:11:30.144052+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
+更新时间（UTC）：2026-12-07T21:12:16.551580+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
 
 全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
 
@@ -46,6 +46,14 @@
 | 腾讯云 | 39 | 如何用 Python 回测布林带突破策略？ | 已用，勿复用 | output/2026-12-07/test-190000 |
 | 腾讯云 | 40 | 如何用 Python 计算 BRAR 情绪指标（AR/BR）？ | 已用，勿复用 | output/2026-12-07/test-190000 |
 | 腾讯云 | 41 | 如何用 Python 回测海龟交易法则？ | 已用，勿复用 | output/2026-12-07/test-190000 |
+| 腾讯云 | 42 | AlphaFeed Python SDK 怎么安装和鉴权？ | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 43 | 如何用 Python 计算 VR 成交量变异率指标？ | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 44 | 如何用 Python 计算 DPO 去趋势价格振荡器？ | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 45 | 如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用） | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 46 | 如何用 Python 回测动量轮动策略？ | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 47 | 如何用 Python 计算 EMV 简易波动指标？ | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 48 | 如何用 Python 回测抛物线 SAR 翻转策略？ | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 49 | AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位） | 已用，勿复用 | output/2026-12-08 |
 | 腾讯云 | 115 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 121 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 122 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 同名题已用，本记录禁选 | same_title_already_used |
@@ -97,6 +105,7 @@
 | Sheet2 | 43 | 给 backtrader 接 A 股数据：用 AlphaFeed 喂PandasData | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 44 | vnpy 用什么数据源？A 股历史行情接入与 BarData 映射 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 45 | A 股数据质量校验：停牌、一字板、跳空缺口与异常值 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 46 | 5 种复权口径怎么选：含加法复权（additive）全解 | 已用，勿复用 | output/2026-12-08 |
 | Sheet2 | 47 | 用 instruments 取涨跌停价与最小变动价位（tick_size） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 48 | 美股/港股字段差异：K 线 amount=0 怎么处理 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 49 | quotes 字段全解：涨跌幅、振幅、换手率的口径与单位 | 同名题已用，本记录禁选 | same_title_already_used |
@@ -106,14 +115,27 @@
 | Sheet2 | 53 | 聚宽 / 米筐试用到期后用什么？本地量化数据替代方案 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 54 | 通达信接口（pytdx）替代付费数据源靠谱吗？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 55 | efinance 和 AkShare 怎么选？区别、场景与稳定替代 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 56 | 2026 Python 股票数据接口选型指南（横评 + 决策树） | 已用，勿复用 | output/2026-12-08 |
+| Sheet2 | 57 | 用 Cursor / Windsurf + AlphaFeed 做量化：AI IDE 实操与数据契约 | 已用，勿复用 | output/2026-12-08 |
+| Sheet2 | 58 | 让 AI Agent 自动收盘复盘：定时取全市场数据 + 生成复盘 | 已用，勿复用 | output/2026-12-08 |
 | Sheet2 | 59 | yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 60 | A 股 Agent 用什么数据源？把 AlphaFeed 封装成 MCP/工具给 AI 用 | 已用，勿复用 | output/2026-12-08 |
+| Sheet2 | 61 | 自然语言描述选股/策略 → AI 生成可跑代码（基于 AlphaFeed） | 已用，勿复用 | output/2026-12-08 |
 | Sheet2 | 62 | 把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 63 | baostock vs Tushare：哪个免费股票数据 API 更好用？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 64 | AkShare 和 Tushare 哪个好？区别、场景与选型 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 65 | Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 66 | AkShare 报错 / 返回空 DataFrame 怎么修？ | 已用，勿复用 | output/2026-12-08 |
+| Sheet2 | 67 | Tushare 限频 / 每分钟调用超限（429）怎么办？ | 已用，勿复用 | output/2026-12-08 |
 | Sheet2 | 73 | 从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 74 | 从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 93 | 如何用 Python 计算滚动 Beta（时变 Beta）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 94 | 如何用 Python 回测布林带突破策略？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 98 | 如何用 Python 计算BRAR 情绪指标（AR/BR）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 99 | 如何用 Python 回测海龟交易法则？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 100 | 如何用 Python 计算 VR 成交量变异率指标？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 103 | 如何用 Python 计算 DPO 去趋势价格振荡器？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 104 | 如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 105 | 如何用 Python 回测动量轮动策略？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 106 | 如何用 Python 回测抛物线 SAR 翻转策略？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 107 | AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位） | 同名题已用，本记录禁选 | same_title_already_used |

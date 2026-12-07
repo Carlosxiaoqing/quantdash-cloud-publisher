@@ -1,0 +1,70 @@
+{
+  "standard": "full-source-r1",
+  "status": "in_progress",
+  "reviewed_at": "2026-12-07T21:11:19.273240+00:00",
+  "articles": 3,
+  "expected_articles": 22,
+  "source_records": 16,
+  "python_blocks_syntax_checked": 9,
+  "bash_blocks_syntax_checked": 6,
+  "live_article_code_executed": false,
+  "reviews": [
+    {
+      "article_id": "2026-12-08_1300_A_csdn",
+      "content_sha256": "83c2a4315801e3c46af4e70c571dbe1454060f39d93a0bdfdaadb3f45e0943d1",
+      "source_body_sha256": "01327428847fc8ddf6e65420daf2e136ae997e67448158f3f461922f6b216410",
+      "source_sheet": "Sheet2",
+      "source_row": 46,
+      "source_chars": 2798,
+      "article_chars": 3974,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "五个adjust值及乘法/加法与前后基准",
+        "600519.SH、250根、五组历史首尾收盘数值",
+        "场景选择、跨源对账、负价格与数据留档",
+        "四组FAQ完整覆盖"
+      ],
+      "technical_notes": "区分乘法比例与加法金额关系，不把后复权等同永不修订或前复权一概等同前视；保留全部历史样本且未执行联网示例。"
+    },
+    {
+      "article_id": "2026-12-08_1300_A_tencent-cloud",
+      "content_sha256": "a92f89bffc013436897a5fb9b321ee53002c9601ff75cf4000f706d973fdcf4d",
+      "source_body_sha256": "092f87f52d7e8fcf24f822b9acb15aa7a1d6d26208b6c3552449fd68b68fd8b2",
+      "source_sheet": "腾讯云",
+      "source_row": 42,
+      "source_chars": 2846,
+      "article_chars": 4383,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "pip/uv安装、解释器与实际版本",
+        "环境变量/dotenv/显式传参三种来源",
+        "5根前复权日线、快照、证券元数据",
+        "鉴权权限限频网络依赖错误对照、五组FAQ"
+      ],
+      "technical_notes": "不沿用其他品牌版本号，使用importlib.metadata读取安装版本；dotenv覆盖行为与SDK优先级分开；不打印密钥或完整异常，不保证所有SDK版本自动重试。"
+    },
+    {
+      "article_id": "2026-12-08_1300_A_zhihu",
+      "content_sha256": "0d5eda37b278f699057c8a0cb9bf5367040ea0c315ecf6d5a1158f049361d377",
+      "source_body_sha256": "01327428847fc8ddf6e65420daf2e136ae997e67448158f3f461922f6b216410",
+      "source_sheet": "Sheet2",
+      "source_row": 46,
+      "source_chars": 2798,
+      "article_chars": 3638,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "五个adjust值及乘法/加法与前后基准",
+        "600519.SH、250根、五组历史首尾收盘数值",
+        "场景选择、跨源对账、负价格与数据留档",
+        "四组FAQ完整覆盖"
+      ],
+      "technical_notes": "区分乘法比例与加法金额关系，不把后复权等同永不修订或前复权一概等同前视；保留全部历史样本且未执行联网示例。"
+    }
+  ]
+}
