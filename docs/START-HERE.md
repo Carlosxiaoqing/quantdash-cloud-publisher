@@ -37,11 +37,11 @@
 
 服务器根目录 `/home/ubuntu/pi-workspace/quantdash-daily-publisher`，Python `/home/ubuntu/pi-workspace/.venv-playwright/bin/python`。既有账号profile全部存在。发布调用本仓库pipeline与remote_bridge，复用服务器适配器；不跑旧run-cycle/生成模型，不接管浏览器重写点击流。
 
-每篇远端持久状态在 `app/artifacts/cloud-publisher/<日期>/<时段或批次>/<账号>/`。`creating_draft`、`committing`、已点击最终提交或结果未知，只查询状态，不能重复创建或再次点发布。审核驳回不自动重投。知乎已修复：没有合适问题时关闭关联问题弹窗、继续直接提交，不因无匹配停在草稿；搜索UI错误、实际必填项和平台拒绝仍记录真实错误。
+每篇远端持久状态在 `app/artifacts/cloud-publisher/<日期>/<时段或批次>/<账号>/`。`creating_draft`、`committing`、已点击最终提交或结果未知，只查询状态，不能重复创建或再次点发布。审核驳回不自动重投。知乎已修复：没有合适问题时关闭关联问题弹窗、继续直接提交，不因无匹配停在草稿；搜索UI错误、实际必填项和平台拒绝仍记录真实错误。本轮新增长文行内代码回读与空编辑器就绪修复，详见ADAPTER-FIXES-2026-12-07.md及对应部署证据；不放宽内容一致性检查。
 
 ## 自动任务与执行边界
 
-计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；如果文件尚未生成，表示任务仍在设置，不能声称已启用。任务启动可能有延迟，不承诺秒级准点。
+计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次自动运行尚未发生，不把保存成功当成端到端自动执行通过。任务启动可能有延迟，不承诺秒级准点。
 
 `production_enabled=false` 保留；本轮仅由匹配日期及批次的 `authorized_test_batch` 授权。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
 

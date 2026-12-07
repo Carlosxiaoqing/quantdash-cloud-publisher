@@ -1,9 +1,19 @@
-# 本轮新主题11篇
+# 本轮新主题11篇执行进度
 
-日期：2026-12-07；批次test-190000。A/B/C/D=3/3/3/2。完整稿和full-source-r1质量复核已完成，来源为两张表第38–41行。用户已授权最终提交，本批次正在创建草稿与发布预检，尚不能宣称11篇已提交。
+2026-12-07，test-190000。完整稿11篇与内容验收已完成，原Excel不变，素材已标记已用。已获用户授权执行到最终提交；正在恢复最后的腾讯云A首次保存并进行回查。历史错误和全部尝试收据保留；状态未知不重复点发布。
 
-检查：正文4197–6105字符，48组FAQ，44个Python和11个Shell静态语法检查。没有执行文章中的联网代码。
+以下为持久收据当前状态，尚未当作最终公开验证结果：
 
-原素材不回写；source_usage_marked.xlsx为已用标记副本。来源台账见仓库data/SOURCE-USAGE.md、source_usage.csv/json。已生成素材全部标记已用，失败或未知也不能重复选题。
+- 2026-12-07_test-190000_A_csdn：published
+- 2026-12-07_test-190000_A_tencent-cloud：failed_or_unknown
+- 2026-12-07_test-190000_A_zhihu：publish_status_unknown
+- 2026-12-07_test-190000_B_csdn：published
+- 2026-12-07_test-190000_B_tencent-cloud：published
+- 2026-12-07_test-190000_B_zhihu：published
+- 2026-12-07_test-190000_C_csdn：published
+- 2026-12-07_test-190000_C_tencent-cloud：published
+- 2026-12-07_test-190000_C_zhihu：published
+- 2026-12-07_test-190000_D_csdn：published
+- 2026-12-07_test-190000_D_tencent-cloud：published
 
-发布状态以receipts、publication-evidence及最终PUBLICATION-RESULT.md为准，未知提交只查询、不重投。全部掘金停用，知乎D停用，production_enabled=false。
+正式最终结果以publication-result.json/PUBLICATION-RESULT.md为准。三个每日任务已启用，从2026-12-08开始05:00生成、13:00/15:00各11篇，继承当前云环境已读回核实；首次实际自动运行尚未发生。production_enabled=false，全部掘金和知乎D停用。

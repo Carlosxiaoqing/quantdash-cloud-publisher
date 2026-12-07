@@ -478,6 +478,25 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
     return result
 
 
+def query(root, date, slot, batch=None):
+    cfg = read_json(root/'config/workflow.json')
+    day = batch_directory(root,date,batch)
+    articles = [a for a in read_json(day/'plan.json')['articles']
+                if a['slot'] == slot and a['platform'] not in cfg.get('disabled_platforms',[])]
+    command = shlex.join([cfg['remote_python'],'-c',(root/'scripts/remote_query.py').read_text()])
+    with ssh_files() as (identity,known):
+        ssh = ssh_command(identity,known,os.getenv('PUBLISH_SSH_HOST','111.229.157.34'),
+                          os.getenv('PUBLISH_SSH_USER','ubuntu'),os.getenv('PUBLISH_SSH_PORT','22'),command)
+        proc = subprocess.run(ssh,input=json.dumps({'date':date,'slot':slot,'articles':articles}),
+                              text=True,capture_output=True,timeout=1800)
+    if proc.returncode:
+        raise RuntimeError('Receipt query failed: '+proc.stderr[-1800:])
+    result = json.loads(proc.stdout)
+    stamp = dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    write_json(day/'publication-evidence'/('query-'+stamp+'.json'),result)
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--root', type=Path, default=ROOT)
@@ -498,6 +517,10 @@ def main():
     pub.add_argument('--batch')
     pub.add_argument('--commit', action='store_true')
     pub.add_argument('--revision')
+    qry = sub.add_parser('query')
+    qry.add_argument('--date', required=True, type=date_value)
+    qry.add_argument('--slot', required=True)
+    qry.add_argument('--batch')
     args = parser.parse_args()
     if args.command == 'inspect-sources':
         result = {k: {'eligible_before_history': len(v), 'first_row': v[0]['row'] if v else None}
@@ -508,6 +531,8 @@ def main():
         result = prepare(args.root, args.date, args.preview, args.batch)
     elif args.command == 'render':
         result = render(args.root, args.date, args.batch)
+    elif args.command == 'query':
+        result = query(args.root, args.date, args.slot, args.batch)
     else:
         result = publish(args.root, args.date, args.slot, args.commit, args.batch, args.revision)
     print(json.dumps(result, ensure_ascii=False, indent=2))
