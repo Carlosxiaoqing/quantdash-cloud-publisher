@@ -1,0 +1,141 @@
+--- a/app/src/article_publisher/platforms/zhihu_browser.py
++++ b/app/src/article_publisher/platforms/zhihu_browser.py
+@@ -532,6 +532,11 @@
+             "cover_added": False,
+             "question_query": article.question_query,
+             "selected_question": question,
++            "question_selection_skipped": not bool(question),
++            "question_skip_reason": (
++                "no_selectable_result" if article.question_query.strip()
++                else "no_query"
++            ) if not question else "",
+             "creation_declaration": declaration,
+             "topics": self._visible_texts(page, "selected_topic"),
+             "missing_topics": missing_topics,
+@@ -562,35 +567,43 @@
+ 
+     def _select_question(self, page: Any, query: str) -> str:
+         if not query.strip():
+-            raise ValueError("Zhihu question query is required")
++            return ""
+         selector = self._wait_visible(page, "question_selector")
+         selector.click()
+         search = self._wait_visible(page, "question_search")
+         search.fill(query)
+-        self._wait_visible(page, "question_search_submit").click()
++        # Scope the action to the observed modal, not other page search bars.
++        page.locator(".QuestionSearchModal").get_by_role(
++            "button", name="搜索", exact=True
++        ).click()
+         deadline = time.monotonic() + 8
+-        selects: list[Any] = []
++        normalized_query = _normalized_text(query).casefold()
++        first = None
++        row_text = ""
+         while time.monotonic() < deadline:
+-            selects = self._visible_locators(page, "question_first_select")
+-            if selects:
++            for candidate in self._visible_locators(page, "question_first_select"):
++                candidate_text = str(candidate.evaluate(
++                    """node => {
++                      let current = node;
++                      for (let depth = 0; depth < 6 && current; depth += 1) {
++                        const text = (current.innerText || '').trim();
++                        if (text && text !== '选择') return text;
++                        current = current.parentElement;
++                      }
++                      return '';
++                    }"""
++                ))
++                # Recommended rows may remain visible during/after searching.
++                # An unrelated recommendation is not a matched question.
++                if normalized_query in _normalized_text(candidate_text).casefold():
++                    first, row_text = candidate, candidate_text
++                    break
++            if first is not None:
+                 break
+             page.wait_for_timeout(100)
+-        if not selects:
+-            raise RuntimeError("Zhihu question search returned no selectable result")
+-        first = selects[0]
+-        row_text = str(
+-            first.evaluate(
+-                """node => {
+-                  let current = node;
+-                  for (let depth = 0; depth < 6 && current; depth += 1) {
+-                    const text = (current.innerText || '').trim();
+-                    if (text && text !== '选择') return text;
+-                    current = current.parentElement;
+-                  }
+-                  return '';
+-                }"""
+-            )
+-        )
++        if first is None:
++            self._dismiss_question_search(page)
++            return ""
+         first.click()
+         selected_deadline = time.monotonic() + 5
+         while time.monotonic() < selected_deadline:
+@@ -599,23 +612,27 @@
+                 break
+             page.wait_for_timeout(100)
+         else:
+-            raise RuntimeError(
+-                "Zhihu first question result did not become selected"
+-            )
++            raise RuntimeError("Zhihu first question result did not become selected")
+         self._wait_visible(page, "question_confirm").click()
+         deadline = time.monotonic() + 5
+         while time.monotonic() < deadline:
+             selector = self._maybe_first_visible(page, "question_selector")
+             if selector is not None:
+-                selected = re.sub(
+-                    r"\s+", " ", str(selector.inner_text())
+-                ).strip()
++                selected = re.sub(r"\s+", " ", str(selector.inner_text())).strip()
+                 if selected and _normalized_text(selected) != "未选择":
+                     return re.sub(r"\s+", " ", row_text).strip()[:500]
+             page.wait_for_timeout(100)
+         raise RuntimeError(
+             "Zhihu question selection did not read back after choosing "
+             + re.sub(r"\s+", " ", row_text).strip()[:500]
++        )
++
++    def _dismiss_question_search(self, page: Any) -> None:
++        # Escape was verified against the existing QuestionSearchModal.
++        # A dismissal failure is a UI error, not an empty search result.
++        page.keyboard.press("Escape")
++        page.locator(".QuestionSearchModal").wait_for(
++            state="hidden", timeout=5000
+         )
+ 
+     def _select_declaration(self, page: Any, expected: str) -> str:
+@@ -781,10 +798,14 @@
+         observed_question = re.sub(
+             r"\s+", " ", str(question.inner_text())
+         ).strip()
+-        if (
+-            not observed_question
+-            or _normalized_text(observed_question) == "未选择"
+-        ):
++        question_skipped = expected.get("question_selection_skipped") is True
++        if not observed_question:
++            raise RuntimeError("Zhihu question control could not be read")
++        unselected = _normalized_text(observed_question) == "未选择"
++        if question_skipped:
++            if expected.get("selected_question") or not unselected:
++                raise RuntimeError("Zhihu skipped question state did not read back")
++        elif unselected:
+             raise RuntimeError("Zhihu question read-back did not match")
+         declaration = self._wait_visible(page, "declaration_selector")
+         observed_declaration = re.sub(
+@@ -801,7 +822,7 @@
+                 "Zhihu topic read-back did not match selected topics: "
+                 f"observed={selected_topics!r}; expected={expected_topics!r}"
+             )
+-        if not expected.get("selected_question"):
++        if not question_skipped and not expected.get("selected_question"):
+             raise RuntimeError("Zhihu question selection was not confirmed")
+         return {
+             **expected,

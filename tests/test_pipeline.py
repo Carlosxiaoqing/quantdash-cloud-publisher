@@ -23,7 +23,7 @@ class PipelineTests(unittest.TestCase):
 
     def articles(self):
         return {'articles': [{'article_id': a['article_id'], 'title': '数据校验完整技术文章' + str(i),
-                               'summary': '这是有内容的摘要。', 'body_markdown': ('完整技术说明。' * 170) + str(i)}
+                               'summary': '这份摘要介绍技术任务、实现步骤、代码输入与输出、数据处理口径及实际使用边界，供读者判断文章是否适合当前研究或工程需求。', 'body_markdown': ('完整技术说明。' * 170) + str(i)}
                               for i, a in enumerate(self.plan['articles'])]}
 
     def test_counts_and_disabled_accounts(self):
@@ -82,6 +82,16 @@ class PipelineTests(unittest.TestCase):
         value['articles'][-1]['article_id'] = value['articles'][0]['article_id']
         with self.assertRaisesRegex(ValueError, 'duplicate'):
             p.validate_articles(self.plan, value)
+
+    def test_juejin_summary_requirement_checked_before_delivery(self):
+        value = self.articles()
+        index = next(i for i, a in enumerate(self.plan['articles']) if a['platform'] == 'juejin')
+        value['articles'][index]['summary'] = '摘' * 49
+        with self.assertRaisesRegex(ValueError, 'Juejin summary must contain at least 50'):
+            p.validate_articles(self.plan, value)
+        value['articles'][index]['summary'] = '  ' + '摘' * 50 + '  '
+        result = p.validate_articles(self.plan, value)
+        self.assertEqual(len(result), 28)
 
     def test_reject_duplicate_bodies_and_short_articles(self):
         value = self.articles()

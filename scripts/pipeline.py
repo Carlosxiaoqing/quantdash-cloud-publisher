@@ -197,6 +197,8 @@ def validate_articles(plan, value):
         for field in ('title', 'summary', 'body_markdown'):
             if not isinstance(a.get(field), str) or not a[field].strip():
                 raise ValueError(f'{aid}: empty {field}')
+        if expected[aid]['platform'] == 'juejin' and len(a['summary'].strip()) < 50:
+            raise ValueError(f'{aid}: Juejin summary must contain at least 50 characters')
         body = a['body_markdown'].strip()
         if len(body) < 1000 or len(a['summary']) > 200 or not 8 <= len(a['title']) <= 80:
             raise ValueError(f'{aid}: invalid title, summary or body length')
