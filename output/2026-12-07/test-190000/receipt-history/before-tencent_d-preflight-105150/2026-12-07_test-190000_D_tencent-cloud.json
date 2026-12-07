@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-07_test-190000_D_tencent-cloud",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 146, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: publish-preflight failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/tencent_d/publish-preflight.stderr\n",
+  "checked_at": "2026-12-07T10:44:49.039705+00:00"
+}

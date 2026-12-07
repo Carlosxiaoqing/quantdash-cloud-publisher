@@ -1,6 +1,6 @@
 # 新会话先读：QuantDash 当前上下文
 
-更新：2026-12-07，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+更新：2026-12-08，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
 ## 当前目标与用户授权
 
@@ -27,9 +27,10 @@
 
 - 原始14篇：`output/2026-12-06/test-180000/`。历史稿件和收据保持不动，勿重跑publish。
 - 完整14篇修订：同目录下 `revisions/2026-12-07-r1/`。其中只实发过4篇修订：掘金A/B被后台明确驳回、掘金D当时公开、知乎C公开；其他10篇修订未替换线上旧文。完整结果见该目录 `PUBLICATION-RESULT.md` / `publication-result.json`，修订授权已关闭，未知只查、驳回不重投。
-- 本次新主题11篇：`output/2026-12-07/test-190000/`。来源为两张表第38–41行，共8条。A DuckDB/滚动Beta，B LangChain/布林带，C批量快照/BRAR，D vectorbt/海龟。没有复用第34–37行的上一批素材。
+- 12月7日批次11篇：`output/2026-12-07/test-190000/`。来源为两张表第38–41行，共8条。A DuckDB/滚动Beta，B LangChain/布林带，C批量快照/BRAR，D vectorbt/海龟。没有复用第34–37行的上一批素材，但事后发现其中3题与更早原表已用题重合、影响5篇；见该批次TOPIC-REUSE-AUDIT.md，不得称全部为新主题。
+- 本轮最新回查：11篇已执行到最终提交尝试；10篇实时确认公开，知乎A回查仍为草稿，最终提交结果未确认，禁止自动重投。详细逐篇链接见本轮PUBLICATION-RESULT.md，不能将原始适配器published存储状态当最终实时公开结果。
 - 本轮文章与检查：`articles.md`、`articles.json`、`validated.json`、`QUALITY-REVIEW.md`、`quality-review.json`。完整稿正文4197–6105字符，共48组FAQ、44个Python语法检查和11个Shell语法检查，没有执行文章中的联网代码。
-- 实发进度与最终结果：先读本轮 `STATUS.md`、`PUBLICATION-RESULT.md` 和 `publication-result.json`（若仍未生成，说明尚在执行，不能凭计划推断完成），再核对 `receipts/`、`receipt-history/`、`publication-evidence/`、`final-receipts/`。
+- 实发进度与最终结果：先读本轮 `STATUS.md`、`PUBLICATION-RESULT.md` 和 `publication-result.json`，再核对 `receipts/`、`receipt-history/`、`publication-evidence/`、`final-receipts/`。
 
 ## SSH、既有适配器与重跑保护
 
@@ -43,10 +44,14 @@
 
 计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次自动运行尚未发生，不把保存成功当成端到端自动执行通过。任务启动可能有延迟，不承诺秒级准点。
 
-`production_enabled=false` 保留；本轮仅由匹配日期及批次的 `authorized_test_batch` 授权。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
+`production_enabled=false` 保留；本轮由匹配日期及批次的 `authorized_test_batch` 授权，执行后已清空并保存authorization-executed.json，不能重复使用。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
 
 每次自动运行获取仓库main最新文件，恢复而不重抽今日计划，先保存生成结果再发布。写稿失败不能用提纲凑数；账号掉线、新必填项、拒绝、未知均保存证据与缺额。不联系DOT、不调用付费模型API、不新开掘金账号。只对成功收据写成功，公开状态必须有可核实证据。
 
 ## 仓库持续同步
 
 每轮更新：计划/来源 → 完整稿与quality-review → 真实收据 → 素材台账 → STATUS/最终结果 → Git提交和正常推送。不force push，不覆盖他人变更。推送失败需保留本地成果并报告，不能说已同步。后续会话依赖这些md和真实JSON，不凭聊天摘要重建状态。
+
+## 2026-12-08首次自动生成任务
+
+05:00任务已实际进入本会话，当前选定实例Running且配置版本匹配最新发布版本。先保存并推送12月7日收据、标题复用问题与排重修复，再恢复/生成output/2026-12-08/的22篇。本轮只生成归档，不创建草稿、不提交。实际完成度和检查点见当天STATUS.md；尚未完成不能写22篇已交付。

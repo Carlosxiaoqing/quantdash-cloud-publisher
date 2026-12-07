@@ -1,0 +1,91 @@
+{
+  "article_id": "2026-12-07_test-190000_A_zhihu",
+  "group": "A",
+  "platform": "zhihu",
+  "account_id": "zhihu_a",
+  "title": "只想对行情跑几条 SQL，有必要部署数据库服务吗？",
+  "source_key": "Sheet2:038ef718e253b05a35e7009a23aba7809344afef5c0d7da5a7ce913f38e87cc1",
+  "source_row": 38,
+  "source_sheet": "Sheet2",
+  "content_sha256": "d3098e545bb0d2696d302e83abdc3305dcf195adaf75dc1eba0718da84dcfef3",
+  "status": "draft",
+  "public_url": "",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113340029984678937/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "detail": "最终提交曾尝试，平台回查仍为draft；发布权限is_able_to=true，未取得明确拒绝原因。保持未知提交保护，不自动重投。",
+  "verification": "live_draft_api",
+  "checked_at": "2026-12-07T11:06:29.819142+00:00",
+  "last_publish_receipt": {
+    "article_id": "2026-12-07_test-190000_A_zhihu",
+    "status": "publish_status_unknown",
+    "result": {
+      "status": "publish_status_unknown",
+      "remote_id": "2113340029984678937",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/zhihu_a/artifacts/remote-drafts/zhihu-20261207103202-12416b1d.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "股票数据",
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/zhihu_a",
+    "revision_id": null,
+    "checked_at": "2026-12-07T10:47:37.740055+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-07_test-190000_A_zhihu",
+    "account_id": "zhihu_a",
+    "platform": "zhihu",
+    "phase": "publish_status_unknown",
+    "status": "draft",
+    "checked_at": "2026-12-07T11:06:29.819142+00:00",
+    "remote_id": "2113340029984678937",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113340029984678937/edit",
+    "final_button_clicked": true,
+    "stored_status": "publish_status_unknown",
+    "public_url": "",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "not_confirmed",
+      "remote_id": "2113340029984678937",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/zhihu_a/artifacts/remote-drafts/zhihu-20261207103202-12416b1d.json"
+    },
+    "verification": "live_draft_api",
+    "draft_api_evidence": {
+      "url": "https://zhuanlan.zhihu.com/api/articles/2113340029984678937/draft",
+      "status_code": 200,
+      "payload": {
+        "updated": 1796641006,
+        "reviewers": [],
+        "topics": [
+          {
+            "url": "https://www.zhihu.com/api/v4/topics/19815465",
+            "id": "19815465"
+          }
+        ],
+        "title_image_size": {},
+        "id": "2113340029984678937",
+        "author": {
+          "id": "24ec2eb17c259fb7f770cc272d4287fb",
+          "url": "/people/24ec2eb17c259fb7f770cc272d4287fb"
+        },
+        "url": "https://zhuanlan.zhihu.com/p/2113340029984678937",
+        "settings": {
+          "commercial_report_info": {
+            "commercial_types": []
+          },
+          "commercial_zhitask_bind_info": {},
+          "table_of_contents": {}
+        },
+        "created": 1796639527,
+        "state": "draft",
+        "title": "只想对行情跑几条 SQL，有必要部署数据库服务吗？"
+      }
+    },
+    "submission_result_unknown": true,
+    "detail": "最终提交曾尝试，平台回查仍为draft；发布权限is_able_to=true，未取得明确拒绝原因。保持未知提交保护，不自动重投。"
+  }
+}

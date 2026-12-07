@@ -39,3 +39,5 @@
 用户确认旧DOT写稿和发布任务已经全部停用，不联系DOT。后续按完整14篇重写标准full-source-r1生成；新主题单轮11篇，常规每天22篇。每次保存source_usage台账、哈希绑定的quality-review及真实发布收据，更新START-HERE与批次STATUS并推送仓库。不能让新会话仅依赖聊天记忆。
 
 保持production_enabled=false；匹配本轮authorized_test_batch才能实发单轮；固定每日范围另由recurring_authorization授权，不能绕过内容审查、账号范围及切换条件。任务详情以config/automations.json为准。
+
+选题前必须扫描原表A=1已用行、已导入历史和所有计划，跨两张表按规范化原标题排重，而非只比来源哈希或成功发布记录。新计划内的16条来源也必须跨表标题唯一。2026-12-07批次曾遗漏3个早期已用题，影响5篇，详见该批次TOPIC-REUSE-AUDIT.md；不再把其全部描述为新主题。

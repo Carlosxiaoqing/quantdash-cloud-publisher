@@ -1,6 +1,6 @@
 # 已用标题与素材台账
 
-更新时间（UTC）：2026-12-07T10:31:52.529922+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。
+更新时间（UTC）：2026-12-07T11:11:30.144052+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
 
 全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
 
@@ -46,6 +46,13 @@
 | 腾讯云 | 39 | 如何用 Python 回测布林带突破策略？ | 已用，勿复用 | output/2026-12-07/test-190000 |
 | 腾讯云 | 40 | 如何用 Python 计算 BRAR 情绪指标（AR/BR）？ | 已用，勿复用 | output/2026-12-07/test-190000 |
 | 腾讯云 | 41 | 如何用 Python 回测海龟交易法则？ | 已用，勿复用 | output/2026-12-07/test-190000 |
+| 腾讯云 | 115 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 121 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 122 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 123 | 如何用换手率和振幅做 A 股选股？（Python 实战） | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 124 | 如何用 Python 做一个实时自选股监控脚本？ | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 126 | 如何用 Python 计算股票的收益率、波动率和最大回撤？ | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 127 | 如何用 Python 计算 MA、MACD、RSI、布林带？（不依赖 TA-Lib） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 2 | 如何用 Python 计算涡旋指标（Vortex Indicator）判断趋势方向？ | 已用，勿复用 | original_used_mark |
 | Sheet2 | 3 | AlphaFeed 的时间戳是什么时区？（毫秒 UTC 换算 + 交易时段） | 已用，勿复用 | original_used_mark |
 | Sheet2 | 4 | 用 Docker 部署自建行情数据服务（AlphaFeed + FastAPI） | 已用，勿复用 | original_used_mark |
@@ -86,3 +93,27 @@
 | Sheet2 | 39 | 把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情 | 已用，勿复用 | output/2026-12-07/test-190000 |
 | Sheet2 | 40 | 一次取多只实时行情：quotes.get(symbols=[...]) 批量快照 | 已用，勿复用 | output/2026-12-07/test-190000 |
 | Sheet2 | 41 | 给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测 | 已用，勿复用 | output/2026-12-07/test-190000 |
+| Sheet2 | 42 | depth.get 五档盘口字段全解：bid/ask 价量数组怎么读 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 43 | 给 backtrader 接 A 股数据：用 AlphaFeed 喂PandasData | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 44 | vnpy 用什么数据源？A 股历史行情接入与 BarData 映射 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 45 | A 股数据质量校验：停牌、一字板、跳空缺口与异常值 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 47 | 用 instruments 取涨跌停价与最小变动价位（tick_size） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 48 | 美股/港股字段差异：K 线 amount=0 怎么处理 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 49 | quotes 字段全解：涨跌幅、振幅、换手率的口径与单位 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 50 | 盘中放量异动实时扫描：全市场快照 + 时间折算量比 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 51 | 按主板/科创/创业/北交分板扫描选股 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 52 | 多条件组合选股管道：量价 + 市值一步步筛 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 53 | 聚宽 / 米筐试用到期后用什么？本地量化数据替代方案 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 54 | 通达信接口（pytdx）替代付费数据源靠谱吗？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 55 | efinance 和 AkShare 怎么选？区别、场景与稳定替代 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 59 | yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 62 | 把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 63 | baostock vs Tushare：哪个免费股票数据 API 更好用？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 64 | AkShare 和 Tushare 哪个好？区别、场景与选型 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 65 | Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 73 | 从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 74 | 从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 93 | 如何用 Python 计算滚动 Beta（时变 Beta）？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 94 | 如何用 Python 回测布林带突破策略？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 98 | 如何用 Python 计算BRAR 情绪指标（AR/BR）？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 99 | 如何用 Python 回测海龟交易法则？ | 同名题已用，本记录禁选 | same_title_already_used |

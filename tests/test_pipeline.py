@@ -17,7 +17,7 @@ class PipelineTests(unittest.TestCase):
         self.cfg = p.read_json(ROOT / 'config/workflow.json')
         self.sources = {s: [{'sheet': s, 'row': n + 2, 'source_key': f'{s}:h{n}',
                             'source_sha256': f'h{n}', 'body_sha256': f'b{n}',
-                            'title': f'标题{n}', 'body_markdown': f'原始内容{n}'} for n in range(20)]
+                            'title': f'{s}标题{n}', 'body_markdown': f'原始内容{n}'} for n in range(20)]
                         for s in ('腾讯云', 'Sheet2')}
         self.plan, self.inputs = p.build_plan('2026-12-07', self.cfg, self.sources, set())
 
@@ -73,6 +73,43 @@ class PipelineTests(unittest.TestCase):
         plan, _ = p.build_plan('2026-12-07', self.cfg, self.sources, {'Sheet2:h0', '腾讯云:h0'})
         self.assertEqual(len({a['source_key'] for a in plan['articles']}), 16)
         self.assertFalse(any(a['source_key'].endswith(':h0') for a in plan['articles']))
+
+    def test_same_title_with_different_source_hash_is_not_selected_twice(self):
+        duplicate = copy.deepcopy(self.sources['Sheet2'][0])
+        duplicate['source_key'] = 'Sheet2:different-hash'
+        self.sources['Sheet2'].insert(1,duplicate)
+        plan,_=p.build_plan('2026-12-07',self.cfg,self.sources,set())
+        chosen={a['source_key'] for a in plan['articles']}
+        self.assertNotIn('Sheet2:different-hash',chosen)
+
+    def test_used_title_survives_brand_and_hash_changes(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            p.write_json(root/'data/source_usage.json',{'records':[{
+                'title':'把 AlphaFeed 封装成工具','source_key':'Sheet2:old','used':True}]})
+            (root/'data/source_articles.xlsx').touch()
+            sources={'Sheet2':[{'title':'把 QuantDash 封装成工具','source_key':'Sheet2:new'},
+                               {'title':'完全不同的题目','source_key':'Sheet2:unused'}]}
+            with patch.object(p,'load_sources',return_value=sources):
+                used=p.collect_used(root,{'source_keys':[]})
+            self.assertIn('Sheet2:old',used)
+            self.assertIn('Sheet2:new',used)
+            self.assertNotIn('Sheet2:unused',used)
+
+    def test_original_workbook_used_titles_are_excluded_without_ledger(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);(root/'data').mkdir();(root/'data/source_articles.xlsx').touch()
+            sources={'腾讯云':[{'title':'历史工具题','source_key':'腾讯云:old','original_used':True}],
+                     'Sheet2':[{'title':'历史工具题','source_key':'Sheet2:new','original_used':False}]}
+            with patch.object(p,'load_sources',return_value=sources):
+                used=p.collect_used(root,{'source_keys':[]})
+            self.assertIn('腾讯云:old',used)
+            self.assertIn('Sheet2:new',used)
+
+    def test_new_plan_titles_are_unique_across_both_source_sheets(self):
+        self.sources['腾讯云'][0]['title']=self.sources['Sheet2'][0]['title']
+        plan,inputs=p.build_plan('2026-12-08',self.cfg,self.sources,set())
+        self.assertEqual(len({p.title_key(row['title']) for row in inputs.values()}),16)
 
     def test_exhaustion_never_reuses(self):
         self.sources['腾讯云'] = self.sources['腾讯云'][:7]

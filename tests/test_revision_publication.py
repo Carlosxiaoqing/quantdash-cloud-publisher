@@ -91,7 +91,7 @@ class TargetedRevisionPublicationTests(unittest.TestCase):
         cfg['disabled_platforms']=[]
         for group in ('A','B','D'):cfg['groups'][group].append('juejin')
         p.write_json(self.root/'config/workflow.json',cfg)
-        sources={s:[{'sheet':s,'row':i+34,'source_key':f'{s}:{i}','title':f'源{i}'} for i in range(4)] for s in ['Sheet2','腾讯云']}
+        sources={s:[{'sheet':s,'row':i+34,'source_key':f'{s}:{i}','title':f'{s}源{i}'} for i in range(4)] for s in ['Sheet2','腾讯云']}
         plan,_=p.build_plan(self.date,{**cfg,'publish_slots':[self.batch]},sources,set(),test=True)
         self.day=self.root/'output'/self.date/self.batch;self.rev=self.day/'revisions'/self.revision
         values=[{'article_id':a['article_id'],'title':'完整修订文章标题'+str(i),'summary':'完整技术摘要。'*10,'body_markdown':('完整技术正文内容。'*180)+str(i),'replaces_content_sha256':'a'*64} for i,a in enumerate(plan['articles'])]

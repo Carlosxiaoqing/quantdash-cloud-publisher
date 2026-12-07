@@ -36,10 +36,7 @@
   "legacy_schedules_cut_over": true,
   "cloud_schedule_verified": true,
   "cloud_ssh_verified": true,
-  "authorized_test_batch": {
-    "date": "2026-12-07",
-    "batch": "test-190000"
-  },
+  "authorized_test_batch": null,
   "remote_root": "/home/ubuntu/pi-workspace/quantdash-daily-publisher",
   "remote_python": "/home/ubuntu/pi-workspace/.venv-playwright/bin/python",
   "disabled_platforms": [

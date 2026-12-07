@@ -1,0 +1,61 @@
+{
+  "article_id": "2026-12-07_test-190000_A_tencent-cloud",
+  "group": "A",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "用 pandas 计算滚动 Beta：对齐交易日、选择窗口与批量比较",
+  "source_key": "腾讯云:5014aac8764bdc8e20fff8938c16cda7ea8b2c925b58728d2a66a3a54af8def7",
+  "source_row": 38,
+  "source_sheet": "腾讯云",
+  "content_sha256": "433a864a219fdd2c3788348d6d3d96835c32d112fcfb0b846c42173f2084ba49",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2804533",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359247",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "detail": "",
+  "verification": "live_adapter_check",
+  "checked_at": "2026-12-07T10:59:31.101821+00:00",
+  "last_publish_receipt": {
+    "article_id": "2026-12-07_test-190000_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2804533",
+      "public_url": "https://cloud.tencent.com/developer/article/2804533",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261207103125-8635d81b.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261207T105750Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-07T10:57:58.729107+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-07_test-190000_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-07T10:59:31.101821+00:00",
+    "remote_id": "359247",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359247",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2804533",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "359247",
+      "public_url": "https://cloud.tencent.com/developer/article/2804533",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261207103125-8635d81b.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2804533",
+      "remote_id": "2804533",
+      "verification": "live_adapter_check"
+    }
+  }
+}

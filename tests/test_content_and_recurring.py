@@ -62,7 +62,7 @@ class RecurringScopeTests(unittest.TestCase):
         self.cfg = p.read_json(ROOT / 'config/workflow.json')
         self.cfg['content_quality'] = {}  # Isolate authorization tests from editorial tests.
         self.date = '2026-12-09'
-        sources = {s: [{'source_key':f'{s}:{i}', 'row':i+42, 'sheet':s, 'title':f'源{i}'}
+        sources = {s: [{'source_key':f'{s}:{i}', 'row':i+42, 'sheet':s, 'title':f'{s}源{i}'}
                        for i in range(8)] for s in ('Sheet2','腾讯云')}
         self.plan, _ = p.build_plan(self.date, self.cfg, sources, set())
         values = [{'article_id':a['article_id'], 'title':'完整文章技术标题'+str(i),

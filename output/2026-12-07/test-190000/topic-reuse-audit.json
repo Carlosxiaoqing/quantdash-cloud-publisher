@@ -1,0 +1,64 @@
+{
+  "audited_at": "2026-12-07T21:03:04.845221+00:00",
+  "batch": "2026-12-07/test-190000",
+  "all_source_titles_new": false,
+  "duplicate_prior_titles": 3,
+  "affected_articles": 5,
+  "finding": "原表A=1的已用标题未在选题前纳入跨表排重，导致3个历史已用主题再次使用，影响5篇。已用标记不证明历史已公开，不将此表述为已确认重复发表同一文章。",
+  "fix": "collect_used直接读取原表全部已用行、导入历史与计划；规范化标题跨表排重；新计划16条来源也跨表互斥。台账同名禁用条目标明未重新生成。",
+  "entries": [
+    {
+      "source_key": "Sheet2:393dd2bafa343bfb1cfda089b6366642d9540f6b9e1db22ad4d558700711aaee",
+      "sheet": "Sheet2",
+      "row": 41,
+      "title": "给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测",
+      "prior_consumed_title_matches": [
+        {
+          "sheet": "腾讯云",
+          "row": 16,
+          "title": "给 vectorbt 接 A 股数据：用 AlphaFeed 跑向量化回测",
+          "source_key": "腾讯云:c718e2d61eb717cc8ff74ab01b43b896a9d76c1271824d3e97d563828793c7e4"
+        }
+      ],
+      "affected_article_ids": [
+        "2026-12-07_test-190000_D_csdn"
+      ]
+    },
+    {
+      "source_key": "Sheet2:a9de119555f23cce3dc9c2d7bf6508ac78b557a1a57019e2c488a6f608ffd17a",
+      "sheet": "Sheet2",
+      "row": 39,
+      "title": "把 AlphaFeed 封装成 LangChain 工具：让 Agent自己查 A 股行情",
+      "prior_consumed_title_matches": [
+        {
+          "sheet": "腾讯云",
+          "row": 14,
+          "title": "把 AlphaFeed 封装成 LangChain 工具：让 Agent 自己查 A 股行情",
+          "source_key": "腾讯云:3371446f531ca8a8a87222d7ab8d6fef994c75f0a0f96741ae6e1626a7ea2417"
+        }
+      ],
+      "affected_article_ids": [
+        "2026-12-07_test-190000_B_csdn",
+        "2026-12-07_test-190000_B_zhihu"
+      ]
+    },
+    {
+      "source_key": "Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf",
+      "sheet": "Sheet2",
+      "row": 40,
+      "title": "一次取多只实时行情：quotes.get(symbols=[...]) 批量快照",
+      "prior_consumed_title_matches": [
+        {
+          "sheet": "腾讯云",
+          "row": 15,
+          "title": "一次取多只实时行情：quotes.get(symbols=[...]) 批量快照",
+          "source_key": "腾讯云:a46a5d42490bbb61e9d74fb3da8c5d96cfb62fd0768400fc4a168371b73001b4"
+        }
+      ],
+      "affected_article_ids": [
+        "2026-12-07_test-190000_C_csdn",
+        "2026-12-07_test-190000_C_zhihu"
+      ]
+    }
+  ]
+}

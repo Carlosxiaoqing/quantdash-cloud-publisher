@@ -1,0 +1,61 @@
+{
+  "article_id": "2026-12-07_test-190000_C_zhihu",
+  "group": "C",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "自选股行情批量取回后，为什么不能直接按列表顺序使用？",
+  "source_key": "Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf",
+  "source_row": 40,
+  "source_sheet": "Sheet2",
+  "content_sha256": "debb94fa5451d0aaad7c24e51f0d91e55e13249ade387f24e7ef57cce8f92544",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2113340831465840895",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113340831465840895/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "detail": "",
+  "verification": "live_adapter_check",
+  "checked_at": "2026-12-07T10:57:18.728265+00:00",
+  "last_publish_receipt": {
+    "article_id": "2026-12-07_test-190000_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2113340831465840895",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113340831465840895",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/zhihu_c/artifacts/remote-drafts/zhihu-20261207103514-4bf6a791.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-07T10:50:58.259395+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-07_test-190000_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-07T10:57:18.728265+00:00",
+    "remote_id": "2113340831465840895",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113340831465840895/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2113340831465840895",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2113340831465840895",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113340831465840895",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-07/test-190000/zhihu_c/artifacts/remote-drafts/zhihu-20261207103514-4bf6a791.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113340831465840895",
+      "remote_id": "2113340831465840895",
+      "verification": "live_adapter_check"
+    }
+  }
+}

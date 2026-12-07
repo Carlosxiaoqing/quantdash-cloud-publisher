@@ -36,6 +36,10 @@ def digest(text):
     return hashlib.sha256(text.encode('utf-8')).hexdigest()
 
 
+def title_key(value):
+    return re.sub(r'[\W_]+', '', value.casefold().replace('alphafeed', 'quantdash'))
+
+
 def date_value(value):
     return dt.date.fromisoformat(value).isoformat()
 
@@ -48,7 +52,7 @@ def article_id(date, slot, group, platform):
     return f'{date}_{slot.replace(":", "")}_{group}_{platform}'
 
 
-def load_sources(book):
+def load_sources(book, include_used=False):
     import openpyxl
     wb = openpyxl.load_workbook(book, read_only=True, data_only=True)
     sources = {}
@@ -60,7 +64,8 @@ def load_sources(book):
                 raise ValueError(f'{sheet}: unexpected source columns')
             rows = []
             for row_num, values in enumerate(ws.iter_rows(min_row=2, values_only=True), 2):
-                if values[0] == 1 or str(values[0]).strip() == '1':
+                original_used = values[0] == 1 or str(values[0]).strip() == '1'
+                if original_used and not include_used:
                     continue
                 title = str(values[1] or '').strip()
                 body = str(values[8] or '').strip()
@@ -68,6 +73,7 @@ def load_sources(book):
                     continue
                 sha = str(values[7] or '').strip() or digest(body)
                 rows.append({'sheet': sheet, 'row': row_num, 'source_key': sheet + ':' + sha,
+                             'original_used': original_used,
                              'source_sha256': sha, 'body_sha256': digest(body),
                              'title': title, 'body_markdown': body})
             sources[sheet] = rows
@@ -86,19 +92,32 @@ def build_plan(date, cfg, sources, used, test=False):
     queues = {}
     for sheet in ('腾讯云', 'Sheet2'):
         seen = set(used)
+        seen_titles = set()
         queue = []
         for source in sources[sheet]:
-            if source['source_key'] not in seen:
+            title = title_key(source['title'])
+            if source['source_key'] not in seen and title not in seen_titles:
                 queue.append(source)
                 seen.add(source['source_key'])
+                seen_titles.add(title)
         if len(queue) < needed:
             raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need {needed}; no reuse')
         queues[sheet] = iter(queue)
     assignments, inputs, articles = [], {}, []
+    reserved_titles = set()
+
+    def next_unique(sheet):
+        for source in queues[sheet]:
+            title = title_key(source['title'])
+            if title not in reserved_titles:
+                reserved_titles.add(title)
+                return source
+        raise ValueError(f'{sheet}: exhausted sources after cross-sheet title deduplication; no reuse')
+
     for slot in cfg['publish_slots']:
         for group, platforms in groups.items():
-            shared = next(queues['Sheet2'])
-            tencent = next(queues['腾讯云'])
+            shared = next_unique('Sheet2')
+            tencent = next_unique('腾讯云')
             for source in (shared, tencent):
                 inputs[source['source_key']] = source
             assignments.append({'group': group, 'slot': slot,
@@ -120,23 +139,28 @@ def build_plan(date, cfg, sources, used, test=False):
 def collect_used(root, legacy):
     used = set(legacy.get('source_keys', []))
     titles = set()
-    canonical = lambda value: re.sub(r'[\W_]+', '', value.casefold().replace('alphafeed', 'quantdash'))
     ledger = root / 'data/source_usage.json'
     if ledger.exists():
         for row in read_json(ledger).get('records', []):
             if row.get('used'):
                 used.add(row['source_key'])
-                titles.add(canonical(row['title']))
+                titles.add(title_key(row['title']))
     for file in sorted((root / 'output').rglob('plan.json')):
         if 'preview' in file.relative_to(root / 'output').parts:
             continue
         plan = read_json(file)
         used.update(a['source_key'] for a in plan['articles'])
-        titles.update(canonical(a['source_title']) for a in plan['articles'] if a.get('source_title'))
+        titles.update(title_key(a['source_title']) for a in plan['articles'] if a.get('source_title'))
     book = root / 'data/source_articles.xlsx'
-    if book.exists() and titles:
-        for rows in load_sources(book).values():
-            used.update(a['source_key'] for a in rows if canonical(a['title']) in titles)
+    if book.exists():
+        all_sources = load_sources(book, include_used=True)
+        for rows in all_sources.values():
+            for source in rows:
+                if source.get('original_used') or source['source_key'] in used:
+                    used.add(source['source_key'])
+                    titles.add(title_key(source['title']))
+        for rows in all_sources.values():
+            used.update(a['source_key'] for a in rows if title_key(a['title']) in titles)
     return used
 
 

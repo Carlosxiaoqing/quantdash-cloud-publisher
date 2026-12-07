@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T10:31:52.529922+00:00",
-  "note": "used是素材消费状态，不等于发布成功。保留失败、驳回、未知和未发布已生成稿，全部排除复用。",
+  "updated_at": "2026-12-07T11:11:30.144052+00:00",
+  "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
     {
@@ -10,6 +10,7 @@
       "source_key": "腾讯云:ad999a60c9b951f942fab65c08283198edc976be4808c566134201d05dc994cf",
       "source_body_sha256": "4cdf5fafa8e78327173b8b435695a77e916f8b5a52d9066dcff7a2e0ac2d0b8a",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -23,6 +24,7 @@
       "source_key": "腾讯云:c0781ae8f971cfe4606c98363d683ea221551225451b80e5d58cc6fd20063bf7",
       "source_body_sha256": "c78d403e41742c85d6a2994378969551d3dadc9844fc5d2a531d895c52b51225",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -36,6 +38,7 @@
       "source_key": "腾讯云:b5088d332b8368f4cba20433359af74fcebdd876a757f33715fce5a0769786e9",
       "source_body_sha256": "4ecd3df178aea7305bc383111c28e8d6fd5385e43681b1e6a5d45ca1e04e83dc",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -49,6 +52,7 @@
       "source_key": "腾讯云:b0d6b665ec875fa8059f97613d04edbd7080522b6379632e049f11c898caceb7",
       "source_body_sha256": "1d029bbda141d03e6bb7477cc9f77505e7670a0188f87c5eb6cd384f6dacb332",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -62,6 +66,7 @@
       "source_key": "腾讯云:08e6dc8ae7fe632d012035e8de5cf5a61eda2082e3f5d2f90c3b7c2adfded3e3",
       "source_body_sha256": "1bba99fc8b5ba6d3ed7deb1f1132ee69ff6e6d841501cba1c78bfbed0bbd7b9b",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -75,6 +80,7 @@
       "source_key": "腾讯云:40ab2fc45a1382db1f52ef94d601820437e594177dcd60d46348125649273337",
       "source_body_sha256": "fbf6eb14e1632dd4feb418d8da4df0ba1b8d993d93da0b2321cdd1a6a143762a",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -88,6 +94,7 @@
       "source_key": "腾讯云:bfc25d2933c87c4134fe32e7ab9e7c346f0927041949591ac25384a8e7b996a2",
       "source_body_sha256": "0144031bcd43c4ed9fb0425eaee12950731285c7c62c4312cf2c347b3d14dd46",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -101,6 +108,7 @@
       "source_key": "腾讯云:170cb322b369dcbe5c5b128b05b927c747c7668c35ba076686c3ff345f0d12ae",
       "source_body_sha256": "5cf95966c7409f7ac1e36d4276f530103c5029e1efdac7a17001521ececd38a2",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -114,6 +122,7 @@
       "source_key": "腾讯云:00279979bccfe28c97d37117dd4d532b01d8bfe84e48f530c73bbb9446b697a2",
       "source_body_sha256": "a119a2357e3d25b51ac59a92e08975b5a35359fb25cc3a84d3fe50026d526003",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -127,6 +136,7 @@
       "source_key": "腾讯云:b09885010953167f186a91ec691493b57c997967e424c6b23ce11c191975d33e",
       "source_body_sha256": "ee28ffca86296370f4ef51ffdb082061d61d8ae94ec48d6840217007b2b5ad95",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -140,6 +150,7 @@
       "source_key": "腾讯云:ae3298fe7f34c744089057cc79ac9798a073f0343b6b10d8b48913aaa7bc51a4",
       "source_body_sha256": "9cba6c6d6b0429c9efed3561901fd3ff53cfcfd4db106fc8307061a1b1650e64",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -153,6 +164,7 @@
       "source_key": "腾讯云:5feea3867e702a0a22232fcb9d35b4396bbe01c25ff3562e36a02ce54ac96e74",
       "source_body_sha256": "bd42ee8ade67aea99d8544fc05cb8be312d451a3f46c4b7e8fcc83bde3fbfcd2",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -166,6 +178,7 @@
       "source_key": "腾讯云:3371446f531ca8a8a87222d7ab8d6fef994c75f0a0f96741ae6e1626a7ea2417",
       "source_body_sha256": "2045f26576af4f909abe646d60fef786fb4892f0864dbb353b8305eff2f55e5f",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -179,6 +192,7 @@
       "source_key": "腾讯云:a46a5d42490bbb61e9d74fb3da8c5d96cfb62fd0768400fc4a168371b73001b4",
       "source_body_sha256": "c03ae0dcbdf73318bb3d725c5157ca0d460550ba46c85cbb0fb99b4bc9291e2b",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -192,6 +206,7 @@
       "source_key": "腾讯云:c718e2d61eb717cc8ff74ab01b43b896a9d76c1271824d3e97d563828793c7e4",
       "source_body_sha256": "e3f186e3dea86f39bfc4ac2429f8f27b006a3c5db3b5f78b1e07f2e283808e09",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -205,6 +220,7 @@
       "source_key": "腾讯云:82051e69533548150df9cb2199cc53f4c474cae30bd9e24614d15191925797d1",
       "source_body_sha256": "0290597abe90a15bd25df7b70dc0f5253ba3a3bc02417d4ebaa46ff4745aff64",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -218,6 +234,7 @@
       "source_key": "腾讯云:3e4619410f0e0ced3564a2f9d5d6e71f5ee09206d7ff956481d12e858d717858",
       "source_body_sha256": "8c0d7ad0e775710e0a5588c984353242fa70016b49d4e413e9f3c4daaf74f300",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -231,6 +248,7 @@
       "source_key": "腾讯云:0667b167cfbb78b6dac5a56d1a816179dd86d63180208eb169d6a8b524ab7bda",
       "source_body_sha256": "1ef36a46e2c42127542f7cfbf911b49de063ac5a2fb91bd4648876b0387d171f",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -244,6 +262,7 @@
       "source_key": "腾讯云:e23baf78cd89d4754200ca1c17bb4bbef86e2c7d2b8f6e8f8465542433574083",
       "source_body_sha256": "07a4e2f70c04c9eb0d6102e48ff90f850351c1bc84be798986dfa5654c4bc600",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -257,6 +276,7 @@
       "source_key": "腾讯云:1cf4ee6427e7954cbf47ab5acedc1fa02880256561e6c6ec86c99ed68714fa61",
       "source_body_sha256": "965902175ada8dce26387148ec1d7d715c3e1f5ed3b5f21adf8b40f8fc451efb",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -270,6 +290,7 @@
       "source_key": "腾讯云:8a0b9f273fa5bf40c2f0faf036c1202e474e858c36f85db4ad15472d544ff00c",
       "source_body_sha256": "81ad43998806137461e94ba32ead05d60552f58ffeb0b3e98914d2924a873093",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -283,6 +304,7 @@
       "source_key": "腾讯云:e5e44fa605027029dc972141396919b115acc265d1877cbf314ee60bdea0e2d3",
       "source_body_sha256": "bc967237759e3c30db3181984befe104b7f987b08e17e7470e67c18161de8bdc",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -296,6 +318,7 @@
       "source_key": "腾讯云:20a74e62d3b46ec039049d151d3282cdf068857b49764108d84036d70930890f",
       "source_body_sha256": "ae908201867282af205e23455418abdffb97a798791a7f6e5c1a51f8a8cd25e0",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -309,6 +332,7 @@
       "source_key": "腾讯云:82b641fcda1a10cde7d74c5f781adfa9b89f0d52f9f60e35c347b0a3a3695796",
       "source_body_sha256": "1115e334f1ca11985ca143e1f7269a5feaf60a4354e8232bd415c43c23f628fc",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -322,6 +346,7 @@
       "source_key": "腾讯云:f28541591b395cd79584de34165380d514965e2b08bb61d33fff2ebe266ad5a6",
       "source_body_sha256": "d64e939023f4c7ebb84f2ce6dea2e3f6beca7771f96df30c3c3c31de8b978006",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -335,6 +360,7 @@
       "source_key": "腾讯云:2c32eda0d98197217d774b80ce5f55e679f152094978dc4d7af0452c5e908af5",
       "source_body_sha256": "c7dbafa56128d57a75d8fcf7308fba8f5feff3007410c4d9f77288ba700de792",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -348,6 +374,7 @@
       "source_key": "腾讯云:c3727bd8ca0667626637967f022936208db8da14834f94e362f5ed7dc13c97ca",
       "source_body_sha256": "0c0fe6d2e13ca20e9714bb680b49d482317eadad2cedfd75187fd4273dbe6bed",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -361,6 +388,7 @@
       "source_key": "腾讯云:6518c59d52c9e6fbd3a566aa59c1d51287d345a7ff1031d19624c1f4d5572086",
       "source_body_sha256": "f4e540b6a7b777660ee40bdd060f151b245f517aebc1c3e001ee6a2a1dead9b4",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -374,6 +402,7 @@
       "source_key": "腾讯云:ed436062b6e5edf0ae158ce5337a5c988fd2884ebe12e07d7c683753212d9d17",
       "source_body_sha256": "a6eb19c5408fe2e07ad2c8f454615292a0d2cf2bfe01595a4976a3b92e3a5310",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -387,6 +416,7 @@
       "source_key": "腾讯云:dd99553c2a3c774710a4e0d765214a1bac10667f824ce0367fd3dbfc738114f1",
       "source_body_sha256": "699949ddef80c954fe8c20837e77c4f2ed77d3344bdef436f4fe6869a778da6e",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -400,6 +430,7 @@
       "source_key": "腾讯云:55b2b2526ecb70f86d4463350827ca224eb9b510725de21f7ae5077bbb6dd35b",
       "source_body_sha256": "a30378dde4ac07f195464367b346be7992ddfad879b1ec0b8272f1ba14666b02",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -413,6 +444,7 @@
       "source_key": "腾讯云:5d9f6251ca948631f89d12c4fac38d484dbf587340ae4b3bf42936f2a26bfa37",
       "source_body_sha256": "a08768c2e6e8dce4aec5c33e56ff5375419ec7616100e031c5f8d7769c0d0f37",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -426,6 +458,7 @@
       "source_key": "腾讯云:6f8c7cd01dad4619972cce56450ccc6dfc7926737964867a06b314865dc16db2",
       "source_body_sha256": "a19fe1e1f687b0c93ad4feb87bed3173f33d5c8e2574bfaca189119e0f4640a3",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -454,6 +487,7 @@
       "source_key": "腾讯云:c143d023dfdef994bc8f055a945b778ecd8ce335367d9fabdeb188e75be4fd66",
       "source_body_sha256": "15b67d4c5677586c8003048e1e49a5a9c18f4159b7a083dd26a228727b5c0f55",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -482,6 +516,7 @@
       "source_key": "腾讯云:2e2727060a1de124b195892beac2134de5c3931ce359d09dd1bd9d8847a5ebd7",
       "source_body_sha256": "f8f8d8be19f0186904dadaf356868dbb690d5db497a9c2432e12d1074303cac1",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -510,6 +545,7 @@
       "source_key": "腾讯云:f947c900942528abef8fd320be360b1868b70a8abd33fcf0db609cb9952ff9d7",
       "source_body_sha256": "3260a0ce3b7bf799c2c6c5a6d360d2511b560bf6ae7ed149e608aeabfdffbc5a",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -538,6 +574,7 @@
       "source_key": "腾讯云:5014aac8764bdc8e20fff8938c16cda7ea8b2c925b58728d2a66a3a54af8def7",
       "source_body_sha256": "220d76323351b35393d27b3c00be14d0d0bc7e9fa409beb4ba1dd81fc3982e95",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -547,7 +584,7 @@
           "account_id": "tencent_a",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -559,6 +596,7 @@
       "source_key": "腾讯云:a8d5b55f86ea5a67c92257156fcacfd6ba2404e08c77c993e14dae4699219d18",
       "source_body_sha256": "bb53ce7cb55ffec2e67f1aa46acb37618776dba4510e0983c8e6bb4dfe641f60",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -568,7 +606,7 @@
           "account_id": "tencent_b",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -580,6 +618,7 @@
       "source_key": "腾讯云:d95dc67fafefe0cd4c291d6140e74096a702e2a76d4c94e31ab5d825b66a7371",
       "source_body_sha256": "4d63a575beb4f37b7a03f8072fb8a80c871b87e81b7961ecb309a9784a9f14a5",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -589,7 +628,7 @@
           "account_id": "tencent_c",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -601,6 +640,7 @@
       "source_key": "腾讯云:5f4bc100142f299aac7d92203c8a26ec4d1d596442150c3b416d85720051b7e0",
       "source_body_sha256": "f6ea1e974ed36260ef6d6cda1969e287c28da9c4eeccf7a7d7cc37834fb99875",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -610,7 +650,7 @@
           "account_id": "tencent_d",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -622,6 +662,7 @@
       "source_key": "腾讯云:d8310b70cb0447501d0db7c25c2fd0d4a4315d42f650286bd5fdbd25ed34f19d",
       "source_body_sha256": "092f87f52d7e8fcf24f822b9acb15aa7a1d6d26208b6c3552449fd68b68fd8b2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -633,6 +674,7 @@
       "source_key": "腾讯云:2074e3ccac2a3028229cb50821a59dbb62001fd2b7d8402598f29c08e7cd6bce",
       "source_body_sha256": "9fc82ae6e4607328cccbe4d6600c2e5691cd01684d2d3dc634b18a518d4e204c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -644,6 +686,7 @@
       "source_key": "腾讯云:5d2d646d56e51a1c8f30a2080b20290fe5fbc8c194d8fb061216e95515ef2b2f",
       "source_body_sha256": "67d70c5196b282f860f762a359a979c441ca9934899c3571ff57a1150198a969",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -655,6 +698,7 @@
       "source_key": "腾讯云:e66779ebfea3885cd76083f06e0fdf3f809c416973974ad3f59453e80c2af63e",
       "source_body_sha256": "5dc3c3ff19e56393ecac1971a31bf7fe62ab54f08bb54d96b3dafd28ec893988",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -666,6 +710,7 @@
       "source_key": "腾讯云:944aa10d4d6c8ffa54bc44ec80789db36b14c24035429a0358940c93c6e59544",
       "source_body_sha256": "bb1e8664963e75459a7d8c00b4dd51ed189c840f179a98af7f172f918f852c1c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -677,6 +722,7 @@
       "source_key": "腾讯云:02dc773651e1132e2f8729d0b72a09d9417239e680d4fbba27d741a24cf05bfa",
       "source_body_sha256": "594532036ff0dd9a5ff6379cbda747a95db01353799d94046920e7f32093890b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -688,6 +734,7 @@
       "source_key": "腾讯云:74c6cc3866c4cc4414a95b4573376b6b38c9010c23ad0a44c6355c3c19cff13a",
       "source_body_sha256": "a6c0c4a010b9a68718f407b1a7bee1da1c4c89f02bd8da7f94b95d10e9f61489",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -699,6 +746,7 @@
       "source_key": "腾讯云:59e43644702163681ca471c2f706937172e86bf720a91583b78961f8e66f3752",
       "source_body_sha256": "d830bf6982c763dedbdbb8bb392ecc196601d0798bc8e9083ba7a7f8e684a552",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -710,6 +758,7 @@
       "source_key": "腾讯云:c7434539038e3bd125c59651a4a86748bc914f54a9fef49318391a2768dcac2e",
       "source_body_sha256": "d0281334744bca650c150d160681ea5f7fe9022d276bbd007f0b91d0e5efae64",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -721,6 +770,7 @@
       "source_key": "腾讯云:a28de03f2fad6f5c1b9e206b46dcec7dbff1c4658b5c2e939db2546a7df34c24",
       "source_body_sha256": "f65a08a8e574aa97b55dc6d9be96996b380243b699233e89c5adc22d0b76977b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -732,6 +782,7 @@
       "source_key": "腾讯云:f95ae8a6f37e9bf9cb5135258d16bda6b07f8ebc1b102d8afd560937a38ab5c3",
       "source_body_sha256": "cf04ecfc503f03e384630f26a28a80e9d638716c301c9047a6c8fd65e35b2a7d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -743,6 +794,7 @@
       "source_key": "腾讯云:97b10cd2266be2de2081a1c6a300a591a07b02258d3db157a2aec42ce3b13490",
       "source_body_sha256": "31b905b261c5b49740e9ed556f4c60ca3b7a63308318a1cb2f98eea9f772bc20",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -754,6 +806,7 @@
       "source_key": "腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684",
       "source_body_sha256": "ab21458b880c2faed849cc1dac797778bdbccc7631ad4d838ab7bf689b6471dd",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -765,6 +818,7 @@
       "source_key": "腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8",
       "source_body_sha256": "fa6fc037f0ad25af1cd4c615f376197412989b0c069ae4870be6efe29b154636",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -776,6 +830,7 @@
       "source_key": "腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54",
       "source_body_sha256": "8eb46bd0ddd9ac52616f63af5c4872cff0dc7c0e0208084df835266e15190f5b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -787,6 +842,7 @@
       "source_key": "腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb",
       "source_body_sha256": "a9a22f5061d0cf96fbdfe77938a1f3debf535be5a4a916a9ba4c536a52b523b5",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -798,6 +854,7 @@
       "source_key": "腾讯云:15157a593b8c94cf84cb0ae45982b5c91f3cde1bd70a09cfb8bd6c3492eeaae5",
       "source_body_sha256": "9aa5c2cea485942f8ff35ac7dfb6a03d2db305e91543da2175d7f65c383ba00c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -809,6 +866,7 @@
       "source_key": "腾讯云:4a362db8610beba61796c2034ba9c04839ede19ccab4bee1108c86638dc95801",
       "source_body_sha256": "840f5de81ff62b0b7eec0329138c1abe0b9116bb2cd128f839977074fb525949",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -820,6 +878,7 @@
       "source_key": "腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f",
       "source_body_sha256": "b400b3b7ab4c5ef00e5e29a7fe992d528ff6519ed3c202c13abead9fca6b0090",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -831,6 +890,7 @@
       "source_key": "腾讯云:1c00c8276e909ccf407480d4fd7cad666c618696fe2a1e4b082bf0b5a89875c4",
       "source_body_sha256": "523eac291c42dc0c1ce9572231f954b22287bbc50f6a7d41025203342e5903e2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -842,6 +902,7 @@
       "source_key": "腾讯云:2b49df5d120b100f8f634527b757c89ee091f2f863aeaee0b1152d0733b86ffe",
       "source_body_sha256": "ee457f91d91dbb5cd8feddd67729908570aa6114cc23b78c71d02a3f4249c15e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -853,6 +914,7 @@
       "source_key": "腾讯云:b72d8f1b90d8b31bd988b9c7f468e2ce6967a02da48ceb72ba7b25826eb93212",
       "source_body_sha256": "0bb65933786288d2448b0081aa87e29399daffdcc21c4e44f1b39dacb5306090",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -864,6 +926,7 @@
       "source_key": "腾讯云:4869cef24815e8da59b8babed270985c56d64862e60f2eda44678c7ae9f5715c",
       "source_body_sha256": "60847befd53b1a17829f991c1a6f7a526e97e0884158ca2afd375fe1c94c8b0b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -875,6 +938,7 @@
       "source_key": "腾讯云:830e684003a8be041e073d8593e0b691c745cc6a45bef6575dbe1231610b74ea",
       "source_body_sha256": "ccb21de13ef564b6ed217a632b7c638964c6d2105a32601561ac079a71689285",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -886,6 +950,7 @@
       "source_key": "腾讯云:a1a2c6067d0216fbb1bb4adb7cd861d72e9aada13be25c1c92a803199720bed2",
       "source_body_sha256": "f64a7d1375ebe987c40653a3bd4a7b522aa8ef6fafe6cf9365469b07904c2e9f",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -897,6 +962,7 @@
       "source_key": "腾讯云:9ceb022b19d544fc2c492028e1bb9a0d098e85e428dc39d5f9f3110a89662e6c",
       "source_body_sha256": "dcf34c09d3b2f37e50553cfccb2472ee6a7730feffcd875e5bc11ee18b1b584a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -908,6 +974,7 @@
       "source_key": "腾讯云:02640d3b31663918280f14479718b854db9fbd34590ff755ba6059307065072d",
       "source_body_sha256": "7dbbcd183dab80d98463ea0af707606cd0045554334e3906768625ee4abd50e4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -919,6 +986,7 @@
       "source_key": "腾讯云:4375c2ad5c3b302e9558b2369e93e18b572efa96bf9eeb7af648c82c72bb2c74",
       "source_body_sha256": "24748af9463faec6531082e022bdb4fdbc3db9d39b087b592adfdaea5eb528c0",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -930,6 +998,7 @@
       "source_key": "腾讯云:faa4e4628dbb57af7863727d776178d85e9e52f568e240051f8ff2b7f9d63ad1",
       "source_body_sha256": "94f6ee9b57258b1c7e465452ded2056f91b00fdb596a16dbf25936dc91dfebc3",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -941,6 +1010,7 @@
       "source_key": "腾讯云:a28d27f39908d7f01aba13980ba5355348d75d6d21ef9112551f83cad5146a03",
       "source_body_sha256": "dec393582d81398c0a5499e878c761d85d75e2e53719a11867e2b6eec0967e93",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -952,6 +1022,7 @@
       "source_key": "腾讯云:38fc06663f5217bcb41ef585deb506bcd89d81cd22bf955d7ed4d419bd6529e9",
       "source_body_sha256": "0fab31534941a86737e6bffa0d1a1d0d042488d398b76c3e702c8677c1d099cc",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -963,6 +1034,7 @@
       "source_key": "腾讯云:e75684b81ff1a2707225228d37faa55fe1d094c0ab62518e118d5ce02b486e06",
       "source_body_sha256": "840fb1347fb167cff7799821e738f13bfadef63b264148382c6402ded6ca4a85",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -974,6 +1046,7 @@
       "source_key": "腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284",
       "source_body_sha256": "766ade3aa135c90d54ce2df8617abc95268d65fda7b55eb7d18f63bbac0bc884",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -985,6 +1058,7 @@
       "source_key": "腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692",
       "source_body_sha256": "d800cb6f284bc1ec70d7b37a20f1251deb7b5a0658df14fd8391142d84a141c4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -996,6 +1070,7 @@
       "source_key": "腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e",
       "source_body_sha256": "32e106a204320d841e7273ea4c112ad3f0dc8caa7239b61df51d3f5d30bd442d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1007,6 +1082,7 @@
       "source_key": "腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50",
       "source_body_sha256": "d7bf1ed546d4550767db4c6d3b7b439c1a657e9b4890b566d94e5bc27584a24b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1018,6 +1094,7 @@
       "source_key": "腾讯云:29cc126f757f5fc9081552b0cdc94601b866f0d7cbfd976c3784a218c71a2bb8",
       "source_body_sha256": "f8b719aba4c1b1ff8e764ff2560e84d8564d7270484d748aa186546327866f77",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1029,6 +1106,7 @@
       "source_key": "腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7",
       "source_body_sha256": "2da378503909163bfc97085e9746468a34eacc7bdf125b7aebec4dcc1519bb21",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1040,6 +1118,7 @@
       "source_key": "腾讯云:c951cf9303b9744b6dda9a378fce74afd31396a9200bdfbd976a73edc0dcdc9b",
       "source_body_sha256": "21e66a92a080d298039224fd742c447eac4bd58714f5302715eda0b4c414463b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1051,6 +1130,7 @@
       "source_key": "腾讯云:8d7f7e58c5e6d459345f52c5037864922ea9a4d9135ea46e7a2a07e891e2a14c",
       "source_body_sha256": "9a5073b4aa9391198acf3401820c560f36fc723f37dcfe4020c74b5ec00bc9ba",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1062,6 +1142,7 @@
       "source_key": "腾讯云:6b36bcf9cb4cdbcd7b2f76b57e514e9faf3107d01a3a3ad3c4be65a7893f3890",
       "source_body_sha256": "714312137883156224e2948358deb48d6bdeddcdc7bd3678b52b6d9fe41de3e0",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1073,6 +1154,7 @@
       "source_key": "腾讯云:9244e0588462e677e9d5bf175cac391a153df3f19b390041236a87dd4e60a795",
       "source_body_sha256": "27c9663f6b995f1eb0a884f0f0afb44df30d7f9ce5a2de8e92edab71ea398a98",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1084,6 +1166,7 @@
       "source_key": "腾讯云:77146f0a57b94e3ba37645f7fb18029a8a542496362c9454c056fd1c50069b33",
       "source_body_sha256": "080b0bcb4a37d572eb77c47543c0382a81deaf612fd19b109cf60da2a29fd162",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1095,6 +1178,7 @@
       "source_key": "腾讯云:96fc8c9a4eb691bfc7dd2c8384055518bf2ba4bf60f4c07f85dbf41169dd7aec",
       "source_body_sha256": "6e6755e2a75ebadc6447b609d75dec9051a5ecd78e8782eea2a1bc0721a88214",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1106,6 +1190,7 @@
       "source_key": "腾讯云:80c1f109405f09bdaae6c48b9dbfaa8c0b4be1ad66f7bc882679635afa7ac093",
       "source_body_sha256": "f970703ef2656317638ba5ef6108da9acf35738f91bc9178056299bcb986f495",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1117,6 +1202,7 @@
       "source_key": "腾讯云:06544ca764f029a5307c983ada139172e05ce0030e8186b1e68bb93678335e3f",
       "source_body_sha256": "f4cb35898987a1a4054ab76c2182e65889222c8ec6ff7a82034aedce1ea36e0e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1128,6 +1214,7 @@
       "source_key": "腾讯云:4ce6ac2de4e4a3da0f4116e46f5698a3d9e38542e0e830345e365104474be405",
       "source_body_sha256": "2fd4efb3a30f609352d7381e963cb3422d46c35b090676c5e4afa7f7dae72bdd",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1139,6 +1226,7 @@
       "source_key": "腾讯云:1d67fa7c33e0d2ebf94bb38166c9f31f984fff622c1b4e585a48f6954105b6cd",
       "source_body_sha256": "0d8105e374b6689e22d642c6857cdf363788f94c7e6acfc2776e37b67dadeebe",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1150,6 +1238,7 @@
       "source_key": "腾讯云:422eb921b7aa927a9835488c6cb25c43890414b24e81765fd03a04880fc437a4",
       "source_body_sha256": "ef860f9e94136c829c6519e366814cc7a04424292143e1f0fa36116dcf1cc03e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1161,6 +1250,7 @@
       "source_key": "腾讯云:0c725cd245fe353ba2d82da345327039bdee52a87a5120e4f8bf07fa2a8f8436",
       "source_body_sha256": "c2a0834e3c971e0d8354a3e7d9a91036da751b2c4c91c9bcc3c92dbd3bd5a0b6",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1172,6 +1262,7 @@
       "source_key": "腾讯云:09e66ba171299968228e9623fbb2ee914f76ec7f8dd9681efda7a897e96f655c",
       "source_body_sha256": "26dfbf3545495c1470ab717552a409925a821fff017d87c8c33b05f8d99f495b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1183,6 +1274,7 @@
       "source_key": "腾讯云:eafb23aa84c5e698257b31318a977890712c574539c4dc461bcac9a2f356746d",
       "source_body_sha256": "3352240011cbcede1bec5f49a55e94fcdd0a92b7bc5a217061dfb88bcb22989e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1194,6 +1286,7 @@
       "source_key": "腾讯云:5395285e49fd551f834549d3b29683e42f376131d7abfe05b9d98a9b6ba52e9d",
       "source_body_sha256": "dd99ee45650edc6f798348edf63f0ddd7b2f514eee711876026c28b61e9c027f",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1205,6 +1298,7 @@
       "source_key": "腾讯云:a39ea94b9e83e818ba10d5c92340cda0432a1614dd001c7182424196672c8282",
       "source_body_sha256": "0663388cc2a21413afd7f5a6b93f409d6a2bb563eff435f43b8a959823092a8c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1216,6 +1310,7 @@
       "source_key": "腾讯云:0f92589d4728e1986f7180fae626b297313bd19ace70574faf6d264d5c56fa6e",
       "source_body_sha256": "57b9801debf639f7f23553863042efbe72624b4b7bc469f142486be273491cf2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1227,6 +1322,7 @@
       "source_key": "腾讯云:983194c8cf78be3dbd158f39b4be979624b596ddb53caf0c38687c7d28cba12c",
       "source_body_sha256": "6214c31ebdc04336046c477b369d4eff2ac38bf51754d850aee47d77ebac7b7f",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1238,6 +1334,7 @@
       "source_key": "腾讯云:94202e9c4c62843c885901f771f67d41b9574f6c7c8b6a262b17974a0c33644d",
       "source_body_sha256": "9d437bf4903bd4c1f0d6f784099f984619203241dae23b42fbba650135e0d49e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1249,6 +1346,7 @@
       "source_key": "腾讯云:7d697ea44c3eee01083c01c23464d95918df5babd4516a5c13cc2387ebca0afc",
       "source_body_sha256": "42ef798773cf839639087dee3e9faa35f696cc01877c8e4b3486b8ebccf2a295",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1260,6 +1358,7 @@
       "source_key": "腾讯云:7907eb84bf6c6fc2e94d1af56347cf1fa3e35b764121b58aa2708efd6e18cdc2",
       "source_body_sha256": "bcb31a0d430519c37364cb2037f4958f60f9c08441d439ad7235fc0af6e5d28b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1271,6 +1370,7 @@
       "source_key": "腾讯云:e345fec64b1f7bfdaf54f098174dfb1696c9dc25e4c9e943be583c0611ffa6b4",
       "source_body_sha256": "54d226c896625f03c08404713d3284f9110bbb1bec218dff58ce0b314931d9d1",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1282,6 +1382,7 @@
       "source_key": "腾讯云:028c28f45754fbbc3704c141fd03dc3bb8db9b11f156e3c0298c0fd31a54d0e6",
       "source_body_sha256": "4ee1ae8c267ca5405cce05c9eef3dea294264cb227d165fe2733575c14b07214",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1293,6 +1394,7 @@
       "source_key": "腾讯云:a11833b7ed278c59c56fb588226699383d98093f90b1cb59f5ff2683825f9a33",
       "source_body_sha256": "fc7f57d2282dbb029a4e30a6431611d433aff36a43162187a9bdcdd9c167ece2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1304,6 +1406,7 @@
       "source_key": "腾讯云:efc75242daaa9f083381434cb79749ae6367f0d1eae7b802742e16613322729d",
       "source_body_sha256": "0edac84899b57a8225f2d3d8a2b2f0288d898ace7aba33fa408da300d20059c4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1315,6 +1418,7 @@
       "source_key": "腾讯云:65f5638a4ba681d9f790fd16a8a71ce17969a4cf4c314a8f5c38d41c450c1fe4",
       "source_body_sha256": "5a52a1e2a7c184f1cea39ae57b8117462e93482dfdcd47bb9ec9d24a9b4b75ca",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1326,6 +1430,7 @@
       "source_key": "腾讯云:d930c3bb7c729fb934ad6d1d005aab4995b508b8bb21ec5da239f284da696f21",
       "source_body_sha256": "d0db711788bd7d560784e84db236b8c51e85a50cc4d82c44c739342ad509ca19",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1337,6 +1442,7 @@
       "source_key": "腾讯云:6de760d9e228f50af7987084abfef5453e8fa622f626537090c3368daa82872a",
       "source_body_sha256": "aa76ba5ca50cbedc43fc79d7518e7cd8d77cf47ffc0950a37c3b20ddf7d581a0",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1348,6 +1454,7 @@
       "source_key": "腾讯云:41894c158674d91f049b02cc76f4e8fe9c4560163b7100ad9ab5eecb53f16aed",
       "source_body_sha256": "a166d96082f85cb4bc53717089b0f2fd334244d648e70ce1cbe878bcdd45f689",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1359,6 +1466,7 @@
       "source_key": "腾讯云:e7319fa1b2a6dc0ff8c3e6c1f6009f317e7653c06b0174661d197b781f6b0f42",
       "source_body_sha256": "58a4d72a80af47c4ac49f4e5d1e7244ab4d4e80736ccd61aaa7edd25523fc29d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1370,6 +1478,7 @@
       "source_key": "腾讯云:cf3798867289d4698419d9b498beda0b384095e4b120e0913b0bb08c5b098cf5",
       "source_body_sha256": "51f13a1486833f65fb20030bec9189db54afbb02ae7faa309db15917983cfd20",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1381,6 +1490,7 @@
       "source_key": "腾讯云:8b81144abaf81bef274b06fe158a329d5ce3110b5144c9b0c4fb312046c13b37",
       "source_body_sha256": "2ed676e80dd4bba69e35c30bd0369e780ce1d04968c5534e56732da722d24d87",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1392,6 +1502,7 @@
       "source_key": "腾讯云:b4a8510dc0aac9de1e158e4c7f31a84a977d500ed006898dfcf6be0054d0c362",
       "source_body_sha256": "29ff4670e966a106c3d4a577959b7f903f859bb2b36c30ddff39ff323b4b6ecd",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1403,6 +1514,7 @@
       "source_key": "腾讯云:39701a06b53a5fe236705b863072400f4bdedd3ad66f332b52e004330d312d03",
       "source_body_sha256": "c7a13fb303992b4e65cbe69bde37e48557f9622e47485b593c14cfafa3f724fd",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1414,6 +1526,7 @@
       "source_key": "腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf",
       "source_body_sha256": "489337e7140be0059b346fd2d746097bf619cc6c73b9bcd5398c6ebf8982b9a3",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1424,10 +1537,13 @@
       "title": "如何用 Python 自动生成每日 A 股市场复盘报告？",
       "source_key": "腾讯云:bcd957ca4900991dd73ccb36f7cd075afd519374e1b703223d329965a65022f4",
       "source_body_sha256": "8adab04604ab5c7b9cebae6615fccf3bda8ce66fe8ddc81b8695e11f4d11f0f9",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1436,6 +1552,7 @@
       "source_key": "腾讯云:20258a0358ddf7df76ec4e988cc3aa91e1ab09c733db4cb09c46d190a042a4fc",
       "source_body_sha256": "521095e657e00ac3986cbe7654043032b878a4a080531b2c5a13954e1c295b5d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1447,6 +1564,7 @@
       "source_key": "腾讯云:71d1e6e49e9229d761a2daf1b4167beb547875472852b648ac125b735916af6a",
       "source_body_sha256": "a451510717178847c9975caea83ea4cd39d64ff9b805065bf332322133653cc9",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1458,6 +1576,7 @@
       "source_key": "腾讯云:1577518b68779dbccebe8a2880a7f95c815cc2814d870867b0754a2b7a0b8791",
       "source_body_sha256": "caefed316318c775875545ad7e2e03681e11c9bd8d1c99c39b2f5e5bb4ecf03b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1469,6 +1588,7 @@
       "source_key": "腾讯云:75fdc2f36f58fe40e55521d9bbdd43782c530e160a58bc0becf1920c560c0d38",
       "source_body_sha256": "1f3ea9e8f8163212b97dc2f1cf48eec68c370ee2370b65bc06b8ac71ada200d2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1480,6 +1600,7 @@
       "source_key": "腾讯云:fc7155a12de34c6b5c2cabe7b667dfdee78700c0e146158eadf51dcd88f22334",
       "source_body_sha256": "321fb57ffbc65c90c8e709ea45696a8fb14c68705c765b08e348692ee5540abc",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1490,10 +1611,13 @@
       "title": "如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口）",
       "source_key": "腾讯云:ea3e3055024216c5d13b1a9e603d2bf50bdd86784293b0e6d135d24f5240a890",
       "source_body_sha256": "79c19655f450bd89e088d2293902aeae84e056c39194f2bc5037e7d30034e321",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1501,10 +1625,13 @@
       "title": "如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准）",
       "source_key": "腾讯云:7427914b4832e34220e61f1c916e8db6823ce62c1f486a5e5bf12af014f15bfb",
       "source_body_sha256": "57201434995196a5c5290c91387b4340766a4df70c43a7d60f850ee66a8629ed",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1512,10 +1639,13 @@
       "title": "如何用换手率和振幅做 A 股选股？（Python 实战）",
       "source_key": "腾讯云:d3bb10cf56205d5706c5609c5c3b8b2c472fc2d24503c06427b1beabbd4e4267",
       "source_body_sha256": "a95aff50b9a6556cf2c52e6070b7d18781b1f82dd642ebd3f1aa338eb4fdcaef",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1523,10 +1653,13 @@
       "title": "如何用 Python 做一个实时自选股监控脚本？",
       "source_key": "腾讯云:23e6b33b31a5877499b5be40dbeb502e0752ad816696d2ab60b82c14768285f2",
       "source_body_sha256": "f2371650b39b01f9f75fcb6467be335ba1e0d2a0bf183cddeee7931b9f273d8a",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1535,6 +1668,7 @@
       "source_key": "腾讯云:1e69f7dd59f94055d11968f783e3720e9dcf772092e2d824647072aa9fc69e71",
       "source_body_sha256": "ee78f3e8d9adeccb1258526e96a998ea66db691b552a50e246721d504a662198",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1545,10 +1679,13 @@
       "title": "如何用 Python 计算股票的收益率、波动率和最大回撤？",
       "source_key": "腾讯云:27e460c57c82100b9c10fe543c01aac7cd5b3fe260283c57fd093f35302b2d13",
       "source_body_sha256": "db8f7ea7af2e156a17b434d8b0d62256da99e4b8f7cfa7726dd7bdf4f9f79f9b",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1556,10 +1693,13 @@
       "title": "如何用 Python 计算 MA、MACD、RSI、布林带？（不依赖 TA-Lib）",
       "source_key": "腾讯云:1606ef8050719feba601986d814a98e17bf85aa98561de06f1d132943abf4dbb",
       "source_body_sha256": "2b72d496de8fc0d6e7e366f275eeb2e5713de3533bc2d6f37dc71879450a4d53",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1568,6 +1708,7 @@
       "source_key": "腾讯云:cb29d4bbf8f8cf6717dbb04f1c12491a7a5f880ca6bfebcf1a6709fb69650907",
       "source_body_sha256": "612a46e45aed43b69c49efac75e06d9d240b87d7c94e985bd5935576039a2bf2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1579,6 +1720,7 @@
       "source_key": "腾讯云:b02735b0ab227ad616b099913a56838a14ac1d31f225ee0b61be1093ff15c656",
       "source_body_sha256": "eb153cfdf576d0d67309180a76bead24e85ee6d52d701ff6505ecbe0613d7081",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1590,6 +1732,7 @@
       "source_key": "腾讯云:21d3bcee54cb712974b311b862c88fa612dcb5b9c60b65a302afcf5246223418",
       "source_body_sha256": "0d12c95f612172c6717fce1e39c2afc1a5d58c622e3ac7066f62b1f5d4e41619",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1601,6 +1744,7 @@
       "source_key": "腾讯云:49c12f8a91258ff8215137e519cfcc6c9b4820c1caee19c7aced57b7446420bd",
       "source_body_sha256": "b5a5e3a7b2bc82b2fecf485f305d5a82a5c5c45b1a1197b19f2ffe99017a3205",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1612,6 +1756,7 @@
       "source_key": "腾讯云:5ffbdd2f85b6586d0448f9ba56a598d063081ee1529d9adecb8afaa5a9eff9b0",
       "source_body_sha256": "6878afc2a4df4d187da5b146cebf35b8d07d7cbcde8e5e9b1db835aba6fa4871",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1623,6 +1768,7 @@
       "source_key": "腾讯云:b5db561fb429a3fb42cd07a9474ba51cb3f85c11255bdb4ebba8020080b6bcf2",
       "source_body_sha256": "6f35c405eb2aba8e6669a76c4a8707735f0ba3cb8129ccecf3af47e278c02d2c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1634,6 +1780,7 @@
       "source_key": "腾讯云:afe834fa1d885d7b9292acb5ca3d8f3de17f7a9bb0f8a1925173bef84ce74dd8",
       "source_body_sha256": "7265a1fa5d8894fef6f95970746452b155b748b1f259d9d28b5f54e158627bfa",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1645,6 +1792,7 @@
       "source_key": "腾讯云:12443e4d9cf9700835ca5f0e9d1ab5c4ca4a5e87a108c7d890e3316492a488bd",
       "source_body_sha256": "d1b60bd4b487565c0bd7ec9616d4820d215d3985381c4be7e6c222058769ccff",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1656,6 +1804,7 @@
       "source_key": "腾讯云:a946ed0d63b3e5d782d1be98e72478f31a3e82b884b2a715799bc5470f5892c6",
       "source_body_sha256": "c7f899b6696c2b752efe867486802be664e70cb59ece36ffcc1b0cff70f51de0",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1667,6 +1816,7 @@
       "source_key": "腾讯云:eb7e8e8fb22d75d407ec94da252bf059b89b2e51309b0b7d0335b813f59ebb2d",
       "source_body_sha256": "0150bcb8ede8b60000fc55b25019408132daabad84e034c01b3c8b86739d6079",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1678,6 +1828,7 @@
       "source_key": "腾讯云:f60da835e5acaa7a7b035777f49b7e58e0f6598cb026dc0bd4fdd4d7f31fdbf2",
       "source_body_sha256": "8a706cdff3d96128698f06baa4ceaa391ddc70ad4745c71496423163ab82c6b4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1689,6 +1840,7 @@
       "source_key": "腾讯云:e75eb448c6fbb54897ebcf37b72fabb51e20a954c117aa25649913409a48f3a9",
       "source_body_sha256": "39f3355b01ab81bb638be956b8042718f04550ac6c192991751d0452e577865c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1700,6 +1852,7 @@
       "source_key": "腾讯云:c47b427aa2547211e9b879735129e0609ffd50ab1907b5d804105ca311b2e79a",
       "source_body_sha256": "cfb3973a6ce313c02f1fb1e8628f01b395b25af41d5d6138128854c99fa42838",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1711,6 +1864,7 @@
       "source_key": "腾讯云:b7eeb4e89169c2efef519fc537165543f499f98100905b2ba126b0963809bfcb",
       "source_body_sha256": "bf12c99261766898ed568bd5a5037590baf2552c0afc943d467081909a0ec11d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1722,6 +1876,7 @@
       "source_key": "腾讯云:d63dca86b7ee0cd32919d0b59e16df658eb22325de5cb20c56387b947677b217",
       "source_body_sha256": "ed2cd24d9dba865caa8ad554385ea1d1120f36307fbffd9a725d90bcdf83efe6",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1733,6 +1888,7 @@
       "source_key": "腾讯云:457077bae095a789db2a5b3dff61df4322a15635e4597c9b79f8124da1e7c2a6",
       "source_body_sha256": "f885903d6aac006b5ccaf5cc61ebacb7512c240b8298c80b6321506c2711ef27",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1744,6 +1900,7 @@
       "source_key": "腾讯云:f6a337edc656de0b3da497660144503107f00e9e115503078a5e1f8cdbd3e788",
       "source_body_sha256": "a36ca8ab9af5f9b4c6993d37fb5c351a9a23f0532bd28a025724aedaeb3f774a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1755,6 +1912,7 @@
       "source_key": "腾讯云:0cb65dd9ddacf76ee173c7f3a761fe61d99b0f61c27d6b12cdeff7bdc8000927",
       "source_body_sha256": "c5089a214ccdbb63aa5a844ac20e563a3174ed4a1f783732801f7ec5a7cb2b0d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1766,6 +1924,7 @@
       "source_key": "腾讯云:a7ac9ecd2a168b1a6db1bbf1fe057367c3fafbb12bb044ece2b090d1d7f3a0a1",
       "source_body_sha256": "c83f4f560aba1c28b8cab083f7cef2cfaeca61c1d0d289c64152d810571d292f",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1777,6 +1936,7 @@
       "source_key": "腾讯云:b12dd5e39ee35ad913043bb15ef15de0f27732e3236ddebd178dbebe4bc97423",
       "source_body_sha256": "b079519a5b51ee2a3f6d994ce9d487434f0d4712ea24d826d7829b57de23f708",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1788,6 +1948,7 @@
       "source_key": "腾讯云:b90201a8c92aaf7dc1cf08cfc9cef4b18639e104d92b3d4be4b8318a327ccd3f",
       "source_body_sha256": "43ddcfff4dfc60eab013bb2d7c9f562d444b800c4777a2c4ceeae6c8520e79de",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1799,6 +1960,7 @@
       "source_key": "腾讯云:0a3d201b2ddf6f7d883f6da347c4600df02028a1f8f69991f6a4a163a3d830df",
       "source_body_sha256": "7ef73b8e3aafc347fe99d40507cd2353755e09920f392ebfc352466ac5a5012b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1810,6 +1972,7 @@
       "source_key": "腾讯云:ac65078ec52a8d75ee36263475463279f8253809974ef6cfbe572a4969a777ab",
       "source_body_sha256": "49fe4cefb30733b86d2cca54542c4a758c70874bf5ac9b28c39d592075984ba9",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1821,6 +1984,7 @@
       "source_key": "腾讯云:5c7d88cb45bda6bc7e26a4edb23a80d7aa48d82fdf34d4fd37efdef3a9166894",
       "source_body_sha256": "cdd08825030b4a0ce662d483478f2c5f0328fdc98288af92ec42360a9afa8ca6",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1832,6 +1996,7 @@
       "source_key": "腾讯云:335b82917248af67355c43e10beab150a91f3d8fa19ba8a09dcf5293358e7948",
       "source_body_sha256": "dc393227d513eeab2de0eb206071228f99c7fc3e2ef27077b96649f76153c991",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1843,6 +2008,7 @@
       "source_key": "腾讯云:716f3b5c131eb5ef07b4ebcd036d348c58f60e007252213ca51afc43ef17e7d0",
       "source_body_sha256": "f428f2d1793c633a04e6caa3e34647ba60f10433f8c5ec7d81dcc56598faac0b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1854,6 +2020,7 @@
       "source_key": "腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db",
       "source_body_sha256": "0b7a11eab1f04f70d0b9a45a1724bd9ffd5702ed406aa48d1f1c1b55856a99ec",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1865,6 +2032,7 @@
       "source_key": "腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730",
       "source_body_sha256": "896b7d3de6bbca7a83a5c76a06ce2f74da1898567c89fe05ddfb4e529251ce04",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1876,6 +2044,7 @@
       "source_key": "腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417",
       "source_body_sha256": "bf47b1e5b47fe4625af26f1fe04ed48f0744b773747f8808b38c303e9b968ee6",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1887,6 +2056,7 @@
       "source_key": "腾讯云:7f7d1ecbe02672d3e4947892bedc59bac0cc8e3a787b426800e4b7de92134ed6",
       "source_body_sha256": "7ccc73f5579165b3b2519e01f75dc51bc1ab8e4e696cb8392c56cd187228eb25",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1898,6 +2068,7 @@
       "source_key": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825",
       "source_body_sha256": "698f2ec6ffdc5965bb42abf71c197dd572ebea2eff3235ef133e2ba018163a3e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1909,6 +2080,7 @@
       "source_key": "腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d",
       "source_body_sha256": "2826cad55dbbc568e5de0c69af223524f21406af0570347224cbef64a5e5f83c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1920,6 +2092,7 @@
       "source_key": "腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3",
       "source_body_sha256": "f723a501c722e05aedef5cd6ffa245b9aacdc593cb1fb7a9ba9130e17b23a30a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1931,6 +2104,7 @@
       "source_key": "腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e",
       "source_body_sha256": "3ee9285cc98ccc16c5f4315a66ba6e5e94e9ac5966af55f390999cbc987b4b6e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1942,6 +2116,7 @@
       "source_key": "腾讯云:4cc39937f516ed5bcce2a47ec348c30ce97499c0af5a27a5461f351d20e22572",
       "source_body_sha256": "780ac6ab538fb0e02308776cc7f09bb863d7c7fc9f880a5d4e77227b664ecde1",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1953,6 +2128,7 @@
       "source_key": "腾讯云:03d4782673de24d3d6549232be6c538c4fe2817b750c14d95a0b6575a4d6a883",
       "source_body_sha256": "6193b1addea8e46b2a554ee8ff5a7b471fb20a8f5920e31d06b0d8a28bb2942c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1964,6 +2140,7 @@
       "source_key": "腾讯云:5be79e7b7c2ea5a8f66c73eda6874e44255bf77deaec8d154e14b8bcc2f5e6e5",
       "source_body_sha256": "84f792ed368ba0ca5ee4ec4786297350a85044724584294d6502bf9a2c3515e7",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1975,6 +2152,7 @@
       "source_key": "腾讯云:cf69e7ca912061295a0453cfe5e30dbbf757047305bbed60bc751c924a674262",
       "source_body_sha256": "dbd028f53733df8f2c8150d00386afe7abfbd5d369e06e4c10ea44af4a54a169",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1986,6 +2164,7 @@
       "source_key": "腾讯云:fdfdb0da664928be74bcbf40e6f89f87335bf23de95c022f812bcf7ee97bcbc1",
       "source_body_sha256": "b93e4f9dba6c982b63cbab3d1c01f2322715ce5fb78dbaf2356ff2ea6ccc9539",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -1997,6 +2176,7 @@
       "source_key": "腾讯云:d5586b8d5393ca750346bd03a8aa14e45bd7e3766c3e2c75aa0117aa14eecd80",
       "source_body_sha256": "991b9252b7a400ffb278504cebed6a6e3e9b2e9fe8d1a6117857cd700f187eee",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2008,6 +2188,7 @@
       "source_key": "腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9",
       "source_body_sha256": "c40241b084ea2c271cb713d3999318be2e3f8fc38f09b3d0e00dfb96519b6117",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2019,6 +2200,7 @@
       "source_key": "腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244",
       "source_body_sha256": "c6e88eb83300c2e9ac4e21e12646afde225a3a732958b408ab52888600f216d4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2030,6 +2212,7 @@
       "source_key": "腾讯云:bb0c5de7e61dbe918801eca4c64cc761d83fbd721c0db85a80b4a988b038b844",
       "source_body_sha256": "8ba0d619b95625e54cac6e68db859bfbaabd0f2cf66140515b374b9c0989e724",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2041,6 +2224,7 @@
       "source_key": "Sheet2:802fae509020157b95f5976db5ee781dadb1cfac6fc8e0c54a698ae90c1062c4",
       "source_body_sha256": "29c6e67b145e6c7ba3faf55094e9e09ef30ad0288d869e59ce09db4f7fa3c102",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2054,6 +2238,7 @@
       "source_key": "Sheet2:b7b7c85199f43b0d394a2f9e8301f2e0decfe5bf375124a4d3102454f38ebeb0",
       "source_body_sha256": "6538addc271a516f15d9e48108830f6cb2121c90cb8a57d634852131ef3a8bd3",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2067,6 +2252,7 @@
       "source_key": "Sheet2:bb2aa0857c02b451c3dd0fb73ac72bf3ad1d86b53884fe68dcb7cedd63dfa9a1",
       "source_body_sha256": "975a8f80a4a7fffb9cd84afc103bce30dbba7aab4c015750827fc14995a67fc6",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2080,6 +2266,7 @@
       "source_key": "Sheet2:b70efca2a3a4a3e25958ae4a7b03a6391f83da1c276a2d5f4132d35a3442fcb4",
       "source_body_sha256": "79a27620a200c1d5bbb88b7d59bf2610ca3f94095deb1b37e8b7211360b1708c",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2093,6 +2280,7 @@
       "source_key": "Sheet2:18244c60ef6f9ebd2100149c9ead1fcf7ed3117f418c86a73bca542588ffafba",
       "source_body_sha256": "16f7b273b3cd7df6715e0ad2d668b700e69862879f27e6b7cfe8d48ca911c7f9",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2106,6 +2294,7 @@
       "source_key": "Sheet2:c91bf912eeddc781dc2c1f1318deb1e0267caae5325c06b5fac30a55c63494bf",
       "source_body_sha256": "b75ca54e3698b15ddc8145bd1ad45776dd9ebd7089d0c0f1ebb71ff4b32397f8",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2119,6 +2308,7 @@
       "source_key": "Sheet2:f3c726e6fcc654dcf99e3f69e9397ab0bd0950caddc00bd47264d43687bba6eb",
       "source_body_sha256": "48d023875de80591d4ba3475fff29ec1cc2075638aa8f39ad68778e331830bf3",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2132,6 +2322,7 @@
       "source_key": "Sheet2:e33c71b5957c10c89e71e658534f647a1e056995aaaee7457f780b252d151529",
       "source_body_sha256": "aca21a8ef70228a644bf165f9e7f00cc94d894cba4807e83a7edc12f4fb02173",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2145,6 +2336,7 @@
       "source_key": "Sheet2:cc5c96ec731b7005ca38fd8494f6e21298607eeea9dd24efbf042819bda21570",
       "source_body_sha256": "56ce32484b2a98e6274be5ec81e0a87db0b39e8584011107abce9f02c1027610",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2158,6 +2350,7 @@
       "source_key": "Sheet2:66b02179611bfcc11cfc367c78675d9c50906a50dd2fe5994fac04618141b616",
       "source_body_sha256": "5b98d38763bc98cb16685e5edd9017561f39e7e6efb17ae7b628d9164205913b",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2171,6 +2364,7 @@
       "source_key": "Sheet2:cff7f618741ab746ae40f580dec5ec1bc8a0cf1ce188b266e7c61c50d8626b50",
       "source_body_sha256": "3feddaabc9d3b9e22d02dbbf4f959e90e1ddf9e3dac3955bfd822eec053adff2",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2184,6 +2378,7 @@
       "source_key": "Sheet2:1953c149c4e28108ee7c8095fe3f87d600eeab851875bf236acee31254feb707",
       "source_body_sha256": "342f1d21b9d39385670ee1b4c3daf3042674a3220d691b06d096edeb7767bd39",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2197,6 +2392,7 @@
       "source_key": "Sheet2:e89975e1eead9c6a4b093dc40a8832493dc31d0ca2d7d963f35cea53ea4b5fe2",
       "source_body_sha256": "e1e9c079df619546205b60b6c79e039bfc159bcd09a001ef99f85102617d64ba",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2210,6 +2406,7 @@
       "source_key": "Sheet2:c1391baf5742d37b1b661caca48ccffab471d3dc227c9c9558f9be687a1e8845",
       "source_body_sha256": "24a359e1902820678ec1a82b9bd754158768eecbcb4db842c172393801e3cc22",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2223,6 +2420,7 @@
       "source_key": "Sheet2:d976df11c627c2a0827cc6cce281521c4e741f9139ee4644d65d87082708b7e5",
       "source_body_sha256": "791b1dd8543f47aeb832b3953292b6fdcd2b1aab2f48e521bc38b3bb26819ec0",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2236,6 +2434,7 @@
       "source_key": "Sheet2:7ef8d678be1dbdfafd69ca6b7894fd53b689e0c2fe396a770c35987217a3c4b3",
       "source_body_sha256": "7e7f0ee88f8b80aa38c773d348edf3d1bb2d415c3633e2d1988256f3072a28b8",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2249,6 +2448,7 @@
       "source_key": "Sheet2:7c0e0e70d3be3a487998c9fd06ae3afa4b3144b8f015d29061a230b3ab5b6ee9",
       "source_body_sha256": "2ac2f812d475af7000f9e36a183fee7368ef2883e309ae1f1988d66c8eaee06e",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2262,6 +2462,7 @@
       "source_key": "Sheet2:3991b1eab38b96e3e65e2daf6691ce20473b831c03d2e17be2d7582991a45e63",
       "source_body_sha256": "686739ad5e2f379c75fcbf4124f432f8441d442a14ae76be6e89559772fc7da6",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2275,6 +2476,7 @@
       "source_key": "Sheet2:1d512a83a043b98f110dce42cf41950152cf168ec50b96d501c26f870de5ab0a",
       "source_body_sha256": "2d265211bfd8fdd8af13862c7f75606bcf6bb23979f4a690f961379f7a9081e7",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2288,6 +2490,7 @@
       "source_key": "Sheet2:2e4782a282389e61cd69e0fd2a4752245ca04a235e469b92d0bd23f744590942",
       "source_body_sha256": "dadff7369a6591392cfd6d404e4890bfc567ba3a88df38b87b137059f3a8551b",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "original_used_mark"
       ],
@@ -2301,6 +2504,7 @@
       "source_key": "Sheet2:d5fbb835e28faf3c792b871ef2df9cadc3fc66ffe7b97648d146b1cb744a6fd6",
       "source_body_sha256": "0e676e2434a5346fcb8537167fbf703a9b1ca31fffac35306e38cadf215be789",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2314,6 +2518,7 @@
       "source_key": "Sheet2:6aaed30ed91bfc497ccc46a6113347ea51cd5a3adc75744e7c55358c310d3049",
       "source_body_sha256": "6410dca85796d42ec00ca7be8c34fd44fd952b55123c7c45f5fbc984415df755",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2327,6 +2532,7 @@
       "source_key": "Sheet2:4ee4e9e8ab2ca14561809289fc839b0481830fa8dec20c35af8abd51af87f31f",
       "source_body_sha256": "714ca33f26b986c131213012cac0f9dc47a044e46777d75460d8c5103807b694",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2340,6 +2546,7 @@
       "source_key": "Sheet2:30a0d311a5565720db6b7271b3b90d8206528396d43fd5f0727713f320e61d0d",
       "source_body_sha256": "3d149a5b096ab75f3a74fa53583d438e997d4cf2bbb678cfdb4bce1d032929b3",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2353,6 +2560,7 @@
       "source_key": "Sheet2:67a2ed956be51641a2186b3e64994aff0c4a87f8a64485533611631903d81264",
       "source_body_sha256": "51ccc0c621d34db162d74ac60bd7f42cdc2154ceec5147eb4126a2e03c5f8045",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2366,6 +2574,7 @@
       "source_key": "Sheet2:75ee6a37e6a1f1cbf04c84de575037c88646ac7149ee709150adef26baded708",
       "source_body_sha256": "fd2b259b65c919e31afa083c32ce650739d6d0f6a44122649004e34987d8b653",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2379,6 +2588,7 @@
       "source_key": "Sheet2:75ce19d11d510deec733d400a39a5e3a3bbf0a5068c8c4c9da7705ccdfdc4e7e",
       "source_body_sha256": "ddba92b09757fc3800eabbf23586ff32f98846a76a8165783d6c79e4e92a9a55",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2392,6 +2602,7 @@
       "source_key": "Sheet2:b063b7b57cfd40e8fa28c9759bd33976b913b9915a5aa2c4a1810d43d44df3bf",
       "source_body_sha256": "8a1338016c9ff19f970ba3ee40ee540bead2d100e9aba74aeb374d5d0c676f69",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2405,6 +2616,7 @@
       "source_key": "Sheet2:8770a371b084998a34ce7de7aed79c4d9e57f931c648fadfc62aab0bb427892f",
       "source_body_sha256": "e49ada567b35a557dfd5a7652cf2d9d1ca7265960a97f256265ff0fc07bd13ae",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2418,6 +2630,7 @@
       "source_key": "Sheet2:734c57e515abc12c27cbe3d593adf8add1ae98d43f0ed6aed45275106a732067",
       "source_body_sha256": "4ca143c534514e542a34eed87617fc87d9cdad7b65010a16a0c0ced74190acbb",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2431,6 +2644,7 @@
       "source_key": "Sheet2:8b6a202ac19a05804ab3fb74b63eec76fc65dd62508bfd1e89b5c47c04cf6e22",
       "source_body_sha256": "7e7d845578e761def4a81db7a7524636356a1661d2b19c5524a942c51a568008",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2444,6 +2658,7 @@
       "source_key": "Sheet2:90aad64da4e9bb8b7ed39de79449c5bcf0e7a765c80c5017ff1c5a9d487c21f1",
       "source_body_sha256": "18722ce72a8c1cd53de6ad62672ac197113405f509ff547426e7a33131a7704d",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "legacy_delivered"
       ],
@@ -2457,6 +2672,7 @@
       "source_key": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
       "source_body_sha256": "a0fd6517aef1ea345c1fad47f09b3d84ca049c644b5781f8b1f72998c02a1e13",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2513,6 +2729,7 @@
       "source_key": "Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f",
       "source_body_sha256": "8f03eb2abddcc857e02734ee405ed3db4eb8fdc0346c09d05ecf87fb903b97d0",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2569,6 +2786,7 @@
       "source_key": "Sheet2:9884a50d577d9c0ade32880a2f08cdd7387ac3bc9113f335669b1a8cdb847bb6",
       "source_body_sha256": "18e2af9b093b7b241b52df9ce382c3673b7c8c9be13e99f1ede0a65c4f81da8c",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2611,6 +2829,7 @@
       "source_key": "Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da",
       "source_body_sha256": "53b3eb19ad5c989ef421f45fe442a69fce27e960fbefb5ea354dbf9756a2c1da",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2653,6 +2872,7 @@
       "source_key": "Sheet2:038ef718e253b05a35e7009a23aba7809344afef5c0d7da5a7ce913f38e87cc1",
       "source_body_sha256": "488dcd07422c3834e31150b146188f69449f841a5f4b7436702b21c451844cdc",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2662,14 +2882,14 @@
           "account_id": "csdn_a",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "ready_to_publish"
+          "publication_status": "published"
         },
         {
           "article_id": "2026-12-07_test-190000_A_zhihu",
           "account_id": "zhihu_a",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "draft"
         }
       ],
       "eligible_for_new_topic": false
@@ -2681,6 +2901,7 @@
       "source_key": "Sheet2:a9de119555f23cce3dc9c2d7bf6508ac78b557a1a57019e2c488a6f608ffd17a",
       "source_body_sha256": "88049d756e78773c5c4d3899644b1008d46c5461948c9ea675457ffeafc381e9",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2690,14 +2911,14 @@
           "account_id": "csdn_b",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         },
         {
           "article_id": "2026-12-07_test-190000_B_zhihu",
           "account_id": "zhihu_b",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -2709,6 +2930,7 @@
       "source_key": "Sheet2:e22dfcebc2d79a6f3ba7e8d70756bc1e21ddb737a754d9a0265b59e7c47d5eaf",
       "source_body_sha256": "2cdacbc4ef4371d0b0aad9a36bf77e86138a263f00c927e88387f5bc5aa691e5",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2718,14 +2940,14 @@
           "account_id": "csdn_c",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         },
         {
           "article_id": "2026-12-07_test-190000_C_zhihu",
           "account_id": "zhihu_c",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -2737,6 +2959,7 @@
       "source_key": "Sheet2:393dd2bafa343bfb1cfda089b6366642d9540f6b9e1db22ad4d558700711aaee",
       "source_body_sha256": "a57baec7ca55210fca6f47b6db317e0a693a507326335ec642817f44084f6532",
       "used": true,
+      "actually_consumed": true,
       "usage_reasons": [
         "planned_or_generated"
       ],
@@ -2746,7 +2969,7 @@
           "account_id": "csdn_d",
           "batch_path": "output/2026-12-07/test-190000",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -2757,10 +2980,13 @@
       "title": "depth.get 五档盘口字段全解：bid/ask 价量数组怎么读",
       "source_key": "Sheet2:20f4c8d90701c265fbbe1825041166354f012656f1d3022c8aaee797640b4d40",
       "source_body_sha256": "4c60acff752818a05310fe323c6e012112de4678469a42894edff50879dcacf3",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2768,10 +2994,13 @@
       "title": "给 backtrader 接 A 股数据：用 AlphaFeed 喂PandasData",
       "source_key": "Sheet2:a1253f4ed98d1444e9d62c9551cc1bc3e39a8e00bc580f2c39e6b14a2a19d37e",
       "source_body_sha256": "0b389353d3b3c57e877d45b6e8230070ebd03a143934b2d65200a20ecf636bc7",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2779,10 +3008,13 @@
       "title": "vnpy 用什么数据源？A 股历史行情接入与 BarData 映射",
       "source_key": "Sheet2:7a1246502f3a266223b4c8aced76fe76ad7115e8925697b40b86a104a8c7740a",
       "source_body_sha256": "32059e8aba0877799ecbe79237e6fcb59d0a222192e07c45d5da25a5380c5e29",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2790,10 +3022,13 @@
       "title": "A 股数据质量校验：停牌、一字板、跳空缺口与异常值",
       "source_key": "Sheet2:b3f16b559998af5141263b9e26507b704ed1d75f8307355f73e63e491d8b49df",
       "source_body_sha256": "ade72b296f196fa6ea0daf33b46b453e5a6a3b45d99c78588e4875462bc5fa94",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2802,6 +3037,7 @@
       "source_key": "Sheet2:034d910bf76f0554f05c7866881c5cc144d5f5390430e2961229acadba676ecd",
       "source_body_sha256": "01327428847fc8ddf6e65420daf2e136ae997e67448158f3f461922f6b216410",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2812,10 +3048,13 @@
       "title": "用 instruments 取涨跌停价与最小变动价位（tick_size）",
       "source_key": "Sheet2:e92c25a381cff46c0bace1831ef155c4b0c4024c24f86949af05a22fb1199d97",
       "source_body_sha256": "574ccf27db6b931a5ebefc2aac4077b84267bfa030e592e55e5775274a868d2c",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2823,10 +3062,13 @@
       "title": "美股/港股字段差异：K 线 amount=0 怎么处理",
       "source_key": "Sheet2:d00eb35e919c33bc6db7add64007104893d1406c0970d3b712bfd9184480c076",
       "source_body_sha256": "2947bf5a265c791e9c44451a3d15875a242a0877b82f9689647adb1f2f437d43",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2834,10 +3076,13 @@
       "title": "quotes 字段全解：涨跌幅、振幅、换手率的口径与单位",
       "source_key": "Sheet2:7fa9c3a1f9bcd0c9a4cbd1d959d567083da329140d191af2b2d7f8475db4bf2a",
       "source_body_sha256": "f3ece5af0fce3dce47f5d27706413f9238e4347a47b0801b7a13439a508205f4",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2845,10 +3090,13 @@
       "title": "盘中放量异动实时扫描：全市场快照 + 时间折算量比",
       "source_key": "Sheet2:68a3dff41e6c9e3a35d688cfbeb0023c83910ca200f6cd5bd3be53e3daddd506",
       "source_body_sha256": "fd82462691d03c980b067610400e70836e0cec833b14ccf9b4808856e71aa9c4",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2856,10 +3104,13 @@
       "title": "按主板/科创/创业/北交分板扫描选股",
       "source_key": "Sheet2:1edca4a039fbc4c18faac2bf853927d354341a4029f1500c0da009f3e339d2dd",
       "source_body_sha256": "a6ca266f81c4bd13008fadc3cefe29e83b61717b7465e0cfc2a0104c96e6b8ef",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2867,10 +3118,13 @@
       "title": "多条件组合选股管道：量价 + 市值一步步筛",
       "source_key": "Sheet2:9b472e66606fc7611842a4ab311d3dd00828b6ed285645cd6a3074e62d2ca200",
       "source_body_sha256": "f67f8ada29ae55ad9238034ba65142fb084797c4466ab6c71d116b9a39da3c50",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2878,10 +3132,13 @@
       "title": "聚宽 / 米筐试用到期后用什么？本地量化数据替代方案",
       "source_key": "Sheet2:77e39ff26b4a53f96e289a7e7e239f48ad8b4affbfc83e4a9e868a2b66f3ea11",
       "source_body_sha256": "a78c84fd4f847e1d818d09a1a265500eb1699da89a0b1aa3bc3f9f2ab668e4e3",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2889,10 +3146,13 @@
       "title": "通达信接口（pytdx）替代付费数据源靠谱吗？",
       "source_key": "Sheet2:2f52b88c43ef1227448b040674c89c250e88638193378b90b6a9c7f7775cd371",
       "source_body_sha256": "49b9a96a1c9cde1e4513ab40aae0166117b2ecf73c9231de6afefbb921d7490b",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2900,10 +3160,13 @@
       "title": "efinance 和 AkShare 怎么选？区别、场景与稳定替代",
       "source_key": "Sheet2:7874a371745b0ed52c197b48945d4547af591930fa87d89b9554bc55372d062b",
       "source_body_sha256": "eb88c1b73a7c6febc341c15352a15fdfab26ac99c7ddecd6fbd13cfe08b88e21",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2912,6 +3175,7 @@
       "source_key": "Sheet2:8d1ab2019d04a2e968319fcf5ea8d84a884e31edff1b488f9d57c7e14d1d2482",
       "source_body_sha256": "5b70f16f3ecc06cbfe7038d70e2bfa10ecf33158af20c789d4b2605b3218d10c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2923,6 +3187,7 @@
       "source_key": "Sheet2:238681fc820e715f91222c19ee08ffc57dee9900bfeba5c5e30f7aca8a0a8092",
       "source_body_sha256": "cf47a0042c746a030dfb4858bac51ef8583a0c9c5c26443f3f7b6e633926f0bc",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2934,6 +3199,7 @@
       "source_key": "Sheet2:a2a2490e87c29ad73a60c4221181b8fed1681a48488cc2a07b5db6d40528218f",
       "source_body_sha256": "b52ee91c72a298004fdc29a503044b08b820a470fd6ba83fb03d29f0f9d2b328",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2944,10 +3210,13 @@
       "title": "yfinance 取不到数据 / 被限流？A 股+美股+港股数据替代方案",
       "source_key": "Sheet2:5e160b14b5878d766c89cab57f565a2333ec659c355e158b9b6ca2cd7d3005a3",
       "source_body_sha256": "0867dd7b1fbd61eb819b15ad2e16564b0735a9b982854d262b2839afbb12d272",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2956,6 +3225,7 @@
       "source_key": "Sheet2:537d75e3082f8adfdcad64c1f1709b8b4407d977f7641ffd63881175d4757bfb",
       "source_body_sha256": "8f0066fd618d914050c3d7b75c3077359b75aacec66a68fa5b105e29ff2d333e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2967,6 +3237,7 @@
       "source_key": "Sheet2:516544127830af0fa0b9f94eb2a9010667871eb7b6b340ea8c6f9a0d01b10afe",
       "source_body_sha256": "e3d3b7455d3814714426f6dafcdae67e1e91175dff0aa1e49ff6add0ef11d833",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -2977,10 +3248,13 @@
       "title": "把行情 DataFrame 喂给 ChatGPT/Claude 分析：prompt 工作流",
       "source_key": "Sheet2:5dedd15e603a0d5da06993626b0f23aed54305182a211af79c1dad212238d573",
       "source_body_sha256": "ee214250bdccbd466a03bded42a9a892183f923397411aebd144ab8f08dd0666",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2988,10 +3262,13 @@
       "title": "baostock vs Tushare：哪个免费股票数据 API 更好用？",
       "source_key": "Sheet2:378335b466184c42b518fffa1aa82b0f36672f63db54282a3fbc4a2c14027910",
       "source_body_sha256": "b688818478684053f4326ccefa49da8903aecd8c316617464b2e45eb772ddeab",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -2999,10 +3276,13 @@
       "title": "AkShare 和 Tushare 哪个好？区别、场景与选型",
       "source_key": "Sheet2:25f9a71e9549ec48cf8a701ee206297ddda7248189e58c1c45b4fce2a5cf6bfc",
       "source_body_sha256": "39420f8274e79f9dd57e9b1f63d2c95a93358e0a6e3b705b38f5c3e1b03d0857",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3010,10 +3290,13 @@
       "title": "Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法",
       "source_key": "Sheet2:3de858c198111bac32d89e2c374ff854329b6a7ef9d82c369025323c96ff39e0",
       "source_body_sha256": "93aa1d50563f50bd378d9a20ce0a08b5e1c9b5754864affd00ded4615ba95e39",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3022,6 +3305,7 @@
       "source_key": "Sheet2:ba96623bd1e43abf25bca91f8e6c8697a5eab884a3ead6443e1d0aa98cd3e942",
       "source_body_sha256": "1ba4fc2614812723c4fffbf9988d6a39417a09b8b2c967266275b3cda4d9da46",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3033,6 +3317,7 @@
       "source_key": "Sheet2:0410c7dd8814afa8e6c864d220ff5a286f6f426a09946c1c6489615d9a4a343c",
       "source_body_sha256": "0e53165f5766b3ee5d3020eb033777c2aab99f26aed5f493757356f4d43bdf47",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3044,6 +3329,7 @@
       "source_key": "Sheet2:7ac779cfbab61d082c437b8bbfe8b69cecec21d73cd0d8ed5f83429d5d157c18",
       "source_body_sha256": "4bfd949810dadc2155310a8fed34c3daf2aa8db3557db3121934e31f45c86146",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3055,6 +3341,7 @@
       "source_key": "Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f",
       "source_body_sha256": "d2be912e03b3bd87a3d7ae2b6d961f8e623a26c5596943e8abc3a5e261a6130c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3066,6 +3353,7 @@
       "source_key": "Sheet2:a39cb3cc2b7f6b575aa1382c6442404ae347502a56a9a6d1edf12c40222e6524",
       "source_body_sha256": "27fd90807a4efd57b774e96993bd58d59a168ecf14164b09bb0ded0ced652a1c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3077,6 +3365,7 @@
       "source_key": "Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94",
       "source_body_sha256": "3a930f6f6f28b10438311b5f4f67faee88a6cf42df8fd4d6f318cbd995f5af2d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3088,6 +3377,7 @@
       "source_key": "Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94",
       "source_body_sha256": "3a930f6f6f28b10438311b5f4f67faee88a6cf42df8fd4d6f318cbd995f5af2d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3098,10 +3388,13 @@
       "title": "从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南",
       "source_key": "Sheet2:e48bd47096c54f3fd84af618a0ffa9e9a0cb408383f8b9af1737b7d2b2a00690",
       "source_body_sha256": "bed6bcad9569a48de8bf3bd65277828f0843fef89faa37859d772a2f8cf755c2",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3109,10 +3402,13 @@
       "title": "从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南",
       "source_key": "Sheet2:6b3b9096e1a0d35522e09813e21cc6dc653e8c669842a1bb308f553d5279285f",
       "source_body_sha256": "9af23802770e65ab355f8c609b271a8000ad754557bc1cf2d3c51080f465e9c6",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3121,6 +3417,7 @@
       "source_key": "Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e",
       "source_body_sha256": "a5ec2e75023cae704fc76f9748b794f5047559b632859c462150eb8c8fb98ffc",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3132,6 +3429,7 @@
       "source_key": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
       "source_body_sha256": "e2e9ced0969bfd9532f5599fa8b8b01af7f787a677d6b3d29e83a75bf09811a3",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3143,6 +3441,7 @@
       "source_key": "Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c",
       "source_body_sha256": "7f878af5507c9ac87a9f70d72aeabf456fa8829cdbc607429e766912b13c2503",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3154,6 +3453,7 @@
       "source_key": "Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7",
       "source_body_sha256": "8aa09a4745442c6979baddc9b8f6dfc8d5bd062bd4b9bbc096fe854783e091ed",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3165,6 +3465,7 @@
       "source_key": "Sheet2:0d54b51b0713e9e08f3b42425d80a317c389dfa3d6e4c9deb1034f45509b228a",
       "source_body_sha256": "96ec14264224841bccdf4dde0468e07b3b34dd4e1751500b7b0dad3948b00f49",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3176,6 +3477,7 @@
       "source_key": "Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090",
       "source_body_sha256": "96d8126ec7567b32713ae33959e2ca2b2acd5c9c4c25546692900d6861034be0",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3187,6 +3489,7 @@
       "source_key": "Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d",
       "source_body_sha256": "04ca1d29b885a8f6e1e07cf1a0e8ec8342241623de4c0a95c2381707999ee24a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3198,6 +3501,7 @@
       "source_key": "Sheet2:34d859c0eed1060ad2d74e5c32979641a523eddf8a23f810280cc02225c0817b",
       "source_body_sha256": "fb1af995ca12cd04b0c35b499d52391a1acfab0eaf16f0dc04429b04879c0e0d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3209,6 +3513,7 @@
       "source_key": "Sheet2:6998a937f95271cd03d6e555d4e13a8c017c21a5f8bcebbbe53a1b04b1dc0329",
       "source_body_sha256": "3b1ef13f2a0a515d3d9d2731c104c991b595f31594bfd5a1bbf0dc02a7c16c27",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3220,6 +3525,7 @@
       "source_key": "Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4",
       "source_body_sha256": "a60780bb8164bd16b7f1fd3f2858bad4dd3f85f98e8df2d6072b20b3a338b4da",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3231,6 +3537,7 @@
       "source_key": "Sheet2:2fe0d1dffcc1b86c0ad687a43cfd6c649aafe73c70b84636b287484422e7f20b",
       "source_body_sha256": "f5e47b08d7b98440d6e90f12e0ee9d6ecea570605a5e1091defd9b167ec1e909",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3242,6 +3549,7 @@
       "source_key": "Sheet2:55642ce6fb47f670c35318499e9f4080b831849755e0d42c46f4623809a7a2c5",
       "source_body_sha256": "c07cab8f5539cbc3851e0297b45789010e61a5d10afe8b85d2641b59e70296e2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3253,6 +3561,7 @@
       "source_key": "Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321",
       "source_body_sha256": "816f1762527fb38a80b92df7e0599cc0aa16f88ea388378db11d5246ca05fa94",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3264,6 +3573,7 @@
       "source_key": "Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d",
       "source_body_sha256": "a1654b68abb508f9e67e8c05b01dc760d8f8b0716f9d0eadd55ce6d9d5164e12",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3275,6 +3585,7 @@
       "source_key": "Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246",
       "source_body_sha256": "c12d2dab2b73b25bd84eea3a6a9b6ea4d19f551d97815277134892cf8ba24dcb",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3286,6 +3597,7 @@
       "source_key": "Sheet2:4c9dfee854401b67db4b8682a7286269e03dc81a3a47ae0880ce9deca3338545",
       "source_body_sha256": "01d64b838081146028140fd69023ab4a774ddca7118c0cd4c2f83d619e1ff570",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3297,6 +3609,7 @@
       "source_key": "Sheet2:9de4bdbf35da01e0d7bf402a39c08cb7bff6361c1063a8ec342f37bcbe68c27b",
       "source_body_sha256": "01885f9e4ac844023b78189e2c566c848c223a7b4fe1fc066926653b85287ecb",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3308,6 +3621,7 @@
       "source_key": "Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b",
       "source_body_sha256": "de45cde79a974bf04fc072f2544c065bdcdbc4d235d83c7cbae09c55d2098d7e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3318,10 +3632,13 @@
       "title": "如何用 Python 计算滚动 Beta（时变 Beta）？",
       "source_key": "Sheet2:521211def7995d61641f39563faa0b0cd85f6963511e657eeb1156895dce21a5",
       "source_body_sha256": "a6cc51031649ca3c50753e4f24e1c2122fd08cb80952cfbbab0d6d4037d2d2ac",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3329,10 +3646,13 @@
       "title": "如何用 Python 回测布林带突破策略？",
       "source_key": "Sheet2:6de8c91449918ba731dfc5a7f1ce26cbe7df947bba137a5ca88a607b94cc84a0",
       "source_body_sha256": "1aa5f9c1bd39a5d622da20c0ac13ec1f5468c1e7bbbd213815731f39c075dca6",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3341,6 +3661,7 @@
       "source_key": "Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2",
       "source_body_sha256": "e89f3c476960a2580da2b85669736431b0106621b0c76dafed5df46524191ed3",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3352,6 +3673,7 @@
       "source_key": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
       "source_body_sha256": "8360a5cdee0d37dffa8adaacfbd9d53baafebd7d6b84fe2961791d0e8dc71692",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3363,6 +3685,7 @@
       "source_key": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
       "source_body_sha256": "8360a5cdee0d37dffa8adaacfbd9d53baafebd7d6b84fe2961791d0e8dc71692",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3373,10 +3696,13 @@
       "title": "如何用 Python 计算BRAR 情绪指标（AR/BR）？",
       "source_key": "Sheet2:5d5291c26c24896a0a128f9c42aa9a8ae96f8f3678ead24ae1be97412f904541",
       "source_body_sha256": "cc5bc1b2567441dc79226d807d40d8ee99e8e1f4b09419386cdd4019e24f4d15",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3384,10 +3710,13 @@
       "title": "如何用 Python 回测海龟交易法则？",
       "source_key": "Sheet2:d567ff7a08a6b9e3714aa4f5273e6263b52e92563f6d3953627f0ffc35be115b",
       "source_body_sha256": "d8df332edaea2edfe2a969f9674fbc27dff23b860f807e17a7b73bc18ec4d7e7",
-      "used": false,
-      "usage_reasons": [],
+      "used": true,
+      "actually_consumed": false,
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3396,6 +3725,7 @@
       "source_key": "Sheet2:0d6c3cc8d774486e88d75a025cd59a021692882c089769d4fcebdd67e0c10e22",
       "source_body_sha256": "725b087c32674772190f7e547907c31942846f08da403ace66cdca06d148b983",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3407,6 +3737,7 @@
       "source_key": "Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692",
       "source_body_sha256": "a256a6178da2e4d6abc95df82ddb4279c2694df3d68e994d4955ce6b935e6400",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3418,6 +3749,7 @@
       "source_key": "Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778",
       "source_body_sha256": "a673093fab8b76967bb0a68d0f6304f8f927aea5f04d8d1855a98549e688e6f4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3429,6 +3761,7 @@
       "source_key": "Sheet2:5db8382de177bd7c1c1dab925bc48ea8c731438bb404513566390a9ee7c29689",
       "source_body_sha256": "33f021d4187c95b43f9988f6f62e33e8440a0b61f9924d963a906693b300a0db",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3440,6 +3773,7 @@
       "source_key": "Sheet2:ca8aca9ba3cb3004fec5e77216fa31a0a22e8f89eccd1806eb516c7ac55a9586",
       "source_body_sha256": "644894754ffd65a13c95587b4db16c8ef8efad1faa0d53aaa8c3feac8e5e4aff",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3451,6 +3785,7 @@
       "source_key": "Sheet2:7ed29eb0b95d5a022e3db871959511b418570a774c4914778a7a042846d93105",
       "source_body_sha256": "fa9fc46723ecbe53c8fc85fca767fc3244d31f71819686b578da0c2660707662",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3462,6 +3797,7 @@
       "source_key": "Sheet2:b2704545c6cbebb839edb74c10c34bde603ffbd0c12fc0f90e842ee566540f07",
       "source_body_sha256": "5618a33fc8c7f1bc0f22a48185c2df00ba066da2f6958813a6c219fa27407c36",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3473,6 +3809,7 @@
       "source_key": "Sheet2:9247d690df63420fd4e00bf138931d534b65acaf4797ac1511d8374787267295",
       "source_body_sha256": "de41c2d93aab44683eaac100abbfcb460b3ab27eb8464b28c801734f34a83972",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3484,6 +3821,7 @@
       "source_key": "Sheet2:c0f7bca4fc3ca165202bb02266a83a57209ede896131742cae938c7db37c095d",
       "source_body_sha256": "14181691b2a59a9529420da0d675f7fcc3d2ffd81b267971197eac76bcfed250",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3495,6 +3833,7 @@
       "source_key": "Sheet2:e7b89044084ceb400e28ca8a4a720907f1e518c2635e213bbac70af6973ea98b",
       "source_body_sha256": "29ebdafe32aff1b576b233fca95c0a4fbd980c4dc68f14485ad205e66eb607ea",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3506,6 +3845,7 @@
       "source_key": "Sheet2:367e7645853d6f0e0165d8103d6ee0800b30291431439e77d4ad33e0e8dcf9b7",
       "source_body_sha256": "3ac3629275e99640219081f63b3321c5aacaed2ea9251d314852ac67cce16505",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3517,6 +3857,7 @@
       "source_key": "Sheet2:1b37e6c6e77d3650d837a1b965b484f74b34a403257edcedcda1d43faba66256",
       "source_body_sha256": "69180cd4d33d575d681614537ffe196c0900fa52cc6a1054f1a355dea5e6f1fb",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3528,6 +3869,7 @@
       "source_key": "Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845",
       "source_body_sha256": "33ac774c644e9590f765927798be28399e7a98ad4c3c9f0a69a57106390632b6",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3539,6 +3881,7 @@
       "source_key": "Sheet2:b14aaf5601e85ccf41302edc46461fc28601ec333ba1dba4a9b3fce86ae21bbc",
       "source_body_sha256": "8acaf5d90d5256c03189eff7268ffd4b211bcdeaa93c6ea60c349cc2dd6f886e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3550,6 +3893,7 @@
       "source_key": "Sheet2:3578024f6f6bbcbbff2ae0b7bca913a6021a63a176b6c5f6a23fea758f6cb835",
       "source_body_sha256": "be2643d8ee5c2d5f5fe496f950af5e2ba8cbc3f4ea03e54d9d5fd75b597e36d2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3561,6 +3905,7 @@
       "source_key": "Sheet2:3bc3be34f9393b3cb6994681c1c8e0cbae2e6892c5b1f10ee2d0b433471cf3ca",
       "source_body_sha256": "df77115d91032ad28e94b0e99805798ac630e755e7623aedb85ab2bb97692ab5",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3572,6 +3917,7 @@
       "source_key": "Sheet2:a5f35ff25847c97aee3e37c5ebe47b6721fab132ea4dc28e65fb4c0d6c92b038",
       "source_body_sha256": "7d967cfe598fc28efb70545f8f03ef076e6a2e61af34d6b2d0a8818bb85d4b1c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3583,6 +3929,7 @@
       "source_key": "Sheet2:f58d1dbfe31eb2c6394ca95106cb12a07823e3e184c304f4894d84fda095dc7e",
       "source_body_sha256": "ee3943123278d64db51bb62d0efe6baa6cf31049c84bc7c76b5f068d7f65e8e9",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3594,6 +3941,7 @@
       "source_key": "Sheet2:9707e58d36f9926bee83e94cea9ad219b3d3304b7152873f53909abaff4b784f",
       "source_body_sha256": "03a7716a7abd1e3cf55b0f47d1736ffee9ce83add7b449c83aa1a4b4545ea021",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3605,6 +3953,7 @@
       "source_key": "Sheet2:cd956dec8099abe57015ea688fcdaab2d97239d6bd45b53035c2c6c38e184388",
       "source_body_sha256": "6868b62cfcb8cff052e72139ebce99dfd7e4b8f3135a3227f172c0c6edbb0d5f",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3616,6 +3965,7 @@
       "source_key": "Sheet2:a4b1ece783461ce4a299286798b7f1505dbe21a91ac2a045b3ba8dd652ef1d36",
       "source_body_sha256": "eebaf0a1b4719192cfc5df8ba8d2cb5702d71124e67963bb4976897fef20bc50",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3627,6 +3977,7 @@
       "source_key": "Sheet2:2ccae66587fce84003dcd66c332a5a31948dc50057755989e57e9cf2f0bdc0ca",
       "source_body_sha256": "caf6d1963529a21fd1711310ded14e765ec78b22e3bc8b44e54ea026fcbbc3f6",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3638,6 +3989,7 @@
       "source_key": "Sheet2:63e717459f6db763163cb94cf47edfa778787e362659afb2a9933725b9a4b5e6",
       "source_body_sha256": "252caab4df07090cb616cdc2cb6f342f2c420cc75384600ad7eb17b158881487",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3649,6 +4001,7 @@
       "source_key": "Sheet2:9c38ff7875156903a2407e18a7e6e477703568956a01a0df47b38dc6427f43ab",
       "source_body_sha256": "2b2070c0cd86ee57a4225bbb4281b18a9f3982991b038bbe25e001893e71e2e2",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3660,6 +4013,7 @@
       "source_key": "Sheet2:ef246cac3db7041b81d345e98f1c1b5ea11c849a2de1ec7e7e9dbdc0efe595c1",
       "source_body_sha256": "8435ac33d3fb1ebfef74222c5700ba9382fa4bdadb4e6e640f28dbad0e6dddf5",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3671,6 +4025,7 @@
       "source_key": "Sheet2:a6545ff3904e9c41dc91d516cedfe34002cb1ba8e4b54ba302f0e6480a5c48da",
       "source_body_sha256": "e968a4caee55bf62ce787524de415ae34dbd1fcb15ac532004d0ae8f5549a304",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3682,6 +4037,7 @@
       "source_key": "Sheet2:7051280e451f9c9f3645f5d82a276c657d034f4999a034afdade1eaeb5d5d7bd",
       "source_body_sha256": "a2220e5a55209d9fc7bde037bbc42544c3880126eb2ff1202ec2f80c793dd951",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3693,6 +4049,7 @@
       "source_key": "Sheet2:98d09bd7d02b5f93230fd9696b5fbca241f695096a80cb705248644d2463abdf",
       "source_body_sha256": "3608bad43df44c131786a04373c82889c6b2428b0c7ca1d2802a08c4e6a73dcf",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3704,6 +4061,7 @@
       "source_key": "Sheet2:3819cd975bb7254e242eaf73b18fb887788b3b54b7b0263390fb8526e31793f2",
       "source_body_sha256": "0e92eb0031707b0cbcc907f5f2db0ea790ecbcee188acee0fa733142d8d2bd0b",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3715,6 +4073,7 @@
       "source_key": "Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de",
       "source_body_sha256": "d7542a68f13b8d10ac47908b865ab1a0b40ccf33084f964fc5a51096256baa64",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3726,6 +4085,7 @@
       "source_key": "Sheet2:22e37be61e912d43c7c8292f9105cb9e0e84f3deaae394f03885e20a0d84ae1f",
       "source_body_sha256": "c7ce2861001ef1b964fd0efb189b47c7908c26f9cd1212cb2dde44bacb203853",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3737,6 +4097,7 @@
       "source_key": "Sheet2:ae7a36aabf5deed9379606486813367a25c26b71e8b882dec4771753271a9625",
       "source_body_sha256": "4a1405bd0713ac7b2f1ceacfe479294a793f44a93d1a325cb806eb572442d558",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3748,6 +4109,7 @@
       "source_key": "Sheet2:4e1f2ef196202045377a6923352afe550393b0dbdff5d4c8fa25fb5dd9a342ed",
       "source_body_sha256": "3922ab4e2164c93f2947595d4c463b8d39dc6cc5e9182f0309e8f091b8c5967d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3759,6 +4121,7 @@
       "source_key": "Sheet2:c548068271b28b803e7008bc708bae5e669ac136dce570005df23b54ab0ace1c",
       "source_body_sha256": "c98de28d19148fc36cc9b60665289796f6d761d79cf0be557317990b82c4c71a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3770,6 +4133,7 @@
       "source_key": "Sheet2:0b62596f5ac50f09ff0199646b66fd5d2d407bf555f120b44e0c59b979c4e43c",
       "source_body_sha256": "7b690bb0a0fa54eae6d49272fe07849cede89486cd27d8a4236c486def95363e",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3781,6 +4145,7 @@
       "source_key": "Sheet2:592486ce5992737c0f2ada68dc8961c669ed83b1aab686bd59df1430c25c0220",
       "source_body_sha256": "020b461a04ef21f1619bc3d1cc88bb4ba9d2ed7928d87992e9093bea179c7a83",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3792,6 +4157,7 @@
       "source_key": "Sheet2:54272555cf6841562a65c62b7d1e812db88bcf1c29617f3185e69de0fd045fe8",
       "source_body_sha256": "8229bac8754ad3aeaf04dae0627a038069d65d56acb1d97b451382be42128aaa",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3803,6 +4169,7 @@
       "source_key": "Sheet2:b1d7a1cdc36784b9b37f81b1e6cffa270ca7073528377a52a861feffcf0d0048",
       "source_body_sha256": "de1ca0e4e99430c87c06108fb73973873f8e9cdb05d4ba678834e588e5c4e96c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3814,6 +4181,7 @@
       "source_key": "Sheet2:bf0d4e81a1a10cb3b3fbff17e227285fbca9c18a7914f75812270af9e1808778",
       "source_body_sha256": "0ba02ee85a1fc5f833978d58d0423862e13f76d0c88a27870391e72d2caf123c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3825,6 +4193,7 @@
       "source_key": "Sheet2:738f57ac78b5f66d175068434c4f2143ef82a17570da9356fdd396b9ebc5590c",
       "source_body_sha256": "905f299f23db778d96f4202be5c462e556e3eb6e136d95d2585a9572f397c20d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3836,6 +4205,7 @@
       "source_key": "Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be",
       "source_body_sha256": "09de172bc93ae30725651e9d523c6c002272f5167d4fdd6d9f909d0191d9faa5",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3847,6 +4217,7 @@
       "source_key": "Sheet2:9b9f2516a4952af7075e2614202e070ce683c20bf98682ccf6eeadf88c5be6af",
       "source_body_sha256": "d5c8bc16e7e56054c2868488eea51b29ee394896c2d0957bf333b1323f8aaaaa",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3858,6 +4229,7 @@
       "source_key": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
       "source_body_sha256": "64ec607c0da5dd76e459baadc2980e1735e9837095ea05fcc8a2a3480348d329",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3869,6 +4241,7 @@
       "source_key": "Sheet2:25ccac9392ba00985dcc4ce42689ded664dad26235f131ac581de00511d0a967",
       "source_body_sha256": "8e0cbf9ec2211aca33ba6af2894dacfef4acc6350c702c3ac5d8ce3c3c884586",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3880,6 +4253,7 @@
       "source_key": "Sheet2:b56e37bf102a301a81c9deac0fbd2345b09ede94cc3f439fc876e5017584dd48",
       "source_body_sha256": "24bb0abb979ed8d7e4114beffb13c3ab4adffb18413bf2bcbe83ecb75f430ea4",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3891,6 +4265,7 @@
       "source_key": "Sheet2:4bdbbcc3ff607ea004966cfdefc6752650df09872eec35b418eadf59fc9dc852",
       "source_body_sha256": "6201833742b2a00aed7b6aab1dc11dcc3087a59fa7bd8cb4f691222d74e70528",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3902,6 +4277,7 @@
       "source_key": "Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f",
       "source_body_sha256": "b6b811f24697c161fcae50098c264e6d57c5065d14fcf4d173b70d64567af68f",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3913,6 +4289,7 @@
       "source_key": "Sheet2:c6ef21bb234f8ba8f24cfca02224aa19e8e6d146e28c9282b5339dc0a8a81605",
       "source_body_sha256": "47a2aa830a738539f130b96ed922b118c644b8d061bcc419e1d7c94033dfdd19",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3924,6 +4301,7 @@
       "source_key": "Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f",
       "source_body_sha256": "4720f06feda349f10bda39cb84703575fc291bdc17257aa95bf396f8bc4a5b3c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3935,6 +4313,7 @@
       "source_key": "Sheet2:faedc00d50fb3f2a51e7d2d94a624405ee243721c5f551565cca5a10cc328d8e",
       "source_body_sha256": "0bd39428048ff88b0ae41424b9280c6da70df92e5f1b9b86d97483834a7a325a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3946,6 +4325,7 @@
       "source_key": "Sheet2:497b31f74c067153018fbf51e9d80b74e54a79878f48282aa1e26aaf7019fc89",
       "source_body_sha256": "1641f45750c73f9eb2f5af11931d228a6ab1ed3b69b7e4a3c40cca3f58640fca",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3957,6 +4337,7 @@
       "source_key": "Sheet2:3dee4eacef4bbdb4f845432773ba2c437ce52661da7719330c323dbe3966782c",
       "source_body_sha256": "9df5f4c50e4e4e38808269bce01ce18d16f8997766f701715ebc685d06065c5c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3968,6 +4349,7 @@
       "source_key": "Sheet2:6df27d061c04bdc181445557b2db1a492f603ef141079cd33c86d550ec96a437",
       "source_body_sha256": "23b6f855733d2cb5c6b6eaa9ad7e888b88805206a33a7c13a59ba9ba649d773d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3979,6 +4361,7 @@
       "source_key": "Sheet2:393638c975bf37c2a72fd019d3ed05b6f574b4c946859d5a92655036863785be",
       "source_body_sha256": "d51719a91b9063cee1254c02132e00f8c4c2ab960b7ce13c956d1ddbe85a18a7",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -3990,6 +4373,7 @@
       "source_key": "Sheet2:130487a102c5053980a0a274084b8dd9612374d7a8d8734c2dc63e15cabbe800",
       "source_body_sha256": "7b406e6a93723b6bbb35dcd8657244efc219f4d357966c689f872ae34ee070ba",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4001,6 +4385,7 @@
       "source_key": "Sheet2:8b4d1dfcf551b5f754d2ff440a5cf5ae4dc0e1ab81a6b221cf1ab4e7256815c2",
       "source_body_sha256": "901fc74b90fb0d9137eba2f8f814ae52543e8f04389e86533b9ccf3f3aea5ed0",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4012,6 +4397,7 @@
       "source_key": "Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4",
       "source_body_sha256": "c8e0908c1dd9766d0de932fe0803318b0dc343d409a4581537205e77318e7aca",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4023,6 +4409,7 @@
       "source_key": "Sheet2:ee107267ffd80b3382b4375db7dbc623651638bde82efca7cee7d3e5e7e8d9b1",
       "source_body_sha256": "bd0030893f3068b593f5e6a9e6423d4915a4f0d3c1110fcdea85ad8b9c1e9531",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4034,6 +4421,7 @@
       "source_key": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
       "source_body_sha256": "55ad2f0e89b20419f86a5d65c815ab7ad9fe62317c0818b213f191f53d78c578",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4045,6 +4433,7 @@
       "source_key": "Sheet2:2fd6da291dc6cabdcc0507f57f02a7e8d70694815bc99536dbd56f6db26bbeb9",
       "source_body_sha256": "61eaf42f24a376b3fa53c2aa3bdd209fd009b97e4fc5cf8f86e053414b026142",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4056,6 +4445,7 @@
       "source_key": "Sheet2:b1eb630b472fd40a73d0c215470ae00b98139796163a7b00cdf9146512882394",
       "source_body_sha256": "ed3e2e84fed23db2a2740846f2469ecbf6fe4d735652b43282e4ce4419736420",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4067,6 +4457,7 @@
       "source_key": "Sheet2:bd86345af073089e8e768cc9b6c8cd7b5769ef607cc0f8109a8b43581e5efea4",
       "source_body_sha256": "428c1c6f51052bb3c5ec0a974e64d5682c55c014066d92b3e6ae68be604159c1",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4078,6 +4469,7 @@
       "source_key": "Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469",
       "source_body_sha256": "cb2c355ade8951171c184c8dc2a262ec3acf7b78becc73abc26f78a1a72a92bc",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4089,6 +4481,7 @@
       "source_key": "Sheet2:5c570b9fad7cac69cc468e62a6f99755f6c055e49d525921b3d94b298ae0945e",
       "source_body_sha256": "0861376dadd4c304522149f11284b41743e8df56791e31e7a5c4afae2cd13805",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4100,6 +4493,7 @@
       "source_key": "Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83",
       "source_body_sha256": "11e741de1f2d382d8f5448606845b10824455e622538471331c832ba0dc91728",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4111,6 +4505,7 @@
       "source_key": "Sheet2:34a81061e3d49dda3d291cb02c4806aa6182367b01853860236e9865de70f461",
       "source_body_sha256": "669c1369d0c25240ee05a76d2a12b77d2e2575ddb2ccbe77248ca4dd0ec60933",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4122,6 +4517,7 @@
       "source_key": "Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85",
       "source_body_sha256": "c4fd62242971aaba3c68ce4a3cd366357b01de69d5910d16dd83fd6b196d9389",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4133,6 +4529,7 @@
       "source_key": "Sheet2:2a3f3372114fbb62a972fe8b12e3537f6271d9eb7020ef2c2a9106e7d1278cb1",
       "source_body_sha256": "d2947bb97a03028b1ea77363a5aee80e3f922da107ea2a8294f8527ceb8237ab",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4144,6 +4541,7 @@
       "source_key": "Sheet2:91aa6db12e6dbf80c8185f009d03aa9b6da92c21872ba0f3d47020a1a3b9540b",
       "source_body_sha256": "a20e0e3d0b9a4db2e21fbf480eeeefa1694720800f838c942187c3ec7f6a6f1a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4155,6 +4553,7 @@
       "source_key": "Sheet2:5afa105878b0270b6cdaf453b5003722c55519b1c6fb039f1ed4e415ce613ca5",
       "source_body_sha256": "57b84a38d341d1c5261f884f1ac73762916da8d1589805d4b0c7fb96a5355b33",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4166,6 +4565,7 @@
       "source_key": "Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe",
       "source_body_sha256": "b073661964eb0b99c9f7c7a5debb4251343841b0f3fd290c85d4a8d1cb202d8a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4177,6 +4577,7 @@
       "source_key": "Sheet2:75fa322a6ff268749877ccf13ff941012948856148b05bf20ba95fe782894ab9",
       "source_body_sha256": "0e74de15f68d911bf23c5ca0689a5fe5d8b18bbc5088b59bb196e5d778c23748",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4188,6 +4589,7 @@
       "source_key": "Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4",
       "source_body_sha256": "07b947c55580bb181518b0dd61e01af0ff467973dab4f2b88b4fbfc5dac0c919",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4199,6 +4601,7 @@
       "source_key": "Sheet2:1bb86ecdf3d7f60658c6cd0c085da3763b9f0bf52a1b61a021a829725f0e3420",
       "source_body_sha256": "d55e7359b9e6bfa08e46a1de2c527b346a0d388e4a34a6bd18ba0a1875552306",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4210,6 +4613,7 @@
       "source_key": "Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b",
       "source_body_sha256": "53a689e53c0bc08e7002f06ad0f351ddf2040e901048a592bf2501139829a89a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4221,6 +4625,7 @@
       "source_key": "Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f",
       "source_body_sha256": "83df1325f77645a153a0f721595fcf305d4716f43f71765551f7af7a6208561a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4232,6 +4637,7 @@
       "source_key": "Sheet2:4594f77977e57674c1912f5077c569357923805efd58a1afcabe905a07a484d1",
       "source_body_sha256": "9661b0f3806041d9accba1fbc92094d2d7d2bef6f7ebd43bb06ef20a443b1379",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4243,6 +4649,7 @@
       "source_key": "Sheet2:8d0fc35244ceb8126a7ad54f51a27517c6f132fcff1147bb14d7c59400f9b4e4",
       "source_body_sha256": "3ce28d082765ce4fb41bbeb31ab35a25bba842d09e79c0ab3c176444cf012a38",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4254,6 +4661,7 @@
       "source_key": "Sheet2:c83fee91a793c8e02510f48ed792b6837919a22836b8bbb1fff06d4b09cafda6",
       "source_body_sha256": "08035d7ccd83b25c1ace9b470057a71628801df2957874e12e8f8a69d5978302",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4265,6 +4673,7 @@
       "source_key": "Sheet2:db35833e58020a467a8687c66e8481cf7a3e6bd9e45a28f438c30b11682eb59f",
       "source_body_sha256": "daef91cf00f75c273336a52e55e6df1b1cba05c8fcbfbd86344fac789eecf30d",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4276,6 +4685,7 @@
       "source_key": "Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f",
       "source_body_sha256": "83df1325f77645a153a0f721595fcf305d4716f43f71765551f7af7a6208561a",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4287,6 +4697,7 @@
       "source_key": "Sheet2:53cd7f82ef87379c7065a798e9df588aa3ad05ef1f7aadd1bc946f707824cf23",
       "source_body_sha256": "fc25bcd6d19fc3d51e519e2ac5910d1a32ac13aad139a57799c86395320895f3",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4298,6 +4709,7 @@
       "source_key": "Sheet2:ceddef6d830388134d563b7de22b9268badf7f014a0af947916e5ebd118db9ee",
       "source_body_sha256": "5a80bf62baf282b201798d2ec87e8f350e642c0f32aa4adb706a6bca5e3d9cc1",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4309,6 +4721,7 @@
       "source_key": "Sheet2:51095ca60e5cbc2184a58541853ce0f3d070c842ceceb9e3bed04e506763057c",
       "source_body_sha256": "b2f3aaef80120006fa918089b6486efe5b04e1d7c1814bd50d87f7ef765a4543",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4320,6 +4733,7 @@
       "source_key": "Sheet2:50987dbb2afac49b1d747b64a99b2afb3bd239838547106a2eb5e1546143372c",
       "source_body_sha256": "d4ae5b5e8fb806ef64acd14839ea9dfaade5c36b7f636763121be47502bc3afb",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4331,6 +4745,7 @@
       "source_key": "Sheet2:2b44cd0a1671f648f906b3d6d38ffca28d9157293b3e74635eace4f982c2f2b3",
       "source_body_sha256": "83cbfa1e861f5130d6c8caab56b998fcf8d46fe27d5cb8501563c1980092963c",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
@@ -4342,6 +4757,7 @@
       "source_key": "Sheet2:8273678dd95298a16335298217e4b178917ba44874d9a6e5f81ca2a76488cb02",
       "source_body_sha256": "2a7884f01cd92f39acae939f926ab8602c19a5cd5e9df9df8212b893e5e8ae30",
       "used": false,
+      "actually_consumed": false,
       "usage_reasons": [],
       "articles": [],
       "eligible_for_new_topic": true
