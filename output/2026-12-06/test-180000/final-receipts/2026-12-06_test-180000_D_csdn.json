@@ -1,0 +1,96 @@
+{
+  "article_id": "2026-12-06_test-180000_D_csdn",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "用 OpenAI function calling 查询 A 股：工具定义与本地分发",
+  "source_key": "Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da",
+  "source_row": 37,
+  "source_sheet": "Sheet2",
+  "content_sha256": "62c880434a0fdb4bc0429b2ef5444418280a88f62724958a8df148681ff122c2",
+  "status": "submitted",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/171982715",
+  "edit_url": "https://editor.csdn.net/md?articleId=171982715",
+  "final_button_clicked": true,
+  "detail": "Adapter returned a published receipt, but the independent public-page check returned HTTP 521 and the existing browser returned HTTP 403. Public visibility remains unconfirmed. Do not resubmit.",
+  "checked_at": "2026-12-07T06:18:23.487663+00:00",
+  "server_bridge_phase": "published",
+  "native_receipt": {
+    "schema_version": 1,
+    "status": "published",
+    "platform": "csdn",
+    "job_id": "csdn-20261207060223-49317668",
+    "remote_id": "171982715",
+    "edit_url": "https://editor.csdn.net/md?articleId=171982715",
+    "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_d/artifacts/pending/csdn-20261207060223-49317668.md",
+    "sha256": "2b45336b2bde88d35c78e6770e59ea460f341050b0614731ed27cdc7d06d68bc",
+    "created_at": "2026-12-07T06:02:51.570257+00:00",
+    "publish_settings_apply_at_publish": true,
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false,
+    "missing_tags": [
+      "python",
+      "QuantDash",
+      "量化交易",
+      "股票数据",
+      "pandas"
+    ],
+    "missing_topics": [],
+    "final_button_clicked": true,
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/171982715",
+    "published_at": "2026-12-07T06:11:55.287651+00:00"
+  },
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "171982715",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/171982715",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_d/artifacts/remote-drafts/csdn-20261207060223-49317668.json",
+      "missing_tags": [
+        "python",
+        "QuantDash",
+        "量化交易",
+        "股票数据",
+        "pandas"
+      ],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_d",
+    "checked_at": "2026-12-07T06:11:55.428476+00:00"
+  },
+  "status_query": {
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "before_status": "published",
+    "final_button_clicked": true,
+    "cli_exit_code": 0,
+    "cli_stdout": "{\n  \"status\": \"published\",\n  \"remote_id\": \"171982715\",\n  \"public_url\": \"https://blog.csdn.net/2601_96639854/article/details/171982715\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_d/artifacts/remote-drafts/csdn-20261207060223-49317668.json\",\n  \"verification\": \"stored_receipt\"\n}\n",
+    "cli_stderr": "",
+    "live_exit_code": 0,
+    "live_stdout": "{\"status\": \"not_confirmed\", \"remote_id\": \"171982715\"}\n",
+    "live_stderr": "",
+    "checked_at": "2026-12-07T06:14:54.375970+00:00"
+  },
+  "browser_public_query": {
+    "account_id": "csdn_d",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/171982715",
+    "status": "not_confirmed",
+    "http_status": 403,
+    "url": "https://blog.csdn.net/2601_96639854/article/details/171982715",
+    "page_title": "403 Forbidden",
+    "article_title_present": false,
+    "security_verification": false,
+    "checked_at": "2026-12-07T06:18:23.487663+00:00"
+  },
+  "missing_tags": [
+    "python",
+    "QuantDash",
+    "量化交易",
+    "股票数据",
+    "pandas"
+  ],
+  "missing_topics": [],
+  "live_recheck_warning": "Independent public-page check was not confirmed; retain submitted status and query only."
+}

@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-06",
+  "slot": "test-180000",
+  "commit": true,
+  "receipts": [
+    {
+      "article_id": "2026-12-06_test-180000_A_csdn",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "171982377",
+        "public_url": "https://blog.csdn.net/weixin_45515140/article/details/171982377",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_a/artifacts/remote-drafts/csdn-20261207055736-eb0736b7.json",
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_a",
+      "checked_at": "2026-12-07T06:05:35.503919+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_tencent-cloud",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "2804101",
+        "public_url": "https://cloud.tencent.com/developer/article/2804101",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261207055819-5fac2a5e.json",
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_a",
+      "checked_at": "2026-12-07T06:06:02.264688+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_zhihu",
+      "status": "publish_status_unknown",
+      "result": {
+        "status": "publish_status_unknown",
+        "remote_id": "2113271214064063907",
+        "public_url": "",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_a/artifacts/remote-drafts/zhihu-20261207055835-33126916.json",
+        "missing_tags": [],
+        "missing_topics": [
+          "python"
+        ]
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_a",
+      "checked_at": "2026-12-07T06:07:14.661062+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_A_juejin",
+      "status": "failed_or_unknown",
+      "exit_code": 1,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/prepare-draft.stderr\n",
+      "checked_at": "2026-12-07T06:07:18.678662+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_csdn",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "171982493",
+        "public_url": "https://blog.csdn.net/quantdash_cc/article/details/171982493",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_b/artifacts/remote-drafts/csdn-20261207055914-a2098274.json",
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_b",
+      "checked_at": "2026-12-07T06:08:06.299174+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_tencent-cloud",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "2804105",
+        "public_url": "https://cloud.tencent.com/developer/article/2804105",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_b/artifacts/remote-drafts/tencent-cloud-20261207055956-bdba103c.json",
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_b",
+      "checked_at": "2026-12-07T06:08:32.538063+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_zhihu",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "2113271622941553954",
+        "public_url": "https://zhuanlan.zhihu.com/p/2113271622941553954",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_b/artifacts/remote-drafts/zhihu-20261207060013-e5e02716.json",
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_b",
+      "checked_at": "2026-12-07T06:08:57.436992+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_B_juejin",
+      "status": "failed_or_unknown",
+      "exit_code": 1,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/prepare-draft.stderr\n",
+      "checked_at": "2026-12-07T06:09:01.271769+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_csdn",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "171982604",
+        "public_url": "https://blog.csdn.net/2601_96694965/article/details/171982604",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_c/artifacts/remote-drafts/csdn-20261207060054-c272ef49.json",
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_c",
+      "checked_at": "2026-12-07T06:09:48.255621+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_tencent-cloud",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "2804106",
+        "public_url": "https://cloud.tencent.com/developer/article/2804106",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_c/artifacts/remote-drafts/tencent-cloud-20261207060136-8c940b65.json",
+        "verification": "recovered_after_navigation",
+        "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261207T061038Z.json"
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_c",
+      "checked_at": "2026-12-07T06:10:44.819743+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_C_zhihu",
+      "status": "failed_or_unknown",
+      "exit_code": 1,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 96, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/publish-draft.stderr\n",
+      "checked_at": "2026-12-07T06:11:12.938102+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_csdn",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "171982715",
+        "public_url": "https://blog.csdn.net/2601_96639854/article/details/171982715",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_d/artifacts/remote-drafts/csdn-20261207060223-49317668.json",
+        "missing_tags": [
+          "python",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "pandas"
+        ],
+        "missing_topics": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/csdn_d",
+      "checked_at": "2026-12-07T06:11:55.428476+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_tencent-cloud",
+      "status": "published",
+      "result": {
+        "status": "published",
+        "remote_id": "2804115",
+        "public_url": "https://cloud.tencent.com/developer/article/2804115",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_d/artifacts/remote-drafts/tencent-cloud-20261207060311-8fcf8255.json",
+        "verification": "recovered_after_navigation",
+        "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261207T061247Z.json"
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/tencent_d",
+      "checked_at": "2026-12-07T06:12:55.760322+00:00"
+    },
+    {
+      "article_id": "2026-12-06_test-180000_D_juejin",
+      "status": "failed_or_unknown",
+      "exit_code": 1,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/prepare-draft.stderr\n",
+      "checked_at": "2026-12-07T06:12:59.095490+00:00"
+    }
+  ]
+}

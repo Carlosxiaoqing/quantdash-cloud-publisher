@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-06_test-180000_A_juejin",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/prepare-draft.stderr\n",
+  "checked_at": "2026-12-07T05:59:09.351852+00:00"
+}

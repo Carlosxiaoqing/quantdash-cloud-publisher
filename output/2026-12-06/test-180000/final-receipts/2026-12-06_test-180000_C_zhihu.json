@@ -1,0 +1,63 @@
+{
+  "article_id": "2026-12-06_test-180000_C_zhihu",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "A 股 K 线用 Polars 还是 pandas？从四步日线分析判断",
+  "source_key": "Sheet2:9884a50d577d9c0ade32880a2f08cdd7387ac3bc9113f335669b1a8cdb847bb6",
+  "source_row": 36,
+  "source_sheet": "Sheet2",
+  "content_sha256": "2d6e9a500d14cccbe8f8f681d6e7e60b60b889a56857b09ae7d5b79bf7b570e5",
+  "status": "draft",
+  "public_url": "",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113272043529565851/edit",
+  "final_button_clicked": false,
+  "detail": "Zhihu question search returned no selectable result",
+  "checked_at": "2026-12-07T06:16:17.040624+00:00",
+  "server_bridge_phase": "committing",
+  "native_receipt": {
+    "schema_version": 1,
+    "status": "draft",
+    "platform": "zhihu",
+    "job_id": "zhihu-20261207060153-b748b9d6",
+    "remote_id": "2113272043529565851",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113272043529565851/edit",
+    "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/artifacts/pending/zhihu-20261207060153-b748b9d6.md",
+    "sha256": "be9e6aa96488ae52b5ee5bf32a4a20350ae4bd637bca45fc565bc67a135f536c",
+    "created_at": "2026-12-07T06:02:11.119475+00:00",
+    "publish_settings_apply_at_publish": true,
+    "draft_settings_verified": false,
+    "draft_topics_verified": true,
+    "publish_session_settings_pending": true,
+    "missing_tags": [],
+    "missing_topics": [
+      "股票数据",
+      "python"
+    ],
+    "final_button_clicked": false,
+    "public_url": "",
+    "published_at": ""
+  },
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_C_zhihu",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 96, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/publish-draft.stderr\n",
+    "checked_at": "2026-12-07T06:11:12.938102+00:00"
+  },
+  "status_query": {
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "before_status": "draft",
+    "final_button_clicked": false,
+    "cli_exit_code": 0,
+    "cli_stdout": "{\n  \"status\": \"not_confirmed\",\n  \"remote_id\": \"2113272043529565851\",\n  \"public_url\": \"\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/artifacts/remote-drafts/zhihu-20261207060153-b748b9d6.json\"\n}\n",
+    "cli_stderr": "",
+    "checked_at": "2026-12-07T06:16:17.040624+00:00"
+  },
+  "browser_public_query": {},
+  "missing_tags": [],
+  "missing_topics": [
+    "股票数据",
+    "python"
+  ]
+}

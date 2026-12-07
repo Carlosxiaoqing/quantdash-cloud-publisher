@@ -1,0 +1,29 @@
+{
+  "article_id": "2026-12-06_test-180000_A_juejin",
+  "platform": "juejin",
+  "account_id": "juejin_a",
+  "title": "实现行情扫描器：用 QuantDash 区分整池和自选快照",
+  "source_key": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
+  "source_row": 34,
+  "source_sheet": "Sheet2",
+  "content_sha256": "b56e86c94ac8ec5599c11d641bba6cc1793278ca5fc126f556c9a8e5a0b0bab3",
+  "status": "failed",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "detail": "Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 50 characters\"}]",
+  "checked_at": "2026-12-07T06:07:18.678662+00:00",
+  "server_bridge_phase": null,
+  "native_receipt": {},
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_A_juejin",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_a/prepare-draft.stderr\n",
+    "checked_at": "2026-12-07T06:07:18.678662+00:00"
+  },
+  "status_query": {},
+  "browser_public_query": {},
+  "missing_tags": [],
+  "missing_topics": []
+}

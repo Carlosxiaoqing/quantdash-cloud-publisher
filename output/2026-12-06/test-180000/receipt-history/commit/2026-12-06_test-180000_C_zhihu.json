@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-06_test-180000_C_zhihu",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 96, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_c/publish-draft.stderr\n",
+  "checked_at": "2026-12-07T06:11:12.938102+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "article_id": "2026-12-06_test-180000_D_juejin",
+  "platform": "juejin",
+  "account_id": "juejin_d",
+  "title": "把 A 股行情接进模型工具链：从 JSON Schema 到结果回传",
+  "source_key": "Sheet2:f8cb42e93f04e47984d6feb60bcd4b5d97e293fefa186dda30cc0894c5bac6da",
+  "source_row": 37,
+  "source_sheet": "Sheet2",
+  "content_sha256": "263f2334bde5254fbc280ec16f8c41dbab8784906b51f6480f64d645c6b135c3",
+  "status": "failed",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "detail": "Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 50 characters\"}]",
+  "checked_at": "2026-12-07T06:12:59.095490+00:00",
+  "server_bridge_phase": null,
+  "native_receipt": {},
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_D_juejin",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_d/prepare-draft.stderr\n",
+    "checked_at": "2026-12-07T06:12:59.095490+00:00"
+  },
+  "status_query": {},
+  "browser_public_query": {},
+  "missing_tags": [],
+  "missing_topics": []
+}

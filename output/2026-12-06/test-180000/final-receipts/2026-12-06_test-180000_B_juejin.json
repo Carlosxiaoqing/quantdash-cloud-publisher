@@ -1,0 +1,29 @@
+{
+  "article_id": "2026-12-06_test-180000_B_juejin",
+  "platform": "juejin",
+  "account_id": "juejin_b",
+  "title": "为 A 股数据管道接入 Baostock 与 efinance：从字段到数据分层",
+  "source_key": "Sheet2:ae04dd60fe83236ab65d87e9c816fe3975aa246fafc87f605c621aa57627b81f",
+  "source_row": 35,
+  "source_sheet": "Sheet2",
+  "content_sha256": "067dead3fd8dc68a6c659e509b33c871afc8fad1e16f538982acf1ae81042ef1",
+  "status": "failed",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "detail": "Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 50 characters\"}]",
+  "checked_at": "2026-12-07T06:09:01.271769+00:00",
+  "server_bridge_phase": null,
+  "native_receipt": {},
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_B_juejin",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 109, in <module>\n  File \"<string>\", line 73, in run\n  File \"<string>\", line 66, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/juejin_b/prepare-draft.stderr\n",
+    "checked_at": "2026-12-07T06:09:01.271769+00:00"
+  },
+  "status_query": {},
+  "browser_public_query": {},
+  "missing_tags": [],
+  "missing_topics": []
+}

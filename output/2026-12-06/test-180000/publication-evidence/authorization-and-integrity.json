@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "batch": "test-180000",
+  "authorization": "One-time real publication explicitly authorized in this conversation, then resumed after user confirmation.",
+  "production_enabled": false,
+  "config_version": "cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+  "transport": "Tailscale HTTP CONNECT proxy:8088",
+  "ssh_destination": "ubuntu@100.119.224.76:22",
+  "host_key_alias": "111.229.157.34",
+  "strict_host_key_checking": true,
+  "host_fingerprint": "SHA256:FvYT+uB6vMYFDADty6jCcuqlmHfMSJrbQwbHhmSrRkA",
+  "original_files_sha256": {
+    "STATUS.md": "6a9cc8d17b0a3f1fe20721700173d2545e820fdcc0277d1cb0b6d507d1f6d80b",
+    "articles.json": "ef6077c16801cc1cea7bca47d62c0ca7dede1cf15e17a221e1b586e08160fbc3",
+    "articles.md": "4492ccbf50ce097b49463d5a7b3d6b39edec1b7b43af17df2d84ee9defd82dd8",
+    "inputs.json": "703879ce2977e2e85cbd35f4287b33f066fd91128a4871f86e246cda01591f2e",
+    "plan.json": "d267d17b54dd5446d3ab79f5e8918e436c7750967c1c3a7e8658f51b7701d4a0",
+    "validated.json": "38e6b74cac0c0238e4b5f0af556212580af931b6756c92cd261c3e04d5281cc1",
+    "workflow.json": "48323f976e71092752d311d12c4327bf1abd792208e61c16416ef79c05013d3f"
+  }
+}

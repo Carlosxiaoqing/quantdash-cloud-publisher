@@ -1,0 +1,70 @@
+{
+  "article_id": "2026-12-06_test-180000_A_zhihu",
+  "platform": "zhihu",
+  "account_id": "zhihu_a",
+  "title": "为什么 QuantDash 能查单只美股，却不一定能查全市场？",
+  "source_key": "Sheet2:44258907ec51f0c242a639be1a3456c1878f3ff5fdd81deb369026ba01fd4a0b",
+  "source_row": 34,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a79d207660c94655e9651e01ad5c0b37945874d406fd91fb82cfaeabc593cf5b",
+  "status": "unknown",
+  "public_url": "",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113271214064063907/edit",
+  "final_button_clicked": true,
+  "detail": "Final submission was attempted; publication has not been confirmed. Query only; do not repeat submission.",
+  "checked_at": "2026-12-07T06:15:43.772806+00:00",
+  "server_bridge_phase": "publish_status_unknown",
+  "native_receipt": {
+    "schema_version": 1,
+    "status": "publish_status_unknown",
+    "platform": "zhihu",
+    "job_id": "zhihu-20261207055835-33126916",
+    "remote_id": "2113271214064063907",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113271214064063907/edit",
+    "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_a/artifacts/pending/zhihu-20261207055835-33126916.md",
+    "sha256": "64bcafaa62ab26cb5ef58d8ee3e6e2711ee971a0056838afa082e8912bc6a3ce",
+    "created_at": "2026-12-07T05:58:55.554377+00:00",
+    "publish_settings_apply_at_publish": true,
+    "draft_settings_verified": false,
+    "draft_topics_verified": true,
+    "publish_session_settings_pending": true,
+    "missing_tags": [],
+    "missing_topics": [
+      "python"
+    ],
+    "final_button_clicked": true,
+    "public_url": "",
+    "published_at": ""
+  },
+  "commit_receipt": {
+    "article_id": "2026-12-06_test-180000_A_zhihu",
+    "status": "publish_status_unknown",
+    "result": {
+      "status": "publish_status_unknown",
+      "remote_id": "2113271214064063907",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_a/artifacts/remote-drafts/zhihu-20261207055835-33126916.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_a",
+    "checked_at": "2026-12-07T06:07:14.661062+00:00"
+  },
+  "status_query": {
+    "account_id": "zhihu_a",
+    "platform": "zhihu",
+    "before_status": "publish_status_unknown",
+    "final_button_clicked": true,
+    "cli_exit_code": 0,
+    "cli_stdout": "{\n  \"status\": \"not_confirmed\",\n  \"remote_id\": \"2113271214064063907\",\n  \"public_url\": \"\",\n  \"receipt_file\": \"/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-06/test-180000/zhihu_a/artifacts/remote-drafts/zhihu-20261207055835-33126916.json\"\n}\n",
+    "cli_stderr": "",
+    "checked_at": "2026-12-07T06:15:43.772806+00:00"
+  },
+  "browser_public_query": {},
+  "missing_tags": [],
+  "missing_topics": [
+    "python"
+  ]
+}
