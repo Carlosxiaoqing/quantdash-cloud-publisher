@@ -1,14 +1,14 @@
 {
   "standard": "full-source-r1",
-  "status": "in_progress",
-  "reviewed_at": "2026-12-07T21:40:44.527838+00:00",
-  "articles": 14,
+  "status": "passed",
+  "reviewed_at": "2026-12-07T21:52:20.778404+00:00",
+  "articles": 22,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 51,
-  "bash_blocks_syntax_checked": 17,
+  "python_blocks_syntax_checked": 74,
+  "bash_blocks_syntax_checked": 27,
   "json_blocks_syntax_checked": 2,
-  "text_blocks_preserved": 3,
+  "text_blocks_preserved": 5,
   "live_article_code_executed": false,
   "reviews": [
     {
@@ -190,12 +190,12 @@
     },
     {
       "article_id": "2026-12-08_1300_D_csdn",
-      "content_sha256": "2de21ddc02b32a1eca90f49c2935e376bdc24d53c487a43280929fe33a56fb3a",
+      "content_sha256": "823535cc901edaae948c4374606b81d59eda5bafef67a95f3cfd7a49a4e3efe2",
       "source_body_sha256": "b52ee91c72a298004fdc29a503044b08b820a470fd6ba83fb03d29f0f9d2b328",
       "source_sheet": "Sheet2",
       "source_row": 58,
       "source_chars": 2749,
-      "article_chars": 5140,
+      "article_chars": 5277,
       "source_faq_count": 4,
       "article_faq_count": 4,
       "editorial_status": "passed",
@@ -206,7 +206,7 @@
         "结构化统计交叙述模块、JSON落盘",
         "10%/20%/5%制度差异、instruments限价与四组FAQ"
       ],
-      "technical_notes": "缺失涨跌幅单列，不把工作日当交易日或请求日期当行情日期；10%阈值不称精确涨跌停；只构造提示和存档函数，未调用模型或创建定时器；与早期纯统计题区分为Agent叙述约束和可审计事实链路。"
+      "technical_notes": "缺失涨跌幅单列，不把工作日当交易日或请求日期当行情日期；10%阈值不称精确涨跌停；只构造提示和存档函数，未调用模型或创建定时器；与早期纯统计题区分为Agent叙述约束和可审计事实链路。 最后复核将字段存在性检查提前到证券索引之前；证券缺失、重复和无限涨跌幅显式处理。"
     },
     {
       "article_id": "2026-12-08_1300_D_tencent-cloud",
@@ -287,6 +287,169 @@
         "四组FAQ完整覆盖"
       ],
       "technical_notes": "区分中间schema与原生MCP注册，不称完整或官方server；对MA20增加业务最小请求20、空样本与非JSON数字处理；协议官方路径本次不可读取，未杜撰注册字段或部署实现；与旧两函数示例区分为三类摘要及输出契约。"
+    },
+    {
+      "article_id": "2026-12-08_1500_B_csdn",
+      "content_sha256": "fcdf9e2fbc5f1fcafef407d89aae099e0fe075d4192962d7865976a16959b5da",
+      "source_body_sha256": "e3d3b7455d3814714426f6dafcdae67e1e91175dff0aa1e49ff6add0ef11d833",
+      "source_sheet": "Sheet2",
+      "source_row": 61,
+      "source_chars": 3211,
+      "article_chars": 6448,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "自然语言需求、固定接口契约与全部预期字段",
+        "250日600519.SH前复权与MA5/MA20",
+        "完整数据检查、收盘信号下一开盘执行",
+        "闭合账本、未平仓估值、同区间买入持有比较",
+        "shift用途、复权、短样本核验、四项显式FAQ"
+      ],
+      "technical_notes": "修正仅复乘已平仓交易漏掉期末头寸的问题，完整现金/数量账本与同起点基准；明确j-1收盘在j开盘已知，不能再机械延迟一次。示例允许碎股、对称费率默认0、无滑点及可成交性模型；日期统一格式假设已披露。未实际取数、未运行策略、无实测收益或免费权限承诺。"
+    },
+    {
+      "article_id": "2026-12-08_1500_B_tencent-cloud",
+      "content_sha256": "c3fc800d086b899da54dd6f00538352f6b9c7bb9284b82220ef74f06c8f82394",
+      "source_body_sha256": "594532036ff0dd9a5ff6379cbda747a95db01353799d94046920e7f32093890b",
+      "source_sheet": "腾讯云",
+      "source_row": 47,
+      "source_chars": 3216,
+      "article_chars": 5657,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "EMV距离/阻力/等价公式及量纲",
+        "250日forward、14/9/1e5参数表",
+        "NaN、零量、零振幅与23根理论预热和40根建议",
+        "20期窗口提示与五标的60日batch完整代码",
+        "单位、复权限制、四项显式FAQ"
+      ],
+      "technical_notes": "将原直接除零改为有效性掩码，零振幅/零量保留NaN；最早23根产生14+9平滑，未将缺失当零。负EMV不直接证明滞涨，20期高点不等于已确认背离，未虚构资金流或回测。A股volume手为所给材料口径，跨市场须核对。未执行联网行情或筛选。"
+    },
+    {
+      "article_id": "2026-12-08_1500_B_zhihu",
+      "content_sha256": "d9d5c423e5fbd8204ab6a8f03e144c907806949764a6edeb9c175eed06ec9355",
+      "source_body_sha256": "e3d3b7455d3814714426f6dafcdae67e1e91175dff0aa1e49ff6add0ef11d833",
+      "source_sheet": "Sheet2",
+      "source_row": 61,
+      "source_chars": 3211,
+      "article_chars": 6272,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "自然语言需求、固定接口契约与全部预期字段",
+        "250日600519.SH前复权与MA5/MA20",
+        "完整数据检查、收盘信号下一开盘执行",
+        "闭合账本、未平仓估值、同区间买入持有比较",
+        "shift用途、复权、短样本核验、四项显式FAQ"
+      ],
+      "technical_notes": "修正仅复乘已平仓交易漏掉期末头寸的问题，完整现金/数量账本与同起点基准；明确j-1收盘在j开盘已知，不能再机械延迟一次。示例允许碎股、对称费率默认0、无滑点及可成交性模型；日期统一格式假设已披露。未实际取数、未运行策略、无实测收益或免费权限承诺。"
+    },
+    {
+      "article_id": "2026-12-08_1500_C_csdn",
+      "content_sha256": "f687d92676333a0de989c9b56237b1bdf30276355c9cbc0feb6c23e056b377f9",
+      "source_body_sha256": "1ba4fc2614812723c4fffbf9988d6a39417a09b8b2c967266275b3cda4d9da46",
+      "source_sheet": "Sheet2",
+      "source_row": 66,
+      "source_chars": 2688,
+      "article_chars": 4843,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "AttributeError、KeyError与空表区别，升级/函数/参数/限频排查",
+        "完整环境诊断和DataFrame检查代码",
+        "全部对照维度与非行情保留边界",
+        "250日forward、SDK环境变量和显式Key形式",
+        "三类类型化异常、code/status_code、代码后缀与单位复权",
+        "四项显式FAQ"
+      ],
+      "technical_notes": "修正has no attribute一概归因上游、空表一概限流、只能等升级以及商业API绝不受第三方变化影响等绝对断言。继承用户确认相同产品的异常类型功能，不猜新方法；安全日志只输出类别和结构化代码。宏观/行业/资金流/财务/龙虎榜不承诺替代。未实际安装、取数、升级或测试服务可用性。"
+    },
+    {
+      "article_id": "2026-12-08_1500_C_tencent-cloud",
+      "content_sha256": "da55b791db6abbe992cb2e70041a3836ecc5cad09ff54888e4a696bfbaf38db8",
+      "source_body_sha256": "a6c0c4a010b9a68718f407b1a7bee1da1c4c89f02bd8da7f94b95d10e9f61489",
+      "source_sheet": "腾讯云",
+      "source_row": 48,
+      "source_chars": 3536,
+      "article_chars": 7174,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500日forward、OHLC校验及完整SAR递推",
+        "0.02/0.20和初始化/更新顺序边界",
+        "收盘状态shift1下一开盘、多头或空仓",
+        "现金数量账本、费用、期末持仓估值和同起点基准",
+        "总收益/252日年化/含初始锚点最大回撤/已平仓次数",
+        "A股T+1/整手/涨跌停/滑点/震荡/ADX与四项FAQ"
+      ],
+      "technical_notes": "保留来源自定义SAR初始上涨与先更新EP再翻转顺序，不声称等同全部指标库；披露日线无法判断盘中高低先后。修正原开盘到开盘收益与收盘基准错位、末期缺失估值和订单数除二的歧义；用连续现金/数量账本，基准同起点成本。0.0013仅对称费用假设非真实税费。只作静态语法检查，未执行回测。"
+    },
+    {
+      "article_id": "2026-12-08_1500_C_zhihu",
+      "content_sha256": "42adc5ea7ed6150af4c8d2ea106507316d599b2f88d746f3abca1a0090dae020",
+      "source_body_sha256": "1ba4fc2614812723c4fffbf9988d6a39417a09b8b2c967266275b3cda4d9da46",
+      "source_sheet": "Sheet2",
+      "source_row": 66,
+      "source_chars": 2688,
+      "article_chars": 4759,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "AttributeError、KeyError与空表区别，升级/函数/参数/限频排查",
+        "完整环境诊断和DataFrame检查代码",
+        "全部对照维度与非行情保留边界",
+        "250日forward、SDK环境变量和显式Key形式",
+        "三类类型化异常、code/status_code、代码后缀与单位复权",
+        "四项显式FAQ"
+      ],
+      "technical_notes": "修正has no attribute一概归因上游、空表一概限流、只能等升级以及商业API绝不受第三方变化影响等绝对断言。继承用户确认相同产品的异常类型功能，不猜新方法；安全日志只输出类别和结构化代码。宏观/行业/资金流/财务/龙虎榜不承诺替代。未实际安装、取数、升级或测试服务可用性。"
+    },
+    {
+      "article_id": "2026-12-08_1500_D_csdn",
+      "content_sha256": "18edc1668a24708281b312d187612c8bfd0c99c82eaaf62d8671a7e1cb15d79c",
+      "source_body_sha256": "0e53165f5766b3ee5d3020eb033777c2aab99f26aed5f493757356f4d43bdf47",
+      "source_sheet": "Sheet2",
+      "source_row": 67,
+      "source_chars": 2414,
+      "article_chars": 5252,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "Tushare频次/积分与客户端错误形式边界",
+        "指数退避+jitter、默认3/关闭0/示例5与timeout30",
+        "5只股票250日forward、max_workers5完整代码",
+        "批量容器规范化、缺失标的及安全结构化异常",
+        "限速/总预算/分块隔离/非行情保留与四项FAQ"
+      ],
+      "technical_notes": "修正来源batch返回注释与其他来源dict不一致，显式支持dict或含symbol的DataFrame并验证结构，不声称当前版本已运行；分块隔离不等于完整成功。内置重试不免除速率控制，429不能代表全部Tushare限频提示；不叠无限重试。继承用户确认产品相同的SDK参数及异常功能，未实际联网调用、未验证当前套餐默认行为。"
+    },
+    {
+      "article_id": "2026-12-08_1500_D_tencent-cloud",
+      "content_sha256": "b07f26c68e83e0e0721e6df0c3cceab2a9803101660d42e06d4fb2057284daaa",
+      "source_body_sha256": "d830bf6982c763dedbdbb8bb392ecc196601d0798bc8e9083ba7a7f8e684a552",
+      "source_sheet": "腾讯云",
+      "source_row": 49,
+      "source_chars": 3060,
+      "article_chars": 6075,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "11个预期字段、OHLCV/amount单位表与3根forward展示",
+        "手乘100、元/万元/亿元与非零量额均价完整代码",
+        "none/forward各1根同日对齐、三种复权表",
+        "收益/振幅前收盘、亿元成交额与NaN",
+        "停牌/分钟段量额/聚合/跨市场单位及五项FAQ"
+      ],
+      "technical_notes": "修正拿原始量额均价验证复权OHLC、close×量当精确成交额、有公司行动就必定最新前复权不同等错误。均价使用none3根，显式零量/NaN和同日期对齐；最新锚点可相同。volume手与amount元限制为所给A股接口契约，不外推所有市场；未声称实测、未运行取数。"
     }
   ]
 }

@@ -42,7 +42,7 @@
 
 ## 自动任务与执行边界
 
-计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次自动运行尚未发生，不把保存成功当成端到端自动执行通过。任务启动可能有延迟，不承诺秒级准点。
+计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次05:00自动生成已于12月8日实际执行完成，22篇归档通过；13:00/15:00首次自动发布尚未发生，不能把生成完成当发布链路已通过。任务启动可能有延迟，不承诺秒级准点。
 
 `production_enabled=false` 保留；本轮由匹配日期及批次的 `authorized_test_batch` 授权，执行后已清空并保存authorization-executed.json，不能重复使用。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
 
@@ -54,4 +54,6 @@
 
 ## 2026-12-08首次自动生成任务
 
-05:00任务已实际进入本会话，当前选定实例Running且配置版本匹配最新发布版本。先保存并推送12月7日收据、标题复用问题与排重修复，再恢复/生成output/2026-12-08/的22篇。本轮只生成归档，不创建草稿、不提交。实际完成度和检查点见当天STATUS.md；尚未完成不能写22篇已交付。
+05:00任务已实际执行完成：`output/2026-12-08/`完整稿22/22篇、16条来源，full-source-r1及render通过，69项仓库测试通过。正文3638–7174字符、91组FAQ；74块Python、27块Shell、2块JSON静态检查通过，5块text保留，未执行联网示例或模型调用。原表SHA-256保持不变，台账与标记副本已更新。实例Running且配置版本与最新发布一致，证据在当天environment-schedule-check.json。
+
+本次平台草稿0、提交尝试0，无发布收据，不提前跑publish；13:00/15:00任务尚未首次执行。后续先读当天STATUS.md、articles.md、quality-review.json及generation-validation.json，恢复固定plan，不重抽来源。全部掘金和知乎D仍禁用，production_enabled=false。12月7日知乎A的未知最终结果与主题复用审计属于历史待核，不能因此自动重投或补发。

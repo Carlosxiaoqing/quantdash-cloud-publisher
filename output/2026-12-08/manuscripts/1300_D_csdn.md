@@ -54,13 +54,17 @@ import pandas as pd
 qd = QuantDash()
 q = qd.quotes.get(universes="CN_Stock", to_dataframe=True)
 change_column = "ext.change_pct"
-if q.empty or q["symbol"].duplicated().any():
-    raise ValueError("快照为空或证券重复，不能直接统计")
+if q is None or q.empty:
+    raise ValueError("快照为空，不能直接统计")
 required = {"symbol", change_column}
 if not required.issubset(q.columns):
     raise ValueError("快照缺少证券或涨跌幅字段")
+if q["symbol"].isna().any() or q["symbol"].duplicated().any():
+    raise ValueError("证券代码缺失或重复，不能直接统计")
 
-change = pd.to_numeric(q[change_column], errors="coerce")
+change = pd.to_numeric(q[change_column], errors="coerce").replace(
+    [float("inf"), float("-inf")], float("nan")
+)
 valid = change.notna()
 up = int((change > 0).sum())
 down = int((change < 0).sum())

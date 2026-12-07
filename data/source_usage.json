@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:18:11.067551+00:00",
+  "updated_at": "2026-12-07T21:52:21.272366+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -715,7 +715,7 @@
           "article_id": "2026-12-08_1300_C_tencent-cloud",
           "account_id": "tencent_c",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -737,7 +737,7 @@
           "article_id": "2026-12-08_1300_D_tencent-cloud",
           "account_id": "tencent_d",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -759,7 +759,7 @@
           "article_id": "2026-12-08_1500_A_tencent-cloud",
           "account_id": "tencent_a",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -781,7 +781,7 @@
           "article_id": "2026-12-08_1500_B_tencent-cloud",
           "account_id": "tencent_b",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -803,7 +803,7 @@
           "article_id": "2026-12-08_1500_C_tencent-cloud",
           "account_id": "tencent_c",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -825,7 +825,7 @@
           "article_id": "2026-12-08_1500_D_tencent-cloud",
           "account_id": "tencent_d",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -3310,14 +3310,14 @@
           "article_id": "2026-12-08_1300_C_csdn",
           "account_id": "csdn_c",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         },
         {
           "article_id": "2026-12-08_1300_C_zhihu",
           "account_id": "zhihu_c",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -3339,7 +3339,7 @@
           "article_id": "2026-12-08_1300_D_csdn",
           "account_id": "csdn_d",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -3375,14 +3375,14 @@
           "article_id": "2026-12-08_1500_A_csdn",
           "account_id": "csdn_a",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         },
         {
           "article_id": "2026-12-08_1500_A_zhihu",
           "account_id": "zhihu_a",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -3404,14 +3404,14 @@
           "article_id": "2026-12-08_1500_B_csdn",
           "account_id": "csdn_b",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         },
         {
           "article_id": "2026-12-08_1500_B_zhihu",
           "account_id": "zhihu_b",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -3489,14 +3489,14 @@
           "article_id": "2026-12-08_1500_C_csdn",
           "account_id": "csdn_c",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         },
         {
           "article_id": "2026-12-08_1500_C_zhihu",
           "account_id": "zhihu_c",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],
@@ -3518,7 +3518,7 @@
           "article_id": "2026-12-08_1500_D_csdn",
           "account_id": "csdn_d",
           "batch_path": "output/2026-12-08",
-          "article_status": "reserved",
+          "article_status": "generated",
           "publication_status": "not_submitted"
         }
       ],

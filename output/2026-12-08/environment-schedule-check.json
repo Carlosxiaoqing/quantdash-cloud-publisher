@@ -1,0 +1,104 @@
+{
+  "checked_at_utc": "2026-12-07 21:53:32 UTC",
+  "environment": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "failure": null,
+    "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+    "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+    "versions_match": true,
+    "runtime_variables": [
+      {
+        "environment_variable": "PUBLISH_SSH_HOST",
+        "optional": false,
+        "state": "ready"
+      },
+      {
+        "environment_variable": "PUBLISH_SSH_USER",
+        "optional": false,
+        "state": "ready"
+      },
+      {
+        "environment_variable": "PUBLISH_SSH_PORT",
+        "optional": false,
+        "state": "ready"
+      },
+      {
+        "environment_variable": "PUBLISH_SSH_USE_VPN_PROXY",
+        "optional": false,
+        "state": "ready"
+      },
+      {
+        "environment_variable": "PUBLISH_SSH_HOST_KEY_ALIAS",
+        "optional": false,
+        "state": "ready"
+      },
+      {
+        "environment_variable": "PUBLISH_SSH_PRIVATE_KEY_B64",
+        "optional": false,
+        "state": "ready"
+      },
+      {
+        "environment_variable": "PUBLISH_SSH_KNOWN_HOSTS",
+        "optional": false,
+        "state": "ready"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "Automation_cead9371db888191a298b04a99ae89f3",
+      "title": "QuantDash 下午发布 11 篇",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "next_run_time": "2026-12-08T15:00:00+08:00",
+      "last_run_time": null,
+      "environment_selection": "inherited",
+      "environments": [
+        {
+          "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+          "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+          "cwd": "/workspace",
+          "displayName": "quantdash-cloud-publisher"
+        }
+      ]
+    },
+    {
+      "id": "Automation_8e1c27d569288191bf0068a91ee66409",
+      "title": "QuantDash 午间发布 11 篇",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "next_run_time": "2026-12-08T13:00:00+08:00",
+      "last_run_time": null,
+      "environment_selection": "inherited",
+      "environments": [
+        {
+          "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+          "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+          "cwd": "/workspace",
+          "displayName": "quantdash-cloud-publisher"
+        }
+      ]
+    },
+    {
+      "id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+      "title": "QuantDash 每日完整稿生成",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "next_run_time": "2026-12-09T05:00:00+08:00",
+      "last_run_time": "2026-12-07T20:59:52.035084+00:00",
+      "environment_selection": "inherited",
+      "environments": [
+        {
+          "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+          "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+          "cwd": "/workspace",
+          "displayName": "quantdash-cloud-publisher"
+        }
+      ]
+    }
+  ],
+  "scheduled_tasks_created_or_changed_in_this_run": false,
+  "ssh_connectivity_checked_in_this_generation_run": false
+}

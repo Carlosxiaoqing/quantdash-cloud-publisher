@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "timezone": "Asia/Shanghai",
   "start_date": "2026-12-08",
   "target_articles_per_day": 22,
   "old_dot_tasks_stopped": "user_confirmed_2026-12-07",
-  "environment_inheritance": "verified by automations.peek: all three inherit the selected quantdash-cloud-publisher environment and /workspace; first scheduled execution not yet observed",
+  "environment_inheritance": "2026-12-08 automations.peek回读：三项任务均继承选定quantdash-cloud-publisher环境及/workspace；05:00生成已实际执行并完成，13:00/15:00首次发布尚未执行。",
   "tasks": [
     {
       "id": "Automation_cead9371db888191a298b04a99ae89f3",
@@ -77,8 +77,8 @@
       "thread_id": "6b16409d-6fd0-83ea-bc8a-26b1d60a6092",
       "is_self_owned_automation": true,
       "default_timezone": "Asia/Shanghai",
-      "next_run_time": "2026-12-08T05:00:00+08:00",
-      "last_run_time": null,
+      "next_run_time": "2026-12-09T05:00:00+08:00",
+      "last_run_time": "2026-12-07T20:59:52.035084+00:00",
       "updated_at": "2026-12-07T10:36:33.473048+00:00",
       "environment_selection": "inherited",
       "environments": [
@@ -90,5 +90,6 @@
         }
       ]
     }
-  ]
+  ],
+  "last_generation_evidence": "output/2026-12-08/generation-run.json"
 }

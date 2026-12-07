@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "articles": 22,
+  "slots": {
+    "13:00": 11,
+    "15:00": 11
+  },
+  "groups": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 4
+  },
+  "platforms": {
+    "csdn": 8,
+    "tencent-cloud": 8,
+    "zhihu": 6
+  },
+  "source_records": 16,
+  "source_sheets": {
+    "Sheet2": 8,
+    "腾讯云": 8
+  },
+  "source_titles_unique_across_sheets": true,
+  "no_prior_source_key_reuse": true,
+  "no_prior_normalized_title_reuse": true,
+  "semantic_topic_note": "标题与来源排重已通过；同属量化/AI等领域不代表语义完全无重叠，编辑区分具体问题与新增内容。相似度仅辅助，见topic-similarity-review.json。",
+  "article_account_mapping_matches_config": true,
+  "source_bodies_match_original_workbook": true,
+  "source_and_content_hashes_match": true,
+  "source_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+  "source_workbook_unchanged": true,
+  "plan_sha256": "296344bb6447ce18bed860c7e4bea0d0b0112947c9d4c8c2c81574609415872d",
+  "manuscript_min_chars": 3638,
+  "manuscript_max_chars": 7174,
+  "explicit_faq_total": 91,
+  "python_blocks_syntax_checked": 74,
+  "bash_blocks_syntax_checked": 27,
+  "json_blocks_syntax_checked": 2,
+  "text_blocks_preserved": 5,
+  "article_code_executed": false,
+  "model_cli_or_paid_api_called": false,
+  "platform_drafts_created": 0,
+  "platform_submissions_attempted": 0,
+  "ssh_used_in_this_generation_run": false,
+  "production_enabled": false,
+  "tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 69,
+    "failed": 0
+  },
+  "remaining_generation_items": [],
+  "checked_at_utc": "2026-12-07T21:54:26.907059+00:00"
+}
