@@ -77,7 +77,11 @@ def load_sources(book):
 
 def build_plan(date, cfg, sources, used, test=False):
     date = date_value(date)
-    needed = 4 if test else 8
+    disabled = set(cfg.get('disabled_platforms', []))
+    groups = {g: [p for p in platforms if p not in disabled]
+              for g, platforms in cfg['groups'].items()}
+    groups = {g: platforms for g, platforms in groups.items() if platforms}
+    needed = len(groups) * len(cfg['publish_slots'])
     queues = {}
     for sheet in ('腾讯云', 'Sheet2'):
         seen = set(used)
@@ -91,7 +95,7 @@ def build_plan(date, cfg, sources, used, test=False):
         queues[sheet] = iter(queue)
     assignments, inputs, articles = [], {}, []
     for slot in cfg['publish_slots']:
-        for group, platforms in cfg['groups'].items():
+        for group, platforms in groups.items():
             shared = next(queues['Sheet2'])
             tencent = next(queues['腾讯云'])
             for source in (shared, tencent):
@@ -105,7 +109,7 @@ def build_plan(date, cfg, sources, used, test=False):
                                  'account_id': account_id(platform, group),
                                  'source_key': source['source_key'], 'source_row': source['row'],
                                  'source_sheet': source['sheet'], 'source_title': source['title']})
-    count = 14 if test else 28
+    count = sum(len(platforms) for platforms in groups.values()) * len(cfg['publish_slots'])
     if len(articles) != count:
         raise ValueError(f'Expected {count} articles, got {len(articles)}')
     return {'date': date, 'kind': 'test' if test else 'daily', 'expected_articles': count,
@@ -183,10 +187,10 @@ def prepare(root, date, preview=False, batch=None):
             'articles': len(plan['articles']), 'source_records': len(inputs), 'directory': str(out)}
 
 
-def validate_articles(plan, value):
+def validate_articles(plan, value, disabled_platforms=()):
     articles = value.get('articles', []) if isinstance(value, dict) else value
     expected = {a['article_id']: a for a in plan['articles']}
-    count = 14 if plan.get('kind') == 'test' else 28
+    count = plan.get('expected_articles', 14 if plan.get('kind') == 'test' else 28)
     if len(expected) != count or len(articles) != count:
         raise ValueError(f'This plan must contain exactly {count} articles')
     indexed, hashes = {}, set()
@@ -197,7 +201,8 @@ def validate_articles(plan, value):
         for field in ('title', 'summary', 'body_markdown'):
             if not isinstance(a.get(field), str) or not a[field].strip():
                 raise ValueError(f'{aid}: empty {field}')
-        if expected[aid]['platform'] == 'juejin' and len(a['summary'].strip()) < 50:
+        if (expected[aid]['platform'] == 'juejin' and 'juejin' not in disabled_platforms
+                and len(a['summary'].strip()) < 50):
             raise ValueError(f'{aid}: Juejin summary must contain at least 50 characters')
         body = a['body_markdown'].strip()
         if len(body) < 1000 or len(a['summary']) > 200 or not 8 <= len(a['title']) <= 80:
@@ -325,7 +330,7 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
             raise ValueError('Invalid revision for one-time batch')
         day = day / 'revisions' / revision
     # Revalidate source text each time; never trust a stale validated.json.
-    articles = validate_articles(read_json(day / 'plan.json'), read_json(day / 'articles.json'))
+    articles = validate_articles(read_json(day / 'plan.json'), read_json(day / 'articles.json'), cfg.get('disabled_platforms', []))
     if revision:
         authorization = read_json(day / 'revision-manifest.json')
         authorized_ids = authorization.get('authorized_article_ids', [])
@@ -345,6 +350,21 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
             prior = read_json(original_day / 'final-receipts' / (aid + '.json'))
             if prior.get('status') not in ('failed', 'draft') or prior.get('final_button_clicked') is not False:
                 raise ValueError(f'{aid}: predecessor was submitted or uncertain; query only')
+    receipts, active = [], []
+    for article in articles:
+        if article['slot'] != slot:
+            continue
+        if article['platform'] in cfg.get('disabled_platforms', []):
+            receipt = {'article_id': article['article_id'], 'status': 'platform_disabled',
+                       'detail': '用户已停用该平台；不创建草稿、不提交，历史收据保留。',
+                       'checked_at': dt.datetime.now(dt.timezone.utc).isoformat()}
+            write_json(day / 'policy-skips' / (article['article_id'] + '.json'), receipt)
+            receipts.append(receipt)
+        else:
+            active.append(article)
+    result = {'date': date, 'slot': slot, 'commit': commit, 'revision_id': revision, 'receipts': receipts}
+    if not active:
+        return result
     host = os.getenv('PUBLISH_SSH_HOST', '111.229.157.34')
     user = os.getenv('PUBLISH_SSH_USER', 'ubuntu')
     port = os.getenv('PUBLISH_SSH_PORT', '22')
@@ -352,12 +372,9 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
         raise ValueError('Invalid SSH destination')
     bridge = (root / 'scripts/remote_bridge.py').read_text()
     command = shlex.join([cfg['remote_python'], '-c', bridge])
-    receipts = []
     with ssh_files() as (identity, known):
         ssh = ssh_command(identity, known, host, user, port, command)
-        for article in articles:
-            if article['slot'] != slot:
-                continue
+        for article in active:
             pause_file = root / 'config/account-pauses.json'
             pauses = read_json(pause_file).get('accounts', {}) if pause_file.exists() else {}
             paused = pauses.get(article['account_id'], {})
@@ -385,7 +402,7 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
             receipt['checked_at'] = dt.datetime.now(dt.timezone.utc).isoformat()
             write_json(day / 'receipts' / (article['article_id'] + '.json'), receipt)
             receipts.append(receipt)
-    return {'date': date, 'slot': slot, 'commit': commit, 'revision_id': revision, 'receipts': receipts}
+    return result
 
 
 def main():

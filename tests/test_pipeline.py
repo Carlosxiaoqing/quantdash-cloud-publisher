@@ -27,29 +27,37 @@ class PipelineTests(unittest.TestCase):
                               for i, a in enumerate(self.plan['articles'])]}
 
     def test_counts_and_disabled_accounts(self):
-        self.assertEqual(len(self.plan['articles']), 28)
+        self.assertEqual(len(self.plan['articles']), 22)
         self.assertEqual(len(self.inputs), 16)
         ids = {a['account_id'] for a in self.plan['articles']}
         self.assertNotIn('juejin_c', ids)
         self.assertNotIn('zhihu_d', ids)
-        self.assertIn('juejin_d', ids)
+        self.assertFalse(any(x.startswith('juejin_') for x in ids))
         for slot in ('13:00', '15:00'):
-            self.assertEqual(sum(a['slot'] == slot for a in self.plan['articles']), 14)
+            self.assertEqual(sum(a['slot'] == slot for a in self.plan['articles']), 11)
 
     def test_shared_source_and_tencent_separation(self):
         batch = [a for a in self.plan['articles'] if a['group'] == 'A' and a['slot'] == '13:00']
         self.assertEqual(len({a['source_key'] for a in batch if a['platform'] != 'tencent-cloud'}), 1)
         self.assertTrue(next(a for a in batch if a['platform'] == 'tencent-cloud')['source_key'].startswith('腾讯云:'))
 
-    def test_one_time_batch_is_four_groups_fourteen_articles(self):
+    def test_one_time_batch_is_four_groups_eleven_articles(self):
         cfg = {**self.cfg, 'publish_slots': ['test-180000']}
         plan, inputs = p.build_plan('2026-12-06', cfg, self.sources, set(), test=True)
-        self.assertEqual(len(plan['articles']), 14)
+        self.assertEqual(len(plan['articles']), 11)
         self.assertEqual(len(inputs), 8)
-        value = self.articles()['articles'][:14]
+        value = self.articles()['articles'][:11]
         for a, expected in zip(value, plan['articles']):
             a['article_id'] = expected['article_id']
-        self.assertEqual(len(p.validate_articles(plan, value)), 14)
+        self.assertEqual(len(p.validate_articles(plan, value)), 11)
+
+    def test_disabled_platform_is_excluded_even_from_stale_group_configuration(self):
+        cfg = copy.deepcopy(self.cfg)
+        for platforms in cfg['groups'].values():
+            platforms.append('juejin')
+        plan, _ = p.build_plan('2026-12-07', cfg, self.sources, set())
+        self.assertEqual(len(plan['articles']), 22)
+        self.assertFalse(any(a['platform'] == 'juejin' for a in plan['articles']))
 
     def test_test_batch_sources_are_reserved_and_preview_is_not(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -84,6 +92,12 @@ class PipelineTests(unittest.TestCase):
             p.validate_articles(self.plan, value)
 
     def test_juejin_summary_requirement_checked_before_delivery(self):
+        # Historical plans retain their original IDs and validation behavior.
+        cfg = copy.deepcopy(self.cfg)
+        cfg['disabled_platforms'] = []
+        for group in ('A', 'B', 'D'):
+            cfg['groups'][group].append('juejin')
+        self.plan, _ = p.build_plan('2026-12-07', cfg, self.sources, set())
         value = self.articles()
         index = next(i for i, a in enumerate(self.plan['articles']) if a['platform'] == 'juejin')
         value['articles'][index]['summary'] = '摘' * 49
@@ -112,7 +126,7 @@ class PipelineTests(unittest.TestCase):
     def test_output_is_group_then_slot_order(self):
         articles = p.validate_articles(self.plan, self.articles())
         text = p.markdown('2026-12-07', articles)
-        self.assertEqual(text.count('<!-- article:'), 28)
+        self.assertEqual(text.count('<!-- article:'), 22)
         self.assertLess(text.index('## A组'), text.index('## B组'))
         self.assertLess(text.index('2026-12-07_1500_A_csdn'), text.index('2026-12-07_1300_B_csdn'))
 

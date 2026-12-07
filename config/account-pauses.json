@@ -2,17 +2,33 @@
   "accounts": {
     "juejin_a": {
       "publication_blocked": true,
-      "reason": "本次修订稿在掘金创作者后台显示审核未通过，暂停该账号自动发文，不自动重投。",
+      "reason": "用户明确停用稀土掘金全部账号，后续不再生成或发送掘金文章。",
       "article_id": "2026-12-06_test-180000_A_juejin",
       "revision_id": "2026-12-07-r1",
-      "paused_at": "2026-12-07T09:09:46.608348+00:00"
+      "paused_at": "2026-12-07T10:06:07.587643+00:00",
+      "previous_reason": "本次修订稿在掘金创作者后台显示审核未通过，暂停该账号自动发文，不自动重投。",
+      "disabled_by_user": true
     },
     "juejin_b": {
       "publication_blocked": true,
-      "reason": "本次修订稿在掘金创作者后台显示审核未通过，暂停该账号自动发文，不自动重投。",
+      "reason": "用户明确停用稀土掘金全部账号，后续不再生成或发送掘金文章。",
       "article_id": "2026-12-06_test-180000_B_juejin",
       "revision_id": "2026-12-07-r1",
-      "paused_at": "2026-12-07T09:09:46.608362+00:00"
+      "paused_at": "2026-12-07T10:06:07.587643+00:00",
+      "previous_reason": "本次修订稿在掘金创作者后台显示审核未通过，暂停该账号自动发文，不自动重投。",
+      "disabled_by_user": true
+    },
+    "juejin_c": {
+      "publication_blocked": true,
+      "reason": "用户明确停用稀土掘金全部账号，后续不再生成或发送掘金文章。",
+      "disabled_by_user": true,
+      "paused_at": "2026-12-07T10:06:07.587643+00:00"
+    },
+    "juejin_d": {
+      "publication_blocked": true,
+      "reason": "用户明确停用稀土掘金全部账号，后续不再生成或发送掘金文章。",
+      "disabled_by_user": true,
+      "paused_at": "2026-12-07T10:06:07.587643+00:00"
     }
   }
 }

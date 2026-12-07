@@ -49,9 +49,11 @@ def assert_revision_eligible(account_root, revision_root, previous_sha256):
 def run(payload):
     a = payload['article']
     platform, account = a['platform'], a['account_id']
-    groups = {'A': {'csdn', 'tencent-cloud', 'zhihu', 'juejin'},
-              'B': {'csdn', 'tencent-cloud', 'zhihu', 'juejin'},
-              'C': {'csdn', 'tencent-cloud', 'zhihu'}, 'D': {'csdn', 'tencent-cloud', 'juejin'}}
+    if platform == 'juejin':
+        raise ValueError('Juejin publication disabled by user; no draft or submission permitted')
+    groups = {'A': {'csdn', 'tencent-cloud', 'zhihu'},
+              'B': {'csdn', 'tencent-cloud', 'zhihu'},
+              'C': {'csdn', 'tencent-cloud', 'zhihu'}, 'D': {'csdn', 'tencent-cloud'}}
     group = a['group']
     if group not in groups or platform not in groups[group]:
         raise ValueError('Account excluded from the confirmed group matrix')

@@ -18,6 +18,11 @@ bridge = module('revision_bridge', ROOT / 'scripts/remote_bridge.py')
 
 
 class RemoteRevisionGuardTests(unittest.TestCase):
+    def test_disabled_juejin_stops_before_filesystem_or_subprocess(self):
+        with patch.object(bridge.subprocess, 'run') as run, self.assertRaisesRegex(ValueError, 'disabled by user'):
+            bridge.run({'article': {'platform': 'juejin', 'account_id': 'juejin_d'}})
+        run.assert_not_called()
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
@@ -80,7 +85,11 @@ class TargetedRevisionPublicationTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name);self.date='2026-12-06';self.batch='test-180000';self.revision='2026-12-07-r1'
-        cfg=p.read_json(ROOT/'config/workflow.json');p.write_json(self.root/'config/workflow.json',cfg)
+        # Exercise the archived fourteen-article authorization independently of current policy.
+        cfg=p.read_json(ROOT/'config/workflow.json')
+        cfg['disabled_platforms']=[]
+        for group in ('A','B','D'):cfg['groups'][group].append('juejin')
+        p.write_json(self.root/'config/workflow.json',cfg)
         sources={s:[{'sheet':s,'row':i+34,'source_key':f'{s}:{i}','title':f'源{i}'} for i in range(4)] for s in ['Sheet2','腾讯云']}
         plan,_=p.build_plan(self.date,{**cfg,'publish_slots':[self.batch]},sources,set(),test=True)
         self.day=self.root/'output'/self.date/self.batch;self.rev=self.day/'revisions'/self.revision
@@ -112,6 +121,32 @@ class TargetedRevisionPublicationTests(unittest.TestCase):
         with patch.object(p.subprocess,'run') as run,self.assertRaisesRegex(ValueError,'authorization'):
             p.publish(self.root,self.date,self.batch,True,self.batch,self.revision)
         run.assert_not_called()
+
+    def test_platform_shutdown_blocks_archived_targets_and_preserves_actual_receipts(self):
+        cfg=p.read_json(self.root/'config/workflow.json');cfg['disabled_platforms']=['juejin']
+        p.write_json(self.root/'config/workflow.json',cfg)
+        aid=next(x for x in self.ids if x.endswith('A_juejin'))
+        actual={'article_id':aid,'status':'unknown','final_button_clicked':True}
+        p.write_json(self.rev/'receipts'/(aid+'.json'),actual)
+        sent=[]
+        def run(command,**kw):
+            payload=json.loads(kw['input']);sent.append(payload['article']['account_id'])
+            return SimpleNamespace(returncode=0,stdout=json.dumps({'article_id':payload['article']['article_id'],'status':'reviewing'}))
+        with patch.object(p,'ssh_files',return_value=contextlib.nullcontext(('key','known'))),patch.object(p,'ssh_command',return_value=['ssh']),patch.object(p.subprocess,'run',side_effect=run):
+            result=p.publish(self.root,self.date,self.batch,True,self.batch,self.revision)
+        self.assertEqual(sent,['zhihu_c'])
+        self.assertEqual(sum(r['status']=='platform_disabled' for r in result['receipts']),3)
+        self.assertEqual(p.read_json(self.rev/'receipts'/(aid+'.json')),actual)
+
+    def test_all_disabled_targets_need_no_ssh_credentials(self):
+        cfg=p.read_json(self.root/'config/workflow.json');cfg['disabled_platforms']=['juejin']
+        p.write_json(self.root/'config/workflow.json',cfg)
+        self.manifest['authorized_article_ids']=[x for x in self.ids if not x.endswith('C_zhihu')]
+        p.write_json(self.rev/'revision-manifest.json',self.manifest)
+        with patch.object(p,'ssh_files') as credentials,patch.object(p.subprocess,'run') as run:
+            result=p.publish(self.root,self.date,self.batch,True,self.batch,self.revision)
+        credentials.assert_not_called();run.assert_not_called()
+        self.assertEqual(len(result['receipts']),3)
 
     def test_paused_account_is_skipped_while_other_authorized_accounts_continue(self):
         p.write_json(self.root/'config/account-pauses.json',{'accounts':{'juejin_a':{'publication_blocked':True,'reason':'本次文章审核未通过'}}})
