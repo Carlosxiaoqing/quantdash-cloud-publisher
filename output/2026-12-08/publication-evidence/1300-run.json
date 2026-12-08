@@ -1,0 +1,28 @@
+{
+  "automation_id": "Automation_8e1c27d569288191bf0068a91ee66409",
+  "date": "2026-12-08",
+  "slot": "13:00",
+  "timezone": "Asia/Shanghai",
+  "entry_time_utc": "2026-12-08 04:57:31 UTC",
+  "checked_at_utc": "2026-12-08 05:00:42 UTC",
+  "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+  "environment_phase": "running",
+  "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "version_matches": true,
+  "production_enabled": false,
+  "scope": "A/B/C csdn/tencent-cloud/zhihu, D csdn/tencent-cloud; 11 articles at 13:00 only",
+  "status": "preflighting",
+  "legacy_dot_contacted": false,
+  "new_schedules_created": 0,
+  "ssh_acceptance_passed": true,
+  "remote_initial_receipts": "1300-server-before.json",
+  "preflight_started_at_utc": "2026-12-08T05:01:35.117877+00:00",
+  "baseline_sha256": {
+    "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+    "output/2026-12-08/plan.json": "296344bb6447ce18bed860c7e4bea0d0b0112947c9d4c8c2c81574609415872d",
+    "output/2026-12-08/articles.json": "fdd07f47ffc21b3f6a26ad7d8adca603f39e74c5bad889b4adce861847fe2d5d",
+    "output/2026-12-08/quality-review.json": "439cb263f8aa6a9586a66146888e151baeeac3eee7c49f17ca6c9cf4d193a6f1"
+  }
+}
