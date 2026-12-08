@@ -1,43 +1,11 @@
 {
   "article_id": "2026-12-08_1300_D_csdn",
-  "status": "ready_to_publish",
+  "status": "published",
   "result": {
-    "status": "ready_to_publish",
+    "status": "published",
     "remote_id": "172049156",
-    "edit_url": "https://editor.csdn.net/md/?articleId=172049156",
-    "settings": {
-      "checks": {
-        "summary": true,
-        "tags": true,
-        "columns": true,
-        "topics": true,
-        "article_type_original": true,
-        "visibility_public": true,
-        "template_default": true,
-        "multiplatform_no": true
-      },
-      "observed": {
-        "summary": "完整拆分复盘触发、行情统计、受约束文字和存档，保留全A快照、涨跌平与前5榜单，明确交易日、样本缺失和近似涨跌停边界。",
-        "tags": [
-          "数据分析"
-        ],
-        "columns": [
-          "量化交易",
-          "股票数据",
-          "python量化"
-        ],
-        "topics": [
-          "IT疑难杂症诊疗室"
-        ],
-        "article_type_original": true,
-        "visibility_public": true,
-        "template_default": true,
-        "multiplatform_no": true
-      },
-      "ai_declaration": "部分内容由AI辅助生成"
-    },
-    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/browser/csdn-20261208050630-314225f9-publish-preflight-20261208T050717Z.png",
-    "final_button_clicked": false,
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/remote-drafts/csdn-20261208050630-314225f9.json",
     "missing_tags": [
       "python",
       "QuantDash",
@@ -45,14 +13,9 @@
       "股票数据",
       "pandas"
     ],
-    "missing_topics": [],
-    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/remote-drafts/csdn-20261208050630-314225f9.json",
-    "sha256": "b8b3855ae6000c968e44d9b190c08871e6364988babd406be7914e7d109954d2",
-    "draft_settings_verified": false,
-    "draft_topics_verified": false,
-    "publish_session_settings_pending": false
+    "missing_topics": []
   },
   "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d",
   "revision_id": null,
-  "checked_at": "2026-12-08T05:07:17.947405+00:00"
+  "checked_at": "2026-12-08T05:19:08.682465+00:00"
 }

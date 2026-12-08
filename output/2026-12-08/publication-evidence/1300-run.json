@@ -12,7 +12,7 @@
   "version_matches": true,
   "production_enabled": false,
   "scope": "A/B/C csdn/tencent-cloud/zhihu, D csdn/tencent-cloud; 11 articles at 13:00 only",
-  "status": "committing",
+  "status": "querying_only",
   "legacy_dot_contacted": false,
   "new_schedules_created": 0,
   "ssh_acceptance_passed": true,
@@ -42,5 +42,13 @@
     "2026-12-08_1300_B_csdn": "published",
     "2026-12-08_1300_A_zhihu": "publish_status_unknown",
     "2026-12-08_1300_A_csdn": "published"
-  }
+  },
+  "submission_phase_completed_at_utc": "2026-12-08T05:20:53.079426+00:00",
+  "adapter_submission_results": {
+    "published": 9,
+    "failed_or_unknown": 1,
+    "publish_status_unknown": 1
+  },
+  "attempted_articles": 11,
+  "repeat_submissions": 0
 }
