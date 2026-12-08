@@ -2,13 +2,19 @@
 
 更新：2026-12-08，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新覆盖：2026-12-08知乎A暂停
+
+用户确认zhihu_a因“广告营销”被禁言，截图显示12天后恢复，要求先暂停。`config/account-pauses.json`已设置publication_blocked=true：不创建平台草稿、不提交；既有未知提交只查询，不重投。不会在12天后自动恢复，需用户确认。详细记录见 `output/2026-12-08/account-pauses/zhihu-a.md`。
+
+当前实际可发布A组2个、B/C各3个、D组2个，每轮10个、每天最多20篇；今天15:00跳过zhihu_a，其余10个继续。完整22篇归档及原授权矩阵保留用于校验，不代表暂停账号可以发布；执行必须读取account-pauses覆盖配置。已有草稿/稿件/收据不删除、不改写为成功。
+
 ## 当前目标与用户授权
 
 用户已确认后续固定11账号，按完整14篇重写标准写作；授权本次使用新主题生成11篇并执行最终提交；要求每天13:00/15:00各11篇、每天22篇。2026-12-07用户明确答复：旧DOT写稿及13:00/15:00发布任务已全部停用。这是用户确认，未登录或联系DOT，也未修改DOT任务。
 
 | 组 | CSDN | 腾讯云 | 知乎 | 每轮 |
 | --- | --- | --- | --- | --- |
-| A | csdn_a | tencent_a | zhihu_a | 3 |
+| A | csdn_a | tencent_a | zhihu_a（用户暂停） | 2个可发布 |
 | B | csdn_b | tencent_b | zhihu_b | 3 |
 | C | csdn_c | tencent_c | zhihu_c | 3 |
 | D | csdn_d | tencent_d | 停用 | 2 |

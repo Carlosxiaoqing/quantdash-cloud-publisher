@@ -29,6 +29,21 @@
       "reason": "用户明确停用稀土掘金全部账号，后续不再生成或发送掘金文章。",
       "disabled_by_user": true,
       "paused_at": "2026-12-07T10:06:07.587643+00:00"
+    },
+    "zhihu_a": {
+      "publication_blocked": true,
+      "draft_creation_blocked": true,
+      "disabled_by_user": true,
+      "reason": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+      "paused_at": "2026-12-08T05:44:40.301758+00:00",
+      "reported_remaining_days": 12,
+      "restriction_category": "广告营销",
+      "evidence_source": "用户本会话文字与附图；未独立登录平台核验",
+      "screenshot_notice": "你的账号由于「广告营销」暂时被限制使用，12天后恢复正常。",
+      "automatic_resume": false,
+      "resume_requires_user_confirmation": true,
+      "resume_policy": "12天是用户截图中的剩余时长，不据此计算保证解禁时刻。用户确认恢复后再启用。",
+      "existing_submissions": "既有草稿、收据与未知提交保持原状，只允许只读查询，不重投。"
     }
   }
 }

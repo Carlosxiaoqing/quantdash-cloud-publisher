@@ -11,7 +11,8 @@
   "actual_state_counts": {
     "published": 10,
     "draft": 1,
-    "not_submitted": 11
+    "not_submitted": 10,
+    "account_paused": 1
   },
   "unresolved_submission_results": 1,
   "production_enabled": false,
@@ -915,11 +916,12 @@
       "source_sheet": "Sheet2",
       "source_row": 60,
       "content_sha256": "bcce3e580e26ff89ad659b0f6695924b49095ce67f6b0904ce10fe03d24a3591",
-      "status": "not_submitted",
-      "detail": "15:00任务尚未执行；本次只处理13:00轮。",
+      "status": "account_paused",
+      "detail": "用户2026-12-08要求暂停zhihu_a；未执行本篇平台草稿创建或提交。12天后不自动恢复。",
       "public_url": "",
       "edit_url": "",
-      "final_button_clicked": false
+      "final_button_clicked": false,
+      "policy_source": "config/account-pauses.json"
     },
     {
       "article_id": "2026-12-08_1500_B_csdn",
@@ -1057,5 +1059,6 @@
       "edit_url": "",
       "final_button_clicked": false
     }
-  ]
+  ],
+  "account_pause_updated_at": "2026-12-08T05:44:40.301758+00:00"
 }

@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-08T05:45:13.706522+00:00",
+  "verification_mode": "offline_mock_only",
+  "real_ssh_connections": 0,
+  "real_platform_actions": 0,
+  "results": [
+    {
+      "mode": "preflight",
+      "blocked_account": "zhihu_a",
+      "other_account_ids": [
+        "csdn_a",
+        "tencent_a",
+        "csdn_b",
+        "tencent_b",
+        "zhihu_b",
+        "csdn_c",
+        "tencent_c",
+        "zhihu_c",
+        "csdn_d",
+        "tencent_d"
+      ],
+      "mock_dispatch_count": 10,
+      "policy_skip_count": 1
+    },
+    {
+      "mode": "commit",
+      "blocked_account": "zhihu_a",
+      "other_account_ids": [
+        "csdn_a",
+        "tencent_a",
+        "csdn_b",
+        "tencent_b",
+        "zhihu_b",
+        "csdn_c",
+        "tencent_c",
+        "zhihu_c",
+        "csdn_d",
+        "tencent_d"
+      ],
+      "mock_dispatch_count": 10,
+      "policy_skip_count": 1
+    }
+  ],
+  "historical_receipt_and_approved_content_files_preserved": 83,
+  "general_production_enabled": false,
+  "automatic_resume": false
+}
