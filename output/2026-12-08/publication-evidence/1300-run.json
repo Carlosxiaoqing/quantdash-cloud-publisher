@@ -12,7 +12,7 @@
   "version_matches": true,
   "production_enabled": false,
   "scope": "A/B/C csdn/tencent-cloud/zhihu, D csdn/tencent-cloud; 11 articles at 13:00 only",
-  "status": "preflighting",
+  "status": "preflight_passed_ready_to_commit",
   "legacy_dot_contacted": false,
   "new_schedules_created": 0,
   "ssh_acceptance_passed": true,
@@ -24,5 +24,10 @@
     "output/2026-12-08/plan.json": "296344bb6447ce18bed860c7e4bea0d0b0112947c9d4c8c2c81574609415872d",
     "output/2026-12-08/articles.json": "fdd07f47ffc21b3f6a26ad7d8adca603f39e74c5bad889b4adce861847fe2d5d",
     "output/2026-12-08/quality-review.json": "439cb263f8aa6a9586a66146888e151baeeac3eee7c49f17ca6c9cf4d193a6f1"
-  }
+  },
+  "preflight_completed_at_utc": "2026-12-08T05:08:16.146547+00:00",
+  "preflight_passed": 11,
+  "precommit_native_drafts_checked": 11,
+  "previous_final_clicks": 0,
+  "socat": "maintained cached 1.8.0.3 runtime restored to PATH; no reinstall needed"
 }
