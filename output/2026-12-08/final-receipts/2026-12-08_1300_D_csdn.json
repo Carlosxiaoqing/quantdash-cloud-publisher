@@ -1,0 +1,83 @@
+{
+  "article_id": "2026-12-08_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "让 Agent 生成收盘复盘：全市场快照、本地统计与受约束叙述",
+  "source_key": "Sheet2:a2a2490e87c29ad73a60c4221181b8fed1681a48488cc2a07b5db6d40528218f",
+  "source_row": 58,
+  "source_sheet": "Sheet2",
+  "content_sha256": "823535cc901edaae948c4374606b81d59eda5bafef67a95f3cfd7a49a4e3efe2",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+  "edit_url": "https://editor.csdn.net/md?articleId=172049156",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "detail": "",
+  "verification": "live_public_page",
+  "checked_at": "2026-12-08T05:21:40.521424+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172049156",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/remote-drafts/csdn-20261208050630-314225f9.json",
+      "missing_tags": [
+        "python",
+        "QuantDash",
+        "量化交易",
+        "股票数据",
+        "pandas"
+      ],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-08T05:19:08.682465+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-08T05:21:40.521424+00:00",
+    "remote_id": "172049156",
+    "edit_url": "https://editor.csdn.net/md?articleId=172049156",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172049156",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/remote-drafts/csdn-20261208050630-314225f9.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+      "verification": "live_public_page"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/remote-drafts/csdn-20261208050630-314225f9.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172049156",
+      "edit_url": "https://editor.csdn.net/md?articleId=172049156",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172049156",
+      "final_button_clicked": true,
+      "sha256": "b8b3855ae6000c968e44d9b190c08871e6364988babd406be7914e7d109954d2",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/csdn_d/artifacts/pending/csdn-20261208050630-314225f9.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

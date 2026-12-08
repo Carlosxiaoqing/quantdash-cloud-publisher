@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "slot": "13:00",
+  "checked_at": "2026-12-08T05:26:03.036082+00:00",
+  "status": "passed_with_unresolved_platform_result",
+  "articles": 11,
+  "groups": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "article_ids_accounts_and_sources_match_plan": true,
+  "quality_review_hashes_match": true,
+  "strict_host_key_alias": "111.229.157.34",
+  "host_key_fingerprint": "SHA256:FvYT+uB6vMYFDADty6jCcuqlmHfMSJrbQwbHhmSrRkA",
+  "transport": "Tailscale HTTP CONNECT proxy:8088 -> ubuntu@100.119.224.76:22",
+  "server_initial_drafts_or_submission_state": 0,
+  "preflight_passed": 11,
+  "native_final_button_clicked": 11,
+  "actual_state_counts": {
+    "published": 10,
+    "draft": 1
+  },
+  "unresolved_submission_results": 1,
+  "public_results_require_live_verification": true,
+  "production_enabled": false,
+  "disabled_platforms_untouched": true,
+  "slot_1500_untouched": true,
+  "original_workbook_unchanged": true,
+  "content_and_review_files_unchanged": true,
+  "baseline_sha256": {
+    "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+    "output/2026-12-08/plan.json": "296344bb6447ce18bed860c7e4bea0d0b0112947c9d4c8c2c81574609415872d",
+    "output/2026-12-08/articles.json": "fdd07f47ffc21b3f6a26ad7d8adca603f39e74c5bad889b4adce861847fe2d5d",
+    "output/2026-12-08/quality-review.json": "439cb263f8aa6a9586a66146888e151baeeac3eee7c49f17ca6c9cf4d193a6f1"
+  },
+  "unit_tests": {
+    "passed": 69,
+    "failed": 0,
+    "log": "publication-evidence/1300-unit-tests.log"
+  },
+  "unverified_item": "2026-12-08_1300_A_zhihu：当前draft，提交结果未知，不是已公开、审核中或明确驳回。"
+}

@@ -1,0 +1,78 @@
+{
+  "article_id": "2026-12-08_1300_B_zhihu",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "选股票数据接口时，怎样把“哪个好”变成一份可执行的分工？",
+  "source_key": "Sheet2:8d1ab2019d04a2e968319fcf5ea8d84a884e31edff1b488f9d57c7e14d1d2482",
+  "source_row": 56,
+  "source_sheet": "Sheet2",
+  "content_sha256": "94f06c009088c158e7c666bdbe8ebdaa21e1b742b44c4576b032fbd75094877b",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2113619880419316472",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113619880419316472/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "detail": "",
+  "verification": "live_adapter_check",
+  "checked_at": "2026-12-08T05:21:15.489956+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2113619880419316472",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113619880419316472",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261208050404-6dc8b543.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-08T05:15:56.171302+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-08T05:21:15.489956+00:00",
+    "remote_id": "2113619880419316472",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113619880419316472/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2113619880419316472",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2113619880419316472",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113619880419316472",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261208050404-6dc8b543.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113619880419316472",
+      "remote_id": "2113619880419316472",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261208050404-6dc8b543.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2113619880419316472",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2113619880419316472/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113619880419316472",
+      "final_button_clicked": true,
+      "sha256": "3e8d3f1eab65447af99fbb9dd6620f110637f8a65e518518ce34889cde45fa3b",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_b/artifacts/pending/zhihu-20261208050404-6dc8b543.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -1,0 +1,68 @@
+{
+  "article_id": "2026-12-08_1300_A_zhihu",
+  "account_id": "zhihu_a",
+  "remote_id": "2113619434573149182",
+  "checked_at": "2026-12-08T05:24:08.132785+00:00",
+  "final_button_clicked": true,
+  "page_url": "https://zhuanlan.zhihu.com/p/2113619434573149182/edit",
+  "status_api_responses": [
+    {
+      "url": "https://zhuanlan.zhihu.com/api/articles/2113619434573149182/disclaimers",
+      "status_code": 200,
+      "payload": {
+        "data": [
+          {
+            "type": "spoiler",
+            "status": null
+          },
+          {
+            "type": "medical_advice",
+            "status": null
+          },
+          {
+            "type": "fictional_creation",
+            "status": null
+          },
+          {
+            "type": "contain_finance",
+            "status": null
+          },
+          {
+            "type": "ai_creation",
+            "status": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.zhihu.com/api/v4/community-prod/publish_article/is-able-to?content_token=2113619434573149182",
+      "status_code": 200,
+      "payload": {
+        "is_able_to": true
+      }
+    },
+    {
+      "url": "https://www.zhihu.com/api/v4/articles/2113619434573149182/labels/v2",
+      "status_code": 200,
+      "payload": {}
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/api/articles/2113619434573149182/draft",
+      "status_code": 200,
+      "payload": {
+        "id": "2113619434573149182",
+        "has_publishing_draft": false,
+        "state": "draft",
+        "title": "前复权、后复权和加法复权，怎样根据计算目标选择？",
+        "type": "article_draft"
+      }
+    },
+    {
+      "url": "https://www.zhihu.com/api/v4/articles/settings?token=2113619434573149182",
+      "status_code": 200,
+      "payload": {}
+    }
+  ],
+  "writes_blocked": true,
+  "query_only": true
+}

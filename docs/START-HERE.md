@@ -28,8 +28,8 @@
 - 原始14篇：`output/2026-12-06/test-180000/`。历史稿件和收据保持不动，勿重跑publish。
 - 完整14篇修订：同目录下 `revisions/2026-12-07-r1/`。其中只实发过4篇修订：掘金A/B被后台明确驳回、掘金D当时公开、知乎C公开；其他10篇修订未替换线上旧文。完整结果见该目录 `PUBLICATION-RESULT.md` / `publication-result.json`，修订授权已关闭，未知只查、驳回不重投。
 - 12月7日批次11篇：`output/2026-12-07/test-190000/`。来源为两张表第38–41行，共8条。A DuckDB/滚动Beta，B LangChain/布林带，C批量快照/BRAR，D vectorbt/海龟。没有复用第34–37行的上一批素材，但事后发现其中3题与更早原表已用题重合、影响5篇；见该批次TOPIC-REUSE-AUDIT.md，不得称全部为新主题。
-- 本轮最新回查：11篇已执行到最终提交尝试；10篇实时确认公开，知乎A回查仍为草稿，最终提交结果未确认，禁止自动重投。详细逐篇链接见本轮PUBLICATION-RESULT.md，不能将原始适配器published存储状态当最终实时公开结果。
-- 本轮文章与检查：`articles.md`、`articles.json`、`validated.json`、`QUALITY-REVIEW.md`、`quality-review.json`。完整稿正文4197–6105字符，共48组FAQ、44个Python语法检查和11个Shell语法检查，没有执行文章中的联网代码。
+- 12月7日批次最新回查：11篇已执行到最终提交尝试；10篇实时确认公开，知乎A回查仍为草稿，最终提交结果未确认，禁止自动重投。详细逐篇链接见本轮PUBLICATION-RESULT.md，不能将原始适配器published存储状态当最终实时公开结果。
+- 12月7日批次文章与检查：`articles.md`、`articles.json`、`validated.json`、`QUALITY-REVIEW.md`、`quality-review.json`。完整稿正文4197–6105字符，共48组FAQ、44个Python语法检查和11个Shell语法检查，没有执行文章中的联网代码。
 - 实发进度与最终结果：先读本轮 `STATUS.md`、`PUBLICATION-RESULT.md` 和 `publication-result.json`，再核对 `receipts/`、`receipt-history/`、`publication-evidence/`、`final-receipts/`。
 
 ## SSH、既有适配器与重跑保护
@@ -42,7 +42,7 @@
 
 ## 自动任务与执行边界
 
-计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次05:00自动生成已于12月8日实际执行完成，22篇归档通过；13:00/15:00首次自动发布尚未发生，不能把生成完成当发布链路已通过。任务启动可能有延迟，不承诺秒级准点。
+计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次05:00自动生成已于12月8日实际执行完成，22篇归档通过；13:00首次自动发布已实际执行：10篇实时公开、知乎A草稿/最终结果未知1篇；15:00首次发布尚未发生。任务启动可能有延迟，不承诺秒级准点。
 
 `production_enabled=false` 保留；本轮由匹配日期及批次的 `authorized_test_batch` 授权，执行后已清空并保存authorization-executed.json，不能重复使用。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
 
@@ -56,4 +56,14 @@
 
 05:00任务已实际执行完成：`output/2026-12-08/`完整稿22/22篇、16条来源，full-source-r1及render通过，69项仓库测试通过。正文3638–7174字符、91组FAQ；74块Python、27块Shell、2块JSON静态检查通过，5块text保留，未执行联网示例或模型调用。原表SHA-256保持不变，台账与标记副本已更新。实例Running且配置版本与最新发布一致，证据在当天environment-schedule-check.json。
 
-本次平台草稿0、提交尝试0，无发布收据，不提前跑publish；13:00/15:00任务尚未首次执行。后续先读当天STATUS.md、articles.md、quality-review.json及generation-validation.json，恢复固定plan，不重抽来源。全部掘金和知乎D仍禁用，production_enabled=false。12月7日知乎A的未知最终结果与主题复用审计属于历史待核，不能因此自动重投或补发。
+05:00生成这次执行没有创建平台草稿或提交；后续13:00已实际执行，结果见下节，15:00尚未执行。后续先读当天STATUS.md、articles.md、quality-review.json及generation-validation.json，恢复固定plan，不重抽来源。全部掘金和知乎D仍禁用，production_enabled=false。12月7日知乎A的未知最终结果与主题复用审计属于历史待核，不能因此自动重投或补发。
+
+## 2026-12-08首次13:00自动发布结果
+
+当天11篇均预检通过并完成一次最终提交尝试；实际回查公开10篇，知乎A当前草稿、最终提交结果未知1篇。逐篇ID、平台、账号、哈希和链接在 `output/2026-12-08/PUBLICATION-RESULT-1300.md`、`publication-result-1300.json` 与 `final-receipts/`，日概览为同目录PUBLICATION-RESULT.md/publication-result.json。不能把整天22篇称为已提交。
+
+腾讯云A发布等待超时150秒，但后续公开页确认成功；不补发。知乎A精确稿件GET仍是draft、has_publishing_draft=false，is_able_to=true，没有明确拒绝原因。它的最终按钮已经点击，必须只查询、不重投；这与12月7日知乎A的历史未知稿是两个独立ID，两者均不得重复提交。
+
+15:00仍有固定11篇尚未处理。下午任务恢复当天完整22篇与quality-review，只选15:00的11个ID，先查本地及远端收据；不重新生成，不补13:00未知稿，不处理掘金和知乎D。production_enabled=false与精确recurring_authorization保持不变。
+
+本次真实验证了自动任务的云环境、SSH凭据与严格主机校验连接继承。完整稿、来源、原表和内容审查哈希未改；已用标题台账及标记副本已更新。服务器原生收据和实时回查均归档，审核驳回不自动重投、未知只查询，未联系DOT或调用旧生成流程。

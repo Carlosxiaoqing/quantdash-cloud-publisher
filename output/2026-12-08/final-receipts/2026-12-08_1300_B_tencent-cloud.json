@@ -1,0 +1,78 @@
+{
+  "article_id": "2026-12-08_1300_B_tencent-cloud",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "用 pandas 计算 VR 指标：平盘日折半、预热与零分母处理",
+  "source_key": "腾讯云:2074e3ccac2a3028229cb50821a59dbb62001fd2b7d8402598f29c08e7cd6bce",
+  "source_row": 43,
+  "source_sheet": "腾讯云",
+  "content_sha256": "2a9337010436a267866a5a6d0e88bb2d9b5c0b03178d0c40fc81a61d158d1f70",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2805144",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359709",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "detail": "",
+  "verification": "live_adapter_check",
+  "checked_at": "2026-12-08T05:21:09.564147+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1300_B_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2805144",
+      "public_url": "https://cloud.tencent.com/developer/article/2805144",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261208050347-88b1b2ea.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261208T051508Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b",
+    "revision_id": null,
+    "checked_at": "2026-12-08T05:15:16.575168+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1300_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-08T05:21:09.564147+00:00",
+    "remote_id": "359709",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359709",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2805144",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "359709",
+      "public_url": "https://cloud.tencent.com/developer/article/2805144",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261208050347-88b1b2ea.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2805144",
+      "remote_id": "2805144",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261208050347-88b1b2ea.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "359709",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359709",
+      "public_url": "https://cloud.tencent.com/developer/article/2805144",
+      "final_button_clicked": true,
+      "sha256": "6230506a916cf4a67f6e19503eb38ac02a3c105f858c371ac59f0e51720e656a",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/pending/tencent-cloud-20261208050347-88b1b2ea.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

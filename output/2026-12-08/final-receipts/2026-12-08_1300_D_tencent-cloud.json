@@ -1,0 +1,78 @@
+{
+  "article_id": "2026-12-08_1300_D_tencent-cloud",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_d",
+  "title": "为行情取数增加本地 Parquet 缓存：键、有效期与批量一致性",
+  "source_key": "腾讯云:e66779ebfea3885cd76083f06e0fdf3f809c416973974ad3f59453e80c2af63e",
+  "source_row": 45,
+  "source_sheet": "腾讯云",
+  "content_sha256": "67fd67d4cf0f5717f4a3a9531671d671ff7844302af970174f61fedf2d1d14c9",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2805157",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359712",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "detail": "",
+  "verification": "live_adapter_check",
+  "checked_at": "2026-12-08T05:21:41.438138+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1300_D_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2805157",
+      "public_url": "https://cloud.tencent.com/developer/article/2805157",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261208050723-9ee96c84.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261208T052001Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_d",
+    "revision_id": null,
+    "checked_at": "2026-12-08T05:20:09.760877+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1300_D_tencent-cloud",
+    "account_id": "tencent_d",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-08T05:21:41.438138+00:00",
+    "remote_id": "359712",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359712",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2805157",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "359712",
+      "public_url": "https://cloud.tencent.com/developer/article/2805157",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261208050723-9ee96c84.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2805157",
+      "remote_id": "2805157",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261208050723-9ee96c84.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "359712",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=359712",
+      "public_url": "https://cloud.tencent.com/developer/article/2805157",
+      "final_button_clicked": true,
+      "sha256": "eaa3496c0b84f5e9aa067ac228801d3862f17b4144da106f8a856258e83259dc",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_d/artifacts/pending/tencent-cloud-20261208050723-9ee96c84.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -1,0 +1,84 @@
+{
+  "article_id": "2026-12-08_1300_A_zhihu",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_a",
+  "title": "前复权、后复权和加法复权，怎样根据计算目标选择？",
+  "source_key": "Sheet2:034d910bf76f0554f05c7866881c5cc144d5f5390430e2961229acadba676ecd",
+  "source_row": 46,
+  "source_sheet": "Sheet2",
+  "content_sha256": "0d5eda37b278f699057c8a0cb9bf5367040ea0c315ecf6d5a1158f049361d377",
+  "status": "draft",
+  "public_url": "",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113619434573149182/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "detail": "精确稿件GET接口仍为draft、has_publishing_draft=false；发布权限is_able_to=true，未取得明确拒绝原因。最终提交曾尝试，保持未知提交保护，不重投。 已尝试最终提交但未确认完成；仅查询，禁止重复提交。",
+  "verification": "live_draft_api",
+  "checked_at": "2026-12-08T05:24:08.132785+00:00",
+  "bridge_phase": "publish_status_unknown",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1300_A_zhihu",
+    "status": "publish_status_unknown",
+    "result": {
+      "status": "publish_status_unknown",
+      "remote_id": "2113619434573149182",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_a/artifacts/remote-drafts/zhihu-20261208050217-cf903cdb.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_a",
+    "revision_id": null,
+    "checked_at": "2026-12-08T05:13:29.462786+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1300_A_zhihu",
+    "account_id": "zhihu_a",
+    "platform": "zhihu",
+    "phase": "publish_status_unknown",
+    "status": "draft",
+    "checked_at": "2026-12-08T05:24:08.132785+00:00",
+    "remote_id": "2113619434573149182",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113619434573149182/edit",
+    "final_button_clicked": true,
+    "stored_status": "publish_status_unknown",
+    "public_url": "",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "not_confirmed",
+      "remote_id": "2113619434573149182",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_a/artifacts/remote-drafts/zhihu-20261208050217-cf903cdb.json"
+    },
+    "verification": "live_draft_api",
+    "draft_api_evidence": {
+      "url": "https://zhuanlan.zhihu.com/api/articles/2113619434573149182/draft",
+      "status_code": 200,
+      "payload": {
+        "id": "2113619434573149182",
+        "has_publishing_draft": false,
+        "state": "draft",
+        "title": "前复权、后复权和加法复权，怎样根据计算目标选择？",
+        "type": "article_draft"
+      }
+    },
+    "detail": "精确稿件GET接口仍为draft、has_publishing_draft=false；发布权限is_able_to=true，未取得明确拒绝原因。最终提交曾尝试，保持未知提交保护，不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_a/artifacts/remote-drafts/zhihu-20261208050217-cf903cdb.json",
+      "platform": "zhihu",
+      "status": "publish_status_unknown",
+      "remote_id": "2113619434573149182",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2113619434573149182/edit",
+      "public_url": "",
+      "final_button_clicked": true,
+      "sha256": "617dbc401540d47e658327b5c766200cda0d6de1a8c1894cc19bc225a6300313",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/zhihu_a/artifacts/pending/zhihu-20261208050217-cf903cdb.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
