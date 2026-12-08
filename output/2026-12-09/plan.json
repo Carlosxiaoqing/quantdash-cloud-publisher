@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-09",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:7ac779cfbab61d082c437b8bbfe8b69cecec21d73cd0d8ed5f83429d5d157c18",
+        "tencent-cloud": "腾讯云:c7434539038e3bd125c59651a4a86748bc914f54a9fef49318391a2768dcac2e"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f",
+        "tencent-cloud": "腾讯云:a28de03f2fad6f5c1b9e206b46dcec7dbff1c4658b5c2e939db2546a7df34c24"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:a39cb3cc2b7f6b575aa1382c6442404ae347502a56a9a6d1edf12c40222e6524",
+        "tencent-cloud": "腾讯云:f95ae8a6f37e9bf9cb5135258d16bda6b07f8ebc1b102d8afd560937a38ab5c3"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94",
+        "tencent-cloud": "腾讯云:97b10cd2266be2de2081a1c6a300a591a07b02258d3db157a2aec42ce3b13490"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e",
+        "tencent-cloud": "腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
+        "tencent-cloud": "腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c",
+        "tencent-cloud": "腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7",
+        "tencent-cloud": "腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-09_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:7ac779cfbab61d082c437b8bbfe8b69cecec21d73cd0d8ed5f83429d5d157c18",
+      "source_row": 68,
+      "source_sheet": "Sheet2",
+      "source_title": "Tushare 积分不够用怎么办？注册即用的替代方案"
+    },
+    {
+      "article_id": "2026-12-09_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:c7434539038e3bd125c59651a4a86748bc914f54a9fef49318391a2768dcac2e",
+      "source_row": 50,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 计算 BBI 多空指标？"
+    },
+    {
+      "article_id": "2026-12-09_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:7ac779cfbab61d082c437b8bbfe8b69cecec21d73cd0d8ed5f83429d5d157c18",
+      "source_row": 68,
+      "source_sheet": "Sheet2",
+      "source_title": "Tushare 积分不够用怎么办？注册即用的替代方案"
+    },
+    {
+      "article_id": "2026-12-09_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f",
+      "source_row": 69,
+      "source_sheet": "Sheet2",
+      "source_title": "一个接口取 A 股+美股+港股：多市场数据方案对比"
+    },
+    {
+      "article_id": "2026-12-09_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:a28de03f2fad6f5c1b9e206b46dcec7dbff1c4658b5c2e939db2546a7df34c24",
+      "source_row": 51,
+      "source_sheet": "腾讯云",
+      "source_title": "AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）"
+    },
+    {
+      "article_id": "2026-12-09_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f",
+      "source_row": 69,
+      "source_sheet": "Sheet2",
+      "source_title": "一个接口取 A 股+美股+港股：多市场数据方案对比"
+    },
+    {
+      "article_id": "2026-12-09_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:a39cb3cc2b7f6b575aa1382c6442404ae347502a56a9a6d1edf12c40222e6524",
+      "source_row": 70,
+      "source_sheet": "Sheet2",
+      "source_title": "A 股实时行情 API 哪个好？主流数据源实时能力横向对比"
+    },
+    {
+      "article_id": "2026-12-09_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:f95ae8a6f37e9bf9cb5135258d16bda6b07f8ebc1b102d8afd560937a38ab5c3",
+      "source_row": 52,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测 KDJ 金叉死叉策略？"
+    },
+    {
+      "article_id": "2026-12-09_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:a39cb3cc2b7f6b575aa1382c6442404ae347502a56a9a6d1edf12c40222e6524",
+      "source_row": 70,
+      "source_sheet": "Sheet2",
+      "source_title": "A 股实时行情 API 哪个好？主流数据源实时能力横向对比"
+    },
+    {
+      "article_id": "2026-12-09_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94",
+      "source_row": 71,
+      "source_sheet": "Sheet2",
+      "source_title": "从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南"
+    },
+    {
+      "article_id": "2026-12-09_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:97b10cd2266be2de2081a1c6a300a591a07b02258d3db157a2aec42ce3b13490",
+      "source_row": 53,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 计算 DMA 平行线差指标？"
+    },
+    {
+      "article_id": "2026-12-09_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e",
+      "source_row": 75,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做 MACD 金叉全市场选股？"
+    },
+    {
+      "article_id": "2026-12-09_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684",
+      "source_row": 54,
+      "source_sheet": "腾讯云",
+      "source_title": "如何把 A 股行情高效存成 Parquet/Feather？"
+    },
+    {
+      "article_id": "2026-12-09_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e",
+      "source_row": 75,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做 MACD 金叉全市场选股？"
+    },
+    {
+      "article_id": "2026-12-09_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
+      "source_row": 76,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 筛选「缩量企稳」的股票？"
+    },
+    {
+      "article_id": "2026-12-09_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8",
+      "source_row": 55,
+      "source_sheet": "腾讯云",
+      "source_title": "AlphaFeed 支持哪些 K 线周期？period 参数怎么传？"
+    },
+    {
+      "article_id": "2026-12-09_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
+      "source_row": 76,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 筛选「缩量企稳」的股票？"
+    },
+    {
+      "article_id": "2026-12-09_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c",
+      "source_row": 77,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算信息比率（IR）和跟踪误差？"
+    },
+    {
+      "article_id": "2026-12-09_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54",
+      "source_row": 56,
+      "source_sheet": "腾讯云",
+      "source_title": "批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速"
+    },
+    {
+      "article_id": "2026-12-09_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c",
+      "source_row": 77,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算信息比率（IR）和跟踪误差？"
+    },
+    {
+      "article_id": "2026-12-09_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7",
+      "source_row": 78,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 VaR 和 CVaR（在险价值）？"
+    },
+    {
+      "article_id": "2026-12-09_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb",
+      "source_row": 57,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 自动识别股票的支撑位与压力位？"
+    }
+  ]
+}

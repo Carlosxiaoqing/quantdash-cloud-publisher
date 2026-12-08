@@ -1,6 +1,6 @@
 # 已用标题与素材台账
 
-更新时间（UTC）：2026-12-08T07:24:50.327020+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
+更新时间（UTC）：2026-12-08T21:01:43.011975+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
 
 全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
 
@@ -54,6 +54,14 @@
 | 腾讯云 | 47 | 如何用 Python 计算 EMV 简易波动指标？ | 已用，勿复用 | output/2026-12-08 |
 | 腾讯云 | 48 | 如何用 Python 回测抛物线 SAR 翻转策略？ | 已用，勿复用 | output/2026-12-08 |
 | 腾讯云 | 49 | AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位） | 已用，勿复用 | output/2026-12-08 |
+| 腾讯云 | 50 | 如何用 Python 计算 BBI 多空指标？ | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 51 | AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time） | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 52 | 如何用 Python 回测 KDJ 金叉死叉策略？ | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 53 | 如何用 Python 计算 DMA 平行线差指标？ | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 54 | 如何把 A 股行情高效存成 Parquet/Feather？ | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 55 | AlphaFeed 支持哪些 K 线周期？period 参数怎么传？ | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 56 | 批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速 | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 57 | 如何用 Python 自动识别股票的支撑位与压力位？ | 已用，勿复用 | output/2026-12-09 |
 | 腾讯云 | 115 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 121 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 122 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 同名题已用，本记录禁选 | same_title_already_used |
@@ -127,8 +135,17 @@
 | Sheet2 | 65 | Tushare 前复权回测对不上/不可复现？前复权陷阱与正确做法 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 66 | AkShare 报错 / 返回空 DataFrame 怎么修？ | 已用，勿复用 | output/2026-12-08 |
 | Sheet2 | 67 | Tushare 限频 / 每分钟调用超限（429）怎么办？ | 已用，勿复用 | output/2026-12-08 |
+| Sheet2 | 68 | Tushare 积分不够用怎么办？注册即用的替代方案 | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 69 | 一个接口取 A 股+美股+港股：多市场数据方案对比 | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 70 | A 股实时行情 API 哪个好？主流数据源实时能力横向对比 | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 71 | 从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南 | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 72 | 从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南 | 已用，勿复用 | output/2026-12-09 |
 | Sheet2 | 73 | 从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 74 | 从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 75 | 如何用 Python 做 MACD 金叉全市场选股？ | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 76 | 如何用 Python 筛选「缩量企稳」的股票？ | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 77 | 如何用 Python 计算信息比率（IR）和跟踪误差？ | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 78 | 如何用 Python 计算 VaR 和 CVaR（在险价值）？ | 已用，勿复用 | output/2026-12-09 |
 | Sheet2 | 93 | 如何用 Python 计算滚动 Beta（时变 Beta）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 94 | 如何用 Python 回测布林带突破策略？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 98 | 如何用 Python 计算BRAR 情绪指标（AR/BR）？ | 同名题已用，本记录禁选 | same_title_already_used |
@@ -139,3 +156,11 @@
 | Sheet2 | 105 | 如何用 Python 回测动量轮动策略？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 106 | 如何用 Python 回测抛物线 SAR 翻转策略？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 107 | AlphaFeed K 线的 OHLCV 字段怎么理解？（含单位） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 108 | 如何用 Python 计算 BBI 多空指标？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 109 | AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 110 | 如何用 Python 回测 KDJ 金叉死叉策略？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 111 | 如何用 Python 计算 DMA 平行线差指标？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 113 | 如何把 A 股行情高效存成 Parquet/Feather？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 114 | AlphaFeed 支持哪些 K 线周期？period参数怎么传？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 115 | 批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速 | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 116 | 如何用 Python 自动识别股票的支撑位与压力位？ | 同名题已用，本记录禁选 | same_title_already_used |

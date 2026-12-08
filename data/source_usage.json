@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:24:50.327020+00:00",
+  "updated_at": "2026-12-08T21:01:43.011975+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -837,11 +837,21 @@
       "title": "如何用 Python 计算 BBI 多空指标？",
       "source_key": "腾讯云:c7434539038e3bd125c59651a4a86748bc914f54a9fef49318391a2768dcac2e",
       "source_body_sha256": "d0281334744bca650c150d160681ea5f7fe9022d276bbd007f0b91d0e5efae64",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-09",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -849,11 +859,21 @@
       "title": "AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）",
       "source_key": "腾讯云:a28de03f2fad6f5c1b9e206b46dcec7dbff1c4658b5c2e939db2546a7df34c24",
       "source_body_sha256": "f65a08a8e574aa97b55dc6d9be96996b380243b699233e89c5adc22d0b76977b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -861,11 +881,21 @@
       "title": "如何用 Python 回测 KDJ 金叉死叉策略？",
       "source_key": "腾讯云:f95ae8a6f37e9bf9cb5135258d16bda6b07f8ebc1b102d8afd560937a38ab5c3",
       "source_body_sha256": "cf04ecfc503f03e384630f26a28a80e9d638716c301c9047a6c8fd65e35b2a7d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -873,11 +903,21 @@
       "title": "如何用 Python 计算 DMA 平行线差指标？",
       "source_key": "腾讯云:97b10cd2266be2de2081a1c6a300a591a07b02258d3db157a2aec42ce3b13490",
       "source_body_sha256": "31b905b261c5b49740e9ed556f4c60ca3b7a63308318a1cb2f98eea9f772bc20",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -885,11 +925,21 @@
       "title": "如何把 A 股行情高效存成 Parquet/Feather？",
       "source_key": "腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684",
       "source_body_sha256": "ab21458b880c2faed849cc1dac797778bdbccc7631ad4d838ab7bf689b6471dd",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -897,11 +947,21 @@
       "title": "AlphaFeed 支持哪些 K 线周期？period 参数怎么传？",
       "source_key": "腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8",
       "source_body_sha256": "fa6fc037f0ad25af1cd4c615f376197412989b0c069ae4870be6efe29b154636",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -909,11 +969,21 @@
       "title": "批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速",
       "source_key": "腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54",
       "source_body_sha256": "8eb46bd0ddd9ac52616f63af5c4872cff0dc7c0e0208084df835266e15190f5b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -921,11 +991,21 @@
       "title": "如何用 Python 自动识别股票的支撑位与压力位？",
       "source_key": "腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb",
       "source_body_sha256": "a9a22f5061d0cf96fbdfe77938a1f3debf535be5a4a916a9ba4c536a52b523b5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3530,11 +3610,28 @@
       "title": "Tushare 积分不够用怎么办？注册即用的替代方案",
       "source_key": "Sheet2:7ac779cfbab61d082c437b8bbfe8b69cecec21d73cd0d8ed5f83429d5d157c18",
       "source_body_sha256": "4bfd949810dadc2155310a8fed34c3daf2aa8db3557db3121934e31f45c86146",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-09",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-09_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-09",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3542,11 +3639,28 @@
       "title": "一个接口取 A 股+美股+港股：多市场数据方案对比",
       "source_key": "Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f",
       "source_body_sha256": "d2be912e03b3bd87a3d7ae2b6d961f8e623a26c5596943e8abc3a5e261a6130c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-09_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3554,11 +3668,28 @@
       "title": "A 股实时行情 API 哪个好？主流数据源实时能力横向对比",
       "source_key": "Sheet2:a39cb3cc2b7f6b575aa1382c6442404ae347502a56a9a6d1edf12c40222e6524",
       "source_body_sha256": "27fd90807a4efd57b774e96993bd58d59a168ecf14164b09bb0ded0ced652a1c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-09_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3566,11 +3697,21 @@
       "title": "从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南",
       "source_key": "Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94",
       "source_body_sha256": "3a930f6f6f28b10438311b5f4f67faee88a6cf42df8fd4d6f318cbd995f5af2d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3578,11 +3719,21 @@
       "title": "从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南",
       "source_key": "Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94",
       "source_body_sha256": "3a930f6f6f28b10438311b5f4f67faee88a6cf42df8fd4d6f318cbd995f5af2d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3618,11 +3769,28 @@
       "title": "如何用 Python 做 MACD 金叉全市场选股？",
       "source_key": "Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e",
       "source_body_sha256": "a5ec2e75023cae704fc76f9748b794f5047559b632859c462150eb8c8fb98ffc",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-09_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3630,11 +3798,28 @@
       "title": "如何用 Python 筛选「缩量企稳」的股票？",
       "source_key": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
       "source_body_sha256": "e2e9ced0969bfd9532f5599fa8b8b01af7f787a677d6b3d29e83a75bf09811a3",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-09_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3642,11 +3827,28 @@
       "title": "如何用 Python 计算信息比率（IR）和跟踪误差？",
       "source_key": "Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c",
       "source_body_sha256": "7f878af5507c9ac87a9f70d72aeabf456fa8829cdbc607429e766912b13c2503",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-09_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3654,11 +3856,21 @@
       "title": "如何用 Python 计算 VaR 和 CVaR（在险价值）？",
       "source_key": "Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7",
       "source_body_sha256": "8aa09a4745442c6979baddc9b8f6dfc8d5bd062bd4b9bbc096fe854783e091ed",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-09_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-09",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4034,11 +4246,13 @@
       "title": "如何用 Python 计算 BBI 多空指标？",
       "source_key": "Sheet2:c0f7bca4fc3ca165202bb02266a83a57209ede896131742cae938c7db37c095d",
       "source_body_sha256": "14181691b2a59a9529420da0d675f7fcc3d2ffd81b267971197eac76bcfed250",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4046,11 +4260,13 @@
       "title": "AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）",
       "source_key": "Sheet2:e7b89044084ceb400e28ca8a4a720907f1e518c2635e213bbac70af6973ea98b",
       "source_body_sha256": "29ebdafe32aff1b576b233fca95c0a4fbd980c4dc68f14485ad205e66eb607ea",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4058,11 +4274,13 @@
       "title": "如何用 Python 回测 KDJ 金叉死叉策略？",
       "source_key": "Sheet2:367e7645853d6f0e0165d8103d6ee0800b30291431439e77d4ad33e0e8dcf9b7",
       "source_body_sha256": "3ac3629275e99640219081f63b3321c5aacaed2ea9251d314852ac67cce16505",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4070,11 +4288,13 @@
       "title": "如何用 Python 计算 DMA 平行线差指标？",
       "source_key": "Sheet2:1b37e6c6e77d3650d837a1b965b484f74b34a403257edcedcda1d43faba66256",
       "source_body_sha256": "69180cd4d33d575d681614537ffe196c0900fa52cc6a1054f1a355dea5e6f1fb",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4094,11 +4314,13 @@
       "title": "如何把 A 股行情高效存成 Parquet/Feather？",
       "source_key": "Sheet2:b14aaf5601e85ccf41302edc46461fc28601ec333ba1dba4a9b3fce86ae21bbc",
       "source_body_sha256": "8acaf5d90d5256c03189eff7268ffd4b211bcdeaa93c6ea60c349cc2dd6f886e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4106,11 +4328,13 @@
       "title": "AlphaFeed 支持哪些 K 线周期？period参数怎么传？",
       "source_key": "Sheet2:3578024f6f6bbcbbff2ae0b7bca913a6021a63a176b6c5f6a23fea758f6cb835",
       "source_body_sha256": "be2643d8ee5c2d5f5fe496f950af5e2ba8cbc3f4ea03e54d9d5fd75b597e36d2",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4118,11 +4342,13 @@
       "title": "批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速",
       "source_key": "Sheet2:3bc3be34f9393b3cb6994681c1c8e0cbae2e6892c5b1f10ee2d0b433471cf3ca",
       "source_body_sha256": "df77115d91032ad28e94b0e99805798ac630e755e7623aedb85ab2bb97692ab5",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4130,11 +4356,13 @@
       "title": "如何用 Python 自动识别股票的支撑位与压力位？",
       "source_key": "Sheet2:a5f35ff25847c97aee3e37c5ebe47b6721fab132ea4dc28e65fb4c0d6c92b038",
       "source_body_sha256": "7d967cfe598fc28efb70545f8f03ef076e6a2e61af34d6b2d0a8818bb85d4b1c",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",

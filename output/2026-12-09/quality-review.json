@@ -1,0 +1,75 @@
+{
+  "standard": "full-source-r1",
+  "status": "in_progress",
+  "reviewed_at": "2026-12-08T21:01:42.528956+00:00",
+  "articles": 3,
+  "expected_articles": 22,
+  "source_records": 16,
+  "python_blocks_syntax_checked": 8,
+  "bash_blocks_syntax_checked": 3,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0,
+  "live_article_code_executed": false,
+  "reviews": [
+    {
+      "article_id": "2026-12-09_1300_A_csdn",
+      "content_sha256": "eabf31be6f76d50f38e0e22602f505e5d13dcc5b350c2b2a321de1ee2bffecb0",
+      "source_body_sha256": "4bfd949810dadc2155310a8fed34c3daf2aa8db3557db3121934e31f45c86146",
+      "source_sheet": "Sheet2",
+      "source_row": 68,
+      "source_chars": 2639,
+      "article_chars": 3927,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "历史2000/5000积分与当前权限核对",
+        "复权/分钟/快照/整池/盘口/财务全部对照维度",
+        "20240101至20241231 ts.pro_bar与250日forward完整代码",
+        "5m48根、symbols/universes互斥关键字与depth",
+        "后缀、复权、单位、缓存、非行情分工及四项FAQ"
+      ],
+      "technical_notes": "纠正迁移几乎零改动和注册即用无限访问的绝对承诺；积分门槛及3秒刷新仅历史说明，不当当前事实。两段代码窗口不等价，明示2024日期与最近250根不能直接比行。继承用户确认SDK功能，未联网调用或核验当前套餐；不提供注册/购买引导。 显式将pro_api返回客户端经api参数传给pro_bar，避免该调用另读默认凭证。"
+    },
+    {
+      "article_id": "2026-12-09_1300_A_tencent-cloud",
+      "content_sha256": "a361e1e3803c4dc54a3caeeda65f9dfc780f2dd839cf5837c6251c4d3bb07f9b",
+      "source_body_sha256": "d0281334744bca650c150d160681ea5f7fe9022d276bbd007f0b91d0e5efae64",
+      "source_sheet": "腾讯云",
+      "source_row": 50,
+      "source_chars": 2655,
+      "article_chars": 4886,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250日forward、完整排序与有效性检查",
+        "四均线默认公式与参数/状态表",
+        "NaN/相等/25根最早穿越与30根余量",
+        "五标的60日batch及缺失记录",
+        "3/6/9/18、重叠窗口隐含系数、震荡/ADX与四项FAQ"
+      ],
+      "technical_notes": "修正False把预热NaN和相等归空头、pos变化把首次有效当穿越的问题；四状态和有效成对差值定义交叉。四均线公式等权，近期收盘权重高源于窗口重叠，最近每根5/32、早期仅24期每根1/96。未实际取数或运行指标，未保证信号收益和当前免费权限。"
+    },
+    {
+      "article_id": "2026-12-09_1300_A_zhihu",
+      "content_sha256": "97b5135aca431a127d7568a521495303be5d9f87d69d58030990b124967f19ef",
+      "source_body_sha256": "4bfd949810dadc2155310a8fed34c3daf2aa8db3557db3121934e31f45c86146",
+      "source_sheet": "Sheet2",
+      "source_row": 68,
+      "source_chars": 2639,
+      "article_chars": 3907,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "历史2000/5000积分与当前权限核对",
+        "复权/分钟/快照/整池/盘口/财务全部对照维度",
+        "20240101至20241231 ts.pro_bar与250日forward完整代码",
+        "5m48根、symbols/universes互斥关键字与depth",
+        "后缀、复权、单位、缓存、非行情分工及四项FAQ"
+      ],
+      "technical_notes": "纠正迁移几乎零改动和注册即用无限访问的绝对承诺；积分门槛及3秒刷新仅历史说明，不当当前事实。两段代码窗口不等价，明示2024日期与最近250根不能直接比行。继承用户确认SDK功能，未联网调用或核验当前套餐；不提供注册/购买引导。 显式将pro_api返回客户端经api参数传给pro_bar，避免该调用另读默认凭证。"
+    }
+  ]
+}
