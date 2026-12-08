@@ -27,3 +27,7 @@
 05:00生成的正文、来源与quality-review哈希保持不变；16条素材及已用标题台账已同步状态，失败/未知也算已用。原Excel逐字节未变，标记副本为source_usage_marked.xlsx。稿件91组FAQ、74块Python、27块Shell、2块JSON只作静态检查，5块text保留，没有执行文章代码。
 
 production_enabled=false；仅精确recurring_authorization内固定11账号。全部掘金和知乎D禁用。无额外日程、无DOT联系、无旧生成器/run-cycle或模型CLI/付费API调用。
+
+## 15:00任务执行中
+
+已核验当天完整22篇及质量哈希，15:00原计划11篇中zhihu_a暂停，其他10篇可处理（A/B/C/D=2/3/3/2）。严格主机密钥SSH及本地/服务器排重通过，初始均not_started；开始现有pipeline预检。未确认公开前不计为成功，不触碰13:00历史收据。

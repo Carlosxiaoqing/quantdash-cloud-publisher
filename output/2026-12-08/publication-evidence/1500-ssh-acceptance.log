@@ -1,0 +1,10 @@
+host_key_verified=SHA256:FvYT+uB6vMYFDADty6jCcuqlmHfMSJrbQwbHhmSrRkA
+ssh_private_key=loadable [value hidden]
+transport=HTTP CONNECT proxy:8088 -> ubuntu@100.119.224.76:22; StrictHostKeyChecking=yes; HostKeyAlias=111.229.157.34
+remote_user=ubuntu
+remote_hostname=VM-0-13-ubuntu
+Python 3.12.3
+drwx------ 12 ubuntu ubuntu 4096 Oct 21 09:51 /home/ubuntu/pi-workspace/quantdash-daily-publisher
+drwx------  6 ubuntu ubuntu 4096 Oct 22 07:02 /home/ubuntu/pi-workspace/quantdash-daily-publisher/app
+ssh_exit_code=0
+production_enabled=false; workflow_config_unchanged=true; temporary_credentials_removed_on_exit=true
