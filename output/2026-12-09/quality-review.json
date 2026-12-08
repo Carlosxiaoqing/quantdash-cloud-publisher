@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-08T21:05:29.193403+00:00",
-  "articles": 6,
+  "reviewed_at": "2026-12-08T21:11:35.450516+00:00",
+  "articles": 11,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 18,
-  "bash_blocks_syntax_checked": 6,
+  "python_blocks_syntax_checked": 34,
+  "bash_blocks_syntax_checked": 11,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -130,6 +130,107 @@
         "amount0不可用、volume不等价、时区日历/非行情范围及三项FAQ"
       ],
       "technical_notes": "纠正pd.concat纵向合并直接拼宽表和统一接口自动对齐市场的说法；明确毫秒UTC、交易日与信息可知时间。美港amount0按所给材料能力缺失处理，不能作真实零或直接以volume替换金额。单只成功不推导整池权限，不承诺当前套餐/刷新/稳定性；未实际取数。"
+    },
+    {
+      "article_id": "2026-12-09_1300_C_csdn",
+      "content_sha256": "f5bc96e7cbaa810379d0a3caeeb27a3381dc3dd280cdb5462e6d99fb4b6e27a3",
+      "source_body_sha256": "27fd90807a4efd57b774e96993bd58d59a168ecf14164b09bb0ded0ced652a1c",
+      "source_sheet": "Sheet2",
+      "source_row": 70,
+      "source_chars": 1997,
+      "article_chars": 3674,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "延迟/刷新/盘口/全市场三硬指标",
+        "AkShare/baostock/Tushare/QuantDash六维对照",
+        "单只快照字段与ext、depth四组五档、CN_Stock完整代码",
+        "symbols20/universes5的SDK GET/POST约定及权限边界",
+        "秒级历史描述/非L2/高频限制、场景选择与三项FAQ"
+      ],
+      "technical_notes": "纠正所有免费库不可靠、商业服务稳定无封锁和所有第三方均无L2的绝对说法，比较绑定具体接口与验证条件。3秒仅历史材料描述，未测当前刷新和端到端延迟；五档不是逐笔，盘口容器层级不猜测。保留SDK内部路由阈值但不承诺所有版本相同或绕过限额。未实际取数、登录或测评。"
+    },
+    {
+      "article_id": "2026-12-09_1300_C_tencent-cloud",
+      "content_sha256": "02ac00a539ed034ac17077193ed7af38b065285f8466a24760d87c4414907e6d",
+      "source_body_sha256": "cf04ecfc503f03e384630f26a28a80e9d638716c301c9047a6c8fd65e35b2a7d",
+      "source_sheet": "腾讯云",
+      "source_row": 52,
+      "source_chars": 3340,
+      "article_chars": 7177,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500日forward、OHLC数据检查和完整RSV/K/D/J",
+        "9/3/3初始化、零分母和有效成对交叉",
+        "J<20可选买入、明确持仓/空仓事件与下一开盘",
+        "0.0013成本、现金数量账本、末尾持仓及同起点基准",
+        "收益/252年化/初始锚点回撤/轮次胜率/盈利日/持仓日",
+        "参数表、过拟合/震荡/T+1/涨跌停限制及四项FAQ"
+      ],
+      "technical_notes": "修正signal0同时代表退出和无动作后replace0/ffill吞掉死叉的严重缺陷，改为显式状态账本。胜率按已平仓轮次而非盈利日；完整持仓估值避免末期遗漏，基准同起点。RSV高低窗口相等为NaN、有效观测初始化与ignore_na规则明确，不声称等同终端50种子。过滤不保证质量更高，成本和现实成交仍为简化。未实际回测或行情调用。"
+    },
+    {
+      "article_id": "2026-12-09_1300_C_zhihu",
+      "content_sha256": "2327fbfb7593e0640fe16b6226176e4a5310788f98fffd90ba6f5f4e01242169",
+      "source_body_sha256": "27fd90807a4efd57b774e96993bd58d59a168ecf14164b09bb0ded0ced652a1c",
+      "source_sheet": "Sheet2",
+      "source_row": 70,
+      "source_chars": 1997,
+      "article_chars": 3510,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "延迟/刷新/盘口/全市场三硬指标",
+        "AkShare/baostock/Tushare/QuantDash六维对照",
+        "单只快照字段与ext、depth四组五档、CN_Stock完整代码",
+        "symbols20/universes5的SDK GET/POST约定及权限边界",
+        "秒级历史描述/非L2/高频限制、场景选择与三项FAQ"
+      ],
+      "technical_notes": "纠正所有免费库不可靠、商业服务稳定无封锁和所有第三方均无L2的绝对说法，比较绑定具体接口与验证条件。3秒仅历史材料描述，未测当前刷新和端到端延迟；五档不是逐笔，盘口容器层级不猜测。保留SDK内部路由阈值但不承诺所有版本相同或绕过限额。未实际取数、登录或测评。"
+    },
+    {
+      "article_id": "2026-12-09_1300_D_csdn",
+      "content_sha256": "02b3f7f77a22ebb5ba9f8980d92269baa884a862c524d5b52e031b86262a6915",
+      "source_body_sha256": "3a930f6f6f28b10438311b5f4f67faee88a6cf42df8fd4d6f318cbd995f5af2d",
+      "source_sheet": "Sheet2",
+      "source_row": 71,
+      "source_chars": 2983,
+      "article_chars": 5203,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "会话/历史/复权/分钟/快照/盘口/整池/多市场对照",
+        "2024全年baostock登录、错误检查、逐行和数值转换、finally退出",
+        "250根forward与共同日期非等价提醒",
+        "sh./sz.映射、instruments核对、1/2/3及五种adjust、分钟5/15/30/60映射",
+        "实时/五档/CN_Stock/AAPL/00700代码、因子边界及三项FAQ"
+      ],
+      "technical_notes": "修正按位&不短路且未检查login/query错误的问题，确保finally登出；类型转换不伪造0。说明固定2024与最近250根非同窗口。把baostock现行能力绝对否定改为按具体历史链路和当前接口核实，不承诺零成本/3秒刷新。元数据symbols/to_dataframe沿用仓库已确认SDK用法；未执行两家接口或写入凭证。"
+    },
+    {
+      "article_id": "2026-12-09_1300_D_tencent-cloud",
+      "content_sha256": "c19feca49add87929588246849dcbf092132e8deab9aecfb7bb072ea1c345a17",
+      "source_body_sha256": "31b905b261c5b49740e9ed556f4c60ca3b7a63308318a1cb2f98eea9f772bc20",
+      "source_sheet": "腾讯云",
+      "source_row": 53,
+      "source_chars": 2882,
+      "article_chars": 5193,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根forward与价格/日期校验",
+        "SMA差及m均线完整代码与参数表",
+        "相等/NaN和DMA/AMA/零轴独立交叉",
+        "五只120根batch、日期与缺失记录",
+        "5/20/5、价格量纲/滞后/震荡/ADX与四项FAQ"
+      ],
+      "technical_notes": "修正DMA差值直接视为价格加速度、NaN/零值一律空头和long+m预热的模糊说法；无缺失时AMA最早long+m-1=59根、完整交叉60根。区分AMA此处简单均线非KAMA；不声称所有软件当前默认或某指标必然更敏感。未实际取数、筛选或回测。"
     }
   ]
 }
