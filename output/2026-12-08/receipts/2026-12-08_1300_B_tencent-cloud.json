@@ -1,44 +1,15 @@
 {
   "article_id": "2026-12-08_1300_B_tencent-cloud",
-  "status": "ready_to_publish",
+  "status": "published",
   "result": {
-    "status": "ready_to_publish",
-    "remote_id": "359709",
-    "edit_url": "https://cloud.tencent.com/developer/article/write",
-    "settings": {
-      "checks": {
-        "article_type_original": true,
-        "tags": true,
-        "keywords": true,
-        "summary": true,
-        "summary_within_200": true
-      },
-      "observed": {
-        "article_type": "original",
-        "tags": [
-          "python",
-          "数据分析"
-        ],
-        "keywords": [
-          "量化交易",
-          "股票数据",
-          "API",
-          "QuantDash"
-        ],
-        "summary": ""
-      }
-    },
-    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-20261208050347-88b1b2ea-tencent-cloud-publish-preflight-20261208T050400Z.png",
-    "final_button_clicked": false,
-    "missing_tags": [],
-    "missing_topics": [],
+    "status": "published",
+    "remote_id": "2805144",
+    "public_url": "https://cloud.tencent.com/developer/article/2805144",
     "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261208050347-88b1b2ea.json",
-    "sha256": "6230506a916cf4a67f6e19503eb38ac02a3c105f858c371ac59f0e51720e656a",
-    "draft_settings_verified": false,
-    "draft_topics_verified": false,
-    "publish_session_settings_pending": false
+    "verification": "recovered_after_navigation",
+    "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261208T051508Z.json"
   },
   "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_b",
   "revision_id": null,
-  "checked_at": "2026-12-08T05:04:00.931856+00:00"
+  "checked_at": "2026-12-08T05:15:16.575168+00:00"
 }

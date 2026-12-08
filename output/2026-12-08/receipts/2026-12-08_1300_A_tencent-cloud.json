@@ -1,44 +1,7 @@
 {
   "article_id": "2026-12-08_1300_A_tencent-cloud",
-  "status": "ready_to_publish",
-  "result": {
-    "status": "ready_to_publish",
-    "remote_id": "359708",
-    "edit_url": "https://cloud.tencent.com/developer/article/write",
-    "settings": {
-      "checks": {
-        "article_type_original": true,
-        "tags": true,
-        "keywords": true,
-        "summary": true,
-        "summary_within_200": true
-      },
-      "observed": {
-        "article_type": "original",
-        "tags": [
-          "python",
-          "数据分析"
-        ],
-        "keywords": [
-          "量化交易",
-          "股票数据",
-          "API",
-          "QuantDash"
-        ],
-        "summary": ""
-      }
-    },
-    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261208050158-1f970d85-tencent-cloud-publish-preflight-20261208T050212Z.png",
-    "final_button_clicked": false,
-    "missing_tags": [],
-    "missing_topics": [],
-    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261208050158-1f970d85.json",
-    "sha256": "3e41e25afb9bb5408aa430fafa3a652e4f9ee90b46ceb6e15a4a36d82d801aac",
-    "draft_settings_verified": false,
-    "draft_topics_verified": false,
-    "publish_session_settings_pending": false
-  },
-  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_a",
-  "revision_id": null,
-  "checked_at": "2026-12-08T05:02:12.908666+00:00"
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 150, in run\n  File \"<string>\", line 102, in cli\n  File \"/usr/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/usr/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/home/ubuntu/pi-workspace/.venv-playwright/bin/python', '-m', 'article_publisher', '--root', '/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/13-00/tencent_a', 'publish-draft', '--platform', 'tencent-cloud', '--url', 'https://cloud.tencent.com/developer/article/write-new?draftId=359708']' timed out after 150 seconds\n",
+  "checked_at": "2026-12-08T05:12:00.424832+00:00"
 }
