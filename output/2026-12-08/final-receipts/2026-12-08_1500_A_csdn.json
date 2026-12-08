@@ -1,0 +1,98 @@
+{
+  "article_id": "2026-12-08_1500_A_csdn",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "为行情 Agent 定义三类只读工具：日线摘要、快照与证券元数据",
+  "source_key": "Sheet2:537d75e3082f8adfdcad64c1f1709b8b4407d977f7641ffd63881175d4757bfb",
+  "source_row": 60,
+  "source_sheet": "Sheet2",
+  "content_sha256": "996725bcf42e3020e7fe9e5d1d0cc14e0f8bbc1af5c076ea3481ae72b9f87ba6",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+  "edit_url": "https://editor.csdn.net/md?articleId=172053943",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "后续匿名HTTP200，公开页标题与本篇精确匹配。",
+  "verification": "live_public_page",
+  "checked_at": "2026-12-08T07:20:38.874704+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1500_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172053943",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_a/artifacts/remote-drafts/csdn-20261208070017-97a9dc25.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-08T07:08:30.767599+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-08T07:20:38.874704+00:00",
+    "remote_id": "172053943",
+    "edit_url": "https://editor.csdn.net/md?articleId=172053943",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172053943",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_a/artifacts/remote-drafts/csdn-20261208070017-97a9dc25.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-08_1500_A_csdn",
+      "account_id": "csdn_a",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+      "checked_at": "2026-12-08T07:20:38.874704+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 200,
+      "final_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+      "expected_title": "为行情 Agent 定义三类只读工具：日线摘要、快照与证券元数据",
+      "html_titles": [
+        "为行情 Agent 定义三类只读工具：日线摘要、快照与证券元数据-CSDN博客"
+      ],
+      "h1": [
+        "为行情 Agent 定义三类只读工具：日线摘要、快照与证券元数据"
+      ],
+      "expected_title_in_visible_text": true,
+      "response_sha256": "d493e4860f340f7a20eb2f1b7e11afe0bbf543b33a97cb52be128bfc55101502"
+    },
+    "verification": "live_public_page",
+    "detail": "后续匿名HTTP200，公开页标题与本篇精确匹配。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_a/artifacts/remote-drafts/csdn-20261208070017-97a9dc25.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172053943",
+      "edit_url": "https://editor.csdn.net/md?articleId=172053943",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172053943",
+      "final_button_clicked": true,
+      "sha256": "510cd0cd7181f365707d192e8a3e2908b20b97d24ebfdc585d1a7e6bb07a1902",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_a/artifacts/pending/csdn-20261208070017-97a9dc25.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

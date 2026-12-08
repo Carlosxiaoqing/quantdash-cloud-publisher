@@ -1,0 +1,121 @@
+{
+  "article_id": "2026-12-08_1500_D_csdn",
+  "group": "D",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "Tushare 每分钟调用超限怎么办：限速、退避和批量完整性检查",
+  "source_key": "Sheet2:0410c7dd8814afa8e6c864d220ff5a286f6f426a09946c1c6489615d9a4a343c",
+  "source_row": 67,
+  "source_sheet": "Sheet2",
+  "content_sha256": "18edc1668a24708281b312d187612c8bfd0c99c82eaaf62d8671a7e1cb15d79c",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+  "edit_url": "https://editor.csdn.net/md?articleId=172054093",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "checked_at": "2026-12-08T07:22:14.031845+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1500_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172054093",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_d/artifacts/remote-drafts/csdn-20261208070459-96788994.json",
+      "missing_tags": [
+        "python",
+        "QuantDash",
+        "量化交易",
+        "股票数据",
+        "pandas"
+      ],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-08T07:15:34.816959+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1500_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-08T07:22:14.031845+00:00",
+    "remote_id": "172054093",
+    "edit_url": "https://editor.csdn.net/md?articleId=172054093",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172054093",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_d/artifacts/remote-drafts/csdn-20261208070459-96788994.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-08_1500_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "checked_at": "2026-12-08T07:20:39.709497+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "expected_title": "Tushare 每分钟调用超限怎么办：限速、退避和批量完整性检查",
+      "html_titles": [
+        "请进行安全验证(Security Verification)"
+      ],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "response_sha256": "d26469066c8cd3e60834eaa908743a48ed9bdef8c5ac06a6273f142abad50972",
+      "diagnostic_excerpt": "\n\n\n\n  \n  \n  \n  请进行安全验证(Security Verification)\n\n  \n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    .primary-color {color: #0176e8;}\n    .notice-color {color: #666; margin-top: 10px;}\n\n    main.container {\n      position: relative;\n      display: flex;\n      justify-content: center;\n      height: 100vh;\n      min-height: 600px;\n      text-align: center;\n      padding: 50px 16px 0;\n    }\n\n    main.container img.bg {\n      position: absolute;\n      top: 0;\n      z-index: -1;\n      width: 100%;\n      max-width: 764px;\n    }\n\n    main.container .text-wrap {\n      margin-top: 10%;\n    }\n\n    main.container .text-wrap .text:first-child {\n      margin-bottom: 10px;\n    }\n\n    .pc {display: block;}\n    .mobile {display: none;}\n\n    @media screen and (max-width: 768px) {\n      .pc {display: none;}\n      .mobile {\n        display: block;\n        margin: 0 !important;\n      }\n    }\n  \n    \n    \n\n    \n\n\n\n  \n    \n\n    \n      \n        很抱歉，您访问的网站已开启安全防御，请完成“安全验证”后继续访"
+    },
+    "anonymous_browser_evidence": {
+      "article_id": "2026-12-08_1500_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "status": "unknown",
+      "query_only": true,
+      "final_button_clicked": true,
+      "verification": "anonymous_browser_not_confirmed",
+      "http_status": 403,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "page_title": "403 Forbidden",
+      "expected_title_in_visible_text": false,
+      "security_verification": false,
+      "restrictive_markers": [],
+      "anonymous_context": true,
+      "diagnostic_excerpt": "403 Forbidden\nWAF",
+      "checked_at": "2026-12-08T07:22:14.031845+00:00"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_d/artifacts/remote-drafts/csdn-20261208070459-96788994.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172054093",
+      "edit_url": "https://editor.csdn.net/md?articleId=172054093",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172054093",
+      "final_button_clicked": true,
+      "sha256": "63c8e6c720a208874949bc2a8f5665c2e83fd42bb9ba9f446af699e7912e84d6",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_d/artifacts/pending/csdn-20261208070459-96788994.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

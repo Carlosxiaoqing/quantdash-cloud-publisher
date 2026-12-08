@@ -48,7 +48,7 @@
 
 ## 自动任务与执行边界
 
-计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次05:00自动生成已于12月8日实际执行完成，22篇归档通过；13:00首次自动发布已实际执行：10篇实时公开、知乎A草稿/最终结果未知1篇；15:00首次发布尚未发生。任务启动可能有延迟，不承诺秒级准点。
+计划从2026-12-08起按北京时间执行：提前生成22篇，13:00提交第一轮11篇，15:00提交第二轮11篇。三项任务已保存并启用，实际任务ID、环境继承、下次运行与保存结果见 `config/automations.json`；automations.peek已核对继承当前quantdash-cloud-publisher云环境及/workspace。首次05:00自动生成已于12月8日实际执行完成，22篇归档通过；13:00首次自动发布已实际执行：10篇实时公开、知乎A草稿/最终结果未知1篇；15:00首次自动发布已执行并独立回查：{"published": 7, "account_paused": 1, "unknown": 3}；知乎A暂停未创建草稿或提交。任务启动可能有延迟，不承诺秒级准点。
 
 `production_enabled=false` 保留；本轮由匹配日期及批次的 `authorized_test_batch` 授权，执行后已清空并保存authorization-executed.json，不能重复使用。后续固定每日范围通过 `recurring_authorization` 授权，不泛化开启生产；账号矩阵/时段/日期必须匹配，历史迁移、旧任务停用、SSH与云端调度条件仍需通过，内容审查不可跳过。
 
@@ -62,7 +62,7 @@
 
 05:00任务已实际执行完成：`output/2026-12-08/`完整稿22/22篇、16条来源，full-source-r1及render通过，69项仓库测试通过。正文3638–7174字符、91组FAQ；74块Python、27块Shell、2块JSON静态检查通过，5块text保留，未执行联网示例或模型调用。原表SHA-256保持不变，台账与标记副本已更新。实例Running且配置版本与最新发布一致，证据在当天environment-schedule-check.json。
 
-05:00生成这次执行没有创建平台草稿或提交；后续13:00已实际执行，结果见下节，15:00尚未执行。后续先读当天STATUS.md、articles.md、quality-review.json及generation-validation.json，恢复固定plan，不重抽来源。全部掘金和知乎D仍禁用，production_enabled=false。12月7日知乎A的未知最终结果与主题复用审计属于历史待核，不能因此自动重投或补发。
+05:00生成这次执行没有创建平台草稿或提交；后续13:00已实际执行，结果见下节，15:00首次自动发布已执行并独立回查：{"published": 7, "account_paused": 1, "unknown": 3}；知乎A暂停未创建草稿或提交。后续先读当天STATUS.md、articles.md、quality-review.json及generation-validation.json，恢复固定plan，不重抽来源。全部掘金和知乎D仍禁用，production_enabled=false。12月7日知乎A的未知最终结果与主题复用审计属于历史待核，不能因此自动重投或补发。
 
 ## 2026-12-08首次13:00自动发布结果
 
@@ -70,6 +70,14 @@
 
 腾讯云A发布等待超时150秒，但后续公开页确认成功；不补发。知乎A精确稿件GET仍是draft、has_publishing_draft=false，is_able_to=true，没有明确拒绝原因。它的最终按钮已经点击，必须只查询、不重投；这与12月7日知乎A的历史未知稿是两个独立ID，两者均不得重复提交。
 
-15:00仍有固定11篇尚未处理。下午任务恢复当天完整22篇与quality-review，只选15:00的11个ID，先查本地及远端收据；不重新生成，不补13:00未知稿，不处理掘金和知乎D。production_enabled=false与精确recurring_authorization保持不变。
+15:00现已执行并回查，结果见下节。zhihu_a按用户暂停覆盖跳过，没有创建草稿或提交；不要将原11篇计划数量误报为11篇均已发送。
 
 本次真实验证了自动任务的云环境、SSH凭据与严格主机校验连接继承。完整稿、来源、原表和内容审查哈希未改；已用标题台账及标记副本已更新。服务器原生收据和实时回查均归档，审核驳回不自动重投、未知只查询，未联系DOT或调用旧生成流程。
+
+## 2026-12-08首次15:00自动发布结果
+
+15:00首次自动发布已执行并独立回查：{"published": 7, "account_paused": 1, "unknown": 3}；知乎A暂停未创建草稿或提交。
+
+全天真实统计：{"published": 17, "draft": 1, "account_paused": 1, "unknown": 3}。完整逐篇ID/账号/哈希/链接见 `output/2026-12-08/PUBLICATION-RESULT.md`、分轮报告、publication-result.json及final-receipts。已生成22篇不等于全部公开，暂停账号稿件保留归档，不转投。
+
+未知提交只查询，审核驳回不自动重投；13:00知乎A的草稿/未知提交与12月7日历史未知均保留。账号不会按12天自动恢复，须用户确认。15:00任务未触碰13:00真实收据或原稿/plan/quality-review，台账与标记副本已更新。production_enabled=false，全部掘金/知乎D禁用。后续新会话先读当天STATUS与真实收据，不能因改天或重跑而重复提交。

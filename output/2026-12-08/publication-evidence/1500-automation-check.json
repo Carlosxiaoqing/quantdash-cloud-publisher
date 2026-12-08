@@ -1,0 +1,20 @@
+{
+  "id": "Automation_cead9371db888191a298b04a99ae89f3",
+  "title": "QuantDash 下午发布 11 篇",
+  "is_enabled": true,
+  "schedule_status": "active",
+  "last_run_time": "2026-12-08T06:57:28.731843+00:00",
+  "next_run_time": "2026-12-09T15:00:00+08:00",
+  "environment_selection": "inherited",
+  "environments": [
+    {
+      "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+      "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+      "cwd": "/workspace",
+      "displayName": "quantdash-cloud-publisher"
+    }
+  ],
+  "pause_instruction_present": true,
+  "schedule_changed_in_this_run": false,
+  "execution_proof": "1500-run.json and actual server receipts"
+}

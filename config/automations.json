@@ -4,7 +4,7 @@
   "start_date": "2026-12-08",
   "target_articles_per_day": 22,
   "old_dot_tasks_stopped": "user_confirmed_2026-12-07",
-  "environment_inheritance": "2026-12-08首次05:00生成与13:00发布任务均实际执行；13:00严格主机密钥SSH及凭据继承通过，真实回查公开10、知乎A草稿/提交结果未知1。15:00首次发布尚未发生。",
+  "environment_inheritance": "2026-12-08的05:00/13:00/15:00三个任务均实际执行。13:00确认公开10、知乎A草稿/提交结果未知1；15:00处理10账号，确认公开7、CSDN B/C/D因WAF无法确认公开3、知乎A暂停未动作1。严格SSH及环境/凭据继承已验证。",
   "tasks": [
     {
       "id": "Automation_cead9371db888191a298b04a99ae89f3",
@@ -21,8 +21,8 @@
       "thread_id": "6b16409d-6fd0-83ea-bc8a-26b1d60a6092",
       "is_self_owned_automation": true,
       "default_timezone": "Asia/Shanghai",
-      "next_run_time": "2026-12-08T15:00:00+08:00",
-      "last_run_time": null,
+      "next_run_time": "2026-12-09T15:00:00+08:00",
+      "last_run_time": "2026-12-08T06:57:28.731843+00:00",
       "updated_at": "2026-12-08T05:47:08.995324+00:00",
       "environment_selection": "inherited",
       "environments": [
@@ -98,5 +98,6 @@
   "paused_accounts": [
     "zhihu_a"
   ],
-  "account_pause_policy": "config/account-pauses.json；zhihu_a禁言后用户要求先暂停，不自动恢复；保留22篇归档计划，发布按暂停覆盖处理。"
+  "account_pause_policy": "config/account-pauses.json；zhihu_a禁言后用户要求先暂停，不自动恢复；保留22篇归档计划，发布按暂停覆盖处理。",
+  "last_publication_evidence_1500": "output/2026-12-08/publication-result-1500.json"
 }

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "slot": "15:00",
+  "checked_at": "2026-12-08T07:24:49.873685+00:00",
+  "status": "passed_with_unresolved_platform_results",
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "groups_eligible": {
+    "A": 2,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "account_paused": 1,
+  "paused_account": "zhihu_a",
+  "paused_account_server_directory_absent": true,
+  "paused_account_draft_or_submission_actions": 0,
+  "article_ids_accounts_sources_and_hashes_match": true,
+  "preflight_passed": 10,
+  "native_final_button_clicked": 10,
+  "actual_state_counts": {
+    "published": 7,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "unresolved_submission_results": 3,
+  "public_results_live_verified": true,
+  "noon_receipts_unchanged": true,
+  "source_workbook_and_approved_content_unchanged": true,
+  "production_enabled": false,
+  "baseline_sha256": {
+    "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+    "output/2026-12-08/plan.json": "296344bb6447ce18bed860c7e4bea0d0b0112947c9d4c8c2c81574609415872d",
+    "output/2026-12-08/articles.json": "fdd07f47ffc21b3f6a26ad7d8adca603f39e74c5bad889b4adce861847fe2d5d",
+    "output/2026-12-08/quality-review.json": "439cb263f8aa6a9586a66146888e151baeeac3eee7c49f17ca6c9cf4d193a6f1"
+  },
+  "unit_tests": {
+    "passed": 69,
+    "failed": 0,
+    "log": "publication-evidence/1500-unit-tests.log"
+  },
+  "public_visibility_blocked_by_waf": [
+    "2026-12-08_1500_B_csdn",
+    "2026-12-08_1500_C_csdn",
+    "2026-12-08_1500_D_csdn"
+  ],
+  "note": "10份原生最终点击标记为true，适配器均返回published；只将7篇实时核实的计为公开，其余3篇WAF阻挡公开验证，未重投。"
+}

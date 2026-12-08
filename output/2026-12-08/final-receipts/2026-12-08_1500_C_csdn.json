@@ -1,0 +1,113 @@
+{
+  "article_id": "2026-12-08_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "AkShare 报错或返回空表：从环境定位到行情接口迁移",
+  "source_key": "Sheet2:ba96623bd1e43abf25bca91f8e6c8697a5eab884a3ead6443e1d0aa98cd3e942",
+  "source_row": 66,
+  "source_sheet": "Sheet2",
+  "content_sha256": "f687d92676333a0de989c9b56237b1bdf30276355c9cbc0feb6c23e056b377f9",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+  "edit_url": "https://editor.csdn.net/md?articleId=172054026",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "checked_at": "2026-12-08T07:22:11.701597+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-08_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172054026",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_c/artifacts/remote-drafts/csdn-20261208070314-607873c5.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-08T07:13:01.833578+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-08_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-08T07:22:11.701597+00:00",
+    "remote_id": "172054026",
+    "edit_url": "https://editor.csdn.net/md?articleId=172054026",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172054026",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_c/artifacts/remote-drafts/csdn-20261208070314-607873c5.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-08_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "checked_at": "2026-12-08T07:20:39.656372+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "expected_title": "AkShare 报错或返回空表：从环境定位到行情接口迁移",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "response_sha256": "2e53a15fe7203863d9f7e446626d02e79b6270e68442dfccf7a756da9c7b19d9",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"as(114)\", 200); function as(YA) {var qo, mo=\"\", no=\"\", oo = [0x0a,0x6e,0xac,0xd9,0x3f,0x34,0x59,0xa4,0xa5,0x0f,0x0f,0x3c,0x39,0x36,0x35,0x42,0x57,0x7c,0xc0,0xdc,0xe5,0x9b,0xf4,0x5e,0xc7,0x35,0xf1,0x47,0x91,0xba,0xe7,0xf0,0x06,0x3b,0xac,0xfc,0x22,0x23,0x60,0x75,0xb9,0x26,0x10,0x58,0xc4,0x35,0x99,0x0e,0x7a,0x5a,0x7b,0x9c,0x00,0x5d,0xbd,0x22,0xad,0xc6,0x1f,0x34,0x98,0x01,0x71,0xaa,0x17,0x8f,0xf7,0x6c,0xcc,0xd0,0x65,0xcd,0xfa,0x30,0x55,0x59,0xb1,0xba,0xeb,0x34,0xa8,0xac,0xd1,0xfa,0x14,0x88,0xdc,0xe0,0x31,0x66,0xca,0xae,0xdb,0x00,0x5d,0x72,0xe6,0x4b,0x47,0x70,0x81,0xb2,0xb6,0x2b,0x87,0xf6,0x4b,0xab,0x08,0x78,0xec,0x4d,0xd0,0x3d,0x91,0xed,0x16,0x3b,0x84,0x5f,0xc8,0xdd,0x4f,0x64,0xd1,0x16,0xb7,0xa0,0xf5,0x1b,0x13,0x4b,0xb3,0x64,0xbc,0xc0,0x59,0x7e,0xab,0xaf,0x2a,0x9a,0xfa,0x23,0x9b,0xef,0x40,0x48,0xb8,0x21,0x71,0xed,0x42,0x7a,0x98,0x35,0xb9,0x92,0xee,0x17,0x40,0x13,0x20,0x15,0x4a,0x5f,0x60,0x94,0x48,0x48,0x75,0xe2,0x0c,0x0d,0x0d,0xf0,0xe1,0x07,0x70,0xbc,0xe4,0x5e,0x"
+    },
+    "anonymous_browser_evidence": {
+      "article_id": "2026-12-08_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "status": "unknown",
+      "query_only": true,
+      "final_button_clicked": true,
+      "verification": "anonymous_browser_not_confirmed",
+      "http_status": 403,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "page_title": "403 Forbidden",
+      "expected_title_in_visible_text": false,
+      "security_verification": false,
+      "restrictive_markers": [],
+      "anonymous_context": true,
+      "diagnostic_excerpt": "403 Forbidden\nWAF",
+      "checked_at": "2026-12-08T07:22:11.701597+00:00"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_c/artifacts/remote-drafts/csdn-20261208070314-607873c5.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172054026",
+      "edit_url": "https://editor.csdn.net/md?articleId=172054026",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172054026",
+      "final_button_clicked": true,
+      "sha256": "fb4a71973e417c2ee1632662b04f2b4611f79f7d702dabcec7d9c8b00302747b",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-08/15-00/csdn_c/artifacts/pending/csdn-20261208070314-607873c5.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

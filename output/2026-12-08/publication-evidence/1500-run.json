@@ -9,7 +9,7 @@
   "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
   "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
   "version_matches": true,
-  "status": "querying_only",
+  "status": "completed_with_unresolved_platform_results",
   "planned_articles": 11,
   "eligible_articles": 10,
   "paused_account": "zhihu_a",
@@ -72,5 +72,27 @@
     "published": 10,
     "account_paused": 1
   },
-  "repeat_submissions": 0
+  "repeat_submissions": 0,
+  "verification_completed_at_utc": "2026-12-08T07:24:49.873685+00:00",
+  "actual_state_counts": {
+    "published": 7,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "unresolved_submission_results": 3,
+  "query_only_article_ids": [
+    "2026-12-08_1500_B_csdn",
+    "2026-12-08_1500_C_csdn",
+    "2026-12-08_1500_D_csdn"
+  ],
+  "native_final_button_clicked_count": 10,
+  "paused_account_draft_or_submission_actions": 0,
+  "source_and_content_hashes_unchanged": true,
+  "noon_receipts_unchanged": true,
+  "remaining_items": [
+    "2026-12-08_1500_A_zhihu: account_paused 用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+    "2026-12-08_1500_B_csdn: unknown 适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。",
+    "2026-12-08_1500_C_csdn: unknown 适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。",
+    "2026-12-08_1500_D_csdn: unknown 适配器返回published且已点击最终提交；匿名HTTP返回521/安全验证，独立匿名浏览器返回403 Forbidden WAF。当前无法核实公开状态，不认定为平台审核驳回，只查询、不重投。"
+  ]
 }
