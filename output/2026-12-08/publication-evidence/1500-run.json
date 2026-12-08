@@ -9,7 +9,7 @@
   "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
   "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
   "version_matches": true,
-  "status": "preflight_passed_ready_to_commit",
+  "status": "committing",
   "planned_articles": 11,
   "eligible_articles": 10,
   "paused_account": "zhihu_a",
@@ -55,5 +55,15 @@
   "precommit_native_drafts_checked": 10,
   "precommit_final_clicks": 0,
   "paused_account_server_directory_absent": true,
-  "preflight_completed_at_utc": "2026-12-08T07:07:25.238020+00:00"
+  "preflight_completed_at_utc": "2026-12-08T07:07:25.238020+00:00",
+  "commit_started_at_utc": "2026-12-08T07:07:42.312226+00:00",
+  "intermediate_adapter_results": {
+    "2026-12-08_1500_B_csdn": "published",
+    "2026-12-08_1500_B_tencent-cloud": "published",
+    "2026-12-08_1500_A_csdn": "published",
+    "2026-12-08_1500_A_zhihu": "account_paused",
+    "2026-12-08_1500_A_tencent-cloud": "published",
+    "2026-12-08_1500_B_zhihu": "published"
+  },
+  "progress_checked_at": "2026-12-08T07:12:29.002187+00:00"
 }
