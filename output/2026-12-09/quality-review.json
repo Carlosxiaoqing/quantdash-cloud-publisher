@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-08T21:15:56.151105+00:00",
-  "articles": 14,
+  "reviewed_at": "2026-12-08T21:19:31.525032+00:00",
+  "articles": 17,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 45,
-  "bash_blocks_syntax_checked": 14,
+  "python_blocks_syntax_checked": 53,
+  "bash_blocks_syntax_checked": 17,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -293,6 +293,66 @@
         "全部参数表、震荡/限频/次新/停牌与三项FAQ"
       ],
       "technical_notes": "修正前300只描述成全市场、adjust=False保证匹配所有软件、40或120根保证完全收敛及零轴过滤必然提高质量的断言。独立保留原历史5证券和规模但未复现实测；历史版本不迁为当前QuantDash版本。加入显式收盘日匹配，不编造交易日历API，历史日从最近120切片可能预热不足已说明。未请求行情或生成今日候选。"
+    },
+    {
+      "article_id": "2026-12-09_1500_B_csdn",
+      "content_sha256": "1f6fceb76c598cb19cc1c9638ffb0d831fb1c266acbc18ab8b2b3159071a207a",
+      "source_body_sha256": "e2e9ced0969bfd9532f5599fa8b8b01af7f787a677d6b3d29e83a75bf09811a3",
+      "source_sheet": "Sheet2",
+      "source_row": 76,
+      "source_chars": 3091,
+      "article_chars": 5455,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "5/60比值及重叠窗口、close max/min-1与0.6/0.05",
+        "120根forward、65根门槛、目标收盘日与零量检查",
+        "单股600519及CN_Stock、300分块/600演示/可扩展全池完整代码",
+        "历史0.831/1.86%、600中117、920925/301158/002828和0.239/0.250/0.261/1.12%",
+        "volume与amount不等价、阈值/停牌/次新/未来确认边界及三项FAQ"
+      ],
+      "technical_notes": "修正低量可证明抛压耗尽/资金意图、收盘窄区间等同不创新低以及amount替代不受价格影响等错误。明确amp是多根收盘范围非盘中振幅，0量采用保守排除不推断全部停牌，65根非自然日。2026-10-05只为历史记录标签不认定交易日；历史数字非本轮实测，版本0.1.4不作当前要求。未取数或计算今日候选。"
+    },
+    {
+      "article_id": "2026-12-09_1500_B_tencent-cloud",
+      "content_sha256": "e9887464f3057d6e46716e402aa1d203bb5b3aff3289ff7638fad23192767d47",
+      "source_body_sha256": "fa6fc037f0ad25af1cd4c615f376197412989b0c069ae4870be6efe29b154636",
+      "source_sheet": "腾讯云",
+      "source_row": 55,
+      "source_chars": 2608,
+      "article_chars": 4099,
+      "source_faq_count": 5,
+      "article_faq_count": 5,
+      "editorial_status": "passed",
+      "coverage": [
+        "全部8种周期表与大小写校验",
+        "1d/1w/1M各5根forward完整代码",
+        "5m48根/60m8根及实际日期根数核查",
+        "1min/day/week/D错误与BadRequestError安全输出",
+        "服务端周期/自定义聚合/未收线/分钟复权及五项FAQ"
+      ],
+      "technical_notes": "纠正1分钟等同高频、复权只对日线及以上有意义、最后一根必定未收/一律删除和错误枚举永远权威的断言。保留所给八值契约不声称未来版本固定，禁止lower把月变分钟；未发明is_closed或日历接口。代码未执行、错误参数未实际发送、未核验当前权限。"
+    },
+    {
+      "article_id": "2026-12-09_1500_B_zhihu",
+      "content_sha256": "669b960f205754a207d83f1779a29f5559e4378dc5e554dd6f3035d739f86cdd",
+      "source_body_sha256": "e2e9ced0969bfd9532f5599fa8b8b01af7f787a677d6b3d29e83a75bf09811a3",
+      "source_sheet": "Sheet2",
+      "source_row": 76,
+      "source_chars": 3091,
+      "article_chars": 5386,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "5/60比值及重叠窗口、close max/min-1与0.6/0.05",
+        "120根forward、65根门槛、目标收盘日与零量检查",
+        "单股600519及CN_Stock、300分块/600演示/可扩展全池完整代码",
+        "历史0.831/1.86%、600中117、920925/301158/002828和0.239/0.250/0.261/1.12%",
+        "volume与amount不等价、阈值/停牌/次新/未来确认边界及三项FAQ"
+      ],
+      "technical_notes": "修正低量可证明抛压耗尽/资金意图、收盘窄区间等同不创新低以及amount替代不受价格影响等错误。明确amp是多根收盘范围非盘中振幅，0量采用保守排除不推断全部停牌，65根非自然日。2026-10-05只为历史记录标签不认定交易日；历史数字非本轮实测，版本0.1.4不作当前要求。未取数或计算今日候选。"
     }
   ]
 }
