@@ -1,12 +1,18 @@
 # 新会话先读：QuantDash 当前上下文
 
-更新：2026-12-08，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+更新：2026-12-09，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+
+## 最新归档：2026-12-09每日完整稿已完成
+
+北京时间12月9日05:00自动生成任务已完成22/22篇，固定16条来源（每表8条），来源标识及规范化原标题排重通过。整批合稿见 `output/2026-12-09/articles.md`，先读同目录STATUS.md、generation-validation.json、quality-review.json和QUALITY-REVIEW.md。正文3510–7177字符、78组FAQ，71段Python/22段Shell静态语法检查通过，69项仓库测试通过；没有执行文章SDK示例或声称新行情实测。
+
+这次仅生成归档，平台草稿/提交/发布预检/SSH均为0，没有新建日程；不能把完整稿验收当成平台发布结果。zhihu_a两篇只归档，须持续跳过，实际每轮最多10篇/每天20篇。原表不回写，已用台账和标记副本已同步，production_enabled=false、授权与暂停配置保持不变。昨天22份最终收据逐份哈希核对未变；12月8日CSDN下午B/C/D公开验证被WAF阻断，未知只查不重投。后续13:00/15:00任务恢复当天既有plan和完整稿，不重新取题。
 
 ## 最新覆盖：2026-12-08知乎A暂停
 
 用户确认zhihu_a因“广告营销”被禁言，截图显示12天后恢复，要求先暂停。`config/account-pauses.json`已设置publication_blocked=true：不创建平台草稿、不提交；既有未知提交只查询，不重投。不会在12天后自动恢复，需用户确认。详细记录见 `output/2026-12-08/account-pauses/zhihu-a.md`。
 
-当前实际可发布A组2个、B/C各3个、D组2个，每轮10个、每天最多20篇；今天15:00跳过zhihu_a，其余10个继续。完整22篇归档及原授权矩阵保留用于校验，不代表暂停账号可以发布；执行必须读取account-pauses覆盖配置。已有草稿/稿件/收据不删除、不改写为成功。
+当前实际可发布A组2个、B/C各3个、D组2个，每轮10个、每天最多20篇；每个发布时段跳过zhihu_a，其余10个继续。完整22篇归档及原授权矩阵保留用于校验，不代表暂停账号可以发布；执行必须读取account-pauses覆盖配置。已有草稿/稿件/收据不删除、不改写为成功。
 
 ## 当前目标与用户授权
 

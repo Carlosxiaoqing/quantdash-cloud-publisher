@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "articles": 22,
+  "slots": {
+    "13:00": 11,
+    "15:00": 11
+  },
+  "groups": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 4
+  },
+  "platforms": {
+    "csdn": 8,
+    "tencent-cloud": 8,
+    "zhihu": 6
+  },
+  "source_records": 16,
+  "source_sheets": {
+    "Sheet2": 8,
+    "腾讯云": 8
+  },
+  "source_titles_unique_across_sheets": true,
+  "no_prior_source_key_reuse": true,
+  "no_prior_normalized_title_reuse": true,
+  "semantic_topic_note": "来源与规范化原标题排重通过；VaR与已有风险主题、KDJ与已有指标主题在领域层面有关联，本批具体问题与所用来源不同，不宣称语义绝无重叠。",
+  "article_account_mapping_matches_config": true,
+  "source_bodies_match_original_workbook": true,
+  "source_and_content_hashes_match": true,
+  "source_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+  "source_workbook_unchanged": true,
+  "plan_sha256": "a4919837937f65cd86abd9e6daf94dcdda7035940cebb808cc6aea141f9083f7",
+  "manuscript_min_chars": 3510,
+  "manuscript_max_chars": 7177,
+  "explicit_faq_total": 78,
+  "article_code_executed": false,
+  "model_cli_or_paid_api_called": false,
+  "platform_drafts_created": 0,
+  "platform_submissions_attempted": 0,
+  "ssh_used_in_this_generation_run": false,
+  "new_schedules_created": 0,
+  "production_enabled": false,
+  "paused_archival_only_articles": [
+    "2026-12-09_1300_A_zhihu",
+    "2026-12-09_1500_A_zhihu"
+  ],
+  "publication_eligible_account_upper_limit_per_slot": 10,
+  "prior_final_receipts_unchanged": 22,
+  "workflow_and_account_pauses_unchanged": true,
+  "private_key_value_scan": "passed; checked current bound key and decoded value without displaying either",
+  "tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 69,
+    "failed": 0
+  },
+  "remaining_generation_items": [],
+  "checked_at_utc": "2026-12-08T21:29:27.641828+00:00",
+  "python_blocks_syntax_checked": 71,
+  "bash_blocks_syntax_checked": 22,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0
+}

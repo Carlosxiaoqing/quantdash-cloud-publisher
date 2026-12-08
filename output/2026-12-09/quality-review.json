@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
-  "status": "in_progress",
-  "reviewed_at": "2026-12-08T21:19:31.525032+00:00",
-  "articles": 17,
+  "status": "passed",
+  "reviewed_at": "2026-12-08T21:27:52.189980+00:00",
+  "articles": 22,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 53,
-  "bash_blocks_syntax_checked": 17,
+  "python_blocks_syntax_checked": 71,
+  "bash_blocks_syntax_checked": 22,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -353,6 +353,106 @@
         "volume与amount不等价、阈值/停牌/次新/未来确认边界及三项FAQ"
       ],
       "technical_notes": "修正低量可证明抛压耗尽/资金意图、收盘窄区间等同不创新低以及amount替代不受价格影响等错误。明确amp是多根收盘范围非盘中振幅，0量采用保守排除不推断全部停牌，65根非自然日。2026-10-05只为历史记录标签不认定交易日；历史数字非本轮实测，版本0.1.4不作当前要求。未取数或计算今日候选。"
+    },
+    {
+      "article_id": "2026-12-09_1500_C_csdn",
+      "content_sha256": "60a45abe1e39b3c21840eb6d1cda00514f32669d11e205d57213a60c929ec237",
+      "source_body_sha256": "7f878af5507c9ac87a9f70d72aeabf456fa8829cdbc607429e766912b13c2503",
+      "source_sheet": "Sheet2",
+      "source_row": 77,
+      "source_chars": 3025,
+      "article_chars": 4753,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519.SH/000300.SH各500根、股票forward与指数价格口径",
+        "主动收益/跟踪误差/IR及完整区间配对代码",
+        "ddof1、252/根号252、零TE和样本数检查",
+        "历史499、-15.65%/23.66%/-0.662与经验IR区间表",
+        "000905基准/日历/样本偏差/Sharpe区别及三项FAQ"
+      ],
+      "technical_notes": "修正先在各自稀疏日期pct_change再concat/dropna无法对齐收益起点的问题：先将价格放入基准日期，不填充，再计算同区间收益并剔除跨缺口；基准日历完整性仍需外部核实。明确算术年化非CAGR、price index非总收益，IR高不证明非运气、负IR不推出重仓建议或必然累计跑输。历史数据未复算或行情实测，版本号不迁为当前要求。"
+    },
+    {
+      "article_id": "2026-12-09_1500_C_tencent-cloud",
+      "content_sha256": "b5ee6b97963df49deea0a20f0296967b44c68c8e8dae8d53301391fd4acdf7ff",
+      "source_body_sha256": "8eb46bd0ddd9ac52616f63af5c4872cff0dc7c0e0208084df835266e15190f5b",
+      "source_sheet": "腾讯云",
+      "source_row": 56,
+      "source_chars": 3256,
+      "article_chars": 5668,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "五只250根forward、字典按键访问与区间变化",
+        "perf_counter完整循环/batch计时及等效结果核对",
+        "batch_size50/max_workers8、8至16仅示例与参数表",
+        "CN_Stock、CHUNK200、60根与200至500规模管理",
+        "缺键/空表/整次异常、429/5xx有限重试、混合SH/SZ/HK/US及四项FAQ"
+      ],
+      "technical_notes": "纠正串行天然更易限频、并发越多越快、一次batch等于单HTTP以及个股失败永不影响整次的绝对说法。计时先核对同样日期/收盘结果，注明完整基准还要全字段/缓存/重试控制。未测任何当前倍数，未执行批量/循环取数；不把历史未给具体值的快数倍冒充实测。"
+    },
+    {
+      "article_id": "2026-12-09_1500_C_zhihu",
+      "content_sha256": "a402dec9df921c513a3bec0f6b456dd2036619715b5680ed403228d3bcde20db",
+      "source_body_sha256": "7f878af5507c9ac87a9f70d72aeabf456fa8829cdbc607429e766912b13c2503",
+      "source_sheet": "Sheet2",
+      "source_row": 77,
+      "source_chars": 3025,
+      "article_chars": 5021,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519.SH/000300.SH各500根、股票forward与指数价格口径",
+        "主动收益/跟踪误差/IR及完整区间配对代码",
+        "ddof1、252/根号252、零TE和样本数检查",
+        "历史499、-15.65%/23.66%/-0.662与经验IR区间表",
+        "000905基准/日历/样本偏差/Sharpe区别及三项FAQ"
+      ],
+      "technical_notes": "修正先在各自稀疏日期pct_change再concat/dropna无法对齐收益起点的问题：先将价格放入基准日期，不填充，再计算同区间收益并剔除跨缺口；基准日历完整性仍需外部核实。明确算术年化非CAGR、price index非总收益，IR高不证明非运气、负IR不推出重仓建议或必然累计跑输。历史数据未复算或行情实测，版本号不迁为当前要求。"
+    },
+    {
+      "article_id": "2026-12-09_1500_D_csdn",
+      "content_sha256": "09479ce32f38cee266c0b76fe0e37e167eca2d1054d62635d0774f69b81461e0",
+      "source_body_sha256": "8aa09a4745442c6979baddc9b8f6dfc8d5bd062bd4b9bbc096fe854783e091ed",
+      "source_sheet": "Sheet2",
+      "source_row": 78,
+      "source_chars": 3087,
+      "article_chars": 5475,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根forward/499收益、日期与有限正价校验及跨缺口限制",
+        "alpha0.05历史分位/尾均值、95/99及离散ES估计区别",
+        "正态z1.6448536269514722、ddof1与完整对照代码",
+        "历史2.08%/2.90%/2.54%、100万持仓和10日平方根近似",
+        "参数表、厚尾/窗口/未来风险、MonteCarlo/监管/权限三项FAQ"
+      ],
+      "technical_notes": "修正VaR等于最大亏损、历史法天然无偏、正态法必然更小和仅IID即可任意分布平方根缩放等错误。明确阈值尾均值与有并列值时精确积分ES不同；正态多日均值项按T、波动按sqrtT，保持历史法粗略换算但标注零漂移等假设。前复权非唯一合法收益口径、非必然含息总收益；组合不能简单加总单股VaR。历史数值未复算、SDK版本仅历史记录，未执行取数或文章代码。"
+    },
+    {
+      "article_id": "2026-12-09_1500_D_tencent-cloud",
+      "content_sha256": "dafe8a75ec70fc057276eadda390805fe327b4a13d57d3d199269f01a832f9b0",
+      "source_body_sha256": "a9a22f5061d0cf96fbdfe77938a1f3debf535be5a4a916a9ba4c536a52b523b5",
+      "source_sheet": "腾讯云",
+      "source_row": 57,
+      "source_chars": 3271,
+      "article_chars": 6694,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根forward/至少120根及OHLCV校验",
+        "左右k5与5至10、完整极值代码/平台并列/确认延迟",
+        "簇首tol0.02及0.02至0.03讨论、代表价/点数/上下3档完整代码",
+        "20箱成交量累计与前3箱、逐价/筹码成本差异",
+        "近1至2年/动态角色/参数过拟合/全市场batch/权限及四项FAQ"
+      ],
+      "technical_notes": "修正中心点当日可知未来k根的前视偏差，保存确认日期；原等号规则平台点保留但明确计数非独立触及。固定簇首算法不谎称滚动中心，筛选前不四舍五入。收盘价归整日量并非逐价volume profile或筹码成本；相交/点数多不证明最有效。前复权回测须当时快照；未运行SDK、计算当前价位或回测。"
     }
   ]
 }
