@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-08T21:11:35.450516+00:00",
-  "articles": 11,
+  "reviewed_at": "2026-12-08T21:15:56.151105+00:00",
+  "articles": 14,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 34,
-  "bash_blocks_syntax_checked": 11,
+  "python_blocks_syntax_checked": 45,
+  "bash_blocks_syntax_checked": 14,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -231,6 +231,68 @@
         "5/20/5、价格量纲/滞后/震荡/ADX与四项FAQ"
       ],
       "technical_notes": "修正DMA差值直接视为价格加速度、NaN/零值一律空头和long+m预热的模糊说法；无缺失时AMA最早long+m-1=59根、完整交叉60根。区分AMA此处简单均线非KAMA；不声称所有软件当前默认或某指标必然更敏感。未实际取数、筛选或回测。"
+    },
+    {
+      "article_id": "2026-12-09_1500_A_csdn",
+      "content_sha256": "d9347bc2f40c3958bc8640f2aaa504dd1a58cf72e572b781baea7fee3a9879c8",
+      "source_body_sha256": "a5ec2e75023cae704fc76f9748b794f5047559b632859c462150eb8c8fb98ffc",
+      "source_sheet": "Sheet2",
+      "source_row": 75,
+      "source_chars": 3227,
+      "article_chars": 5454,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "CN_Stock清单前300、120根forward、40根门槛",
+        "12/26/9 DIF/DEA递归EMA与完整交叉表达式",
+        "目标已收盘日期、缺项、最近窗口限制与下一开盘边界",
+        "200分块示例及200至500规模讨论、整池数量/存活偏差",
+        "历史300命中5与五个证券代码、0.1.4仅历史标记",
+        "全部参数表、震荡/限频/次新/停牌与三项FAQ"
+      ],
+      "technical_notes": "修正前300只描述成全市场、adjust=False保证匹配所有软件、40或120根保证完全收敛及零轴过滤必然提高质量的断言。独立保留原历史5证券和规模但未复现实测；历史版本不迁为当前QuantDash版本。加入显式收盘日匹配，不编造交易日历API，历史日从最近120切片可能预热不足已说明。未请求行情或生成今日候选。"
+    },
+    {
+      "article_id": "2026-12-09_1500_A_tencent-cloud",
+      "content_sha256": "228ef00952e13d837a773cb440dd486ce18f947d34968c8bbc3769fae935bea6",
+      "source_body_sha256": "ab21458b880c2faed849cc1dac797778bdbccc7631ad4d838ab7bf689b6471dd",
+      "source_sheet": "腾讯云",
+      "source_row": 54,
+      "source_chars": 2834,
+      "article_chars": 5199,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "五证券250日forward、分标的缺项检查与长表合并",
+        "pyarrow/snappy单文件Parquet、Feather和类型/列裁剪",
+        "历史1250行、187/71/98KB对照",
+        "symbol分区和单标的filter、date分区比较",
+        "StringDtype/object、目录还原/高基数/增量边界与四项FAQ"
+      ],
+      "technical_notes": "纠正CSV读回都变字符串、二进制格式完全保留全部dtype、Feather永远最快及分区自动增量的绝对说法。71/187约38%非固定三分之一；历史数据未新测。示例新目录保护防覆盖，注明to_parquet重跑不具备幂等追加/事务。未执行行情取数、写文件或测速。"
+    },
+    {
+      "article_id": "2026-12-09_1500_A_zhihu",
+      "content_sha256": "0f92c3f306ad134a1d4cc1effbf7d21fe5553df7991ab3c72a6c28c7af7d39b4",
+      "source_body_sha256": "a5ec2e75023cae704fc76f9748b794f5047559b632859c462150eb8c8fb98ffc",
+      "source_sheet": "Sheet2",
+      "source_row": 75,
+      "source_chars": 3227,
+      "article_chars": 5551,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "CN_Stock清单前300、120根forward、40根门槛",
+        "12/26/9 DIF/DEA递归EMA与完整交叉表达式",
+        "目标已收盘日期、缺项、最近窗口限制与下一开盘边界",
+        "200分块示例及200至500规模讨论、整池数量/存活偏差",
+        "历史300命中5与五个证券代码、0.1.4仅历史标记",
+        "全部参数表、震荡/限频/次新/停牌与三项FAQ"
+      ],
+      "technical_notes": "修正前300只描述成全市场、adjust=False保证匹配所有软件、40或120根保证完全收敛及零轴过滤必然提高质量的断言。独立保留原历史5证券和规模但未复现实测；历史版本不迁为当前QuantDash版本。加入显式收盘日匹配，不编造交易日历API，历史日从最近120切片可能预热不足已说明。未请求行情或生成今日候选。"
     }
   ]
 }
