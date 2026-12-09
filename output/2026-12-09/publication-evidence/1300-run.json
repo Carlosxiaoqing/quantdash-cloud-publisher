@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "slot": "13:00",
+  "automation_id": "Automation_8e1c27d569288191bf0068a91ee66409",
+  "started_at": "2026-12-09T05:06:36.701497+00:00",
+  "status": "completed_with_unresolved_platform_results",
+  "baseline_sha256": {
+    "/workspace/quantdash-cloud-publisher/output/2026-12-09/plan.json": "a4919837937f65cd86abd9e6daf94dcdda7035940cebb808cc6aea141f9083f7",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-09/inputs.json": "f2c5d1f98ea26df7d42d58c2745aca7f652c7bc6d983e339a76def8a6d3d854b",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-09/articles.json": "dc182e36cb67d0198636aff3fff6424e864bcdebe788cfb02947771d7577242e",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-09/articles.md": "5c35e7de92f5c1d38b5471f5fd264577499e18e67a5fb97fade32141c1ec026e",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-09/quality-review.json": "c68ae667c23b2276bf4c30bbaeb7691e339e324e3fcebcc9fa65ea2de32767b4",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-09/editorial-input.json": "4c25be0048334c80f99930aa7a2913f42f731cd235b1ed45d316d25f2be15afa",
+    "/workspace/quantdash-cloud-publisher/config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "/workspace/quantdash-cloud-publisher/config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+  },
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "groups_eligible": {
+    "A": 2,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "paused_accounts": [
+    "zhihu_a"
+  ],
+  "ssh_target": "ubuntu@100.119.224.76:22",
+  "host_key_alias": "111.229.157.34",
+  "strict_host_key_checking": true,
+  "host_key_fingerprint": "SHA256:FvYT+uB6vMYFDADty6jCcuqlmHfMSJrbQwbHhmSrRkA",
+  "transport": "Tailscale TCP CONNECT proxy:8088",
+  "production_enabled": false,
+  "preexisting_local_receipts": 0,
+  "preexisting_remote_article_directories": 0,
+  "repeat_submissions": 0,
+  "preflight_completed_at": "2026-12-09T05:12:32.000070+00:00",
+  "preflight_statuses": {
+    "2026-12-09_1300_A_csdn": "ready_to_publish",
+    "2026-12-09_1300_A_tencent-cloud": "ready_to_publish",
+    "2026-12-09_1300_A_zhihu": "account_paused",
+    "2026-12-09_1300_B_csdn": "ready_to_publish",
+    "2026-12-09_1300_B_tencent-cloud": "ready_to_publish",
+    "2026-12-09_1300_B_zhihu": "publish_controls_validated",
+    "2026-12-09_1300_C_csdn": "ready_to_publish",
+    "2026-12-09_1300_C_tencent-cloud": "failed_or_unknown",
+    "2026-12-09_1300_C_zhihu": "publish_controls_validated",
+    "2026-12-09_1300_D_csdn": "ready_to_publish",
+    "2026-12-09_1300_D_tencent-cloud": "ready_to_publish"
+  },
+  "preflight_passed": 9,
+  "excluded_query_only_article_ids": [
+    "2026-12-09_1300_C_tencent-cloud"
+  ],
+  "commit_started_at": "2026-12-09T05:13:13.888859+00:00",
+  "commit_finished_at": "2026-12-09T05:20:37.530828+00:00",
+  "verification_completed_at_utc": "2026-12-09T05:23:54.532737+00:00",
+  "actual_state_counts": {
+    "published": 6,
+    "account_paused": 1,
+    "unknown": 4
+  },
+  "unknown_draft_creation_count": 1,
+  "unresolved_submission_results": 3,
+  "query_only_article_ids": [
+    "2026-12-09_1300_B_csdn",
+    "2026-12-09_1300_C_csdn",
+    "2026-12-09_1300_C_tencent-cloud",
+    "2026-12-09_1300_D_csdn"
+  ],
+  "native_final_button_clicked_count": 9,
+  "paused_account_draft_or_submission_actions": 0,
+  "source_and_content_hashes_unchanged": true,
+  "remaining_items": [
+    "2026-12-09_1300_A_zhihu: account_paused 用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+    "2026-12-09_1300_B_csdn: unknown 已执行最终提交且适配器返回published；实时公开页HTTP521，页面为安全验证，无法确认公开可见性。不认定为审核驳回，只查询、不重投。",
+    "2026-12-09_1300_C_csdn: unknown 已执行最终提交且适配器返回published；实时公开页HTTP521，页面为安全验证，无法确认公开可见性。不认定为审核驳回，只查询、不重投。",
+    "2026-12-09_1300_C_tencent-cloud: unknown 草稿创建错误：Tencent Cloud Markdown editor did not expose a unique ready model。没有取得可验证的平台草稿收据；未执行最终提交，平台草稿状态未知，本轮未重试。",
+    "2026-12-09_1300_D_csdn: unknown 已执行最终提交且适配器返回published；实时公开页HTTP521，页面为安全验证，无法确认公开可见性。不认定为审核驳回，只查询、不重投。"
+  ],
+  "remote_adapters_unchanged": true,
+  "remote_adapter_sha256": {
+    "csdn_browser.py": "ebe5b6fb0f90697bbf6659666326207782d10f1c51a9ed216228bd7d75fa0e24",
+    "tencent_cloud_browser.py": "44b6571dea02755a3927b7f5fd56bc52b245690ef1131343bb1ff41f3524af32",
+    "zhihu_browser.py": "847e75228ada2dde50c7b307ff276138e27c19a6f78baf5c3a1423434730ccc6"
+  },
+  "protected_key_value_scan": "passed; no values displayed",
+  "commit_selected_article_ids": [
+    "2026-12-09_1300_A_csdn",
+    "2026-12-09_1300_A_tencent-cloud",
+    "2026-12-09_1300_B_csdn",
+    "2026-12-09_1300_B_tencent-cloud",
+    "2026-12-09_1300_B_zhihu",
+    "2026-12-09_1300_C_csdn",
+    "2026-12-09_1300_C_zhihu",
+    "2026-12-09_1300_D_csdn",
+    "2026-12-09_1300_D_tencent-cloud"
+  ]
+}

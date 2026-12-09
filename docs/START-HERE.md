@@ -2,6 +2,12 @@
 
 更新：2026-12-09，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新发布：2026-12-09 13:00轮
+
+午间实际统计：{"published": 6, "account_paused": 1, "unknown": 4}。原计划11篇、知乎A暂停1篇，其余10篇预检，腾讯云C创建草稿失败停止，9篇通过后执行最终提交并只读回查。腾讯云C错误为`Tencent Cloud Markdown editor did not expose a unique ready model`，无可验证草稿收据、未尝试最终提交，仅保留状态查询，不重试。逐篇真实状态、文章ID、账号、哈希和链接在 `output/2026-12-09/PUBLICATION-RESULT-1300.md`、publication-result-1300.json、final-receipts及STATUS.md。未知只查不重投，不能把适配器存储状态单独当实时公开证据。
+
+15:00轮尚未执行，既有完整稿和计划保留；实际最多10篇。production_enabled=false，暂停配置和精确授权不变，没有自动恢复知乎A，没有联系DOT、新建日程或运行旧生成流程。以下05:00“仅生成、平台动作0”描述只限定生成那次执行，不覆盖本次午间实发。
+
 ## 最新归档：2026-12-09每日完整稿已完成
 
 北京时间12月9日05:00自动生成任务已完成22/22篇，固定16条来源（每表8条），来源标识及规范化原标题排重通过。整批合稿见 `output/2026-12-09/articles.md`，先读同目录STATUS.md、generation-validation.json、quality-review.json和QUALITY-REVIEW.md。正文3510–7177字符、78组FAQ，71段Python/22段Shell静态语法检查通过，69项仓库测试通过；没有执行文章SDK示例或声称新行情实测。

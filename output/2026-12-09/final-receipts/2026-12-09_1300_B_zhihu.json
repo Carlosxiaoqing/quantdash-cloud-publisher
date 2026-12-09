@@ -1,0 +1,87 @@
+{
+  "article_id": "2026-12-09_1300_B_zhihu",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "A股、美股、港股都想研究，一套行情接口能省掉哪些工作？",
+  "source_key": "Sheet2:72108532639e7bebab5de1e3ded19042f3b6ad11b57c7f4b6c9ee80070aa423f",
+  "source_row": 69,
+  "source_sheet": "Sheet2",
+  "content_sha256": "bcc9b95b7cd4480eccb1c6678ddb4155f301aaca1412a351b178e94b00220328",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2113983503348060938",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2113983503348060938/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-09T05:21:36.030221+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2113983503348060938",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113983503348060938",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261209050858-638d12f6.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "股票数据",
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-09T05:17:21.955888+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-09T05:21:36.030221+00:00",
+    "remote_id": "2113983503348060938",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2113983503348060938/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2113983503348060938",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2113983503348060938",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113983503348060938",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261209050858-638d12f6.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113983503348060938",
+      "remote_id": "2113983503348060938",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261209050858-638d12f6.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2113983503348060938",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2113983503348060938/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2113983503348060938",
+      "final_button_clicked": true,
+      "sha256": "df14e56b4a375f7c4ab12c322eab8bd6313220943ece3d7aa21866ecfca5e8e4",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/zhihu_b/artifacts/pending/zhihu-20261209050858-638d12f6.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

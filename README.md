@@ -8,6 +8,8 @@
 
 2026-12-09完整稿已归档：[当天22篇合稿](output/2026-12-09/articles.md)、[状态与后续边界](output/2026-12-09/STATUS.md)、[整批验收](output/2026-12-09/generation-validation.json)。本次只生成，未创建平台草稿或提交；知乎A两篇仅归档，发布上限仍为每轮10篇。
 
+2026-12-09 13:00轮已执行并回查：{"published": 6, "account_paused": 1, "unknown": 4}；15:00尚未执行。见[午间逐篇结果](output/2026-12-09/PUBLICATION-RESULT-1300.md)。
+
 ## 已确认的业务规则
 
 时区统一为 `Asia/Shanghai`。每天两个发布时段：13:00、15:00。
