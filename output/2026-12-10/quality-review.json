@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-09T21:05:19.528400+00:00",
-  "articles": 3,
+  "reviewed_at": "2026-12-09T21:08:57.300420+00:00",
+  "articles": 6,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 10,
-  "bash_blocks_syntax_checked": 3,
+  "python_blocks_syntax_checked": 23,
+  "bash_blocks_syntax_checked": 6,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -70,6 +70,66 @@
         "当前池/全期筛选时点偏差、日历/缺口/执行时点、Pearson/负向/权限三项FAQ"
       ],
       "technical_notes": "修正负向shift标签本身必然未来函数、正向shift偷看未来、重叠标签必然低估IC标准差/虚高比值及ICIR足够大即稳定有效等断言。标签负shift仅限事后评价，收盘因子与同收盘成交分离；覆盖率用ceil且明确全期筛选事后性、当前池幸存者偏差和日期并集非真实日历。负IC反向需独立样本。历史数值与版本仅保留为历史记录；未取数或计算IC。"
+    },
+    {
+      "article_id": "2026-12-10_1300_B_csdn",
+      "content_sha256": "cdca6205ef224742340a1c60ad761740da3827f76dba6d52b7ef76757f4a617d",
+      "source_body_sha256": "96d8126ec7567b32713ae33959e2ca2b2acd5c9c4c25546692900d6861034be0",
+      "source_sheet": "Sheet2",
+      "source_row": 80,
+      "source_chars": 3197,
+      "article_chars": 5417,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根forward、cummax百分比回撤RMS与最大回撤完整代码",
+        "CAGR/252/风险基准/Martin与同分子Calmar",
+        "600519/000001/601318三股batch及日期交集限制",
+        "历史UI15.36/10.70/15.98，MDD-27.92/-19.57/-34.32，CAGR-1.49与比率-.097",
+        "窗口/频率/收益口径/数学上界/对数定义及三项FAQ"
+      ],
+      "technical_notes": "修正UI随天数必然增加、正价格百分比UI无上界、Martin必然比Calmar严格和对数变换结论不变。同分子正收益且UI<=|MDD|时Martin反而不小于Calmar；UI正值路径<100。年化采用n-1区间/252，历史CAGR仅按旧记录保留不伪作修正后输出。解释零无风险假设与通常超额收益定义、价格非自动总收益净值、日期交集可能漏极值。未取数/算指标。"
+    },
+    {
+      "article_id": "2026-12-10_1300_B_tencent-cloud",
+      "content_sha256": "745201ded96e53e45e8d199d6325ce772e05f4d8b88046fc031ea3a8e818fba7",
+      "source_body_sha256": "840f5de81ff62b0b7eec0329138c1abe0b9116bb2cd128f839977074fb525949",
+      "source_sheet": "腾讯云",
+      "source_row": 59,
+      "source_chars": 3303,
+      "article_chars": 5969,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/250日forward/ROC12和25完整代码",
+        "6/12/25/125参数表、零轴与6根平滑",
+        "五股/60根/20ROC、目标收盘日期/21根门槛/跳过项",
+        "CN_Stock全池扩展与分块、20窗顶底候选",
+        "MTM/RSI/NaN/权限四项FAQ及ROC界限和基数效应"
+      ],
+      "technical_notes": "纠正正价格ROC双侧无界（下界-100%）、绝对值增加即加速度、同N即可任意日期混排及五股等于全市场等问题。排名明确目标已收盘日、缺项、最近60根历史不足即跳过；ROC需N+1价格、ROC12六根均线需18价格。窗口新高未同步只是粗筛非两摆动点背离，增加对称低位说明未假冒测得信号。未调用行情或计算今日排名。"
+    },
+    {
+      "article_id": "2026-12-10_1300_B_zhihu",
+      "content_sha256": "230a112e0be7ca6a9977752ddf4ad62d6e38e20d17fea89fb892fd996a0b6392",
+      "source_body_sha256": "96d8126ec7567b32713ae33959e2ca2b2acd5c9c4c25546692900d6861034be0",
+      "source_sheet": "Sheet2",
+      "source_row": 80,
+      "source_chars": 3197,
+      "article_chars": 5436,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根forward、cummax百分比回撤RMS与最大回撤完整代码",
+        "CAGR/252/风险基准/Martin与同分子Calmar",
+        "600519/000001/601318三股batch及日期交集限制",
+        "历史UI15.36/10.70/15.98，MDD-27.92/-19.57/-34.32，CAGR-1.49与比率-.097",
+        "窗口/频率/收益口径/数学上界/对数定义及三项FAQ"
+      ],
+      "technical_notes": "修正UI随天数必然增加、正价格百分比UI无上界、Martin必然比Calmar严格和对数变换结论不变。同分子正收益且UI<=|MDD|时Martin反而不小于Calmar；UI正值路径<100。年化采用n-1区间/252，历史CAGR仅按旧记录保留不伪作修正后输出。解释零无风险假设与通常超额收益定义、价格非自动总收益净值、日期交集可能漏极值。未取数/算指标。"
     }
   ]
 }
