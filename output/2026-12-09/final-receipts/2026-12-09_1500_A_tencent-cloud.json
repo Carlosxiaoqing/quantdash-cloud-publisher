@@ -1,0 +1,84 @@
+{
+  "article_id": "2026-12-09_1500_A_tencent-cloud",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "行情长表怎样存成Parquet和Feather：类型、列裁剪与分区边界",
+  "source_key": "腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684",
+  "source_row": 54,
+  "source_sheet": "腾讯云",
+  "content_sha256": "228ef00952e13d837a773cb440dd486ce18f947d34968c8bbc3769fae935bea6",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2806498",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360544",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T07:20:41.239221+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2806498",
+      "public_url": "https://cloud.tencent.com/developer/article/2806498",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261209070729-23c9d590.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261209T071505Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-09T07:15:14.106880+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-09T07:20:41.239221+00:00",
+    "remote_id": "360544",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360544",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2806498",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "360544",
+      "public_url": "https://cloud.tencent.com/developer/article/2806498",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261209070729-23c9d590.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2806498",
+      "remote_id": "2806498",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261209070729-23c9d590.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "360544",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360544",
+      "public_url": "https://cloud.tencent.com/developer/article/2806498",
+      "final_button_clicked": true,
+      "sha256": "10314e11706ae96052313ef0118110924b28600ff5ffcc4531fb9e1fbb41efb8",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_a/artifacts/pending/tencent-cloud-20261209070729-23c9d590.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

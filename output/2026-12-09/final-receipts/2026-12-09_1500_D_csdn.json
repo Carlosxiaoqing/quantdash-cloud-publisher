@@ -1,0 +1,100 @@
+{
+  "article_id": "2026-12-09_1500_D_csdn",
+  "group": "D",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "Python 计算 VaR 与 CVaR：历史分位、正态对照和持仓金额换算",
+  "source_key": "Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7",
+  "source_row": 78,
+  "source_sheet": "Sheet2",
+  "content_sha256": "09479ce32f38cee266c0b76fe0e37e167eca2d1054d62635d0774f69b81461e0",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+  "edit_url": "https://editor.csdn.net/md?articleId=172118328",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。",
+  "verification": "live_verification_blocked_by_http521",
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T07:23:07.952036+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172118328",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_d/artifacts/remote-drafts/csdn-20261209071110-fed3f9ee.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-09T07:19:14.401364+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-09T07:23:07.952036+00:00",
+    "remote_id": "172118328",
+    "edit_url": "https://editor.csdn.net/md?articleId=172118328",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172118328",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_d/artifacts/remote-drafts/csdn-20261209071110-fed3f9ee.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-09_1500_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+      "checked_at": "2026-12-09T07:23:07.952036+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+      "expected_title": "Python 计算 VaR 与 CVaR：历史分位、正态对照和持仓金额换算",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "fa4cc76e36166ffea4785c6a1877c1a617f9997a01851ad89a52e4c65cf7fc9b",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"ew(180)\", 200); function ew(TJ) {var qo, mo=\"\", no=\"\", oo = [0xc1,0x0f,0xdb,0x77,0x95,0xf0,0x0d,0x9d,0x98,0xd6,0xd9,0x75,0x50,0x6b,0x2c,0x86,0x61,0xbd,0xe2,0xc6,0x81,0x22,0x60,0x9e,0x5c,0xf9,0xd2,0xaf,0x18,0x54,0xef,0x2b,0x47,0x23,0xa0,0x3d,0xd8,0xd3,0x6f,0x8b,0xf0,0xb6,0x7c,0x98,0x34,0xaf,0xf5,0x12,0x4e,0x25,0x6b,0xd0,0x95,0xbb,0x41,0x9d,0xd2,0xce,0x6a,0xc5,0x2c,0xf0,0x2d,0xf3,0xb9,0xbf,0x64,0x0a,0xa5,0xc8,0x83,0xbf,0x45,0x21,0xa6,0xc9,0x10,0x40,0x06,0x62,0x9e,0xc1,0x9d,0xe3,0x70,0xf5,0xf1,0x15,0xf0,0xec,0x33,0xe0,0x27,0xeb,0x90,0x56,0x9c,0x98,0x01,0xe5,0x0c,0x08,0x6b,0x11,0x37,0xc2,0xa7,0xad,0x72,0x38,0xfc,0xa2,0x22,0xe6,0xcc,0x71,0x35,0x51,0x0e,0x2d,0xea,0x85,0x03,0x5f,0xfc,0x22,0x9d,0xb7,0xd3,0x10,0x53,0x17,0xdc,0x71,0x16,0x79,0xb1,0xcd,0x69,0x8c,0x97,0x1d,0x23,0xe6,0xac,0x51,0xd5,0xd2,0x58,0xfd,0x42,0x08,0x2e,0xf1,0xf7,0xcf,0x27,0x61,0xc5,0x89,0xc5,0x3a,0x15,0x70,0x0c,0xe6,0xe1,0x07,0xf8,0xfb,0x57,0xf4,0x31,0x2c,0x2f,0x74,0x6f,0x8b,0xc9,0x6e,0x32,0xef,0x"
+    },
+    "verification": "live_verification_blocked_by_http521",
+    "detail": "已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_d/artifacts/remote-drafts/csdn-20261209071110-fed3f9ee.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172118328",
+      "edit_url": "https://editor.csdn.net/md?articleId=172118328",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172118328",
+      "final_button_clicked": true,
+      "sha256": "5bfe7c867c17de7ae8e19625fc723419b9a6129be4ca973a63d81638c2f86f10",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_d/artifacts/pending/csdn-20261209071110-fed3f9ee.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

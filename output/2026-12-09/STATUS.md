@@ -1,31 +1,43 @@
 # 2026-12-09 当前状态
 
-完整稿22/22篇已按full-source-r1归档，16条固定来源，render与内容哈希验收通过。本文为午间发布后的当前状态；05:00纯生成任务的历史事实仍见generation-run.json及generation-validation.json。
+完整稿22/22篇已按full-source-r1归档，16条固定来源，render和内容哈希验收通过。13:00及15:00两轮均已执行并完成独立只读回查，不能把适配器存储状态当实时公开证明。
 
-13:00轮原计划11篇，zhihu_a暂停跳过1篇，10篇进入预检（A/B/C/D=2/3/3/2），腾讯云C创建草稿失败不再重试，其余9篇执行最终提交。实际统计：{"published": 6, "account_paused": 1, "unknown": 4}。15:00轮尚未执行，不能将22篇都称为已发布。
+两轮共有17篇取得最终提交按钮标记；3篇预检失败未执行最终提交（知乎B草稿1篇、腾讯云C草稿状态未知2篇），知乎A两篇暂停跳过。已最终提交的17篇中，11篇实时确认公开、6篇CSDN公开状态仍待核。
 
-逐篇文章ID、平台、账号、内容哈希、链接和真实错误见PUBLICATION-RESULT-1300.md、publication-result-1300.json和final-receipts。服务器原生收据及实时回查在publication-evidence/1300-*；预检与提交前后收据在receipt-history/。创建草稿、最终提交、已公开分开记录。
+全天实际统计：{"published": 11, "account_paused": 2, "unknown": 8, "draft": 1}。
 
-## 未完成和重跑保护
+13:00：{"published": 6, "account_paused": 1, "unknown": 4}；腾讯云C创建草稿失败未最终提交，其余9篇执行最终提交，知乎A暂停。
+
+15:00：{"published": 5, "account_paused": 1, "unknown": 4, "draft": 1}；原计划11篇、知乎A暂停1篇，其他10篇预检，通过8篇进入最终提交流程，确认最终按钮标记8篇。
+
+逐篇文章ID、平台、账号、内容哈希、实际状态和链接见PUBLICATION-RESULT.md、分轮PUBLICATION-RESULT-1300/1500.md、publication-result.json及final-receipts。预检/提交前后收据和实时回查在receipt-history与publication-evidence，不重跑任何已有提交。
+
+## 未完成与暂停
 
 - 2026-12-09_1300_A_zhihu：account_paused。用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。
 - 2026-12-09_1300_B_csdn：unknown。已执行最终提交且适配器返回published；实时公开页HTTP521，页面为安全验证，无法确认公开可见性。不认定为审核驳回，只查询、不重投。
 - 2026-12-09_1300_C_csdn：unknown。已执行最终提交且适配器返回published；实时公开页HTTP521，页面为安全验证，无法确认公开可见性。不认定为审核驳回，只查询、不重投。
 - 2026-12-09_1300_C_tencent-cloud：unknown。草稿创建错误：Tencent Cloud Markdown editor did not expose a unique ready model。没有取得可验证的平台草稿收据；未执行最终提交，平台草稿状态未知，本轮未重试。
 - 2026-12-09_1300_D_csdn：unknown。已执行最终提交且适配器返回published；实时公开页HTTP521，页面为安全验证，无法确认公开可见性。不认定为审核驳回，只查询、不重投。
+- 2026-12-09_1500_A_zhihu：account_paused。用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。
+- 2026-12-09_1500_B_csdn：unknown。已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。
+- 2026-12-09_1500_B_zhihu：draft。只读GET确认当前为draft、has_publishing_draft=false。创建阶段发现远端草稿与批准本地稿件不一致；保留现有草稿，未进入最终提交，不修改稿件或重试。
+- 2026-12-09_1500_C_csdn：unknown。已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。
+- 2026-12-09_1500_C_tencent-cloud：unknown。预检失败，本轮未执行最终提交；仅查询，不重试。create-draft.stderr: Tencent Cloud Markdown editor did not expose a unique ready model 没有取得可验证的平台草稿收据，平台草稿状态未知。
+- 2026-12-09_1500_D_csdn：unknown。已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。
 
-15:00的11篇完整稿已备妥，知乎A仅归档，不得创建平台草稿/预检/最终提交；实际最多10篇。由已有下午任务独立执行，不新建日程，不临时重选题或生成短稿。未知提交只查询，审核驳回不自动重投，不补发或转投以凑数。
+知乎A不按12天自动恢复，须用户确认；两轮均没有平台草稿/预检/提交。未知提交只查询，审核驳回不自动重投，不补发、不转投。12月8日及12月7日已有未知历史继续保留，不因今天任务重发。
 
-12月8日的知乎A草稿/最终结果未知、下午CSDN B/C/D公开可见性被WAF阻断，以及12月7日知乎A历史未知均属于历史待核，不因今天运行而重新发布。zhihu_a没有自动恢复日期，必须等待用户确认。
+## 本轮两项预检失败
 
-## 发布筛选修复
+知乎B：Zhihu draft differs from the approved local file；只读GET确认draft、has_publishing_draft=false。实际草稿保留，内容一致性未通过，不提交、不修改稿件或重试。腾讯云C：Tencent Cloud Markdown editor did not expose a unique ready model；无可验证草稿收据，平台草稿状态未知，未最终提交。
 
-为避免预检失败稿被整批commit再次触碰，pipeline.py增加可重复--article-id选项。先校验完整22篇、精确日常授权、修订权限，再限定本时段ID；不允许跨时段、未知ID或重复ID，账号暂停仍在SSH适配器调用前检查。新增4项单元/集成测试覆盖筛选、完整授权及暂停拦截。腾讯云C本轮被明确排除，没有再次创建或提交。
+## 校验与执行边界
 
-## 校验和边界
+实例Running且配置版本与最新发布版本一致。SSH通过Tailscale TCP CONNECT proxy:8088、StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34，公钥匹配CLOUD-SSH.md。ubuntu/VM-0-13-ubuntu、Python3.12.3、既有适配器目录已验收；服务器适配器哈希未改变。
 
-实例运行中，配置版本与最新发布版本一致。SSH经过Tailscale TCP CONNECT proxy:8088，StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34，公钥与CLOUD-SSH.md匹配。服务器身份ubuntu/VM-0-13-ubuntu、Python3.12.3和既有适配器目录已验收。运行与连接证据见publication-evidence/1300-run.json、1300-environment.json及1300-ssh-readiness.json。
+原plan、来源、完整稿、quality-review、原Excel、暂停/授权配置逐字节保留，午间所有已记录收据及昨天22份最终收据哈希核对未变。素材已用台账及标记副本更新，失败/未知/暂停和未公开稿同样算已用。73项仓库测试通过，文章SDK示例没有执行。
 
-原plan、来源、完整稿、quality-review、原Excel和暂停配置逐字节未改；来源与内容哈希匹配，台账和标记副本更新。71段Python、22段Shell此前完成静态检查，文章SDK示例未执行；73项仓库单元测试通过。
+pipeline的--article-id选项只在完整22篇验收和精确授权之后缩小本时段执行范围，不跳过暂停检查。预检失败稿不进入最终提交，本轮未知不重试。运行证据见publication-evidence/1500-run.json、1500-server-before/precommit/after.json、1500-live-query.json、publication-validation-1500.json。
 
-production_enabled=false，按精确recurring_authorization和account-pauses执行。全部掘金、知乎D禁用，知乎A暂停。无重复发布、DOT联系、旧生成器/run-cycle、模型CLI或付费API调用；本次未新建或修改日程。
+production_enabled=false；全部掘金、知乎D禁用，知乎A暂停。本次未联系DOT、未调用旧生成器/run-cycle、模型CLI或付费API，没有新建或修改日程。

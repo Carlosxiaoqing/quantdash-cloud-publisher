@@ -2,6 +2,12 @@
 
 更新：2026-12-09，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新发布：2026-12-09 15:00轮与全天汇总
+
+下午实际统计：{"published": 5, "account_paused": 1, "unknown": 4, "draft": 1}；全天：{"published": 11, "account_paused": 2, "unknown": 8, "draft": 1}。两轮均已执行并只读回查，具体文章ID、账号、哈希、链接与真实错误见 `output/2026-12-09/PUBLICATION-RESULT.md`、两份分轮报告、publication-result.json及final-receipts。下面午间“15:00尚未执行”只反映当时状态，现已由本节覆盖。
+
+知乎A两轮均暂停，没有创建平台草稿/预检/最终提交，不按12天自动恢复，需用户确认。午间腾讯云C创建草稿失败稿没有重试，下午仅处理独立15:00稿件；下午知乎B因远端内容不一致而保留草稿未提交，腾讯云C编辑器未就绪，二者均排除出最终提交；未知只查，审核驳回不重投，不转投或补发。固定22篇内容与验收、原Excel、暂停配置及午间收据均保持原状；台账已更新，production_enabled=false，未联系DOT、运行旧生成器或修改日程。
+
 ## 最新发布：2026-12-09 13:00轮
 
 午间实际统计：{"published": 6, "account_paused": 1, "unknown": 4}。原计划11篇、知乎A暂停1篇，其余10篇预检，腾讯云C创建草稿失败停止，9篇通过后执行最终提交并只读回查。腾讯云C错误为`Tencent Cloud Markdown editor did not expose a unique ready model`，无可验证草稿收据、未尝试最终提交，仅保留状态查询，不重试。逐篇真实状态、文章ID、账号、哈希和链接在 `output/2026-12-09/PUBLICATION-RESULT-1300.md`、publication-result-1300.json、final-receipts及STATUS.md。未知只查不重投，不能把适配器存储状态单独当实时公开证据。

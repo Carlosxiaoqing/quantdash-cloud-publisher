@@ -1,0 +1,116 @@
+{
+  "article_id": "2026-12-09_1500_B_zhihu",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "成交量很低、价格横着走，能否证明“缩量企稳”？",
+  "source_key": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
+  "source_row": 76,
+  "source_sheet": "Sheet2",
+  "content_sha256": "669b960f205754a207d83f1779a29f5559e4378dc5e554dd6f3035d739f86cdd",
+  "status": "draft",
+  "public_url": "",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2114013671789704584/edit",
+  "final_button_clicked": false,
+  "final_submission_attempted": false,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "failed_or_unknown",
+  "detail": "只读GET确认当前为draft、has_publishing_draft=false。创建阶段发现远端草稿与批准本地稿件不一致；保留现有草稿，未进入最终提交，不修改稿件或重试。",
+  "verification": "live_readonly_status_api",
+  "draft_creation_unknown": false,
+  "preflight_failed": true,
+  "content_verification_failed": true,
+  "checked_at": "2026-12-09T07:12:48.423866+00:00",
+  "bridge_phase": "creating_draft",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_B_zhihu",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/zhihu_b/create-draft.stderr\n",
+    "checked_at": "2026-12-09T07:09:16.942672+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "creating_draft",
+    "status": "unknown",
+    "checked_at": "2026-12-09T07:12:48.423866+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "submission_status": "not_submitted",
+    "readonly_status_evidence": {
+      "article_id": "2026-12-09_1500_B_zhihu",
+      "account_id": "zhihu_b",
+      "remote_id": "2114013671789704584",
+      "checked_at": "2026-12-09T07:12:48.423866+00:00",
+      "final_button_clicked": false,
+      "page_url": "https://zhuanlan.zhihu.com/p/2114013671789704584/edit",
+      "status_api_responses": [
+        {
+          "url": "https://www.zhihu.com/api/v4/community-prod/publish_article/is-able-to?content_token=2114013671789704584",
+          "status_code": 200,
+          "payload": {
+            "is_able_to": true
+          }
+        },
+        {
+          "url": "https://www.zhihu.com/api/v4/articles/2114013671789704584/labels/v2",
+          "status_code": 200,
+          "payload": {}
+        },
+        {
+          "url": "https://zhuanlan.zhihu.com/api/articles/2114013671789704584/disclaimers",
+          "status_code": 200,
+          "payload": {
+            "data": [
+              {
+                "type": "spoiler",
+                "status": null
+              },
+              {
+                "type": "medical_advice",
+                "status": null
+              },
+              {
+                "type": "fictional_creation",
+                "status": null
+              },
+              {
+                "type": "contain_finance",
+                "status": null
+              },
+              {
+                "type": "ai_creation",
+                "status": null
+              }
+            ]
+          }
+        },
+        {
+          "url": "https://zhuanlan.zhihu.com/api/articles/2114013671789704584/draft",
+          "status_code": 200,
+          "payload": {
+            "id": "2114013671789704584",
+            "has_publishing_draft": false,
+            "state": "draft",
+            "title": "成交量很低、价格横着走，能否证明“缩量企稳”？",
+            "type": "article_draft"
+          }
+        },
+        {
+          "url": "https://www.zhihu.com/api/v4/articles/settings?token=2114013671789704584",
+          "status_code": 200,
+          "payload": {}
+        }
+      ],
+      "writes_blocked": true,
+      "query_only": true
+    }
+  },
+  "native_receipts": [],
+  "server_errors": {
+    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Zhihu draft differs from the approved local file; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/zhihu_b/artifacts/browser/zhihu/zhihu-content-mismatch-20261209T070915Z.json\"\n}\n"
+  }
+}

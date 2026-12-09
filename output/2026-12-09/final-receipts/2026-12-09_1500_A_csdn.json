@@ -1,0 +1,83 @@
+{
+  "article_id": "2026-12-09_1500_A_csdn",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "MACD零轴上金叉扫描：300只样本、批量日线与收盘时点校验",
+  "source_key": "Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e",
+  "source_row": 75,
+  "source_sheet": "Sheet2",
+  "content_sha256": "d9347bc2f40c3958bc8640f2aaa504dd1a58cf72e572b781baea7fee3a9879c8",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172118233",
+  "edit_url": "https://editor.csdn.net/md?articleId=172118233",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_public_page",
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T07:20:40.336836+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172118233",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172118233",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_a/artifacts/remote-drafts/csdn-20261209070646-14e82f56.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-09T07:14:12.041750+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-09T07:20:40.336836+00:00",
+    "remote_id": "172118233",
+    "edit_url": "https://editor.csdn.net/md?articleId=172118233",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172118233",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172118233",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172118233",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_a/artifacts/remote-drafts/csdn-20261209070646-14e82f56.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172118233",
+      "verification": "live_public_page"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_a/artifacts/remote-drafts/csdn-20261209070646-14e82f56.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172118233",
+      "edit_url": "https://editor.csdn.net/md?articleId=172118233",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172118233",
+      "final_button_clicked": true,
+      "sha256": "0ca67ed73a34905c46674eb5bc7d06c12cf0612d10da6d532808a2b6cbe1c22b",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_a/artifacts/pending/csdn-20261209070646-14e82f56.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

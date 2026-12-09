@@ -6,9 +6,11 @@
 
 2026-12-08最新覆盖：用户暂停zhihu_a（广告营销禁言，截图显示剩余12天）。account-pauses.json阻止创建草稿和发布，不自动恢复；当前实际每轮10篇、每天最多20篇，其余账号继续。已有22篇计划与稿件保留，历史数量不等于当前可发布数量。
 
-2026-12-09完整稿已归档：[当天22篇合稿](output/2026-12-09/articles.md)、[状态与后续边界](output/2026-12-09/STATUS.md)、[整批验收](output/2026-12-09/generation-validation.json)。本次只生成，未创建平台草稿或提交；知乎A两篇仅归档，发布上限仍为每轮10篇。
+2026-12-09完整稿已归档：[当天22篇合稿](output/2026-12-09/articles.md)、[状态与后续边界](output/2026-12-09/STATUS.md)、[整批验收](output/2026-12-09/generation-validation.json)。05:00生成任务仅归档；后续发布结果见下文。知乎A两篇仅归档，发布上限仍为每轮10篇。
 
-2026-12-09 13:00轮已执行并回查：{"published": 6, "account_paused": 1, "unknown": 4}；15:00尚未执行。见[午间逐篇结果](output/2026-12-09/PUBLICATION-RESULT-1300.md)。
+2026-12-09 13:00轮已执行并回查：{"published": 6, "account_paused": 1, "unknown": 4}；该午间时点15:00尚未执行。见[午间逐篇结果](output/2026-12-09/PUBLICATION-RESULT-1300.md)。
+
+2026-12-09两轮已执行并回查，全天实际统计：{"published": 11, "account_paused": 2, "unknown": 8, "draft": 1}。见[全天逐篇结果](output/2026-12-09/PUBLICATION-RESULT.md)，以下“15:00尚未执行”属于午间时点记录。
 
 ## 已确认的业务规则
 

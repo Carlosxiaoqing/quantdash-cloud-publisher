@@ -1,0 +1,100 @@
+{
+  "article_id": "2026-12-09_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "用Python筛“缩量企稳”：5/60日均量比、收盘区间与缺项校验",
+  "source_key": "Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37",
+  "source_row": 76,
+  "source_sheet": "Sheet2",
+  "content_sha256": "1f6fceb76c598cb19cc1c9638ffb0d831fb1c266acbc18ab8b2b3159071a207a",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+  "edit_url": "https://editor.csdn.net/md?articleId=172118257",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。",
+  "verification": "live_verification_blocked_by_http521",
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T07:23:07.505596+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172118257",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b/artifacts/remote-drafts/csdn-20261209070746-3210deff.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-09T07:16:00.770336+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-09T07:23:07.505596+00:00",
+    "remote_id": "172118257",
+    "edit_url": "https://editor.csdn.net/md?articleId=172118257",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172118257",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b/artifacts/remote-drafts/csdn-20261209070746-3210deff.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-09_1500_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+      "checked_at": "2026-12-09T07:23:07.505596+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+      "expected_title": "用Python筛“缩量企稳”：5/60日均量比、收盘区间与缺项校验",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "cb09d8c0c9db062ca154bcb18acc5b678d1653578c74fa7cab991d0bbf9d3cbd",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"dv(136)\", 200); function dv(VJ) {var qo, mo=\"\", no=\"\", oo = [0x5b,0xff,0x94,0xd8,0xd4,0xc2,0x1f,0x5b,0xb3,0xb3,0x9b,0xf4,0x39,0x4d,0xa1,0xac,0xd0,0x3d,0x79,0x56,0x6b,0xa0,0xd0,0xd0,0xd0,0xd7,0xe7,0xeb,0x80,0x6c,0x5e,0x9e,0xe2,0x03,0x7f,0xc2,0x0f,0x17,0x63,0xbb,0xc0,0xc4,0x01,0x1e,0x5e,0x61,0x56,0xa2,0xb3,0xfb,0xf5,0x2e,0x2f,0x1c,0x29,0x82,0x83,0xc0,0xcc,0x19,0xa1,0xdd,0x1a,0x5a,0x57,0xb7,0xa4,0xa9,0xa6,0xa7,0xef,0xf0,0xfd,0xfe,0x1c,0xe0,0xe9,0xf2,0x2f,0x1c,0x11,0x6e,0x6f,0xb7,0xc3,0x12,0x5e,0xbb,0xac,0xa9,0x91,0x8e,0x9f,0xfc,0xf1,0x03,0x08,0x50,0x90,0x95,0xbf,0xbc,0xad,0xba,0x8b,0x5e,0x5b,0x54,0x45,0xa2,0xe1,0xee,0xe3,0xd0,0xc9,0x6f,0x60,0x71,0x62,0x6f,0x22,0x13,0x08,0x2d,0x7e,0x93,0xcf,0xff,0xcf,0x3c,0x33,0x3b,0x77,0x7b,0x58,0xcf,0x44,0xc0,0x00,0x22,0x53,0xa4,0xb5,0xa2,0xff,0xfc,0xbd,0xf9,0x3e,0x5b,0x83,0x8c,0x85,0xd6,0xe7,0x7f,0x6c,0x55,0x5e,0x63,0x0d,0x36,0x07,0x3c,0x4d,0xb2,0x67,0x04,0x84,0xa9,0x3c,0x4d,0x8d,0xe1,0x3e,0x96,0xe2,0x0f,0x67,0x44,0x69,0x82,0x"
+    },
+    "verification": "live_verification_blocked_by_http521",
+    "detail": "已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b/artifacts/remote-drafts/csdn-20261209070746-3210deff.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172118257",
+      "edit_url": "https://editor.csdn.net/md?articleId=172118257",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172118257",
+      "final_button_clicked": true,
+      "sha256": "2664f7eb7627fc83dea9e4e6efb2bfe08a46c75e9f83c78d1fb79740a3159049",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b/artifacts/pending/csdn-20261209070746-3210deff.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -1,0 +1,100 @@
+{
+  "article_id": "2026-12-09_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "信息比率与跟踪误差怎样算：先对齐收益区间，再谈年化",
+  "source_key": "Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c",
+  "source_row": 77,
+  "source_sheet": "Sheet2",
+  "content_sha256": "60a45abe1e39b3c21840eb6d1cda00514f32669d11e205d57213a60c929ec237",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+  "edit_url": "https://editor.csdn.net/md?articleId=172118291",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。",
+  "verification": "live_verification_blocked_by_http521",
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T07:23:07.895943+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172118291",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_c/artifacts/remote-drafts/csdn-20261209070920-678b4311.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-09T07:17:48.008269+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-09T07:23:07.895943+00:00",
+    "remote_id": "172118291",
+    "edit_url": "https://editor.csdn.net/md?articleId=172118291",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172118291",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_c/artifacts/remote-drafts/csdn-20261209070920-678b4311.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-09_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+      "checked_at": "2026-12-09T07:23:07.895943+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+      "expected_title": "信息比率与跟踪误差怎样算：先对齐收益区间，再谈年化",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "7e639967dba28d3eef1619aa3d517125398b80f627ddb33f21f460fc7598b76a",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"kx(225)\", 200); function kx(QH) {var qo, mo=\"\", no=\"\", oo = [0x07,0xfc,0x76,0x7a,0x6c,0x9b,0x95,0x97,0x8e,0xbf,0x72,0x29,0x2d,0x25,0x1d,0x0d,0x09,0x07,0x09,0xf2,0xd3,0x93,0x90,0x81,0xb2,0x42,0x77,0x6b,0x73,0x61,0xe9,0xea,0xee,0xe7,0xe9,0x01,0x07,0x3a,0x40,0x37,0xba,0xbe,0xc0,0x6a,0x1b,0xba,0x70,0x76,0x26,0xd2,0xc2,0xaf,0x61,0x11,0x15,0x0d,0xff,0xb0,0x5e,0x0b,0xfe,0xab,0x60,0x5f,0x15,0xe1,0x95,0x43,0x38,0x37,0x96,0x9c,0xa2,0x4f,0x09,0xd7,0x8d,0x7f,0x2d,0xe1,0x7a,0x34,0xe4,0x96,0x43,0xa6,0x57,0x11,0xfe,0xb3,0xdb,0xe1,0x8e,0x48,0x4b,0xab,0x5a,0x60,0x0d,0xfe,0x7b,0x7e,0x7f,0x2d,0x2c,0x73,0x26,0x25,0xd8,0x92,0x25,0xda,0x8a,0x78,0x27,0x86,0x73,0x28,0xd4,0x8a,0xff,0xac,0x5c,0x08,0xcc,0x6c,0x6e,0x5b,0x50,0x4e,0xc8,0xfb,0xfd,0xf1,0x9b,0xd6,0xe6,0xe8,0xe9,0xa2,0xa0,0x65,0x1a,0xc7,0x81,0x59,0x7a,0x7c,0x80,0x3a,0x81,0x74,0x23,0xe7,0x9c,0xe7,0x95,0x80,0x33,0xe6,0x16,0x00,0xb5,0x65,0x2a,0xc8,0xe8,0xc2,0xd3,0xbf,0x60,0x25,0x26,0x1e,0x18,0x61,0x67,0x65,0x5c,0x06,0xb9,0x70,0x"
+    },
+    "verification": "live_verification_blocked_by_http521",
+    "detail": "已执行最终提交且适配器返回published；实时公开页HTTP521，响应为脚本页面且未匹配文章标题，无法确认公开可见性。不认定为审核驳回，只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_c/artifacts/remote-drafts/csdn-20261209070920-678b4311.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172118291",
+      "edit_url": "https://editor.csdn.net/md?articleId=172118291",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172118291",
+      "final_button_clicked": true,
+      "sha256": "9a86b4faefcb39ab47196e7fd88e25f1ca0dad96034abd86e3f5605697bb4c0d",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_c/artifacts/pending/csdn-20261209070920-678b4311.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

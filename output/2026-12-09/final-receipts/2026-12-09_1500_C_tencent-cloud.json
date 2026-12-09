@@ -1,0 +1,48 @@
+{
+  "article_id": "2026-12-09_1500_C_tencent-cloud",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算",
+  "source_key": "腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54",
+  "source_row": 56,
+  "source_sheet": "腾讯云",
+  "content_sha256": "b5ee6b97963df49deea0a20f0296967b44c68c8e8dae8d53301391fd4acdf7ff",
+  "status": "unknown",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "final_submission_attempted": false,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "failed_or_unknown",
+  "detail": "预检失败，本轮未执行最终提交；仅查询，不重试。create-draft.stderr: Tencent Cloud Markdown editor did not expose a unique ready model 没有取得可验证的平台草稿收据，平台草稿状态未知。",
+  "verification": "durable_state_no_verified_draft",
+  "draft_creation_unknown": true,
+  "preflight_failed": true,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T07:21:56.741814+00:00",
+  "bridge_phase": "creating_draft",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_C_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/create-draft.stderr\n",
+    "checked_at": "2026-12-09T07:10:23.505610+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "creating_draft",
+    "status": "unknown",
+    "checked_at": "2026-12-09T07:21:56.741814+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "submission_status": "not_submitted"
+  },
+  "native_receipts": [],
+  "server_errors": {
+    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud Markdown editor did not expose a unique ready model\"\n}\n"
+  }
+}

@@ -51,10 +51,10 @@
 腾讯云,51,AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1300_B_tencent-cloud,tencent_b,published,腾讯云:a28de03f2fad6f5c1b9e206b46dcec7dbff1c4658b5c2e939db2546a7df34c24
 腾讯云,52,如何用 Python 回测 KDJ 金叉死叉策略？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1300_C_tencent-cloud,tencent_c,unknown,腾讯云:f95ae8a6f37e9bf9cb5135258d16bda6b07f8ebc1b102d8afd560937a38ab5c3
 腾讯云,53,如何用 Python 计算 DMA 平行线差指标？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1300_D_tencent-cloud,tencent_d,published,腾讯云:97b10cd2266be2de2081a1c6a300a591a07b02258d3db157a2aec42ce3b13490
-腾讯云,54,如何把 A 股行情高效存成 Parquet/Feather？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_A_tencent-cloud,tencent_a,not_submitted,腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684
-腾讯云,55,AlphaFeed 支持哪些 K 线周期？period 参数怎么传？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_B_tencent-cloud,tencent_b,not_submitted,腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8
-腾讯云,56,批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_C_tencent-cloud,tencent_c,not_submitted,腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54
-腾讯云,57,如何用 Python 自动识别股票的支撑位与压力位？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_D_tencent-cloud,tencent_d,not_submitted,腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb
+腾讯云,54,如何把 A 股行情高效存成 Parquet/Feather？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_A_tencent-cloud,tencent_a,published,腾讯云:e2248ac4b9395ef116a516e4f6a82f8f05dfec6606f270d32616e6ded8a7a684
+腾讯云,55,AlphaFeed 支持哪些 K 线周期？period 参数怎么传？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_B_tencent-cloud,tencent_b,published,腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8
+腾讯云,56,批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_C_tencent-cloud,tencent_c,unknown,腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54
+腾讯云,57,如何用 Python 自动识别股票的支撑位与压力位？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_D_tencent-cloud,tencent_d,published,腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb
 腾讯云,58,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,未使用,是,,,,,,腾讯云:15157a593b8c94cf84cb0ae45982b5c91f3cde1bd70a09cfb8bd6c3492eeaae5
 腾讯云,59,如何用 Python 计算 ROC 变动率指标做动量分析？,未使用,是,,,,,,腾讯云:4a362db8610beba61796c2034ba9c04839ede19ccab4bee1108c86638dc95801
 腾讯云,60,如何用 Python 统计 A 股连续涨停（几连板）？,未使用,是,,,,,,腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f
@@ -241,10 +241,10 @@ Sheet2,71,从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南,�
 Sheet2,72,从 baostock 迁移到 AlphaFeed：接口对照与代码迁移指南,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1300_D_csdn,csdn_d,unknown,Sheet2:be808021bd0c75c76915cba220cd85642c3bf2829ac8a6c5294b379af2b1eb94
 Sheet2,73,从 AkShare 迁移到 AlphaFeed：接口对照与代码迁移指南,同名禁选,否,same_title_already_used,,,,,Sheet2:e48bd47096c54f3fd84af618a0ffa9e9a0cb408383f8b9af1737b7d2b2a00690
 Sheet2,74,从 Tushare 迁移到 AlphaFeed：接口对照与代码迁移指南,同名禁选,否,same_title_already_used,,,,,Sheet2:6b3b9096e1a0d35522e09813e21cc6dc653e8c669842a1bb308f553d5279285f
-Sheet2,75,如何用 Python 做 MACD 金叉全市场选股？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_A_csdn;2026-12-09_1500_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e
-Sheet2,76,如何用 Python 筛选「缩量企稳」的股票？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_B_csdn;2026-12-09_1500_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37
-Sheet2,77,如何用 Python 计算信息比率（IR）和跟踪误差？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_C_csdn;2026-12-09_1500_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c
-Sheet2,78,如何用 Python 计算 VaR 和 CVaR（在险价值）？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_D_csdn,csdn_d,not_submitted,Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7
+Sheet2,75,如何用 Python 做 MACD 金叉全市场选股？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_A_csdn;2026-12-09_1500_A_zhihu,csdn_a;zhihu_a,published;account_paused,Sheet2:0948baa7bf73f4ee471eefe4a4bd2da367f08f981f3ed60476089c897157130e
+Sheet2,76,如何用 Python 筛选「缩量企稳」的股票？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_B_csdn;2026-12-09_1500_B_zhihu,csdn_b;zhihu_b,unknown;draft,Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37
+Sheet2,77,如何用 Python 计算信息比率（IR）和跟踪误差？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_C_csdn;2026-12-09_1500_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c
+Sheet2,78,如何用 Python 计算 VaR 和 CVaR（在险价值）？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_D_csdn,csdn_d,unknown,Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7
 Sheet2,79,如何用 Python 算因子 IC（信息系数）？,未使用,是,,,,,,Sheet2:0d54b51b0713e9e08f3b42425d80a317c389dfa3d6e4c9deb1034f45509b228a
 Sheet2,80,如何用 Python 计算溃疡指数（Ulcer Index）？,未使用,是,,,,,,Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090
 Sheet2,81,如何用 Python 计算蔡金资金流 CMF 指标？,未使用,是,,,,,,Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d
