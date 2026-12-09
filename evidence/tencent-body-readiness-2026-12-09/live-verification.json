@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-12-09T09:20:26.904528+00:00",
+  "account_id": "tencent_c",
+  "editor_url": "https://cloud.tencent.com/developer/article/write",
+  "read_only": true,
+  "exact_deployed_readiness_predicate_passed": true,
+  "body_write_executed": false,
+  "prepare_error": null,
+  "blank_ui_switch_only": true,
+  "allowed_readonly_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "snapshot": {
+    "urlPath": "/developer/article/write",
+    "title": "写文章 - 专栏 - 腾讯云开发者社区-腾讯云",
+    "monacoGlobal": true,
+    "visibleOldMonacoSelector": 1,
+    "visibleMonacoRoots": [
+      {
+        "tag": "DIV",
+        "classes": "monaco-editor no-user-select  showUnused showDeprecated vs",
+        "role": "code"
+      }
+    ],
+    "modelCount": 1,
+    "models": [
+      {
+        "uri": "inmemory://model/1",
+        "language": null,
+        "length": 1,
+        "disposed": false
+      }
+    ],
+    "getEditorsAvailable": false,
+    "editorCount": 0,
+    "editorBindings": [],
+    "codeMirror5": [],
+    "codeMirror6": [],
+    "bytemdTextareas": [],
+    "titles": [
+      {
+        "tag": "TEXTAREA",
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      }
+    ],
+    "contentEditables": [],
+    "buttons": [
+      "发布",
+      "保存草稿",
+      "B",
+      "I",
+      "S",
+      "C",
+      "h1",
+      "h2",
+      "h3",
+      "Q",
+      "C",
+      "O",
+      "L",
+      "L",
+      "Σ",
+      "Σ",
+      "T",
+      "T",
+      "T"
+    ]
+  },
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "https://cloud.tencent.com/developer/api/common/editor/code",
+      "body_keys": [],
+      "body_format": "non_json"
+    },
+    {
+      "method": "POST",
+      "path": "https://cloud.tencent.com/developer/api/common/editor/code",
+      "body_keys": [],
+      "body_format": "non_json"
+    }
+  ],
+  "blocked_write_request_count": 17
+}

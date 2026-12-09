@@ -1,0 +1,61 @@
+{
+  "status": "deployed_and_readonly_readiness_verified",
+  "checked_at_utc": "2026-12-09T09:21:49.494342+00:00",
+  "root_cause_of_original_two_failures_confirmed": false,
+  "historical_failure_note": "The two 15-second timeouts cannot be reconstructed from saved logs; current readonly probes pass. The change hardens waiting and captures future counts, not proof of a fully resolved historical cause.",
+  "bounded_wait_ms_before": 15000,
+  "bounded_wait_ms_after": 45000,
+  "unique_selection_predicate_unchanged": true,
+  "exact_content_readback_guard_unchanged": true,
+  "readiness_passed_on_account": "tencent_c",
+  "platform_body_writes": 0,
+  "platform_drafts_created": 0,
+  "platform_final_submissions": 0,
+  "historical_receipt_count": 22,
+  "historical_receipt_sha256": {
+    "output/2026-12-09/final-receipts/2026-12-09_1500_D_tencent-cloud.json": "8a105974907921f71a31cf274397e4b594fdf044dee68b4974c2fef2b2ef2d20",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_B_csdn.json": "cdc49a69fe480c56f37eee33633b287b6b6e61739d11e0104323f5ca986aa401",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_A_zhihu.json": "1a1df163d5ed093f88f2de0cbc193aaac376dee7f79165a3d36298b209944966",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_A_csdn.json": "9f6a3eca7626604dcede0e86cbd7fe8473b97e33e3a72228d21a588a283960d8",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_B_csdn.json": "87c38b4ef13618fca10163ae1904761f6354b85868818d7f9a2af88a2cddcc63",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_B_zhihu.json": "e3d45aa575ed5ef8331f50408621174cd21882b606aeea6b93137e2e2a5478b6",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_A_csdn.json": "94d09cc0852fe14335753ba1858a9eabe4131473dc2e8d47789fa71ea986ebc3",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_C_tencent-cloud.json": "b5cb849554a1e725704dc70e5eaa068886f01fb494582b6e48cb83e6f3ae31da",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_D_csdn.json": "9c7c2ccae5c91a63dd81e2fb71b6cf9588ff6a8c8ea9276fc98cf59260231cd1",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_B_tencent-cloud.json": "4ef34faaa39874425442e80f2eb9e8754520bd10a7ad97e22626ba0d87ca8ba0",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_D_csdn.json": "e7d689dc0d0ce1b4461db3046a97a92e0841da3b770984e065982f2d15698367",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_B_zhihu.json": "f2f6669615a801048fa21084ac0389590967baad656300a81ede991b81f6a760",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_C_csdn.json": "059b4e7ea3e158b835dd2bc55c761e1f4673c93c342619da57e4174cde4bdadc",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_C_tencent-cloud.json": "71940e6b41651f97cf062a4ecb8988e1fc64cdfe237a23792770a4aa8536feed",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_C_csdn.json": "9bfac447006924350e6afa775db53464a4aa8c49df100d661e67ea5b76f24d73",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_C_zhihu.json": "2a42c0c64466846a484003000c4dc1f639770203e76d43aa52069a398ba386f0",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_B_tencent-cloud.json": "43e73d31efe4a426648fa2f1bdfc882fed0daed11a4956d3999b6d650731370c",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_D_tencent-cloud.json": "5828627ae57e1b94e0702ba13169f6050ca22c42d1e2d9687c7545a3de0dc4c9",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_A_tencent-cloud.json": "9edded81659779318f69544366eb3950b2ac0e4e391490e1bb4098a1b7e9cad7",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_A_tencent-cloud.json": "2d66688a4326146ab9c76e838ce02415d9e1cb3cf0e4c951dcb4c8d56ca2bd46",
+    "output/2026-12-09/final-receipts/2026-12-09_1500_A_zhihu.json": "b39cd09392a6e6ea772abfdfb066edddad0fb0a40368ad6e7ea6fc1123e7de04",
+    "output/2026-12-09/final-receipts/2026-12-09_1300_C_zhihu.json": "691fb4cf559856238ede396aa1ae520ef8a6fd832befeeebb836f819c6afa4a0"
+  },
+  "production_enabled": false,
+  "account_pauses_unchanged": true,
+  "tests": {
+    "passed": 77,
+    "failed": 0
+  },
+  "deployment": {
+    "deployed_at": "2026-12-09T09:19:51.359215+00:00",
+    "before_sha256": "44b6571dea02755a3927b7f5fd56bc52b245690ef1131343bb1ff41f3524af32",
+    "after_sha256": "4581d3052822d3c92013e51991246f40c2f88a5049e706bf98c95989e1aa663e",
+    "backup": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/data/adapter-backups/tencent_cloud_browser.body-readiness-20261209T091951Z.py",
+    "timeout_ms_before": 15000,
+    "timeout_ms_after": 45000,
+    "selection_predicate_unchanged": true,
+    "exact_content_verification_unchanged": true,
+    "platform_drafts_created": 0,
+    "platform_submissions": 0
+  },
+  "remaining_work": [
+    "Original two articles remain query-only until their platform draft state is reconciled; no retry or publication was performed.",
+    "A future readiness failure must be classified using recorded control/model counts rather than assumed to be a slow load."
+  ]
+}

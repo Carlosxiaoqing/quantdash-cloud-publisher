@@ -2,6 +2,12 @@
 
 更新：2026-12-09，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新维护：2026-12-09腾讯云C就绪检查补强
+
+用户询问两篇腾讯云C未发布的解决办法。服务器适配器已将正文就绪等待15秒延至45秒，并在失败时保存控件/模型数量诊断；唯一性和全文校验不变，77项测试通过。C账号当前只读检查可取得唯一编辑器/模型并通过原样就绪判定，但历史两次失败未复现，具体根因未确认，不能宣称根治或端到端发布通过。新适配器SHA-256为`4581d3052822d3c92013e51991246f40c2f88a5049e706bf98c95989e1aa663e`，旧文件有备份。详见[TENCENT-C-READINESS-2026-12-09.md](TENCENT-C-READINESS-2026-12-09.md)及对应evidence目录。
+
+本次正文写入/创建草稿/最终提交均为0，22份当天最终收据哈希未改。历史两篇继续保留创建未知状态，先对账平台草稿才谈恢复，不因补丁自动重试。production_enabled=false及知乎A暂停保持不变；没有修改日程或联系DOT。
+
 ## 最新发布：2026-12-09 15:00轮与全天汇总
 
 下午实际统计：{"published": 5, "account_paused": 1, "unknown": 4, "draft": 1}；全天：{"published": 11, "account_paused": 2, "unknown": 8, "draft": 1}。两轮均已执行并只读回查，具体文章ID、账号、哈希、链接与真实错误见 `output/2026-12-09/PUBLICATION-RESULT.md`、两份分轮报告、publication-result.json及final-receipts。下面午间“15:00尚未执行”只反映当时状态，现已由本节覆盖。

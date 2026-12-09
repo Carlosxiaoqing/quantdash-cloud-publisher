@@ -1,0 +1,77 @@
+{
+  "module_sha256": "44b6571dea02755a3927b7f5fd56bc52b245690ef1131343bb1ff41f3524af32",
+  "functions": [
+    {
+      "name": "_ensure_legacy_editor",
+      "line": 291,
+      "source": "def _ensure_legacy_editor(self, page: Any) -> None:\n        \"\"\"Use the supported old-editor switch before filling a blank compose page.\"\"\"\n        new_title = page.locator(\"textarea.cdc-article-editor__title-input:visible\")\n        new_body = page.locator(\".cm-content[contenteditable=true]:visible\")\n\n        def old_ready() -> bool:\n            return (\n                new_title.count() == 0\n                and self._maybe_first_visible(page, \"title\") is not None\n                and self._maybe_first_visible(page, \"save_draft\") is not None\n            )\n\n        deadline = time.monotonic() + 14\n        while time.monotonic() < deadline:\n            if old_ready():\n                return\n            if new_title.count() == 1 and new_body.count() > 0:\n                break\n            page.wait_for_timeout(200)\n        else:\n            raise RuntimeError(\"Tencent Cloud could not identify the old or new editor\")\n\n        location = urlparse(page.url)\n        if (\n            location.scheme != \"https\"\n            or location.hostname != \"cloud.tencent.com\"\n            or location.path.rstrip(\"/\") != \"/developer/article/write-new\"\n            or location.query\n            or new_title.input_value(timeout=2500).strip()\n            or new_body.count() != 1\n            or new_body.inner_text(timeout=2500).strip()\n        ):\n            raise RuntimeError(\"Tencent Cloud refused to switch a non-blank or unverified editor\")\n\n        # The control itself can be the text-bearing div rather than a child.\n        switch = page.locator(\"div.header-btn:visible\").filter(\n            has_text=re.compile(r\"^\\s*使用旧版编辑器\\s*$\")\n        )\n        if switch.count() != 1:\n            raise RuntimeError(\"Tencent Cloud new editor did not expose one old-editor switch\")\n        switch.click(timeout=5000)\n        modal = page.locator(\".cdc-modal__inner:visible\").filter(\n            has=page.get_by_text(\"切换旧版编辑器\", exact=True)\n        )\n        modal.wait_for(state=\"visible\", timeout=7000)\n        option = modal.locator('input[type=\"radio\"][value=\"仅切换旧版编辑器\"]')\n        if option.count() != 1:\n            raise RuntimeError(\"Tencent Cloud old-editor dialog changed; no preference submitted\")\n        if not option.is_checked(timeout=2500):\n            modal.get_by_text(\"仅切换旧版编辑器\", exact=True).click(timeout=3500)\n        if not option.is_checked(timeout=2500):\n            raise RuntimeError(\"Tencent Cloud could not confirm the switch-only choice\")\n        modal.get_by_role(\"button\", name=\"确认\", exact=True).click(timeout=5000)\n\n        deadline = time.monotonic() + 14\n        while time.monotonic() < deadline:\n            if old_ready():\n                return\n            page.wait_for_timeout(200)\n        raise RuntimeError(\"Tencent Cloud did not reach the old editor after its supported switch\")"
+    },
+    {
+      "name": "_set_editor_body",
+      "line": 359,
+      "source": "def _set_editor_body(self, page: Any, value: str) -> None:\n        # The textarea can be attached before the asynchronously created model.\n        # It is Monaco's input buffer, not the article's content.\n        find = r\"\"\"() => {\n          const visible = node => Boolean(\n            node && node.getClientRects().length &&\n            getComputedStyle(node).visibility !== 'hidden'\n          );\n          const editors = [...document.querySelectorAll('.monaco-editor.overflow-guard, .monaco-editor[role=\"code\"]')].filter(visible);\n          const models = window.monaco?.editor?.getModels?.() || [];\n          if (editors.length === 1 && models.length === 1) {\n            return {kind: 'model', target: models[0]};\n          }\n          const cm = [...document.querySelectorAll('.CodeMirror')].filter(visible);\n          if (cm.length === 1 && cm[0].CodeMirror) {\n            return {kind: 'model', target: cm[0].CodeMirror};\n          }\n          const inputs = [...document.querySelectorAll('.bytemd-editor textarea')].filter(\n            node => visible(node) && !node.classList.contains('article-title')\n              && !node.closest('.monaco-editor, .CodeMirror')\n          );\n          if (inputs.length === 1) return {kind: 'textarea', target: inputs[0]};\n          return null;\n        }\"\"\"\n        try:\n            page.wait_for_function(f\"() => Boolean(({find})())\", timeout=15000)\n        except Exception as exc:\n            raise RuntimeError(\"Tencent Cloud Markdown editor did not expose a unique ready model\") from exc\n        written = page.evaluate(\n            f\"\"\"value => {{\n              const editor = ({find})();\n              if (!editor) throw new Error('Tencent Cloud Markdown editor changed before write');\n              if (editor.kind === 'model') {{\n                editor.target.setValue(value);\n                return editor.target.getValue();\n              }}\n              const setter = Object.getOwnPropertyDescriptor(\n                HTMLTextAreaElement.prototype, 'value'\n              ).set;\n              setter.call(editor.target, value);\n              editor.target.dispatchEvent(new Event('input', {{bubbles: true}}));\n              return editor.target.value;\n            }}\"\"\",\n            value,\n        )\n        if _normalize_editor_text(str(written)) != _normalize_editor_text(value):\n            raise RuntimeError(\"Tencent Cloud article body was not written exactly\")"
+    }
+  ],
+  "files": [
+    {
+      "slot": "13-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/article.json",
+      "bytes": 11109
+    },
+    {
+      "slot": "13-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/create-draft.stderr",
+      "bytes": 106
+    },
+    {
+      "slot": "13-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/prepare-draft.stderr",
+      "bytes": 0
+    },
+    {
+      "slot": "13-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/bridge-state.json",
+      "bytes": 522
+    },
+    {
+      "slot": "13-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/platforms/tencent-cloud/platform.json",
+      "bytes": 524
+    },
+    {
+      "slot": "13-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/platforms/tencent-cloud/browser.json",
+      "bytes": 4095
+    },
+    {
+      "slot": "15-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/article.json",
+      "bytes": 9323
+    },
+    {
+      "slot": "15-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/create-draft.stderr",
+      "bytes": 106
+    },
+    {
+      "slot": "15-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/prepare-draft.stderr",
+      "bytes": 0
+    },
+    {
+      "slot": "15-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/bridge-state.json",
+      "bytes": 522
+    },
+    {
+      "slot": "15-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/platforms/tencent-cloud/platform.json",
+      "bytes": 524
+    },
+    {
+      "slot": "15-00",
+      "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/platforms/tencent-cloud/browser.json",
+      "bytes": 4095
+    }
+  ]
+}
