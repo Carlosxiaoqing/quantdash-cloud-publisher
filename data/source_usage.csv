@@ -55,14 +55,14 @@
 腾讯云,55,AlphaFeed 支持哪些 K 线周期？period 参数怎么传？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_B_tencent-cloud,tencent_b,published,腾讯云:d8a4fc75a8c7e65ecf992296fc3f240ac1b050a33d23b464c14c0e10a90f65b8
 腾讯云,56,批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_C_tencent-cloud,tencent_c,published,腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54
 腾讯云,57,如何用 Python 自动识别股票的支撑位与压力位？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_D_tencent-cloud,tencent_d,published,腾讯云:78191488d853e610791e7c92a533a2280b911c645b790b152bf98f513c8ea2fb
-腾讯云,58,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,未使用,是,,,,,,腾讯云:15157a593b8c94cf84cb0ae45982b5c91f3cde1bd70a09cfb8bd6c3492eeaae5
-腾讯云,59,如何用 Python 计算 ROC 变动率指标做动量分析？,未使用,是,,,,,,腾讯云:4a362db8610beba61796c2034ba9c04839ede19ccab4bee1108c86638dc95801
-腾讯云,60,如何用 Python 统计 A 股连续涨停（几连板）？,未使用,是,,,,,,腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f
-腾讯云,61,A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python 怎么统一处理沪深京港美股代码？,未使用,是,,,,,,腾讯云:1c00c8276e909ccf407480d4fd7cad666c618696fe2a1e4b082bf0b5a89875c4
-腾讯云,62,如何用 Python 做均线粘合选股？（多头发散前的变盘候选）,未使用,是,,,,,,腾讯云:2b49df5d120b100f8f634527b757c89ee091f2f863aeaee0b1152d0733b86ffe
-腾讯云,63,如何用 Python 检测 MACD 顶背离/底背离？（价格新高而 DIF 不新高）,未使用,是,,,,,,腾讯云:b72d8f1b90d8b31bd988b9c7f468e2ce6967a02da48ceb72ba7b25826eb93212
-腾讯云,64,如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）,未使用,是,,,,,,腾讯云:4869cef24815e8da59b8babed270985c56d64862e60f2eda44678c7ae9f5715c
-腾讯云,65,如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）,未使用,是,,,,,,腾讯云:830e684003a8be041e073d8593e0b691c745cc6a45bef6575dbe1231610b74ea
+腾讯云,58,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_A_tencent-cloud,tencent_a,not_submitted,腾讯云:15157a593b8c94cf84cb0ae45982b5c91f3cde1bd70a09cfb8bd6c3492eeaae5
+腾讯云,59,如何用 Python 计算 ROC 变动率指标做动量分析？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_B_tencent-cloud,tencent_b,not_submitted,腾讯云:4a362db8610beba61796c2034ba9c04839ede19ccab4bee1108c86638dc95801
+腾讯云,60,如何用 Python 统计 A 股连续涨停（几连板）？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_C_tencent-cloud,tencent_c,not_submitted,腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f
+腾讯云,61,A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python 怎么统一处理沪深京港美股代码？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_D_tencent-cloud,tencent_d,not_submitted,腾讯云:1c00c8276e909ccf407480d4fd7cad666c618696fe2a1e4b082bf0b5a89875c4
+腾讯云,62,如何用 Python 做均线粘合选股？（多头发散前的变盘候选）,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_A_tencent-cloud,tencent_a,not_submitted,腾讯云:2b49df5d120b100f8f634527b757c89ee091f2f863aeaee0b1152d0733b86ffe
+腾讯云,63,如何用 Python 检测 MACD 顶背离/底背离？（价格新高而 DIF 不新高）,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_B_tencent-cloud,tencent_b,not_submitted,腾讯云:b72d8f1b90d8b31bd988b9c7f468e2ce6967a02da48ceb72ba7b25826eb93212
+腾讯云,64,如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_C_tencent-cloud,tencent_c,not_submitted,腾讯云:4869cef24815e8da59b8babed270985c56d64862e60f2eda44678c7ae9f5715c
+腾讯云,65,如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_D_tencent-cloud,tencent_d,not_submitted,腾讯云:830e684003a8be041e073d8593e0b691c745cc6a45bef6575dbe1231610b74ea
 腾讯云,66,如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）,未使用,是,,,,,,腾讯云:a1a2c6067d0216fbb1bb4adb7cd861d72e9aada13be25c1c92a803199720bed2
 腾讯云,67,如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）,未使用,是,,,,,,腾讯云:9ceb022b19d544fc2c492028e1bb9a0d098e85e428dc39d5f9f3110a89662e6c
 腾讯云,68,如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）,未使用,是,,,,,,腾讯云:02640d3b31663918280f14479718b854db9fbd34590ff755ba6059307065072d
@@ -245,14 +245,14 @@ Sheet2,75,如何用 Python 做 MACD 金叉全市场选股？,已使用,否,plann
 Sheet2,76,如何用 Python 筛选「缩量企稳」的股票？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_B_csdn;2026-12-09_1500_B_zhihu,csdn_b;zhihu_b,unknown;draft,Sheet2:3eb0e36dbe041d9f7bed8489a75b73e3d3d75ff6553df9a3f8663164b3084f37
 Sheet2,77,如何用 Python 计算信息比率（IR）和跟踪误差？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_C_csdn;2026-12-09_1500_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:b9a139b9d115b7757fda380f458c01c9cf91c9d6309d1f31f52a2f6476dced4c
 Sheet2,78,如何用 Python 计算 VaR 和 CVaR（在险价值）？,已使用,否,planned_or_generated,output/2026-12-09,2026-12-09_1500_D_csdn,csdn_d,unknown,Sheet2:f466c4e5eacd1663c69e43a63f1acd0b2e22a31d276cbf25997b15f3b4edb0b7
-Sheet2,79,如何用 Python 算因子 IC（信息系数）？,未使用,是,,,,,,Sheet2:0d54b51b0713e9e08f3b42425d80a317c389dfa3d6e4c9deb1034f45509b228a
-Sheet2,80,如何用 Python 计算溃疡指数（Ulcer Index）？,未使用,是,,,,,,Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090
-Sheet2,81,如何用 Python 计算蔡金资金流 CMF 指标？,未使用,是,,,,,,Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d
-Sheet2,82,如何用 Python 把 K 线重采样成任意周期？,未使用,是,,,,,,Sheet2:34d859c0eed1060ad2d74e5c32979641a523eddf8a23f810280cc02225c0817b
-Sheet2,83,如何用 Python 筛选创 52 周新低的股票？,未使用,是,,,,,,Sheet2:6998a937f95271cd03d6e555d4e13a8c017c21a5f8bcebbbe53a1b04b1dc0329
-Sheet2,84,如何用 Python 画波动率锥（Volatility Cone）？,未使用,是,,,,,,Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4
-Sheet2,85,如何用 Python 筛选今日跳空高开/低开的股票？,未使用,是,,,,,,Sheet2:2fe0d1dffcc1b86c0ad687a43cfd6c649aafe73c70b84636b287484422e7f20b
-Sheet2,86,如何用 Python 计算滚动夏普比率？,未使用,是,,,,,,Sheet2:55642ce6fb47f670c35318499e9f4080b831849755e0d42c46f4623809a7a2c5
+Sheet2,79,如何用 Python 算因子 IC（信息系数）？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_A_csdn;2026-12-10_1300_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:0d54b51b0713e9e08f3b42425d80a317c389dfa3d6e4c9deb1034f45509b228a
+Sheet2,80,如何用 Python 计算溃疡指数（Ulcer Index）？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_B_csdn;2026-12-10_1300_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090
+Sheet2,81,如何用 Python 计算蔡金资金流 CMF 指标？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_C_csdn;2026-12-10_1300_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d
+Sheet2,82,如何用 Python 把 K 线重采样成任意周期？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1300_D_csdn,csdn_d,not_submitted,Sheet2:34d859c0eed1060ad2d74e5c32979641a523eddf8a23f810280cc02225c0817b
+Sheet2,83,如何用 Python 筛选创 52 周新低的股票？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_A_csdn;2026-12-10_1500_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:6998a937f95271cd03d6e555d4e13a8c017c21a5f8bcebbbe53a1b04b1dc0329
+Sheet2,84,如何用 Python 画波动率锥（Volatility Cone）？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_B_csdn;2026-12-10_1500_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4
+Sheet2,85,如何用 Python 筛选今日跳空高开/低开的股票？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_C_csdn;2026-12-10_1500_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:2fe0d1dffcc1b86c0ad687a43cfd6c649aafe73c70b84636b287484422e7f20b
+Sheet2,86,如何用 Python 计算滚动夏普比率？,已使用,否,planned_or_generated,output/2026-12-10,2026-12-10_1500_D_csdn,csdn_d,not_submitted,Sheet2:55642ce6fb47f670c35318499e9f4080b831849755e0d42c46f4623809a7a2c5
 Sheet2,87,如何用 Python 按日期区间获取 A 股 K 线？,未使用,是,,,,,,Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321
 Sheet2,88,如何用 Python 判断一只股票“追涨”还是“抄底”更有效？,未使用,是,,,,,,Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d
 Sheet2,89,如何用 Python 算最大回撤和回撤恢复期？,未使用,是,,,,,,Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246
@@ -283,14 +283,14 @@ Sheet2,113,如何把 A 股行情高效存成 Parquet/Feather？,同名禁选,否
 Sheet2,114,AlphaFeed 支持哪些 K 线周期？period参数怎么传？,同名禁选,否,same_title_already_used,,,,,Sheet2:3578024f6f6bbcbbff2ae0b7bca913a6021a63a176b6c5f6a23fea758f6cb835
 Sheet2,115,批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速,同名禁选,否,same_title_already_used,,,,,Sheet2:3bc3be34f9393b3cb6994681c1c8e0cbae2e6892c5b1f10ee2d0b433471cf3ca
 Sheet2,116,如何用 Python 自动识别股票的支撑位与压力位？,同名禁选,否,same_title_already_used,,,,,Sheet2:a5f35ff25847c97aee3e37c5ebe47b6721fab132ea4dc28e65fb4c0d6c92b038
-Sheet2,117,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,未使用,是,,,,,,Sheet2:f58d1dbfe31eb2c6394ca95106cb12a07823e3e184c304f4894d84fda095dc7e
-Sheet2,118,如何用 Python 计算 ROC 变动率指标做动量分析？,未使用,是,,,,,,Sheet2:9707e58d36f9926bee83e94cea9ad219b3d3304b7152873f53909abaff4b784f
-Sheet2,119,如何用 Python 统计 A 股连续涨停（几连板）？,未使用,是,,,,,,Sheet2:cd956dec8099abe57015ea688fcdaab2d97239d6bd45b53035c2c6c38e184388
-Sheet2,120,A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python怎么统一处理沪深京港美股代码？,未使用,是,,,,,,Sheet2:a4b1ece783461ce4a299286798b7f1505dbe21a91ac2a045b3ba8dd652ef1d36
-Sheet2,121,如何用 Python 做均线粘合选股？（多头发散前的变盘候选）,未使用,是,,,,,,Sheet2:2ccae66587fce84003dcd66c332a5a31948dc50057755989e57e9cf2f0bdc0ca
-Sheet2,122,如何用 Python 检测MACD顶背离/底背离？（价格新高而DIF 不新高）,未使用,是,,,,,,Sheet2:63e717459f6db763163cb94cf47edfa778787e362659afb2a9933725b9a4b5e6
-Sheet2,123,如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）,未使用,是,,,,,,Sheet2:9c38ff7875156903a2407e18a7e6e477703568956a01a0df47b38dc6427f43ab
-Sheet2,124,如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）,未使用,是,,,,,,Sheet2:ef246cac3db7041b81d345e98f1c1b5ea11c849a2de1ec7e7e9dbdc0efe595c1
+Sheet2,117,如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？,同名禁选,否,same_title_already_used,,,,,Sheet2:f58d1dbfe31eb2c6394ca95106cb12a07823e3e184c304f4894d84fda095dc7e
+Sheet2,118,如何用 Python 计算 ROC 变动率指标做动量分析？,同名禁选,否,same_title_already_used,,,,,Sheet2:9707e58d36f9926bee83e94cea9ad219b3d3304b7152873f53909abaff4b784f
+Sheet2,119,如何用 Python 统计 A 股连续涨停（几连板）？,同名禁选,否,same_title_already_used,,,,,Sheet2:cd956dec8099abe57015ea688fcdaab2d97239d6bd45b53035c2c6c38e184388
+Sheet2,120,A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python怎么统一处理沪深京港美股代码？,同名禁选,否,same_title_already_used,,,,,Sheet2:a4b1ece783461ce4a299286798b7f1505dbe21a91ac2a045b3ba8dd652ef1d36
+Sheet2,121,如何用 Python 做均线粘合选股？（多头发散前的变盘候选）,同名禁选,否,same_title_already_used,,,,,Sheet2:2ccae66587fce84003dcd66c332a5a31948dc50057755989e57e9cf2f0bdc0ca
+Sheet2,122,如何用 Python 检测MACD顶背离/底背离？（价格新高而DIF 不新高）,同名禁选,否,same_title_already_used,,,,,Sheet2:63e717459f6db763163cb94cf47edfa778787e362659afb2a9933725b9a4b5e6
+Sheet2,123,如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）,同名禁选,否,same_title_already_used,,,,,Sheet2:9c38ff7875156903a2407e18a7e6e477703568956a01a0df47b38dc6427f43ab
+Sheet2,124,如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）,同名禁选,否,same_title_already_used,,,,,Sheet2:ef246cac3db7041b81d345e98f1c1b5ea11c849a2de1ec7e7e9dbdc0efe595c1
 Sheet2,125,如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）,未使用,是,,,,,,Sheet2:a6545ff3904e9c41dc91d516cedfe34002cb1ba8e4b54ba302f0e6480a5c48da
 Sheet2,126,如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）,未使用,是,,,,,,Sheet2:7051280e451f9c9f3645f5d82a276c657d034f4999a034afdade1eaeb5d5d7bd
 Sheet2,127,如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）,未使用,是,,,,,,Sheet2:98d09bd7d02b5f93230fd9696b5fbca241f695096a80cb705248644d2463abdf

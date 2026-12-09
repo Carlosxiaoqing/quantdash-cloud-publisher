@@ -1,0 +1,75 @@
+{
+  "standard": "full-source-r1",
+  "status": "in_progress",
+  "reviewed_at": "2026-12-09T21:05:19.528400+00:00",
+  "articles": 3,
+  "expected_articles": 22,
+  "source_records": 16,
+  "python_blocks_syntax_checked": 10,
+  "bash_blocks_syntax_checked": 3,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0,
+  "live_article_code_executed": false,
+  "reviews": [
+    {
+      "article_id": "2026-12-10_1300_A_csdn",
+      "content_sha256": "09b1f3c8341ea2af1326ca6ac7d6b22f89ccc7ab2d3264944189ef1ee5c169c5",
+      "source_body_sha256": "96ec14264224841bccdf4dde0468e07b3b34dd4e1751500b7b0dad3948b00f49",
+      "source_sheet": "Sheet2",
+      "source_row": 79,
+      "source_chars": 3542,
+      "article_chars": 5449,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "120证券/320根forward/90%覆盖及未返回项",
+        "LOOKBACK20/FWD5、每5位置、至少20配对、Spearman完整流程",
+        "ddof1/零标准差/非年化ICIR/正值比例",
+        "历史117/59/-0.0521/-0.298/0.407及0.03/0.3经验阈值",
+        "当前池/全期筛选时点偏差、日历/缺口/执行时点、Pearson/负向/权限三项FAQ"
+      ],
+      "technical_notes": "修正负向shift标签本身必然未来函数、正向shift偷看未来、重叠标签必然低估IC标准差/虚高比值及ICIR足够大即稳定有效等断言。标签负shift仅限事后评价，收盘因子与同收盘成交分离；覆盖率用ceil且明确全期筛选事后性、当前池幸存者偏差和日期并集非真实日历。负IC反向需独立样本。历史数值与版本仅保留为历史记录；未取数或计算IC。"
+    },
+    {
+      "article_id": "2026-12-10_1300_A_tencent-cloud",
+      "content_sha256": "59037138b0de8d5cf00e4f272291069f56db64c8c3869d8fed6c4c55096cae8e",
+      "source_body_sha256": "9aa5c2cea485942f8ff35ac7dfb6a03d2db305e91543da2175d7f65c383ba00c",
+      "source_sheet": "腾讯云",
+      "source_row": 58,
+      "source_chars": 3407,
+      "article_chars": 6209,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/250日forward及OHLC校验",
+        "完整SAR递推/AF/EP/前两根约束/参数表",
+        "8行尾部与5个信号、内部状态和收盘相对状态独立",
+        "移动停损参考、初始化60根/不同终端/ADX20等限制",
+        "参数修改/均线比较/震荡/权限四项FAQ"
+      ],
+      "technical_notes": "修正当前极值先更新再用于同根反转的外包日顺序偏差；固定先按上期EP试探与判反转，未反转才更新EP。明确这是有初始化约定的版本，非保证所有软件逐点一致；外包日OHLC不知路径，相等不硬归空。保留初始多头、250、0.02/0.20，索引对齐并检验高低收。前复权非唯一合法口径，60根非收敛保证、AF变化非必然翻转次数单调、SAR参考非保证成交。未执行SDK或计算/回测。"
+    },
+    {
+      "article_id": "2026-12-10_1300_A_zhihu",
+      "content_sha256": "e4dfa0bcb34428f90e0d30993394926bdc5d751ca0f00f2d50eea9d62a612261",
+      "source_body_sha256": "96ec14264224841bccdf4dde0468e07b3b34dd4e1751500b7b0dad3948b00f49",
+      "source_sheet": "Sheet2",
+      "source_row": 79,
+      "source_chars": 3542,
+      "article_chars": 5561,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "120证券/320根forward/90%覆盖及未返回项",
+        "LOOKBACK20/FWD5、每5位置、至少20配对、Spearman完整流程",
+        "ddof1/零标准差/非年化ICIR/正值比例",
+        "历史117/59/-0.0521/-0.298/0.407及0.03/0.3经验阈值",
+        "当前池/全期筛选时点偏差、日历/缺口/执行时点、Pearson/负向/权限三项FAQ"
+      ],
+      "technical_notes": "修正负向shift标签本身必然未来函数、正向shift偷看未来、重叠标签必然低估IC标准差/虚高比值及ICIR足够大即稳定有效等断言。标签负shift仅限事后评价，收盘因子与同收盘成交分离；覆盖率用ceil且明确全期筛选事后性、当前池幸存者偏差和日期并集非真实日历。负IC反向需独立样本。历史数值与版本仅保留为历史记录；未取数或计算IC。"
+    }
+  ]
+}

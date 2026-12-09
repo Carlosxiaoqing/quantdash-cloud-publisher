@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:39:42.299179+00:00",
+  "updated_at": "2026-12-09T21:05:20.075405+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -1013,11 +1013,21 @@
       "title": "如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？",
       "source_key": "腾讯云:15157a593b8c94cf84cb0ae45982b5c91f3cde1bd70a09cfb8bd6c3492eeaae5",
       "source_body_sha256": "9aa5c2cea485942f8ff35ac7dfb6a03d2db305e91543da2175d7f65c383ba00c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-10",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1025,11 +1035,21 @@
       "title": "如何用 Python 计算 ROC 变动率指标做动量分析？",
       "source_key": "腾讯云:4a362db8610beba61796c2034ba9c04839ede19ccab4bee1108c86638dc95801",
       "source_body_sha256": "840f5de81ff62b0b7eec0329138c1abe0b9116bb2cd128f839977074fb525949",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1037,11 +1057,21 @@
       "title": "如何用 Python 统计 A 股连续涨停（几连板）？",
       "source_key": "腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f",
       "source_body_sha256": "b400b3b7ab4c5ef00e5e29a7fe992d528ff6519ed3c202c13abead9fca6b0090",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1049,11 +1079,21 @@
       "title": "A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python 怎么统一处理沪深京港美股代码？",
       "source_key": "腾讯云:1c00c8276e909ccf407480d4fd7cad666c618696fe2a1e4b082bf0b5a89875c4",
       "source_body_sha256": "523eac291c42dc0c1ce9572231f954b22287bbc50f6a7d41025203342e5903e2",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1061,11 +1101,21 @@
       "title": "如何用 Python 做均线粘合选股？（多头发散前的变盘候选）",
       "source_key": "腾讯云:2b49df5d120b100f8f634527b757c89ee091f2f863aeaee0b1152d0733b86ffe",
       "source_body_sha256": "ee457f91d91dbb5cd8feddd67729908570aa6114cc23b78c71d02a3f4249c15e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1073,11 +1123,21 @@
       "title": "如何用 Python 检测 MACD 顶背离/底背离？（价格新高而 DIF 不新高）",
       "source_key": "腾讯云:b72d8f1b90d8b31bd988b9c7f468e2ce6967a02da48ceb72ba7b25826eb93212",
       "source_body_sha256": "0bb65933786288d2448b0081aa87e29399daffdcc21c4e44f1b39dacb5306090",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1085,11 +1145,21 @@
       "title": "如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）",
       "source_key": "腾讯云:4869cef24815e8da59b8babed270985c56d64862e60f2eda44678c7ae9f5715c",
       "source_body_sha256": "60847befd53b1a17829f991c1a6f7a526e97e0884158ca2afd375fe1c94c8b0b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1097,11 +1167,21 @@
       "title": "如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）",
       "source_key": "腾讯云:830e684003a8be041e073d8593e0b691c745cc6a45bef6575dbe1231610b74ea",
       "source_body_sha256": "ccb21de13ef564b6ed217a632b7c638964c6d2105a32601561ac079a71689285",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3878,11 +3958,28 @@
       "title": "如何用 Python 算因子 IC（信息系数）？",
       "source_key": "Sheet2:0d54b51b0713e9e08f3b42425d80a317c389dfa3d6e4c9deb1034f45509b228a",
       "source_body_sha256": "96ec14264224841bccdf4dde0468e07b3b34dd4e1751500b7b0dad3948b00f49",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-10",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-10_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-10",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3890,11 +3987,28 @@
       "title": "如何用 Python 计算溃疡指数（Ulcer Index）？",
       "source_key": "Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090",
       "source_body_sha256": "96d8126ec7567b32713ae33959e2ca2b2acd5c9c4c25546692900d6861034be0",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-10_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3902,11 +4016,28 @@
       "title": "如何用 Python 计算蔡金资金流 CMF 指标？",
       "source_key": "Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d",
       "source_body_sha256": "04ca1d29b885a8f6e1e07cf1a0e8ec8342241623de4c0a95c2381707999ee24a",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-10_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3914,11 +4045,21 @@
       "title": "如何用 Python 把 K 线重采样成任意周期？",
       "source_key": "Sheet2:34d859c0eed1060ad2d74e5c32979641a523eddf8a23f810280cc02225c0817b",
       "source_body_sha256": "fb1af995ca12cd04b0c35b499d52391a1acfab0eaf16f0dc04429b04879c0e0d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3926,11 +4067,28 @@
       "title": "如何用 Python 筛选创 52 周新低的股票？",
       "source_key": "Sheet2:6998a937f95271cd03d6e555d4e13a8c017c21a5f8bcebbbe53a1b04b1dc0329",
       "source_body_sha256": "3b1ef13f2a0a515d3d9d2731c104c991b595f31594bfd5a1bbf0dc02a7c16c27",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-10_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3938,11 +4096,28 @@
       "title": "如何用 Python 画波动率锥（Volatility Cone）？",
       "source_key": "Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4",
       "source_body_sha256": "a60780bb8164bd16b7f1fd3f2858bad4dd3f85f98e8df2d6072b20b3a338b4da",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-10_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3950,11 +4125,28 @@
       "title": "如何用 Python 筛选今日跳空高开/低开的股票？",
       "source_key": "Sheet2:2fe0d1dffcc1b86c0ad687a43cfd6c649aafe73c70b84636b287484422e7f20b",
       "source_body_sha256": "f5e47b08d7b98440d6e90f12e0ee9d6ecea570605a5e1091defd9b167ec1e909",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-10_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -3962,11 +4154,21 @@
       "title": "如何用 Python 计算滚动夏普比率？",
       "source_key": "Sheet2:55642ce6fb47f670c35318499e9f4080b831849755e0d42c46f4623809a7a2c5",
       "source_body_sha256": "c07cab8f5539cbc3851e0297b45789010e61a5d10afe8b85d2641b59e70296e2",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-10_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-10",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4370,11 +4572,13 @@
       "title": "如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？",
       "source_key": "Sheet2:f58d1dbfe31eb2c6394ca95106cb12a07823e3e184c304f4894d84fda095dc7e",
       "source_body_sha256": "ee3943123278d64db51bb62d0efe6baa6cf31049c84bc7c76b5f068d7f65e8e9",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4382,11 +4586,13 @@
       "title": "如何用 Python 计算 ROC 变动率指标做动量分析？",
       "source_key": "Sheet2:9707e58d36f9926bee83e94cea9ad219b3d3304b7152873f53909abaff4b784f",
       "source_body_sha256": "03a7716a7abd1e3cf55b0f47d1736ffee9ce83add7b449c83aa1a4b4545ea021",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4394,11 +4600,13 @@
       "title": "如何用 Python 统计 A 股连续涨停（几连板）？",
       "source_key": "Sheet2:cd956dec8099abe57015ea688fcdaab2d97239d6bd45b53035c2c6c38e184388",
       "source_body_sha256": "6868b62cfcb8cff052e72139ebce99dfd7e4b8f3135a3227f172c0c6edbb0d5f",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4406,11 +4614,13 @@
       "title": "A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python怎么统一处理沪深京港美股代码？",
       "source_key": "Sheet2:a4b1ece783461ce4a299286798b7f1505dbe21a91ac2a045b3ba8dd652ef1d36",
       "source_body_sha256": "eebaf0a1b4719192cfc5df8ba8d2cb5702d71124e67963bb4976897fef20bc50",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4418,11 +4628,13 @@
       "title": "如何用 Python 做均线粘合选股？（多头发散前的变盘候选）",
       "source_key": "Sheet2:2ccae66587fce84003dcd66c332a5a31948dc50057755989e57e9cf2f0bdc0ca",
       "source_body_sha256": "caf6d1963529a21fd1711310ded14e765ec78b22e3bc8b44e54ea026fcbbc3f6",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4430,11 +4642,13 @@
       "title": "如何用 Python 检测MACD顶背离/底背离？（价格新高而DIF 不新高）",
       "source_key": "Sheet2:63e717459f6db763163cb94cf47edfa778787e362659afb2a9933725b9a4b5e6",
       "source_body_sha256": "252caab4df07090cb616cdc2cb6f342f2c420cc75384600ad7eb17b158881487",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4442,11 +4656,13 @@
       "title": "如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI）",
       "source_key": "Sheet2:9c38ff7875156903a2407e18a7e6e477703568956a01a0df47b38dc6427f43ab",
       "source_body_sha256": "2b2070c0cd86ee57a4225bbb4281b18a9f3982991b038bbe25e001893e71e2e2",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4454,11 +4670,13 @@
       "title": "如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道）",
       "source_key": "Sheet2:ef246cac3db7041b81d345e98f1c1b5ea11c849a2de1ec7e7e9dbdc0efe595c1",
       "source_body_sha256": "8435ac33d3fb1ebfef74222c5700ba9382fa4bdadb4e6e640f28dbad0e6dddf5",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",

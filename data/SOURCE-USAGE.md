@@ -1,6 +1,6 @@
 # 已用标题与素材台账
 
-更新时间（UTC）：2026-12-09T09:39:42.299179+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
+更新时间（UTC）：2026-12-09T21:05:20.075405+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
 
 全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
 
@@ -62,6 +62,14 @@
 | 腾讯云 | 55 | AlphaFeed 支持哪些 K 线周期？period 参数怎么传？ | 已用，勿复用 | output/2026-12-09 |
 | 腾讯云 | 56 | 批量取数比循环单取快多少？用 AlphaFeed klines.batch 给多股票取数提速 | 已用，勿复用 | output/2026-12-09 |
 | 腾讯云 | 57 | 如何用 Python 自动识别股票的支撑位与压力位？ | 已用，勿复用 | output/2026-12-09 |
+| 腾讯云 | 58 | 如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？ | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 59 | 如何用 Python 计算 ROC 变动率指标做动量分析？ | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 60 | 如何用 Python 统计 A 股连续涨停（几连板）？ | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 61 | A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python 怎么统一处理沪深京港美股代码？ | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 62 | 如何用 Python 做均线粘合选股？（多头发散前的变盘候选） | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 63 | 如何用 Python 检测 MACD 顶背离/底背离？（价格新高而 DIF 不新高） | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 64 | 如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI） | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 65 | 如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道） | 已用，勿复用 | output/2026-12-10 |
 | 腾讯云 | 115 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 121 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 122 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 同名题已用，本记录禁选 | same_title_already_used |
@@ -146,6 +154,14 @@
 | Sheet2 | 76 | 如何用 Python 筛选「缩量企稳」的股票？ | 已用，勿复用 | output/2026-12-09 |
 | Sheet2 | 77 | 如何用 Python 计算信息比率（IR）和跟踪误差？ | 已用，勿复用 | output/2026-12-09 |
 | Sheet2 | 78 | 如何用 Python 计算 VaR 和 CVaR（在险价值）？ | 已用，勿复用 | output/2026-12-09 |
+| Sheet2 | 79 | 如何用 Python 算因子 IC（信息系数）？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 80 | 如何用 Python 计算溃疡指数（Ulcer Index）？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 81 | 如何用 Python 计算蔡金资金流 CMF 指标？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 82 | 如何用 Python 把 K 线重采样成任意周期？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 83 | 如何用 Python 筛选创 52 周新低的股票？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 84 | 如何用 Python 画波动率锥（Volatility Cone）？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 85 | 如何用 Python 筛选今日跳空高开/低开的股票？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 86 | 如何用 Python 计算滚动夏普比率？ | 已用，勿复用 | output/2026-12-10 |
 | Sheet2 | 93 | 如何用 Python 计算滚动 Beta（时变 Beta）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 94 | 如何用 Python 回测布林带突破策略？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 98 | 如何用 Python 计算BRAR 情绪指标（AR/BR）？ | 同名题已用，本记录禁选 | same_title_already_used |
@@ -164,3 +180,11 @@
 | Sheet2 | 114 | AlphaFeed 支持哪些 K 线周期？period参数怎么传？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 115 | 批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速 | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 116 | 如何用 Python 自动识别股票的支撑位与压力位？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 117 | 如何用 Python 计算抛物线 SAR（Parabolic SAR）指标？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 118 | 如何用 Python 计算 ROC 变动率指标做动量分析？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 119 | 如何用 Python 统计 A 股连续涨停（几连板）？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 120 | A 股代码后缀 .SH/.SZ/.BJ 怎么区分？Python怎么统一处理沪深京港美股代码？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 121 | 如何用 Python 做均线粘合选股？（多头发散前的变盘候选） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 122 | 如何用 Python 检测MACD顶背离/底背离？（价格新高而DIF 不新高） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 123 | 如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 124 | 如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道） | 同名题已用，本记录禁选 | same_title_already_used |
