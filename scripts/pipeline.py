@@ -396,7 +396,19 @@ def ssh_command(identity, known, host, user, port, command):
     return ssh + ['-i', identity, '-p', port, f'{user}@{host}', command]
 
 
-def publish(root, date, slot, commit=False, batch=None, revision=None):
+def select_publication_articles(articles, slot, article_ids=None):
+    """Narrow a fully validated batch without adding accounts or crossing slots."""
+    if article_ids is None:
+        return articles
+    allowed = {a['article_id'] for a in articles if a['slot'] == slot}
+    if (not article_ids or len(article_ids) != len(set(article_ids))
+            or not set(article_ids).issubset(allowed)):
+        raise ValueError('Selected article IDs must be unique members of this authorized slot')
+    selected = set(article_ids)
+    return [a for a in articles if a['article_id'] in selected]
+
+
+def publish(root, date, slot, commit=False, batch=None, revision=None, article_ids=None):
     cfg = read_json(root / 'config/workflow.json')
     if slot not in cfg['publish_slots'] and slot != batch:
         raise ValueError('Invalid slot')
@@ -449,6 +461,9 @@ def publish(root, date, slot, commit=False, batch=None, revision=None):
             prior = read_json(original_day / 'final-receipts' / (aid + '.json'))
             if prior.get('status') not in ('failed', 'draft') or prior.get('final_button_clicked') is not False:
                 raise ValueError(f'{aid}: predecessor was submitted or uncertain; query only')
+    # Selection follows full content, daily authorization and revision validation.
+    # A subset cannot replace the required complete daily plan or bypass pauses.
+    articles = select_publication_articles(articles, slot, article_ids)
     receipts, active = [], []
     for article in articles:
         if article['slot'] != slot:
@@ -543,6 +558,8 @@ def main():
     pub.add_argument('--batch')
     pub.add_argument('--commit', action='store_true')
     pub.add_argument('--revision')
+    pub.add_argument('--article-id', action='append', dest='article_ids',
+                     help='Only process these IDs after validating the full batch; may repeat')
     qry = sub.add_parser('query')
     qry.add_argument('--date', required=True, type=date_value)
     qry.add_argument('--slot', required=True)
@@ -560,7 +577,7 @@ def main():
     elif args.command == 'query':
         result = query(args.root, args.date, args.slot, args.batch)
     else:
-        result = publish(args.root, args.date, args.slot, args.commit, args.batch, args.revision)
+        result = publish(args.root, args.date, args.slot, args.commit, args.batch, args.revision, args.article_ids)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

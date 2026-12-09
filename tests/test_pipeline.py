@@ -36,6 +36,24 @@ class PipelineTests(unittest.TestCase):
         for slot in ('13:00', '15:00'):
             self.assertEqual(sum(a['slot'] == slot for a in self.plan['articles']), 11)
 
+    def test_publication_selection_preserves_order_and_excludes_failed_account(self):
+        articles = self.plan['articles']
+        selected_ids = [a['article_id'] for a in articles
+                        if a['slot'] == '13:00' and a['account_id'] != 'tencent_c']
+        selected = p.select_publication_articles(articles, '13:00', list(reversed(selected_ids)))
+        self.assertEqual([a['article_id'] for a in selected], selected_ids)
+        self.assertFalse(any(a['account_id'] == 'tencent_c' for a in selected))
+        # The paused account is still subject to publish's existing pause gate.
+        self.assertTrue(any(a['account_id'] == 'zhihu_a' for a in selected))
+
+    def test_publication_selection_rejects_cross_slot_unknown_empty_and_duplicate(self):
+        articles = self.plan['articles']
+        aid = articles[0]['article_id']
+        other_slot = next(a['article_id'] for a in articles if a['slot'] == '15:00')
+        for selected in ([], [aid, aid], [other_slot], ['outside_authorization']):
+            with self.subTest(selected=selected), self.assertRaises(ValueError):
+                p.select_publication_articles(articles, '13:00', selected)
+
     def test_shared_source_and_tencent_separation(self):
         batch = [a for a in self.plan['articles'] if a['group'] == 'A' and a['slot'] == '13:00']
         self.assertEqual(len({a['source_key'] for a in batch if a['platform'] != 'tencent-cloud'}), 1)

@@ -95,6 +95,34 @@ class RecurringScopeTests(unittest.TestCase):
             p.publish(self.root,self.date,'13:00',True)
         dispatch.assert_not_called()
 
+    def test_subset_dispatch_keeps_pause_gate_and_only_sends_selected_active_article(self):
+        aid = self.plan['articles'][0]['article_id']
+        paused = next(a['article_id'] for a in self.plan['articles']
+                      if a['slot'] == '13:00' and a['account_id'] == 'zhihu_a')
+        p.write_json(self.root/'config/account-pauses.json',
+                     {'accounts': {'zhihu_a': {'publication_blocked': True}}})
+        def run(command, **kw):
+            payload = json.loads(kw['input'])
+            self.assertEqual(payload['article']['article_id'], aid)
+            self.assertIs(payload['commit'], True)
+            return SimpleNamespace(returncode=0, stdout=json.dumps(
+                {'article_id': aid, 'status': 'reviewing'}))
+        with patch.object(p, 'ssh_files', return_value=contextlib.nullcontext(('key', 'known'))), \
+                patch.object(p, 'ssh_command', return_value=['ssh']), \
+                patch.object(p.subprocess, 'run', side_effect=run) as dispatch:
+            result = p.publish(self.root, self.date, '13:00', True, article_ids=[aid, paused])
+        self.assertEqual(dispatch.call_count, 1)
+        self.assertEqual({r['status'] for r in result['receipts']}, {'reviewing', 'account_paused'})
+
+    def test_subset_cannot_hide_an_invalid_account_elsewhere_in_daily_plan(self):
+        aid = self.plan['articles'][0]['article_id']
+        self.plan['articles'][-1]['account_id'] = 'csdn_a'
+        p.write_json(self.day/'plan.json', self.plan)
+        with patch.object(p.subprocess, 'run') as dispatch, \
+                self.assertRaisesRegex(ValueError, 'exact recurring'):
+            p.publish(self.root, self.date, '13:00', True, article_ids=[aid])
+        dispatch.assert_not_called()
+
     def test_cutover_still_required_for_recurring_authorization(self):
         self.cfg['legacy_schedules_cut_over']=False
         self.save()
