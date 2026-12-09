@@ -1,0 +1,97 @@
+{
+  "article_id": "2026-12-09_1500_C_tencent-cloud",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算",
+  "source_key": "腾讯云:85302f562069ece6b08c318c3ce30578722ba52a3490db88937e98b6230ece54",
+  "source_row": 56,
+  "source_sheet": "腾讯云",
+  "content_sha256": "b5ee6b97963df49deea0a20f0296967b44c68c8e8dae8d53301391fd4acdf7ff",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2806694",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360696",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "content_verification_failed": false,
+  "checked_at": "2026-12-09T09:38:19.275140+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-09_1500_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2806694",
+      "public_url": "https://cloud.tencent.com/developer/article/2806694",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261209071003-9746f40e.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261209T093602Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-09T09:36:10.913745+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-09_1500_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-09T09:38:19.275140+00:00",
+    "remote_id": "360696",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360696",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2806694",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "360696",
+      "public_url": "https://cloud.tencent.com/developer/article/2806694",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261209071003-9746f40e.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2806694",
+      "remote_id": "2806694",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261209071003-9746f40e.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "360696",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360696",
+      "public_url": "https://cloud.tencent.com/developer/article/2806694",
+      "final_button_clicked": true,
+      "sha256": "192befca96a8171fe5cb42736fc7d3c136db77a5e887145be5a957ea4fe6e65c",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/tencent_c/artifacts/pending/tencent-cloud-20261209071003-9746f40e.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "initial_preflight_failed": true,
+  "recovery_id": "tencent-c-20261209T092816Z",
+  "previous_status": "unknown",
+  "previous_final_receipt": "output/2026-12-09/recoveries/tencent-c-20261209T092816Z/previous-final-receipts/2026-12-09_1500_C_tencent-cloud.json",
+  "recovery_authorization": "output/2026-12-09/recoveries/tencent-c-20261209T092816Z/authorization-at-commit.json",
+  "creator_list_observation": {
+    "articleId": 2806694,
+    "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算",
+    "status": 2,
+    "hostStatus": 2,
+    "rejectInfo": null,
+    "createTime": 1796808931
+  }
+}

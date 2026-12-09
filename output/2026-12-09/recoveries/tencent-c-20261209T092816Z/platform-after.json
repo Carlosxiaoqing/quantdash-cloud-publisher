@@ -1,0 +1,527 @@
+{
+  "checked_at": "2026-12-09T09:39:10.703377+00:00",
+  "account_id": "tencent_c",
+  "read_only": true,
+  "creator_inventory_complete": true,
+  "creator_total": 25,
+  "creator_all_articles": [
+    {
+      "articleId": 2806694,
+      "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796808931
+    },
+    {
+      "articleId": 2806691,
+      "title": "KDJ金叉死叉怎样回测：持仓状态、次日开盘与交易胜率",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796808869
+    },
+    {
+      "articleId": 2805345,
+      "title": "SAR 翻转策略回测：次日开盘、费用与完整持仓账本",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-08 15:13:59",
+        "createTime": "2026-12-08 15:13:29",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796714009
+    },
+    {
+      "articleId": 2805153,
+      "title": "DPO 的 shift 方向怎么写：区分标准定义、滞后均线变体与居中显示",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796707024
+    },
+    {
+      "articleId": 2804520,
+      "title": "用 pandas 计算 BRAR：AR、BR 公式、预热样本与异常值处理",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-07 18:43:41",
+        "createTime": "2026-12-07 18:42:57",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796640177
+    },
+    {
+      "articleId": 2804106,
+      "title": "从 AkShare 迁移交易型行情：代码、复权和字段对照",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796623807
+    },
+    {
+      "articleId": 2802970,
+      "title": "QuantDash 行情快照字段怎么读：涨跌幅、振幅和换手率的单位",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796461346
+    },
+    {
+      "articleId": 2800644,
+      "title": "function calling 查 A 股行情：从 tools schema 到本地 dispatch 的完整链路",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796266536
+    },
+    {
+      "articleId": 2800336,
+      "title": "使用 PandasData 将 A 股 K 线接入 backtrader",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796254975
+    },
+    {
+      "articleId": 2799743,
+      "title": "列式计算处理 K 线数据：Polars 表达式 API 在 A 股分析中的用法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796192813
+    },
+    {
+      "articleId": 2798953,
+      "title": "QuantDash quotes 接口的 universes 参数：整池快照的字段口径与可用范围",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796117239
+    },
+    {
+      "articleId": 2798739,
+      "title": "Baostock 还是 efinance？先看字段类型、数据范围和稳定性",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796109593
+    },
+    {
+      "articleId": 2797438,
+      "title": "低代码 Agent 取 A 股行情数据：Dify / Coze 接入与上线前排查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796014219
+    },
+    {
+      "articleId": 2796755,
+      "title": "A 股价格提醒脚本怎么写？重复推送、限频与 Webhook 配置的处理办法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795932645
+    },
+    {
+      "articleId": 2796323,
+      "title": "Gradio 查股票网页的实现思路与分享前的检查事项",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795853787
+    },
+    {
+      "articleId": 2796249,
+      "title": "期货用 tqsdk，股票行情怎么取？A 股、美股、港股的数据源分工",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795845962
+    },
+    {
+      "articleId": 2795799,
+      "title": "Python 股票脚本迁移指南：把新浪、东财网页响应解析换成行情 SDK 调用",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795772120
+    },
+    {
+      "articleId": 2794796,
+      "title": "到价提醒为什么需要状态记录：Python 行情轮询加 Telegram 通知",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795687524
+    },
+    {
+      "articleId": 2794305,
+      "title": "股票代码格式对照：不同数据源的证券代码如何统一转换",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795667417
+    },
+    {
+      "articleId": 2793807,
+      "title": "Python 行情脚本更换数据源：用适配函数守住业务层",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795607782
+    },
+    {
+      "articleId": 2792378,
+      "title": "A 股自动收盘复盘：把取数、统计和写作拆开做",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795503993
+    },
+    {
+      "articleId": 2792246,
+      "title": "如何用 Python 做 ETF 动量轮动？用 CN_ETF 快照过滤后，再按未复权 20 日涨幅排名",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795497903
+    },
+    {
+      "articleId": 2791849,
+      "title": "全市场乖离率筛选怎么落地：先取 CN_Stock 快照，再分批用 klines.batch 计算 (收盘−MA)/MA",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795474248
+    },
+    {
+      "articleId": 2790854,
+      "title": "非法或缺后缀代码的空结果处理：先规范化再判空，并用标的类型区分股票与指数",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795389664
+    },
+    {
+      "articleId": 2790471,
+      "title": "量化回测的幸存者偏差怎么处理？用上市日期去掉前视，并正视退市股缺失",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795322282
+    }
+  ],
+  "article_links": [
+    {
+      "url": "https://cloud.tencent.com/developer/article/2806694",
+      "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2806691",
+      "title": "KDJ金叉死叉怎样回测：持仓状态、次日开盘与交易胜率"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2805345",
+      "title": "SAR 翻转策略回测：次日开盘、费用与完整持仓账本"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/write-new/2805345",
+      "title": "立即修改"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2805153",
+      "title": "DPO 的 shift 方向怎么写：区分标准定义、滞后均线变体与居中显示"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2804520",
+      "title": "用 pandas 计算 BRAR：AR、BR 公式、预热样本与异常值处理"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/write-new/2804520",
+      "title": "立即修改"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/1535830",
+      "title": "自荐上首页"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/1006434",
+      "title": "社区规范"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/1006435",
+      "title": "免责声明"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2537547",
+      "title": "MCP广场开源版权声明"
+    }
+  ],
+  "creator_title_search_present": false,
+  "editor_url": "https://cloud.tencent.com/developer/article/write",
+  "creator_article_list_url": "https://cloud.tencent.com/developer/creator/article",
+  "records": [
+    {
+      "url_path": "/developer/services/ajax/column/article",
+      "request": {
+        "action": "FetchArticleDrafts",
+        "payload": {
+          "pageNumber": 1,
+          "pageSize": 20
+        }
+      },
+      "http_status": 200,
+      "response": {
+        "code": 0,
+        "msg": "ok",
+        "data": {
+          "total": 1,
+          "list": [
+            {
+              "id": 351967,
+              "articleId": 0,
+              "title": "Python 计算 BBI：四条均线合成后，别把预热期标成空头",
+              "plain": {
+                "text_chars": 2823
+              },
+              "columnId": 0,
+              "tagIds": [],
+              "writeTime": 1795561668,
+              "updateTime": 1795561668,
+              "keywords": [],
+              "isArticleFocusRead": 0,
+              "isCommentEnable": 0,
+              "sourceType": 0,
+              "isCloseTextLink": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url_path": "/developer/api/creator/articleListNum",
+      "request": {},
+      "http_status": 200,
+      "response": {
+        "delete": 0,
+        "draft": 1,
+        "pass": 23,
+        "pending": 0,
+        "recycle": 2,
+        "reject": 2
+      }
+    },
+    {
+      "url_path": "/developer/api/creator/articleList",
+      "request": {
+        "hostStatus": 0,
+        "sortType": "create",
+        "page": 1,
+        "pageSize": 5
+      },
+      "http_status": 200,
+      "response": {
+        "list": [
+          {
+            "articleId": 2806694,
+            "commentNum": 0,
+            "createTime": 1796808931,
+            "favNum": 0,
+            "hostStatus": 2,
+            "likeNum": 0,
+            "pic": "",
+            "showReadNum": 0,
+            "sourceType": 1,
+            "status": 2,
+            "summary": "一句话回答： batch可集中组织分块与并发，减少串行网络等待，但提速倍数必须在参数、数据范围和返回完整性相同的条件下测量；缺键、空表、重试与限频都应进入记录，不能把一次批量调用当成单个HTTP请求或保证整批成功。",
+            "tagIds": [
+              10169,
+              10802
+            ],
+            "tags": [
+              {
+                "tagId": 10169,
+                "tagName": "python"
+              },
+              {
+                "tagId": 10802,
+                "tagName": "数据分析"
+              }
+            ],
+            "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算",
+            "uid": 12916235,
+            "updateTime": 1796809144,
+            "userSummary": "",
+            "userUpdateTime": 0
+          },
+          {
+            "articleId": 2806691,
+            "commentNum": 0,
+            "createTime": 1796808869,
+            "favNum": 0,
+            "hostStatus": 2,
+            "likeNum": 0,
+            "pic": "",
+            "showReadNum": 0,
+            "sourceType": 1,
+            "status": 2,
+            "summary": "一句话回答： 用9/3/3参数计算K、D、J，收盘确认交叉后在下一根日线开盘执行；买入、卖出和“不动作”必须分开表示，再通过现金与数量连续估值、扣费用，才能得到完整收益、回撤和已平仓交易胜率。",
+            "tagIds": [
+              10169,
+              10802
+            ],
+            "tags": [
+              {
+                "tagId": 10169,
+                "tagName": "python"
+              },
+              {
+                "tagId": 10802,
+                "tagName": "数据分析"
+              }
+            ],
+            "title": "KDJ金叉死叉怎样回测：持仓状态、次日开盘与交易胜率",
+            "uid": 12916235,
+            "updateTime": 1796808918,
+            "userSummary": "",
+            "userUpdateTime": 0
+          },
+          {
+            "articleId": 2805345,
+            "commentNum": 0,
+            "createTime": 1796714009,
+            "favNum": 0,
+            "hostStatus": 3,
+            "likeNum": 0,
+            "pic": "",
+            "rejectInfo": {
+              "auditTime": "2026-12-08 15:13:59",
+              "createTime": "2026-12-08 15:13:29",
+              "reason": "内容包含广告/引流信息"
+            },
+            "showReadNum": 0,
+            "sourceType": 1,
+            "status": 3,
+            "summary": "一句话回答： 用同口径日线计算 SAR，收盘判断是否处于多头状态，下一交易日开盘调整为持有或空仓，再通过现金和持仓数量连续估值；收益、年化、回撤与买入持有必须使用同一交易区间，并明确费用和现实成交限制。",
+            "tagIds": [
+              10169,
+              10802
+            ],
+            "tags": [
+              {
+                "tagId": 10169,
+                "tagName": "python"
+              },
+              {
+                "tagId": 10802,
+                "tagName": "数据分析"
+              }
+            ],
+            "title": "SAR 翻转策略回测：次日开盘、费用与完整持仓账本",
+            "uid": 12916235,
+            "updateTime": 1796714039,
+            "userSummary": "",
+            "userUpdateTime": 0
+          },
+          {
+            "articleId": 2805153,
+            "commentNum": 0,
+            "createTime": 1796707024,
+            "favNum": 0,
+            "hostStatus": 2,
+            "likeNum": 1,
+            "pic": "",
+            "showReadNum": 32,
+            "sourceType": 1,
+            "status": 2,
+            "summary": "一句话回答： 采用“较早价格减去当前 N 日均线”的定义时，非居中 DPO 写作 close.shift(N//2+1) - SMA(N)；把结果再向过去移动，可用于历史图形居中，但会把后来的信息画在较早日期上。close - SMA(N).shift(...) 是另一种量，不能只因也有滚动均线和 shift 就当成同一个指标。",
+            "tagIds": [
+              10802,
+              10169
+            ],
+            "tags": [
+              {
+                "tagId": 10802,
+                "tagName": "数据分析"
+              },
+              {
+                "tagId": 10169,
+                "tagName": "python"
+              }
+            ],
+            "title": "DPO 的 shift 方向怎么写：区分标准定义、滞后均线变体与居中显示",
+            "uid": 12916235,
+            "updateTime": 1796707068,
+            "userSummary": "",
+            "userUpdateTime": 0
+          },
+          {
+            "articleId": 2804520,
+            "commentNum": 0,
+            "createTime": 1796640177,
+            "favNum": 0,
+            "hostStatus": 3,
+            "likeNum": 0,
+            "pic": "",
+            "rejectInfo": {
+              "auditTime": "2026-12-07 18:43:41",
+              "createTime": "2026-12-07 18:42:57",
+              "reason": "内容包含广告/引流信息"
+            },
+            "showReadNum": 0,
+            "sourceType": 1,
+            "status": 3,
+            "summary": "一句话回答： BRAR 从日线开高低收的相对位置构造两条强弱比值：AR 以当日开盘价为基准，BR 以昨日收盘价为基准，按窗口求和后乘以 100。用 QuantDash 获取统一前复权口径的日线，再用 pandas 实现即可，不依赖 TA-Lib；BR 的负值截断、零分母和预热期必须显式处理。",
+            "tagIds": [
+              10169,
+              10802
+            ],
+            "tags": [
+              {
+                "tagId": 10169,
+                "tagName": "python"
+              },
+              {
+                "tagId": 10802,
+                "tagName": "数据分析"
+              }
+            ],
+            "title": "用 pandas 计算 BRAR：AR、BR 公式、预热样本与异常值处理",
+            "uid": 12916235,
+            "updateTime": 1796640221,
+            "userSummary": "",
+            "userUpdateTime": 0
+          }
+        ],
+        "total": 25
+      }
+    }
+  ],
+  "blocked_article_actions": [
+    {
+      "path": "/developer/api/common/editor/code",
+      "body": null
+    },
+    {
+      "path": "/developer/api/user/notify/unread",
+      "body": {}
+    },
+    {
+      "path": "/developer/api/common/getAds",
+      "body": {
+        "cate": "popup",
+        "preview": false,
+        "adsId": null
+      }
+    },
+    {
+      "path": "/developer/api/common/rb/config",
+      "body": {
+        "key": "subdomain-suffix-blacklist"
+      }
+    }
+  ]
+}

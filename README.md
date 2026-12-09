@@ -10,7 +10,7 @@
 
 2026-12-09 13:00轮已执行并回查：{"published": 6, "account_paused": 1, "unknown": 4}；该午间时点15:00尚未执行。见[午间逐篇结果](output/2026-12-09/PUBLICATION-RESULT-1300.md)。
 
-2026-12-09两轮已执行并回查，全天实际统计：{"published": 11, "account_paused": 2, "unknown": 8, "draft": 1}。见[全天逐篇结果](output/2026-12-09/PUBLICATION-RESULT.md)，以下“15:00尚未执行”属于午间时点记录。
+2026-12-09两轮及用户后续授权的腾讯云C两篇恢复已完成，全天最新实际统计：{"published": 13, "account_paused": 2, "unknown": 6, "draft": 1}。见[全天逐篇结果](output/2026-12-09/PUBLICATION-RESULT.md)，以下“15:00尚未执行”属于午间时点记录。
 
 ## 已确认的业务规则
 

@@ -1,0 +1,216 @@
+{
+  "checked_at": "2026-12-09T09:31:22.682647+00:00",
+  "account_id": "tencent_c",
+  "drafts_complete": true,
+  "draft_total": 1,
+  "draft_records": [
+    {
+      "id": 351967,
+      "articleId": 0,
+      "title": "Python 计算 BBI：四条均线合成后，别把预热期标成空头",
+      "writeTime": 1795561668
+    }
+  ],
+  "creator_inventory_complete": true,
+  "creator_total": 23,
+  "creator_records": [
+    {
+      "articleId": 2805345,
+      "title": "SAR 翻转策略回测：次日开盘、费用与完整持仓账本",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-08 15:13:59",
+        "createTime": "2026-12-08 15:13:29",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796714009
+    },
+    {
+      "articleId": 2805153,
+      "title": "DPO 的 shift 方向怎么写：区分标准定义、滞后均线变体与居中显示",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796707024
+    },
+    {
+      "articleId": 2804520,
+      "title": "用 pandas 计算 BRAR：AR、BR 公式、预热样本与异常值处理",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-07 18:43:41",
+        "createTime": "2026-12-07 18:42:57",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796640177
+    },
+    {
+      "articleId": 2804106,
+      "title": "从 AkShare 迁移交易型行情：代码、复权和字段对照",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796623807
+    },
+    {
+      "articleId": 2802970,
+      "title": "QuantDash 行情快照字段怎么读：涨跌幅、振幅和换手率的单位",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796461346
+    },
+    {
+      "articleId": 2800644,
+      "title": "function calling 查 A 股行情：从 tools schema 到本地 dispatch 的完整链路",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796266536
+    },
+    {
+      "articleId": 2800336,
+      "title": "使用 PandasData 将 A 股 K 线接入 backtrader",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796254975
+    },
+    {
+      "articleId": 2799743,
+      "title": "列式计算处理 K 线数据：Polars 表达式 API 在 A 股分析中的用法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796192813
+    },
+    {
+      "articleId": 2798953,
+      "title": "QuantDash quotes 接口的 universes 参数：整池快照的字段口径与可用范围",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796117239
+    },
+    {
+      "articleId": 2798739,
+      "title": "Baostock 还是 efinance？先看字段类型、数据范围和稳定性",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796109593
+    },
+    {
+      "articleId": 2797438,
+      "title": "低代码 Agent 取 A 股行情数据：Dify / Coze 接入与上线前排查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796014219
+    },
+    {
+      "articleId": 2796755,
+      "title": "A 股价格提醒脚本怎么写？重复推送、限频与 Webhook 配置的处理办法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795932645
+    },
+    {
+      "articleId": 2796323,
+      "title": "Gradio 查股票网页的实现思路与分享前的检查事项",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795853787
+    },
+    {
+      "articleId": 2796249,
+      "title": "期货用 tqsdk，股票行情怎么取？A 股、美股、港股的数据源分工",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795845962
+    },
+    {
+      "articleId": 2795799,
+      "title": "Python 股票脚本迁移指南：把新浪、东财网页响应解析换成行情 SDK 调用",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795772120
+    },
+    {
+      "articleId": 2794796,
+      "title": "到价提醒为什么需要状态记录：Python 行情轮询加 Telegram 通知",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795687524
+    },
+    {
+      "articleId": 2794305,
+      "title": "股票代码格式对照：不同数据源的证券代码如何统一转换",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795667417
+    },
+    {
+      "articleId": 2793807,
+      "title": "Python 行情脚本更换数据源：用适配函数守住业务层",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795607782
+    },
+    {
+      "articleId": 2792378,
+      "title": "A 股自动收盘复盘：把取数、统计和写作拆开做",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795503993
+    },
+    {
+      "articleId": 2792246,
+      "title": "如何用 Python 做 ETF 动量轮动？用 CN_ETF 快照过滤后，再按未复权 20 日涨幅排名",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795497903
+    },
+    {
+      "articleId": 2791849,
+      "title": "全市场乖离率筛选怎么落地：先取 CN_Stock 快照，再分批用 klines.batch 计算 (收盘−MA)/MA",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795474248
+    },
+    {
+      "articleId": 2790854,
+      "title": "非法或缺后缀代码的空结果处理：先规范化再判空，并用标的类型区分股票与指数",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795389664
+    },
+    {
+      "articleId": 2790471,
+      "title": "量化回测的幸存者偏差怎么处理？用上市日期去掉前视，并正视退市股缺失",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795322282
+    }
+  ],
+  "target_titles": [
+    "KDJ金叉死叉怎样回测：持仓状态、次日开盘与交易胜率",
+    "klines.batch怎样评估提速：同等工作量、完整性与并发预算"
+  ],
+  "exact_or_normalized_title_matches": [],
+  "conclusion": "No matching existing draft, pending submission, public article, or rejected record in complete current draft and article inventories."
+}

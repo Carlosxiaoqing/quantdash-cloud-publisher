@@ -11,11 +11,11 @@
     "D": 2
   },
   "counts": {
-    "published": 6,
+    "published": 7,
     "account_paused": 1,
-    "unknown": 4
+    "unknown": 3
   },
-  "unknown_draft_creation_count": 1,
+  "unknown_draft_creation_count": 0,
   "remaining_unresolved_article_ids": [
     "2026-12-09_1300_B_csdn",
     "2026-12-09_1300_C_csdn",
@@ -625,41 +625,90 @@
       "source_row": 52,
       "source_sheet": "腾讯云",
       "content_sha256": "02ac00a539ed034ac17077193ed7af38b065285f8466a24760d87c4414907e6d",
-      "status": "unknown",
-      "public_url": "",
-      "edit_url": "",
-      "final_button_clicked": false,
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2806691",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360694",
+      "final_button_clicked": true,
       "submission_result_unknown": false,
       "public_verification_unknown": false,
-      "adapter_reported_status": "failed_or_unknown",
-      "detail": "草稿创建错误：Tencent Cloud Markdown editor did not expose a unique ready model。没有取得可验证的平台草稿收据；未执行最终提交，平台草稿状态未知，本轮未重试。",
-      "verification": "durable_state_no_verified_draft",
-      "final_submission_attempted": false,
-      "draft_creation_unknown": true,
-      "preflight_failed": true,
+      "adapter_reported_status": "published",
+      "detail": "",
+      "verification": "live_adapter_check",
+      "final_submission_attempted": true,
+      "draft_creation_unknown": false,
+      "preflight_failed": false,
       "error_stage": "create-draft",
-      "checked_at": "2026-12-09T05:22:15.635306+00:00",
-      "bridge_phase": "creating_draft",
+      "checked_at": "2026-12-09T09:38:07.029598+00:00",
+      "bridge_phase": "published",
       "last_pipeline_receipt": {
         "article_id": "2026-12-09_1300_C_tencent-cloud",
-        "status": "failed_or_unknown",
-        "exit_code": 1,
-        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/create-draft.stderr\n",
-        "checked_at": "2026-12-09T05:10:44.873731+00:00"
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "2806691",
+          "public_url": "https://cloud.tencent.com/developer/article/2806691",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261209051020-41f97ff0.json",
+          "verification": "recovered_after_navigation",
+          "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261209T093500Z.json"
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c",
+        "revision_id": null,
+        "checked_at": "2026-12-09T09:35:08.896234+00:00"
       },
       "live_query": {
         "article_id": "2026-12-09_1300_C_tencent-cloud",
         "account_id": "tencent_c",
         "platform": "tencent-cloud",
-        "phase": "creating_draft",
-        "status": "unknown",
-        "checked_at": "2026-12-09T05:22:15.635306+00:00",
-        "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
-        "submission_status": "not_submitted"
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-09T09:38:07.029598+00:00",
+        "remote_id": "360694",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360694",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2806691",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "360694",
+          "public_url": "https://cloud.tencent.com/developer/article/2806691",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261209051020-41f97ff0.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://cloud.tencent.com/developer/article/2806691",
+          "remote_id": "2806691",
+          "verification": "live_adapter_check"
+        }
       },
-      "native_receipts": [],
-      "server_errors": {
-        "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud Markdown editor did not expose a unique ready model\"\n}\n"
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261209051020-41f97ff0.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "360694",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=360694",
+          "public_url": "https://cloud.tencent.com/developer/article/2806691",
+          "final_button_clicked": true,
+          "sha256": "c84286945cafbc494bea39c1dc7158fb09e11758196ac635a19f9b31b9dd1d9a",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/13-00/tencent_c/artifacts/pending/tencent-cloud-20261209051020-41f97ff0.md",
+          "last_error": null
+        }
+      ],
+      "server_errors": {},
+      "initial_preflight_failed": true,
+      "recovery_id": "tencent-c-20261209T092816Z",
+      "previous_status": "unknown",
+      "previous_final_receipt": "output/2026-12-09/recoveries/tencent-c-20261209T092816Z/previous-final-receipts/2026-12-09_1300_C_tencent-cloud.json",
+      "recovery_authorization": "output/2026-12-09/recoveries/tencent-c-20261209T092816Z/authorization-at-commit.json",
+      "creator_list_observation": {
+        "articleId": 2806691,
+        "title": "KDJ金叉死叉怎样回测：持仓状态、次日开盘与交易胜率",
+        "status": 2,
+        "hostStatus": 2,
+        "rejectInfo": null,
+        "createTime": 1796808869
       }
     },
     {
@@ -932,5 +981,15 @@
       ],
       "server_errors": {}
     }
-  ]
+  ],
+  "initial_execution_counts": {
+    "published": 6,
+    "account_paused": 1,
+    "unknown": 4
+  },
+  "initial_preflight_passed": null,
+  "initial_preflight_failed": null,
+  "preflight_passed": 10,
+  "preflight_failed": 0,
+  "recovery_id": "tencent-c-20261209T092816Z"
 }
