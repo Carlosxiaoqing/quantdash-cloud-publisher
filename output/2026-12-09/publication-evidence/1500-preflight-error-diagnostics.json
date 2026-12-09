@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "article_id": "2026-12-09_1500_B_zhihu",
+      "error": {
+        "status": "error",
+        "message": "Zhihu draft differs from the approved local file; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/zhihu_b/artifacts/browser/zhihu/zhihu-content-mismatch-20261209T070915Z.json"
+      },
+      "diagnostic_path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/zhihu_b/artifacts/browser/zhihu/zhihu-content-mismatch-20261209T070915Z.json",
+      "diagnostic_keys": [
+        "page_url",
+        "page_title",
+        "screenshot",
+        "body_text",
+        "elements"
+      ],
+      "scalar_fields": {
+        "page_url": "https://zhuanlan.zhihu.com/p/2114013671789704584/edit",
+        "page_title": "写文章 - 知乎",
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/zhihu_b/artifacts/browser/zhihu/zhihu-content-mismatch-20261209T070915Z.png"
+      }
+    },
+    {
+      "article_id": "2026-12-09_1500_C_tencent-cloud",
+      "error": {
+        "status": "error",
+        "message": "Tencent Cloud Markdown editor did not expose a unique ready model"
+      }
+    }
+  ]
+}

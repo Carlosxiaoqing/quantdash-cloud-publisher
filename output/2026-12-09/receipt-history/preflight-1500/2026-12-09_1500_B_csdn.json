@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-09_1500_B_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "172118257",
+    "edit_url": "https://editor.csdn.net/md/?articleId=172118257",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "完整实现5/60均量比与5根收盘区间筛选，保留120根请求、65根门槛、300分块及历史样本，显式处理零量、目标收盘日和缺项。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b/artifacts/browser/csdn-20261209070746-3210deff-publish-preflight-20261209T070826Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b/artifacts/remote-drafts/csdn-20261209070746-3210deff.json",
+    "sha256": "2664f7eb7627fc83dea9e4e6efb2bfe08a46c75e9f83c78d1fb79740a3159049",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-09/15-00/csdn_b",
+  "revision_id": null,
+  "checked_at": "2026-12-09T07:08:26.610484+00:00"
+}
