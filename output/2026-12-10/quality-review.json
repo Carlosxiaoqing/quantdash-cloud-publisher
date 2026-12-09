@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-09T21:16:32.728877+00:00",
-  "articles": 11,
+  "reviewed_at": "2026-12-09T21:19:56.906303+00:00",
+  "articles": 14,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 47,
-  "bash_blocks_syntax_checked": 11,
+  "python_blocks_syntax_checked": 57,
+  "bash_blocks_syntax_checked": 14,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -231,6 +231,66 @@
         "CN_Stock分组历史2901/2320/344与四项FAQ"
       ],
       "technical_notes": "源文instruments.get(str)与batch返回约定在现有资料中不一致，本例采用仓库既有get(symbols=list,to_dataframe=True)形式，不声称当前SDK支持未经确认的instruments.batch或已调用验证。去掉纯前缀判市场的默认兜底，裸000001需市场/已验证映射；保留显式来源的SS/XSHG与sh前缀而非先删市场。rsplit保留代码内点，US是市场标识非单一物理交易所，region非注册地。历史数量不作当前事实；无取数或数量实测。"
+    },
+    {
+      "article_id": "2026-12-10_1500_A_csdn",
+      "content_sha256": "0eac955db2ec47ecbd3e01521c5776374c6cc6b533757ff23d944e96dfd0e16d",
+      "source_body_sha256": "3b1ef13f2a0a515d3d9d2731c104c991b595f31594bfd5a1bbf0dc02a7c16c27",
+      "source_sheet": "Sheet2",
+      "source_row": 83,
+      "source_chars": 2954,
+      "article_chars": 6081,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "260根forward、WIN250与0.001容差、距离公式",
+        "含今天窗口与排除今天旧低点、严格小于和触及区别",
+        "今日/昨日刷新比较、252观察门槛及60根不能叫完整52周",
+        "CN_Stock/300分块/同收盘日/缺项和前10输出",
+        "250/252/自然52周、新高镜像、刚破判据、权限四项FAQ"
+      ],
+      "technical_notes": "修正含当日low窗口与当日close比较不可能严格破位的问题：近低只是距离；独立计算前250低点、今天low或close严格突破及昨天是否刷新。距离<=1%不证明刚破，最少60根不足一年；需win+2支持相邻两天判断。全池统一目标日，不把数据缺失当无候选。前复权是统一尺度非唯一真价，未运行筛选或行情调用。"
+    },
+    {
+      "article_id": "2026-12-10_1500_A_tencent-cloud",
+      "content_sha256": "ead572d009ce30726d90a4147253923a47506869db28e57cb77e244ae7ecb48b",
+      "source_body_sha256": "ee457f91d91dbb5cd8feddd67729908570aa6114cc23b78c71d02a3f4249c15e",
+      "source_sheet": "腾讯云",
+      "source_row": 62,
+      "source_chars": 2712,
+      "article_chars": 5094,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "六标的/90根forward/5、10、20、30、60",
+        "完整离散度函数ddof0、60根最低门槛、正值/缺数检查",
+        "同收盘日ma_squeeze_screen与原值判阈值后显示round",
+        "历史0.52/.90/6.27%、1至3%、默认1.5/演示3和最低5%",
+        "全池300分块/缓存/量能/方向不确定及四项FAQ"
+      ],
+      "technical_notes": "修正粘合即蓄势或提高变盘概率、批量必然快很多/保证不超额等无依据断言。明确这是五条均线末值CV而非收益波动率；np.std默认ddof0显式固定，60有效根已可定义MA60。记录缺项、同日与未舍入阈值，历史数值不伪作当前输出，归一化不等于风险标准化。未取数或筛选。"
+    },
+    {
+      "article_id": "2026-12-10_1500_A_zhihu",
+      "content_sha256": "86a9729417f68cdb9a9e7773efe980859aebabafd0cd70ded6a937c3bdc7167a",
+      "source_body_sha256": "3b1ef13f2a0a515d3d9d2731c104c991b595f31594bfd5a1bbf0dc02a7c16c27",
+      "source_sheet": "Sheet2",
+      "source_row": 83,
+      "source_chars": 2954,
+      "article_chars": 5998,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "260根forward、WIN250与0.001容差、距离公式",
+        "含今天窗口与排除今天旧低点、严格小于和触及区别",
+        "今日/昨日刷新比较、252观察门槛及60根不能叫完整52周",
+        "CN_Stock/300分块/同收盘日/缺项和前10输出",
+        "250/252/自然52周、新高镜像、刚破判据、权限四项FAQ"
+      ],
+      "technical_notes": "修正含当日low窗口与当日close比较不可能严格破位的问题：近低只是距离；独立计算前250低点、今天low或close严格突破及昨天是否刷新。距离<=1%不证明刚破，最少60根不足一年；需win+2支持相邻两天判断。全池统一目标日，不把数据缺失当无候选。前复权是统一尺度非唯一真价，未运行筛选或行情调用。"
     }
   ]
 }
