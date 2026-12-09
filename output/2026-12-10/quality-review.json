@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-09T21:08:57.300420+00:00",
-  "articles": 6,
+  "reviewed_at": "2026-12-09T21:16:32.728877+00:00",
+  "articles": 11,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 23,
-  "bash_blocks_syntax_checked": 6,
+  "python_blocks_syntax_checked": 47,
+  "bash_blocks_syntax_checked": 11,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -130,6 +130,107 @@
         "窗口/频率/收益口径/数学上界/对数定义及三项FAQ"
       ],
       "technical_notes": "修正UI随天数必然增加、正价格百分比UI无上界、Martin必然比Calmar严格和对数变换结论不变。同分子正收益且UI<=|MDD|时Martin反而不小于Calmar；UI正值路径<100。年化采用n-1区间/252，历史CAGR仅按旧记录保留不伪作修正后输出。解释零无风险假设与通常超额收益定义、价格非自动总收益净值、日期交集可能漏极值。未取数/算指标。"
+    },
+    {
+      "article_id": "2026-12-10_1300_C_csdn",
+      "content_sha256": "93d832c3f5a37ccf499483d4735c225caf30750ccf62d10b9394fe89a63f402b",
+      "source_body_sha256": "04ca1d29b885a8f6e1e07cf1a0e8ec8342241623de4c0a95c2381707999ee24a",
+      "source_sheet": "Sheet2",
+      "source_row": 81,
+      "source_chars": 2950,
+      "article_chars": 5039,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/120日forward与HLCV合法性",
+        "MFM/MFV/20期加权完整代码与±1区间",
+        "平价20根构造、19根预热、全零量NaN",
+        "历史-.1981、±.10解读、OBV/MFI对照",
+        "成交量固定单位抵消/跳空/10及40至60窗口及三项FAQ"
+      ],
+      "technical_notes": "修正CMF等同真实净资金/主力行为和除权隔日缺口必然污染MFM：同根HLC正仿射变换位置比值不变，CMF不直接用昨收。输入先排除非法/缺失，只有真实零区间设中性0，滚动零总量保持NaN，未把预热也填0。历史负值仅代理位置偏负，未复算数值/构造测试或请求SDK。"
+    },
+    {
+      "article_id": "2026-12-10_1300_C_tencent-cloud",
+      "content_sha256": "22cfc41793cb42959a7b4dedae5ade42918402dc95145657688f03784facce07",
+      "source_body_sha256": "b400b3b7ab4c5ef00e5e29a7fe992d528ff6519ed3c202c13abead9fca6b0090",
+      "source_sheet": "腾讯云",
+      "source_row": 60,
+      "source_chars": 3689,
+      "article_chars": 7797,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根forward收益示例与none实际价格对照",
+        "10/20/30/5历史规则表、300/301/688/BJ、ST及特殊日条件",
+        "0.002近似容差与逐日官方上限价输入完整函数",
+        "当前/最长确认/总数/未知/样本下界计数",
+        "CN_Stock ext.change_pct小数、前50回看15/前10流程与规则输入",
+        "ST/一字板炸板/计数起点/权限四项FAQ"
+      ],
+      "technical_notes": "源文把ST一律5%、9.8%统一预筛和前复权涨幅当精确交易所涨停，关键事实不充分，改为显式带规则输入的候选教程。当前名称不能倒推历史ST；创业板补301且标明2020-08前后、特殊日需当时规则。精确标记用未复权实际收盘与外部核实逐日上限价（本地参数非新SDK字段）；不编造当前规则或数据源。缺未知/回看边界报告下界，15价格只14收益，五档瞬时数据不代表全日封板史。未扫描行情或核实当前逐日制度。"
+    },
+    {
+      "article_id": "2026-12-10_1300_C_zhihu",
+      "content_sha256": "9bdfdbaa54f353df37500ab204a3fee5861a152e1fe20613dff33a3b1d65dd08",
+      "source_body_sha256": "04ca1d29b885a8f6e1e07cf1a0e8ec8342241623de4c0a95c2381707999ee24a",
+      "source_sheet": "Sheet2",
+      "source_row": 81,
+      "source_chars": 2950,
+      "article_chars": 4816,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/120日forward与HLCV合法性",
+        "MFM/MFV/20期加权完整代码与±1区间",
+        "平价20根构造、19根预热、全零量NaN",
+        "历史-.1981、±.10解读、OBV/MFI对照",
+        "成交量固定单位抵消/跳空/10及40至60窗口及三项FAQ"
+      ],
+      "technical_notes": "修正CMF等同真实净资金/主力行为和除权隔日缺口必然污染MFM：同根HLC正仿射变换位置比值不变，CMF不直接用昨收。输入先排除非法/缺失，只有真实零区间设中性0，滚动零总量保持NaN，未把预热也填0。历史负值仅代理位置偏负，未复算数值/构造测试或请求SDK。"
+    },
+    {
+      "article_id": "2026-12-10_1300_D_csdn",
+      "content_sha256": "cc75af23c1c50005c4a969cfb985418652730a50bad1320d91396d0d0ddc8421",
+      "source_body_sha256": "fb1af995ca12cd04b0c35b499d52391a1acfab0eaf16f0dc04429b04879c0e0d",
+      "source_sheet": "Sheet2",
+      "source_row": 82,
+      "source_chars": 3000,
+      "article_chars": 7035,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "全部8种原生周期与OHLCV六列聚合表",
+        "250日forward/固定3D锚点/W-FRI/ME/半年",
+        "3观察分组与完整性字段、样本起点和缺数边界",
+        "240根5m、毫秒UTC转上海、午休分段30min/6根校验",
+        "同一resampler成员逐箱断言、未完成周期与四项FAQ"
+      ],
+      "technical_notes": "修正拿最后3行校验最后3D时间箱、只解析trade_time丢日期、自然日等同交易日和无条件删末根等错误。按行分组只保证观察数，W-FRI是标签非必有周五交易；分钟代码明确结束标签/普通连续交易时段假设，重复及5分钟网格检查防跨午休拼箱。半年明确自然年上下半年。ME需要pandas>=2.2已注明；量额缺失不补造0。未执行接口或断言。"
+    },
+    {
+      "article_id": "2026-12-10_1300_D_tencent-cloud",
+      "content_sha256": "0517624cba85efad1aa06fa82b8bccd139ecd133ba853ae370e622ad45da9135",
+      "source_body_sha256": "523eac291c42dc0c1ce9572231f954b22287bbc50f6a7d41025203342e5903e2",
+      "source_sheet": "腾讯云",
+      "source_row": 61,
+      "source_chars": 3976,
+      "article_chars": 6696,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "symbol/code/exchange/region/type/name完整字段表",
+        "600519/000001/920819/510300/00700/AAPL六例批量与缺项",
+        "SS/XSHG/XSHE/SH/SZ/BJ/HK/US别名、前缀与裸代码显式市场转换完整代码",
+        "转换后身份/品种核对，SH/SZ/BJ常见段和ETF/债券歧义",
+        "CN_Stock分组历史2901/2320/344与四项FAQ"
+      ],
+      "technical_notes": "源文instruments.get(str)与batch返回约定在现有资料中不一致，本例采用仓库既有get(symbols=list,to_dataframe=True)形式，不声称当前SDK支持未经确认的instruments.batch或已调用验证。去掉纯前缀判市场的默认兜底，裸000001需市场/已验证映射；保留显式来源的SS/XSHG与sh前缀而非先删市场。rsplit保留代码内点，US是市场标识非单一物理交易所，region非注册地。历史数量不作当前事实；无取数或数量实测。"
     }
   ]
 }
