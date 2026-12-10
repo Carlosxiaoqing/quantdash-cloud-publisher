@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-10T21:09:14.955929+00:00",
-  "articles": 6,
+  "reviewed_at": "2026-12-10T21:15:34.551439+00:00",
+  "articles": 11,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 27,
-  "bash_blocks_syntax_checked": 6,
+  "python_blocks_syntax_checked": 44,
+  "bash_blocks_syntax_checked": 11,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -130,6 +130,106 @@
         "频率与结构变化/显著性/成本边界及4FAQ"
       ],
       "technical_notes": "修正负/正相关直接推出抄底/追涨更合理、不显著等于随机游走等过强推断。1.96/√N仅白噪声近似，需异方差/多重比较等进一步检验；VR用可加log收益而非简单收益滚动和冒充复利，保留AC简单收益定义并注明差别。250样本非保证越多越稳，不断言A股普遍风格；无实际行情、检验p值或回测运行，两版解释独立。"
+    },
+    {
+      "article_id": "2026-12-11_1300_C_csdn",
+      "content_sha256": "2a94aedf981b9691f0079543a0dc3fe249361fdd389717866280a417297eea52",
+      "source_body_sha256": "c12d2dab2b73b25bd84eea3a6a9b6ea4d19f551d97815277134892cf8ba24dcb",
+      "source_sheet": "Sheet2",
+      "source_row": 89,
+      "source_chars": 2907,
+      "article_chars": 6283,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/750根forward价格归一化与完整净值限制",
+        "cummax/DD/MDD/谷底及参数表、零回撤情况",
+        "连续水下分段与末尾反向cumprod统计",
+        "完整事件扫描：最近并列峰值、谷底、修复、两种步数/日历日/删失",
+        "水下绘图、组合输入/样本边界及4FAQ"
+      ],
+      "technical_notes": "修正回撤等于连续下跌、回到前高等于严格创新高，以及观察数乘1.4等于自然日等混淆。峰值采用最近并列前高，零回撤不虚构谷底，未修复事件标右删失而非末日当修复。前复权价格非费用/分红现金完整净值；正净值假设明确。事件代码、绘图和行情均未执行，只静态检查；两版说明独立。"
+    },
+    {
+      "article_id": "2026-12-11_1300_C_tencent-cloud",
+      "content_sha256": "55f52af5a1135ba9f97fa8a4ed395535f3c9a78542ee83dd81c9af1eb5dd2919",
+      "source_body_sha256": "7dbbcd183dab80d98463ea0af707606cd0045554334e3906768625ee4abd50e4",
+      "source_sheet": "腾讯云",
+      "source_row": 68,
+      "source_chars": 2345,
+      "article_chars": 4287,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/1000根forward、收益日期weekday0-4/month1-12/year",
+        "groupby均值/中位/标准差/计数、空组保留",
+        "年度weekday/month双表稳定性与首尾不完整",
+        "历史周二四偏正一三偏负±0.1、十月负十一月正",
+        "p-hacking/异方差多重比较/成本与4FAQ"
+      ],
+      "technical_notes": "修正月份分组平均日收益混称月复合收益，说明归结束日期且周一可含周末；没有用无检验均值宣称效应。历史±0.1未重算，不普遍断言效应大多一定噪声或扣费必亏；普通t检验条件、多重检验、样本外与年度覆盖边界明确。只做静态复核，没有运行行情、统计、显著性或回测。"
+    },
+    {
+      "article_id": "2026-12-11_1300_C_zhihu",
+      "content_sha256": "f53a865fd8bdb416af0be1caabfa8904e4bcf7b8103a654e648f436ad6868b80",
+      "source_body_sha256": "c12d2dab2b73b25bd84eea3a6a9b6ea4d19f551d97815277134892cf8ba24dcb",
+      "source_sheet": "Sheet2",
+      "source_row": 89,
+      "source_chars": 2907,
+      "article_chars": 6126,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/750根forward价格归一化与完整净值限制",
+        "cummax/DD/MDD/谷底及参数表、零回撤情况",
+        "连续水下分段与末尾反向cumprod统计",
+        "完整事件扫描：最近并列峰值、谷底、修复、两种步数/日历日/删失",
+        "水下绘图、组合输入/样本边界及4FAQ"
+      ],
+      "technical_notes": "修正回撤等于连续下跌、回到前高等于严格创新高，以及观察数乘1.4等于自然日等混淆。峰值采用最近并列前高，零回撤不虚构谷底，未修复事件标右删失而非末日当修复。前复权价格非费用/分红现金完整净值；正净值假设明确。事件代码、绘图和行情均未执行，只静态检查；两版说明独立。"
+    },
+    {
+      "article_id": "2026-12-11_1300_D_csdn",
+      "content_sha256": "e23a45c0cb4588cf574f0e02701503668e99332692006e26c7c9da34c14e3f83",
+      "source_body_sha256": "01d64b838081146028140fd69023ab4a774ddca7118c0cd4c2f83d619e1ff570",
+      "source_sheet": "Sheet2",
+      "source_row": 90,
+      "source_chars": 2567,
+      "article_chars": 5445,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "六指数与399300别名、000001.SH/SZ差异表",
+        "250根沪深300none日线完整检查和末日输出",
+        "双指数快照5字段/ext.change_pct小数百分数",
+        "股票forward/指数none的120根对齐、缺行、共同起止与RS",
+        "基准/成交量额/总回报/日期差异、4FAQ"
+      ],
+      "technical_notes": "修正深证成指是深市全部综合、指数所有量额必为成份简单加总及别名任何时点绝对一致等过强说法。指数显式none，不机械套股票forward；相对比值平局单列且实际共同数不冒称120，点位/价格和分红口径明确。未执行指数/快照或RS计算，没有当前点位与性能承诺。"
+    },
+    {
+      "article_id": "2026-12-11_1300_D_tencent-cloud",
+      "content_sha256": "00c9d2bb082661937cb850ce57ce7bc2874a81247c342f3180dbfb17ad69062b",
+      "source_body_sha256": "24748af9463faec6531082e022bdb4fdbc3db9d39b087b592adfdaea5eb528c0",
+      "source_sheet": "腾讯云",
+      "source_row": 69,
+      "source_chars": 2806,
+      "article_chars": 5502,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500/every20/amount1000/forward参数表与价格验证",
+        "完整份额/累计投入/现金/期末市值/同额一次性函数",
+        "fee0与可选同费率，观察非自然月、订单/总财富输出",
+        "历史三股25次25000及-7.4/-2.7、8.3/23.7、8.3/32.5",
+        "资金可用时点/简单比率非年化/红利/整数手/工具风险及4FAQ"
+      ],
+      "technical_notes": "明确一次性对照假设全部预算起初可用，工资流入不是同一约束；DCA财富含闲置现金且不把注资算盈利。前复权非精确分红再投，定投不保证低成本或风险全面下降，宽基不保证长期上涨。保持预先固定收盘执行的教学假设，无按已知收盘择时，未模拟真实撮合；历史表未重算，所有回测代码未执行。"
     }
   ]
 }
