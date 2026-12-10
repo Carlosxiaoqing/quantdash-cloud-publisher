@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-10T21:05:00.238986+00:00",
-  "articles": 3,
+  "reviewed_at": "2026-12-10T21:09:14.955929+00:00",
+  "articles": 6,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 14,
-  "bash_blocks_syntax_checked": 3,
+  "python_blocks_syntax_checked": 27,
+  "bash_blocks_syntax_checked": 6,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 0,
   "live_article_code_executed": false,
@@ -70,6 +70,66 @@
         "历史20根9/2至9/30与666行说明、4项FAQ"
       ],
       "technical_notes": "修复无时区日期隐含解释、结束日零点遗漏、首末年越界与空表处理；单段明确count但不承诺完整性，命中上限报警，未命中仍需真实日历和交易状态核对。历史20/666不冒充当前实测，9/1缺失不能视为完整。按年函数限制日线防误套分钟，未添加未经支持的分页API；两版独立解释和FAQ，所有代码只静态检查未执行。"
+    },
+    {
+      "article_id": "2026-12-11_1300_B_csdn",
+      "content_sha256": "ea95f19a247e43844374b3add9d7ab3d4543869484009faa09c28284d3ef84de",
+      "source_body_sha256": "a1654b68abb508f9e67e8c05b01dc760d8f8b0716f9d0eadd55ce6d9d5164e12",
+      "source_sheet": "Sheet2",
+      "source_row": 88,
+      "source_chars": 3003,
+      "article_chars": 6393,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/750根forward、日简单收益与可加对数收益",
+        "多阶AC和±1.96/√N参考线、零波动/缺样本及参数表",
+        "VR2/5/10完整函数与重叠样本局限",
+        "五股batch500、同一截止日、失败记录、250滚动",
+        "频率与结构变化/显著性/成本边界及4FAQ"
+      ],
+      "technical_notes": "修正负/正相关直接推出抄底/追涨更合理、不显著等于随机游走等过强推断。1.96/√N仅白噪声近似，需异方差/多重比较等进一步检验；VR用可加log收益而非简单收益滚动和冒充复利，保留AC简单收益定义并注明差别。250样本非保证越多越稳，不断言A股普遍风格；无实际行情、检验p值或回测运行，两版解释独立。"
+    },
+    {
+      "article_id": "2026-12-11_1300_B_tencent-cloud",
+      "content_sha256": "1979728769430d8621583911a9efff00f65b40bc39bd0cbf85cc9a6fb5eda0d5",
+      "source_body_sha256": "dcf34c09d3b2f37e50553cfccb2472ee6a7730feffcd875e5bc11ee18b1b584a",
+      "source_sheet": "腾讯云",
+      "source_row": 67,
+      "source_chars": 2903,
+      "article_chars": 5941,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "window<=current方向、n250/60/120/500与20/80表",
+        "不足窗口拒绝/全常数100/唯一最低0.4/并列处理",
+        "batch筛选、统一目标日、异常与空表及舍入边界",
+        "CN_Stock全池150分批，count=n同步，coverage输出",
+        "历史10股0.4至95.6、价值陷阱/复权/PE/幸存者限制和4FAQ"
+      ],
+      "technical_notes": "修正文字把不等式方向说反；坚持N条而不将60条与250条混排，n500时同步count，不用空concat掩盖无结果。明确弱CDF含当前和并列，flat=100而非50，前高距离非分位；批次150不保证防限频，全市场限当前池且失败不能称完成。历史范围未刷新，所有取数筛选仅静态检查未执行。"
+    },
+    {
+      "article_id": "2026-12-11_1300_B_zhihu",
+      "content_sha256": "27c5df1afeb19579ac56c9905bd719408c04d3a8e201f9773de4b028c623f7bb",
+      "source_body_sha256": "a1654b68abb508f9e67e8c05b01dc760d8f8b0716f9d0eadd55ce6d9d5164e12",
+      "source_sheet": "Sheet2",
+      "source_row": 88,
+      "source_chars": 3003,
+      "article_chars": 6451,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/750根forward、日简单收益与可加对数收益",
+        "多阶AC和±1.96/√N参考线、零波动/缺样本及参数表",
+        "VR2/5/10完整函数与重叠样本局限",
+        "五股batch500、同一截止日、失败记录、250滚动",
+        "频率与结构变化/显著性/成本边界及4FAQ"
+      ],
+      "technical_notes": "修正负/正相关直接推出抄底/追涨更合理、不显著等于随机游走等过强推断。1.96/√N仅白噪声近似，需异方差/多重比较等进一步检验；VR用可加log收益而非简单收益滚动和冒充复利，保留AC简单收益定义并注明差别。250样本非保证越多越稳，不断言A股普遍风格；无实际行情、检验p值或回测运行，两版解释独立。"
     }
   ]
 }
