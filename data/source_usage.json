@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:18:21.568394+00:00",
+  "updated_at": "2026-12-10T21:05:00.743940+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -1189,11 +1189,21 @@
       "title": "如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）",
       "source_key": "腾讯云:a1a2c6067d0216fbb1bb4adb7cd861d72e9aada13be25c1c92a803199720bed2",
       "source_body_sha256": "f64a7d1375ebe987c40653a3bd4a7b522aa8ef6fafe6cf9365469b07904c2e9f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-11",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1201,11 +1211,21 @@
       "title": "如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）",
       "source_key": "腾讯云:9ceb022b19d544fc2c492028e1bb9a0d098e85e428dc39d5f9f3110a89662e6c",
       "source_body_sha256": "dcf34c09d3b2f37e50553cfccb2472ee6a7730feffcd875e5bc11ee18b1b584a",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1213,11 +1233,21 @@
       "title": "如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）",
       "source_key": "腾讯云:02640d3b31663918280f14479718b854db9fbd34590ff755ba6059307065072d",
       "source_body_sha256": "7dbbcd183dab80d98463ea0af707606cd0045554334e3906768625ee4abd50e4",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1225,11 +1255,21 @@
       "title": "如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比）",
       "source_key": "腾讯云:4375c2ad5c3b302e9558b2369e93e18b572efa96bf9eeb7af648c82c72bb2c74",
       "source_body_sha256": "24748af9463faec6531082e022bdb4fdbc3db9d39b087b592adfdaea5eb528c0",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1237,11 +1277,21 @@
       "title": "如何用 Python 分析股票收益率分布？（偏度、峰度与\"尖峰厚尾\"）",
       "source_key": "腾讯云:faa4e4628dbb57af7863727d776178d85e9e52f568e240051f8ff2b7f9d63ad1",
       "source_body_sha256": "94f6ee9b57258b1c7e465452ded2056f91b00fdb596a16dbf25936dc91dfebc3",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1249,11 +1299,21 @@
       "title": "如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）",
       "source_key": "腾讯云:a28d27f39908d7f01aba13980ba5355348d75d6d21ef9112551f83cad5146a03",
       "source_body_sha256": "dec393582d81398c0a5499e878c761d85d75e2e53719a11867e2b6eec0967e93",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1261,11 +1321,21 @@
       "title": "如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）",
       "source_key": "腾讯云:38fc06663f5217bcb41ef585deb506bcd89d81cd22bf955d7ed4d419bd6529e9",
       "source_body_sha256": "0fab31534941a86737e6bffa0d1a1d0d042488d398b76c3e702c8677c1d099cc",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1273,11 +1343,21 @@
       "title": "如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现）",
       "source_key": "腾讯云:e75684b81ff1a2707225228d37faa55fe1d094c0ab62518e118d5ce02b486e06",
       "source_body_sha256": "840fb1347fb167cff7799821e738f13bfadef63b264148382c6402ded6ca4a85",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -4176,11 +4256,28 @@
       "title": "如何用 Python 按日期区间获取 A 股 K 线？",
       "source_key": "Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321",
       "source_body_sha256": "816f1762527fb38a80b92df7e0599cc0aa16f88ea388378db11d5246ca05fa94",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-11",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-11_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-11",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4188,11 +4285,28 @@
       "title": "如何用 Python 判断一只股票“追涨”还是“抄底”更有效？",
       "source_key": "Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d",
       "source_body_sha256": "a1654b68abb508f9e67e8c05b01dc760d8f8b0716f9d0eadd55ce6d9d5164e12",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-11_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4200,11 +4314,28 @@
       "title": "如何用 Python 算最大回撤和回撤恢复期？",
       "source_key": "Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246",
       "source_body_sha256": "c12d2dab2b73b25bd84eea3a6a9b6ea4d19f551d97815277134892cf8ba24dcb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-11_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4212,11 +4343,21 @@
       "title": "如何用 Python 获取上证指数、沪深300、中证500 等指数行情？",
       "source_key": "Sheet2:4c9dfee854401b67db4b8682a7286269e03dc81a3a47ae0880ce9deca3338545",
       "source_body_sha256": "01d64b838081146028140fd69023ab4a774ddca7118c0cd4c2f83d619e1ff570",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4224,11 +4365,28 @@
       "title": "如何用 Python 给双均线策略加趋势过滤减少假信号？",
       "source_key": "Sheet2:9de4bdbf35da01e0d7bf402a39c08cb7bff6361c1063a8ec342f37bcbe68c27b",
       "source_body_sha256": "01885f9e4ac844023b78189e2c566c848c223a7b4fe1fc066926653b85287ecb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-11_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4236,11 +4394,28 @@
       "title": "如何用 Python 定时在收盘后自动更新 A 股数据？",
       "source_key": "Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b",
       "source_body_sha256": "de45cde79a974bf04fc072f2544c065bdcdbc4d235d83c7cbae09c55d2098d7e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-11_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4276,11 +4451,28 @@
       "title": "如何用 Python计算 CR能量指标（中间意愿指标）？",
       "source_key": "Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2",
       "source_body_sha256": "e89f3c476960a2580da2b85669736431b0106621b0c76dafed5df46524191ed3",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-11_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4288,11 +4480,21 @@
       "title": "如何用 Python 把多只股票对齐成一张宽表？",
       "source_key": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
       "source_body_sha256": "8360a5cdee0d37dffa8adaacfbd9d53baafebd7d6b84fe2961791d0e8dc71692",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4300,11 +4502,21 @@
       "title": "如何用 Python 把多只股票对齐成一张宽表？",
       "source_key": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
       "source_body_sha256": "8360a5cdee0d37dffa8adaacfbd9d53baafebd7d6b84fe2961791d0e8dc71692",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-11_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-11",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4684,11 +4896,13 @@
       "title": "如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）",
       "source_key": "Sheet2:a6545ff3904e9c41dc91d516cedfe34002cb1ba8e4b54ba302f0e6480a5c48da",
       "source_body_sha256": "e968a4caee55bf62ce787524de415ae34dbd1fcb15ac532004d0ae8f5549a304",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4696,11 +4910,13 @@
       "title": "如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）",
       "source_key": "Sheet2:7051280e451f9c9f3645f5d82a276c657d034f4999a034afdade1eaeb5d5d7bd",
       "source_body_sha256": "a2220e5a55209d9fc7bde037bbc42544c3880126eb2ff1202ec2f80c793dd951",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4708,11 +4924,13 @@
       "title": "如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）",
       "source_key": "Sheet2:98d09bd7d02b5f93230fd9696b5fbca241f695096a80cb705248644d2463abdf",
       "source_body_sha256": "3608bad43df44c131786a04373c82889c6b2428b0c7ca1d2802a08c4e6a73dcf",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4720,11 +4938,13 @@
       "title": "如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比）",
       "source_key": "Sheet2:3819cd975bb7254e242eaf73b18fb887788b3b54b7b0263390fb8526e31793f2",
       "source_body_sha256": "0e92eb0031707b0cbcc907f5f2db0ea790ecbcee188acee0fa733142d8d2bd0b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4744,11 +4964,13 @@
       "title": "如何用 Python 分析股票收益率分布？（偏度、峰度与“尖峰厚尾“）",
       "source_key": "Sheet2:22e37be61e912d43c7c8292f9105cb9e0e84f3deaae394f03885e20a0d84ae1f",
       "source_body_sha256": "c7ce2861001ef1b964fd0efb189b47c7908c26f9cd1212cb2dde44bacb203853",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4756,11 +4978,13 @@
       "title": "如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）",
       "source_key": "Sheet2:ae7a36aabf5deed9379606486813367a25c26b71e8b882dec4771753271a9625",
       "source_body_sha256": "4a1405bd0713ac7b2f1ceacfe479294a793f44a93d1a325cb806eb572442d558",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4768,11 +4992,13 @@
       "title": "如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）",
       "source_key": "Sheet2:4e1f2ef196202045377a6923352afe550393b0dbdff5d4c8fa25fb5dd9a342ed",
       "source_body_sha256": "3922ab4e2164c93f2947595d4c463b8d39dc6cc5e9182f0309e8f091b8c5967d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4780,11 +5006,13 @@
       "title": "如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现）",
       "source_key": "Sheet2:c548068271b28b803e7008bc708bae5e669ac136dce570005df23b54ab0ace1c",
       "source_body_sha256": "c98de28d19148fc36cc9b60665289796f6d761d79cf0be557317990b82c4c71a",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",

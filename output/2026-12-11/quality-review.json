@@ -1,0 +1,75 @@
+{
+  "standard": "full-source-r1",
+  "status": "in_progress",
+  "reviewed_at": "2026-12-10T21:05:00.238986+00:00",
+  "articles": 3,
+  "expected_articles": 22,
+  "source_records": 16,
+  "python_blocks_syntax_checked": 14,
+  "bash_blocks_syntax_checked": 3,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0,
+  "live_article_code_executed": false,
+  "reviews": [
+    {
+      "article_id": "2026-12-11_1300_A_csdn",
+      "content_sha256": "21c36144393ec12796b341ff5d95becaf2e5b68e0ed9be014fa89c7e81d32e94",
+      "source_body_sha256": "816f1762527fb38a80b92df7e0599cc0aa16f88ea388378db11d5246ca05fa94",
+      "source_sheet": "Sheet2",
+      "source_row": 87,
+      "source_chars": 3649,
+      "article_chars": 6370,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "start_time/end_time毫秒与Asia/Shanghai时区转换",
+        "600519/2026-09与count1000/forward单段完整函数、参数表",
+        "recent120与2026上半年、空表/日期/截断检查",
+        "2024至2026-09按年裁剪合并、重复冲突、分钟线另分小段",
+        "历史20根9/2至9/30与666行说明、4项FAQ"
+      ],
+      "technical_notes": "修复无时区日期隐含解释、结束日零点遗漏、首末年越界与空表处理；单段明确count但不承诺完整性，命中上限报警，未命中仍需真实日历和交易状态核对。历史20/666不冒充当前实测，9/1缺失不能视为完整。按年函数限制日线防误套分钟，未添加未经支持的分页API；两版独立解释和FAQ，所有代码只静态检查未执行。"
+    },
+    {
+      "article_id": "2026-12-11_1300_A_tencent-cloud",
+      "content_sha256": "23e3647a4df25109107a506cca3bc072183712863f2197b7378e55208da6940e",
+      "source_body_sha256": "f64a7d1375ebe987c40653a3bd4a7b522aa8ef6fafe6cf9365469b07904c2e9f",
+      "source_sheet": "腾讯云",
+      "source_row": 66,
+      "source_chars": 2430,
+      "article_chars": 4591,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/120根forward及日线清洗",
+        "PSY12/6/24参数、平盘与首行未知、PSYMA6",
+        "严格75/25边界表与13/18价格预热",
+        "两股状态函数、历史33.3/41.7与构造断言示例",
+        "RSI对比、震荡/趋势/幅度限制和4FAQ"
+      ],
+      "technical_notes": "修正首个NaN比较False后计入窗口，PSY12需13价格；严格>75需10上涨、<25至多2上涨，9/3刚好边界。50是一半上涨非多空力量均等，历史33.3/41.7均低于50但中性。PSY不是直接心理/资金测量，PSYMA不保证过滤假信号；历史数未刷新、构造样本及联网代码均未执行。"
+    },
+    {
+      "article_id": "2026-12-11_1300_A_zhihu",
+      "content_sha256": "99ecd52d58e66fedaf6f63319d44201db862cf3605011a9824644d19bfbc0667",
+      "source_body_sha256": "816f1762527fb38a80b92df7e0599cc0aa16f88ea388378db11d5246ca05fa94",
+      "source_sheet": "Sheet2",
+      "source_row": 87,
+      "source_chars": 3649,
+      "article_chars": 6477,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "start_time/end_time毫秒与Asia/Shanghai时区转换",
+        "600519/2026-09与count1000/forward单段完整函数、参数表",
+        "recent120与2026上半年、空表/日期/截断检查",
+        "2024至2026-09按年裁剪合并、重复冲突、分钟线另分小段",
+        "历史20根9/2至9/30与666行说明、4项FAQ"
+      ],
+      "technical_notes": "修复无时区日期隐含解释、结束日零点遗漏、首末年越界与空表处理；单段明确count但不承诺完整性，命中上限报警，未命中仍需真实日历和交易状态核对。历史20/666不冒充当前实测，9/1缺失不能视为完整。按年函数限制日线防误套分钟，未添加未经支持的分页API；两版独立解释和FAQ，所有代码只静态检查未执行。"
+    }
+  ]
+}

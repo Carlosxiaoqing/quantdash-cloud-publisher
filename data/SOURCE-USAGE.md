@@ -1,6 +1,6 @@
 # 已用标题与素材台账
 
-更新时间（UTC）：2026-12-10T07:18:21.568394+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
+更新时间（UTC）：2026-12-10T21:05:00.743940+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
 
 全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
 
@@ -70,6 +70,14 @@
 | 腾讯云 | 63 | 如何用 Python 检测 MACD 顶背离/底背离？（价格新高而 DIF 不新高） | 已用，勿复用 | output/2026-12-10 |
 | 腾讯云 | 64 | 如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI） | 已用，勿复用 | output/2026-12-10 |
 | 腾讯云 | 65 | 如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道） | 已用，勿复用 | output/2026-12-10 |
+| 腾讯云 | 66 | 如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 67 | 如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 68 | 如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 69 | 如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 70 | 如何用 Python 分析股票收益率分布？（偏度、峰度与"尖峰厚尾"） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 71 | 如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 72 | 如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 73 | 如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现） | 已用，勿复用 | output/2026-12-11 |
 | 腾讯云 | 115 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 121 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 122 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 同名题已用，本记录禁选 | same_title_already_used |
@@ -162,8 +170,17 @@
 | Sheet2 | 84 | 如何用 Python 画波动率锥（Volatility Cone）？ | 已用，勿复用 | output/2026-12-10 |
 | Sheet2 | 85 | 如何用 Python 筛选今日跳空高开/低开的股票？ | 已用，勿复用 | output/2026-12-10 |
 | Sheet2 | 86 | 如何用 Python 计算滚动夏普比率？ | 已用，勿复用 | output/2026-12-10 |
+| Sheet2 | 87 | 如何用 Python 按日期区间获取 A 股 K 线？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 88 | 如何用 Python 判断一只股票“追涨”还是“抄底”更有效？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 89 | 如何用 Python 算最大回撤和回撤恢复期？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 90 | 如何用 Python 获取上证指数、沪深300、中证500 等指数行情？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 91 | 如何用 Python 给双均线策略加趋势过滤减少假信号？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 92 | 如何用 Python 定时在收盘后自动更新 A 股数据？ | 已用，勿复用 | output/2026-12-11 |
 | Sheet2 | 93 | 如何用 Python 计算滚动 Beta（时变 Beta）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 94 | 如何用 Python 回测布林带突破策略？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 95 | 如何用 Python计算 CR能量指标（中间意愿指标）？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 96 | 如何用 Python 把多只股票对齐成一张宽表？ | 已用，勿复用 | output/2026-12-11 |
+| Sheet2 | 97 | 如何用 Python 把多只股票对齐成一张宽表？ | 已用，勿复用 | output/2026-12-11 |
 | Sheet2 | 98 | 如何用 Python 计算BRAR 情绪指标（AR/BR）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 99 | 如何用 Python 回测海龟交易法则？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 100 | 如何用 Python 计算 VR 成交量变异率指标？ | 同名题已用，本记录禁选 | same_title_already_used |
@@ -188,3 +205,11 @@
 | Sheet2 | 122 | 如何用 Python 检测MACD顶背离/底背离？（价格新高而DIF 不新高） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 123 | 如何用 Python 计算 MFI 资金流量指标？（带成交量的 RSI） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 124 | 如何用 Python 回测肯特纳通道（Keltner Channel）突破策略？（EMA+ATR 通道） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 125 | 如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 126 | 如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 127 | 如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 128 | 如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 130 | 如何用 Python 分析股票收益率分布？（偏度、峰度与“尖峰厚尾“） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 131 | 如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 132 | 如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 133 | 如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现） | 同名题已用，本记录禁选 | same_title_already_used |

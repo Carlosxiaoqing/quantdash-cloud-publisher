@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-11",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321",
+        "tencent-cloud": "腾讯云:a1a2c6067d0216fbb1bb4adb7cd861d72e9aada13be25c1c92a803199720bed2"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d",
+        "tencent-cloud": "腾讯云:9ceb022b19d544fc2c492028e1bb9a0d098e85e428dc39d5f9f3110a89662e6c"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246",
+        "tencent-cloud": "腾讯云:02640d3b31663918280f14479718b854db9fbd34590ff755ba6059307065072d"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:4c9dfee854401b67db4b8682a7286269e03dc81a3a47ae0880ce9deca3338545",
+        "tencent-cloud": "腾讯云:4375c2ad5c3b302e9558b2369e93e18b572efa96bf9eeb7af648c82c72bb2c74"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:9de4bdbf35da01e0d7bf402a39c08cb7bff6361c1063a8ec342f37bcbe68c27b",
+        "tencent-cloud": "腾讯云:faa4e4628dbb57af7863727d776178d85e9e52f568e240051f8ff2b7f9d63ad1"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b",
+        "tencent-cloud": "腾讯云:a28d27f39908d7f01aba13980ba5355348d75d6d21ef9112551f83cad5146a03"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2",
+        "tencent-cloud": "腾讯云:38fc06663f5217bcb41ef585deb506bcd89d81cd22bf955d7ed4d419bd6529e9"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
+        "tencent-cloud": "腾讯云:e75684b81ff1a2707225228d37faa55fe1d094c0ab62518e118d5ce02b486e06"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-11_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321",
+      "source_row": 87,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 按日期区间获取 A 股 K 线？"
+    },
+    {
+      "article_id": "2026-12-11_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:a1a2c6067d0216fbb1bb4adb7cd861d72e9aada13be25c1c92a803199720bed2",
+      "source_row": 66,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 计算 PSY 心理线指标？（用上涨天数占比看市场情绪）"
+    },
+    {
+      "article_id": "2026-12-11_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:a66ab7b9179948ebc816714529d22826bb7ac0f63d7ecea176f5ae2a8af5e321",
+      "source_row": 87,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 按日期区间获取 A 股 K 线？"
+    },
+    {
+      "article_id": "2026-12-11_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d",
+      "source_row": 88,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 判断一只股票“追涨”还是“抄底”更有效？"
+    },
+    {
+      "article_id": "2026-12-11_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:9ceb022b19d544fc2c492028e1bb9a0d098e85e428dc39d5f9f3110a89662e6c",
+      "source_row": 67,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）"
+    },
+    {
+      "article_id": "2026-12-11_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:3f233c35ed2f37ea95251ca92ec7d48c397d1029ac0f7c3cafc98f3971ecea0d",
+      "source_row": 88,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 判断一只股票“追涨”还是“抄底”更有效？"
+    },
+    {
+      "article_id": "2026-12-11_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246",
+      "source_row": 89,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 算最大回撤和回撤恢复期？"
+    },
+    {
+      "article_id": "2026-12-11_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:02640d3b31663918280f14479718b854db9fbd34590ff755ba6059307065072d",
+      "source_row": 68,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）"
+    },
+    {
+      "article_id": "2026-12-11_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:135fa31f653d6b83873aae792f654787b71c0bf6ef069e1d8a0464c2331f5246",
+      "source_row": 89,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 算最大回撤和回撤恢复期？"
+    },
+    {
+      "article_id": "2026-12-11_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:4c9dfee854401b67db4b8682a7286269e03dc81a3a47ae0880ce9deca3338545",
+      "source_row": 90,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 获取上证指数、沪深300、中证500 等指数行情？"
+    },
+    {
+      "article_id": "2026-12-11_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:4375c2ad5c3b302e9558b2369e93e18b572efa96bf9eeb7af648c82c72bb2c74",
+      "source_row": 69,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比）"
+    },
+    {
+      "article_id": "2026-12-11_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:9de4bdbf35da01e0d7bf402a39c08cb7bff6361c1063a8ec342f37bcbe68c27b",
+      "source_row": 91,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 给双均线策略加趋势过滤减少假信号？"
+    },
+    {
+      "article_id": "2026-12-11_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:faa4e4628dbb57af7863727d776178d85e9e52f568e240051f8ff2b7f9d63ad1",
+      "source_row": 70,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 分析股票收益率分布？（偏度、峰度与\"尖峰厚尾\"）"
+    },
+    {
+      "article_id": "2026-12-11_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:9de4bdbf35da01e0d7bf402a39c08cb7bff6361c1063a8ec342f37bcbe68c27b",
+      "source_row": 91,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 给双均线策略加趋势过滤减少假信号？"
+    },
+    {
+      "article_id": "2026-12-11_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b",
+      "source_row": 92,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 定时在收盘后自动更新 A 股数据？"
+    },
+    {
+      "article_id": "2026-12-11_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:a28d27f39908d7f01aba13980ba5355348d75d6d21ef9112551f83cad5146a03",
+      "source_row": 71,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）"
+    },
+    {
+      "article_id": "2026-12-11_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b",
+      "source_row": 92,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 定时在收盘后自动更新 A 股数据？"
+    },
+    {
+      "article_id": "2026-12-11_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2",
+      "source_row": 95,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python计算 CR能量指标（中间意愿指标）？"
+    },
+    {
+      "article_id": "2026-12-11_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:38fc06663f5217bcb41ef585deb506bcd89d81cd22bf955d7ed4d419bd6529e9",
+      "source_row": 72,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）"
+    },
+    {
+      "article_id": "2026-12-11_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2",
+      "source_row": 95,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python计算 CR能量指标（中间意愿指标）？"
+    },
+    {
+      "article_id": "2026-12-11_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
+      "source_row": 96,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 把多只股票对齐成一张宽表？"
+    },
+    {
+      "article_id": "2026-12-11_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:e75684b81ff1a2707225228d37faa55fe1d094c0ab62518e118d5ce02b486e06",
+      "source_row": 73,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现）"
+    }
+  ]
+}
