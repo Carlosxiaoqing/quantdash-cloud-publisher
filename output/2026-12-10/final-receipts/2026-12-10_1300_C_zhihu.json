@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-10_1300_C_zhihu",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "CMF变负就代表资金流出吗？先看它实际计算了什么",
+  "source_key": "Sheet2:cea2ac57d7cb5755b913f318f3e79398ae52cfd7139a1dbfa97c3322f508b44d",
+  "source_row": 81,
+  "source_sheet": "Sheet2",
+  "content_sha256": "9bdfdbaa54f353df37500ab204a3fee5861a152e1fe20613dff33a3b1d65dd08",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2114346155521860889",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2114346155521860889/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-10T05:21:06.723097+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1300_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2114346155521860889",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114346155521860889",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261210051001-ba1236af.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-10T05:17:09.329359+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1300_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-10T05:21:06.723097+00:00",
+    "remote_id": "2114346155521860889",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2114346155521860889/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2114346155521860889",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2114346155521860889",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114346155521860889",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261210051001-ba1236af.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114346155521860889",
+      "remote_id": "2114346155521860889",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261210051001-ba1236af.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2114346155521860889",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2114346155521860889/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114346155521860889",
+      "final_button_clicked": true,
+      "sha256": "3e8e67bd12955c687d5cfb809adfdddcd4dd24089fbdd35f0d3a6ce1840035d2",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_c/artifacts/pending/zhihu-20261210051001-ba1236af.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

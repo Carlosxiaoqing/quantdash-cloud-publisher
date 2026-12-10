@@ -14,6 +14,8 @@
 
 2026-12-09两轮及用户后续授权的腾讯云C两篇恢复已完成，全天最新实际统计：{"published": 13, "account_paused": 2, "unknown": 6, "draft": 1}。见[全天逐篇结果](output/2026-12-09/PUBLICATION-RESULT.md)，以下“15:00尚未执行”属于午间时点记录。
 
+2026-12-10 13:00轮已执行并回查：{"published": 6, "account_paused": 1, "unknown": 3, "draft": 1}；15:00尚未执行。见[午间逐篇结果](output/2026-12-10/PUBLICATION-RESULT-1300.md)。此前“仅生成、平台动作0”仅描述05:00生成任务。
+
 ## 已确认的业务规则
 
 时区统一为 `Asia/Shanghai`。每天两个发布时段：13:00、15:00。

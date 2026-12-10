@@ -1,0 +1,152 @@
+{
+  "article_id": "2026-12-10_1300_C_tencent-cloud",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "Python统计A股连续涨停：候选阈值、规则日期和区间截断",
+  "source_key": "腾讯云:6fcaf3337fa01ae6d905f0087e374a21165e3c382bd64149981f360a3097058f",
+  "source_row": 60,
+  "source_sheet": "腾讯云",
+  "content_sha256": "22cfc41793cb42959a7b4dedae5ade42918402dc95145657688f03784facce07",
+  "status": "draft",
+  "public_url": "",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=361072",
+  "final_button_clicked": false,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "failed_or_unknown",
+  "detail": "只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 真实预检错误：Tencent Cloud draft differs from the approved file; draft_detail_received=True; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-content-mismatch-20261210T050956Z.json",
+  "verification": "live_draft_list_exact_id_and_title",
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "draft_creation_unknown": false,
+  "preflight_failed": true,
+  "error_stage": "preflight",
+  "checked_at": "2026-12-10T05:24:11.195339+00:00",
+  "bridge_phase": "draft",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1300_C_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 154, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: publish-preflight failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/publish-preflight.stderr\n",
+    "checked_at": "2026-12-10T05:09:57.344471+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1300_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "draft",
+    "status": "draft",
+    "checked_at": "2026-12-10T05:24:11.195339+00:00",
+    "remote_id": "361072",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=361072",
+    "final_button_clicked": false,
+    "stored_status": "draft",
+    "public_url": "",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "not_confirmed",
+      "remote_id": "361072",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261210050932-19a92895.json"
+    },
+    "publication_query_status_before_draft_check": "not_confirmed",
+    "live_draft_list_evidence": {
+      "article_id": "2026-12-10_1300_C_tencent-cloud",
+      "account_id": "tencent_c",
+      "checked_at": "2026-12-10T05:24:11.195339+00:00",
+      "read_only": true,
+      "allowed_post_actions": [
+        "FetchArticleDrafts"
+      ],
+      "writes_blocked": true,
+      "response_summaries": [
+        {
+          "http_status": 200,
+          "code": 0,
+          "total": 2,
+          "returned": 2
+        }
+      ],
+      "exact_draft_id": "361072",
+      "matching_records": [
+        {
+          "id": 361072,
+          "articleId": 0,
+          "title": "Python统计A股连续涨停：候选阈值、规则日期和区间截断",
+          "writeTime": 1796879379,
+          "updateTime": 1796879379
+        }
+      ],
+      "exact_id_title_unpublished_draft_confirmed": true,
+      "status": "draft",
+      "verification": "live_draft_list_exact_id_and_title",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/developer/api/common/editor/code"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/s/collect"
+        }
+      ]
+    },
+    "verification": "live_draft_list_exact_id_and_title",
+    "detail": "只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261210050932-19a92895.json",
+      "platform": "tencent-cloud",
+      "status": "draft",
+      "remote_id": "361072",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=361072",
+      "public_url": "",
+      "final_button_clicked": false,
+      "sha256": "7f27f1edcf0c99a767fc93c41a2be0e8d94a0ba510db323232758ca98c3e338a",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/artifacts/pending/tencent-cloud-20261210050932-19a92895.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {
+    "publish-preflight.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud draft differs from the approved file; draft_detail_received=True; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-content-mismatch-20261210T050956Z.json\"\n}\n"
+  }
+}

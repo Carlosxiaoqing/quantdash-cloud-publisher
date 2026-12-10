@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-10_1300_B_zhihu",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "最大回撤一样，持有过程为何不同？用溃疡指数看完整路径",
+  "source_key": "Sheet2:ece3e387ab27e69b6790390331e6027b923d03088fc365e093ebde6838087090",
+  "source_row": 80,
+  "source_sheet": "Sheet2",
+  "content_sha256": "230a112e0be7ca6a9977752ddf4ad62d6e38e20d17fea89fb892fd996a0b6392",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2114345684078020462",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2114345684078020462/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-10T05:20:04.048086+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2114345684078020462",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114345684078020462",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261210050809-dcb912ea.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-10T05:15:43.941581+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-10T05:20:04.048086+00:00",
+    "remote_id": "2114345684078020462",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2114345684078020462/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2114345684078020462",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2114345684078020462",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114345684078020462",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261210050809-dcb912ea.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114345684078020462",
+      "remote_id": "2114345684078020462",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261210050809-dcb912ea.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2114345684078020462",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2114345684078020462/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114345684078020462",
+      "final_button_clicked": true,
+      "sha256": "018aee4e087019a1f90dc1b401098abdeff50c3e0b2a7e128a460f010540ceea",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/zhihu_b/artifacts/pending/zhihu-20261210050809-dcb912ea.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

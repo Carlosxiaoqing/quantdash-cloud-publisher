@@ -1,0 +1,77 @@
+{
+  "article_id": "2026-12-10_1300_C_tencent-cloud",
+  "account_id": "tencent_c",
+  "checked_at": "2026-12-10T05:24:11.195339+00:00",
+  "read_only": true,
+  "allowed_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "response_summaries": [
+    {
+      "http_status": 200,
+      "code": 0,
+      "total": 2,
+      "returned": 2
+    }
+  ],
+  "exact_draft_id": "361072",
+  "matching_records": [
+    {
+      "id": 361072,
+      "articleId": 0,
+      "title": "Python统计A股连续涨停：候选阈值、规则日期和区间截断",
+      "writeTime": 1796879379,
+      "updateTime": 1796879379
+    }
+  ],
+  "exact_id_title_unpublished_draft_confirmed": true,
+  "status": "draft",
+  "verification": "live_draft_list_exact_id_and_title",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    }
+  ]
+}

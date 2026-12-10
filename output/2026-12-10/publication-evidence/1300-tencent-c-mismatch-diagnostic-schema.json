@@ -1,0 +1,74 @@
+{
+  "article_id": "2026-12-10_1300_C_tencent-cloud",
+  "diagnostics": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-content-mismatch-20261210T050956Z.json",
+      "file_sha256": "1e43e5f71ca0c821fa21701d6324ce2a62732e610dd25d8ef24d5cef9679435f",
+      "schema_without_values": {
+        "page_url": {
+          "type": "string",
+          "length": 49
+        },
+        "page_title": {
+          "type": "string",
+          "length": 19
+        },
+        "screenshot": {
+          "type": "string",
+          "length": 192
+        },
+        "body_text": {
+          "type": "string",
+          "length": 7641
+        },
+        "elements": {
+          "type": "list",
+          "length": 58,
+          "first_item_schema": {
+            "index": {
+              "type": "int",
+              "value": null
+            },
+            "tag": {
+              "type": "string",
+              "length": 1
+            },
+            "id": {
+              "type": "string",
+              "length": 0
+            },
+            "className": {
+              "type": "string",
+              "length": 11
+            },
+            "placeholder": {
+              "type": "string",
+              "length": 0
+            },
+            "ariaLabel": {
+              "type": "string",
+              "length": 0
+            },
+            "role": {
+              "type": "string",
+              "length": 0
+            },
+            "valueLength": {
+              "type": "NoneType",
+              "value": null
+            },
+            "text": {
+              "type": "string",
+              "length": 5
+            },
+            "visible": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      }
+    }
+  ],
+  "read_only": true
+}
