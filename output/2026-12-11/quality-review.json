@@ -1,14 +1,14 @@
 {
   "standard": "full-source-r1",
   "status": "in_progress",
-  "reviewed_at": "2026-12-10T21:15:34.551439+00:00",
-  "articles": 11,
+  "reviewed_at": "2026-12-10T21:25:13.484144+00:00",
+  "articles": 17,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 44,
-  "bash_blocks_syntax_checked": 11,
+  "python_blocks_syntax_checked": 71,
+  "bash_blocks_syntax_checked": 17,
   "json_blocks_syntax_checked": 0,
-  "text_blocks_preserved": 0,
+  "text_blocks_preserved": 2,
   "live_article_code_executed": false,
   "reviews": [
     {
@@ -230,6 +230,126 @@
         "资金可用时点/简单比率非年化/红利/整数手/工具风险及4FAQ"
       ],
       "technical_notes": "明确一次性对照假设全部预算起初可用，工资流入不是同一约束；DCA财富含闲置现金且不把注资算盈利。前复权非精确分红再投，定投不保证低成本或风险全面下降，宽基不保证长期上涨。保持预先固定收盘执行的教学假设，无按已知收盘择时，未模拟真实撮合；历史表未重算，所有回测代码未执行。"
+    },
+    {
+      "article_id": "2026-12-11_1500_A_csdn",
+      "content_sha256": "14506ef1209038bdd312a1e27f31bd23afcd012893845b04bcdce67adf574027",
+      "source_body_sha256": "01885f9e4ac844023b78189e2c566c848c223a7b4fe1fc066926653b85287ecb",
+      "source_sheet": "Sheet2",
+      "source_row": 91,
+      "source_chars": 3190,
+      "article_chars": 5682,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/800根forward，FAST5/SLOW20/TREND120指标及参数表",
+        "金叉/死叉与仅进场close>MA120过滤，MA200讨论",
+        "完整现金份额订单循环、同起点120、次开执行和末日估值",
+        "收益/MDD含初始1/单边订单与已平仓轮数/同开盘基准",
+        "假信号取舍、成本、交易约束、过拟合及4FAQ"
+      ],
+      "technical_notes": "修正基础/过滤预热和基准区间不同、开盘收益移位与期末估值错位及交易数直接除2等问题。显式事件循环用i-1信号、i开盘，最后信号不执行，未平仓不假装完成；过滤不自动保证回撤收益改善，退出不受趋势条件限制。复权小数股非撮合/公司行动实盘模型，未执行行情或回测，两版解释独立。"
+    },
+    {
+      "article_id": "2026-12-11_1500_A_tencent-cloud",
+      "content_sha256": "bfd1fec683542bbc4380372b3e7a74ec69c5ebcd4502b5ebf709f6b923582c29",
+      "source_body_sha256": "94f6ee9b57258b1c7e465452ded2056f91b00fdb596a16dbf25936dc91dfebc3",
+      "source_sheet": "腾讯云",
+      "source_row": 70,
+      "source_chars": 2723,
+      "article_chars": 5032,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/500根forward及简单收益清洗/实际N",
+        "pandas mean/std ddof1/skew/kurtosis/excess0基准/非退化参数表",
+        "两股完整统计与历史0.004/1.56/1.52/8.78、0.051/1.26/-0.07/10.03及极值",
+        "完整matplotlib+scipy直方正态叠图/QQ图代码",
+        "极值敏感/简单对数/风险模型边界和4FAQ"
+      ],
+      "technical_notes": "修正高超额峰度必然中心更尖、任何阈值双尾都更厚、所有VaR/期权必低估等泛化。偏度非涨跌频率，零偏非正态，正态0/原峰度3口径区分，500价格最多499收益、常数高阶矩None。历史表未复算，不把两股推全市场；图形不是检验且未实际执行，未运行行情统计或回测。"
+    },
+    {
+      "article_id": "2026-12-11_1500_A_zhihu",
+      "content_sha256": "ff4b34b6e2bca6039f5ff49604a77814638fa8f5a3eedfb9bc03fe72c1782b44",
+      "source_body_sha256": "01885f9e4ac844023b78189e2c566c848c223a7b4fe1fc066926653b85287ecb",
+      "source_sheet": "Sheet2",
+      "source_row": 91,
+      "source_chars": 3190,
+      "article_chars": 5703,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/800根forward，FAST5/SLOW20/TREND120指标及参数表",
+        "金叉/死叉与仅进场close>MA120过滤，MA200讨论",
+        "完整现金份额订单循环、同起点120、次开执行和末日估值",
+        "收益/MDD含初始1/单边订单与已平仓轮数/同开盘基准",
+        "假信号取舍、成本、交易约束、过拟合及4FAQ"
+      ],
+      "technical_notes": "修正基础/过滤预热和基准区间不同、开盘收益移位与期末估值错位及交易数直接除2等问题。显式事件循环用i-1信号、i开盘，最后信号不执行，未平仓不假装完成；过滤不自动保证回撤收益改善，退出不受趋势条件限制。复权小数股非撮合/公司行动实盘模型，未执行行情或回测，两版解释独立。"
+    },
+    {
+      "article_id": "2026-12-11_1500_B_csdn",
+      "content_sha256": "1575d70dc345dd2db5e4d26ff85828c69115bb5c40005f5bf38269b1319b9db1",
+      "source_body_sha256": "de45cde79a974bf04fc072f2544c065bdcdbc4d235d83c7cbae09c55d2098d7e",
+      "source_sheet": "Sheet2",
+      "source_row": 92,
+      "source_chars": 3764,
+      "article_chars": 8898,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "none原始价/20回看/600519增量，pyarrow和APScheduler3依赖",
+        "日期/OHLC/模式变更/重叠接缝检查、keep-last、修订与新增计数",
+        "fcntl非阻塞锁、同目录临时文件/replace、初始快照不冒称全历史",
+        "最新日探针非权威、可信CSV日历和15:30/最终就绪/停牌边界",
+        "三股批量逐篇错误日志、两种触发器/AsiaShanghai/误触发并发以及4FAQ"
+      ],
+      "technical_notes": "修正去重等于不会漏数/并发安全、20根能补任意停机、15:30或最新日期能保证最终性、SDK必重试所有429等过强断言。原子替换非完整断电事务；缺日历拒绝猜日期，未发明SDK日历或因子端点。APScheduler3示例与cron均仅写为文章代码，未实际执行、注册任务或更新行情；所有代码仅静态检查，两版说明独立。"
+    },
+    {
+      "article_id": "2026-12-11_1500_B_tencent-cloud",
+      "content_sha256": "ae03711f27329acc1857e4af54afd86d571e3244f636fe75a6fe296decf614f6",
+      "source_body_sha256": "dec393582d81398c0a5499e878c761d85d75e2e53719a11867e2b6eec0967e93",
+      "source_sheet": "腾讯云",
+      "source_row": 71,
+      "source_chars": 2757,
+      "article_chars": 7375,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "n60/120/250、ddof1与√252参数表、N+1价格函数",
+        "batch120默认及目标日/缺数/零收益比例/原始精度排名",
+        "可选amount均值门槛，不默认虚构阈值，过滤状态显式",
+        "CN_Stock150分批、count=max120与n+1、floor10%-20%/空表/并列规则",
+        "历史10股17至46及平安17、低波异象/风险/流动性与4FAQ"
+      ],
+      "technical_notes": "修正窗口改250仍请求120导致全不足、预先舍入排序、空表sort/concat和数量取整含糊。统一样本与截止日，零波或停牌不自动安全，默认未流动性验收显式显示；√252仅缩放约定，150非防限频保证，低波异象非本次已证实。历史未复算，行情筛选与所有代码均未执行，仅静态复核。"
+    },
+    {
+      "article_id": "2026-12-11_1500_B_zhihu",
+      "content_sha256": "c9948f7066564f3c642a039eefdc246f9cbff4adc862ea1fa2becadd0a407695",
+      "source_body_sha256": "de45cde79a974bf04fc072f2544c065bdcdbc4d235d83c7cbae09c55d2098d7e",
+      "source_sheet": "Sheet2",
+      "source_row": 92,
+      "source_chars": 3764,
+      "article_chars": 8717,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "none原始价/20回看/600519增量，pyarrow和APScheduler3依赖",
+        "日期/OHLC/模式变更/重叠接缝检查、keep-last、修订与新增计数",
+        "fcntl非阻塞锁、同目录临时文件/replace、初始快照不冒称全历史",
+        "最新日探针非权威、可信CSV日历和15:30/最终就绪/停牌边界",
+        "三股批量逐篇错误日志、两种触发器/AsiaShanghai/误触发并发以及4FAQ"
+      ],
+      "technical_notes": "修正去重等于不会漏数/并发安全、20根能补任意停机、15:30或最新日期能保证最终性、SDK必重试所有429等过强断言。原子替换非完整断电事务；缺日历拒绝猜日期，未发明SDK日历或因子端点。APScheduler3示例与cron均仅写为文章代码，未实际执行、注册任务或更新行情；所有代码仅静态检查，两版说明独立。"
     }
   ]
 }
