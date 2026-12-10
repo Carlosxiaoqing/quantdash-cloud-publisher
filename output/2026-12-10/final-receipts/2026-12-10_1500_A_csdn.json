@@ -1,0 +1,84 @@
+{
+  "article_id": "2026-12-10_1500_A_csdn",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "Python筛选52周低点：区分贴近低点、盘中新低和收盘破位",
+  "source_key": "Sheet2:6998a937f95271cd03d6e555d4e13a8c017c21a5f8bcebbbe53a1b04b1dc0329",
+  "source_row": 83,
+  "source_sheet": "Sheet2",
+  "content_sha256": "0eac955db2ec47ecbd3e01521c5776374c6cc6b533757ff23d944e96dfd0e16d",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172182633",
+  "edit_url": "https://editor.csdn.net/md?articleId=172182633",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-10T07:15:22.968404+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1500_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172182633",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172182633",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_a/artifacts/remote-drafts/csdn-20261210070119-0fbc037a.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-10T07:07:58.929898+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-10T07:15:22.968404+00:00",
+    "remote_id": "172182633",
+    "edit_url": "https://editor.csdn.net/md?articleId=172182633",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172182633",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172182633",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172182633",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_a/artifacts/remote-drafts/csdn-20261210070119-0fbc037a.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172182633",
+      "verification": "live_public_page"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_a/artifacts/remote-drafts/csdn-20261210070119-0fbc037a.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172182633",
+      "edit_url": "https://editor.csdn.net/md?articleId=172182633",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172182633",
+      "final_button_clicked": true,
+      "sha256": "ec4eed8ba27ed0547ebce8a0770c55a49ecd12121fe4c35d160adb0b4394182b",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_a/artifacts/pending/csdn-20261210070119-0fbc037a.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

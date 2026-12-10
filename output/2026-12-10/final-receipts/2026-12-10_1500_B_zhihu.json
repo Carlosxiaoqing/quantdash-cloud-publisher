@@ -1,0 +1,87 @@
+{
+  "article_id": "2026-12-10_1500_B_zhihu",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "当前波动率35%算高吗？用波动率锥比较同一窗口的历史",
+  "source_key": "Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4",
+  "source_row": 84,
+  "source_sheet": "Sheet2",
+  "content_sha256": "5ff6bfd4bd71a5ea056eac811f0e822441d40f76106827601483bd4751072f24",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2114374698842715073",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2114374698842715073/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-10T07:16:07.537234+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1500_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2114374698842715073",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114374698842715073",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261210070327-87ed8ba8.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-10T07:11:24.293593+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1500_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-10T07:16:07.537234+00:00",
+    "remote_id": "2114374698842715073",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2114374698842715073/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2114374698842715073",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2114374698842715073",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114374698842715073",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261210070327-87ed8ba8.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114374698842715073",
+      "remote_id": "2114374698842715073",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261210070327-87ed8ba8.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2114374698842715073",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2114374698842715073/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114374698842715073",
+      "final_button_clicked": true,
+      "sha256": "d4ce87c4e358100b887b44e231d96571cdfd22710085650cd3a1ab0a1bc95664",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/zhihu_b/artifacts/pending/zhihu-20261210070327-87ed8ba8.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

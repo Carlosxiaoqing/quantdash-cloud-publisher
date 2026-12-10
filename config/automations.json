@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:24:39.021327+00:00",
+  "updated_at": "2026-12-10T07:18:22.231430+00:00",
   "timezone": "Asia/Shanghai",
   "start_date": "2026-12-08",
   "target_articles_per_day": 22,
@@ -21,9 +21,9 @@
       "thread_id": "6b16409d-6fd0-83ea-bc8a-26b1d60a6092",
       "is_self_owned_automation": true,
       "default_timezone": "Asia/Shanghai",
-      "next_run_time": "2026-12-10T15:00:00+08:00",
-      "last_run_time": "2026-12-09T07:04:57.243478+00:00",
-      "updated_at": "2026-12-09T07:05:18.682501+00:00",
+      "next_run_time": "2026-12-11T15:00:00+08:00",
+      "last_run_time": "2026-12-10T06:59:26.644113+00:00",
+      "updated_at": "2026-12-10T06:59:48.615088+00:00",
       "run_details": {
         "last_run": null,
         "latest_result": null,
@@ -129,6 +129,6 @@
     "zhihu_a"
   ],
   "account_pause_policy": "config/account-pauses.json；zhihu_a禁言后用户要求先暂停，不自动恢复；保留22篇归档计划，发布按暂停覆盖处理。",
-  "last_publication_evidence_1500": "output/2026-12-09/publication-result-1500.json",
+  "last_publication_evidence_1500": "output/2026-12-10/publication-result-1500.json",
   "schedule_observation_note": "Saved task snapshot only; this run did not create or update any schedule."
 }

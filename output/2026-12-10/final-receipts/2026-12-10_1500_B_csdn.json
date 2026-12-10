@@ -1,0 +1,103 @@
+{
+  "article_id": "2026-12-10_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "Python构造波动率锥：同窗口历史分位、当前值与绘图",
+  "source_key": "Sheet2:a3f2145e83a3f2e5fd96ce8685342ac4de4fd8bda04c20c607a41f54bc4472c4",
+  "source_row": 84,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a56348c6ee5bd8581875e6a18307336ac6daca17a747cbf197cc1b909c3ab5cb",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+  "edit_url": "https://editor.csdn.net/md?articleId=172182664",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-10T07:17:59.261008+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172182664",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_b/artifacts/remote-drafts/csdn-20261210070224-210b5fd3.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-10T07:09:43.034835+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-10T07:17:59.261008+00:00",
+    "remote_id": "172182664",
+    "edit_url": "https://editor.csdn.net/md?articleId=172182664",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172182664",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_b/artifacts/remote-drafts/csdn-20261210070224-210b5fd3.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-10_1500_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+      "checked_at": "2026-12-10T07:17:59.261008+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+      "expected_title": "Python构造波动率锥：同窗口历史分位、当前值与绘图",
+      "html_titles": [
+        "请进行安全验证(Security Verification)"
+      ],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "d26469066c8cd3e60834eaa908743a48ed9bdef8c5ac06a6273f142abad50972",
+      "diagnostic_excerpt": "\n\n\n\n  \n  \n  \n  请进行安全验证(Security Verification)\n\n  \n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    .primary-color {color: #0176e8;}\n    .notice-color {color: #666; margin-top: 10px;}\n\n    main.container {\n      position: relative;\n      display: flex;\n      justify-content: center;\n      height: 100vh;\n      min-height: 600px;\n      text-align: center;\n      padding: 50px 16px 0;\n    }\n\n    main.container img.bg {\n      position: absolute;\n      top: 0;\n      z-index: -1;\n      width: 100%;\n      max-width: 764px;\n    }\n\n    main.container .text-wrap {\n      margin-top: 10%;\n    }\n\n    main.container .text-wrap .text:first-child {\n      margin-bottom: 10px;\n    }\n\n    .pc {display: block;}\n    .mobile {display: none;}\n\n    @media screen and (max-width: 768px) {\n      .pc {display: none;}\n      .mobile {\n        display: block;\n        margin: 0 !important;\n      }\n    }\n  \n    \n    \n\n    \n\n\n\n  \n    \n\n    \n      \n        很抱歉，您访问的网站已开启安全防御，请完成“安全验证”后继续访"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_b/artifacts/remote-drafts/csdn-20261210070224-210b5fd3.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172182664",
+      "edit_url": "https://editor.csdn.net/md?articleId=172182664",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172182664",
+      "final_button_clicked": true,
+      "sha256": "87130d58641546cfcd406572a3f749fccf110d0489b593e89ab2a48f6e8d7fc2",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/csdn_b/artifacts/pending/csdn-20261210070224-210b5fd3.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

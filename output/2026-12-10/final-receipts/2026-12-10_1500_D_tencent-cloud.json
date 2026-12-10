@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-10_1500_D_tencent-cloud",
+  "group": "D",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_d",
+  "title": "Python回测肯特纳通道突破：EMA、Wilder ATR与下一开盘成交",
+  "source_key": "腾讯云:830e684003a8be041e073d8593e0b691c745cc6a45bef6575dbe1231610b74ea",
+  "source_row": 65,
+  "source_sheet": "腾讯云",
+  "content_sha256": "6e0f029dcd07a11a4d3acc8a17f44250be13b1e952496572a8a8a1afd948edb2",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2807500",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=361188",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-10T07:17:34.447530+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-10_1500_D_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2807500",
+      "public_url": "https://cloud.tencent.com/developer/article/2807500",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261210070636-f997b0ae.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261210T071500Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/tencent_d",
+    "revision_id": null,
+    "checked_at": "2026-12-10T07:15:09.927447+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-10_1500_D_tencent-cloud",
+    "account_id": "tencent_d",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-10T07:17:34.447530+00:00",
+    "remote_id": "361188",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=361188",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2807500",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "361188",
+      "public_url": "https://cloud.tencent.com/developer/article/2807500",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261210070636-f997b0ae.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2807500",
+      "remote_id": "2807500",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261210070636-f997b0ae.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "361188",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=361188",
+      "public_url": "https://cloud.tencent.com/developer/article/2807500",
+      "final_button_clicked": true,
+      "sha256": "a1512db7aa6cf1e40ebfb8ec3b9761ad52246cbcaad19b88f9e1e621d03a63d2",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-10/15-00/tencent_d/artifacts/pending/tencent-cloud-20261210070636-f997b0ae.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
