@@ -1,12 +1,12 @@
 {
   "standard": "full-source-r1",
-  "status": "in_progress",
-  "reviewed_at": "2026-12-10T21:25:13.484144+00:00",
-  "articles": 17,
+  "status": "passed",
+  "reviewed_at": "2026-12-10T21:32:08.230821+00:00",
+  "articles": 22,
   "expected_articles": 22,
   "source_records": 16,
-  "python_blocks_syntax_checked": 71,
-  "bash_blocks_syntax_checked": 17,
+  "python_blocks_syntax_checked": 88,
+  "bash_blocks_syntax_checked": 22,
   "json_blocks_syntax_checked": 0,
   "text_blocks_preserved": 2,
   "live_article_code_executed": false,
@@ -350,6 +350,106 @@
         "三股批量逐篇错误日志、两种触发器/AsiaShanghai/误触发并发以及4FAQ"
       ],
       "technical_notes": "修正去重等于不会漏数/并发安全、20根能补任意停机、15:30或最新日期能保证最终性、SDK必重试所有429等过强断言。原子替换非完整断电事务；缺日历拒绝猜日期，未发明SDK日历或因子端点。APScheduler3示例与cron均仅写为文章代码，未实际执行、注册任务或更新行情；所有代码仅静态检查，两版说明独立。"
+    },
+    {
+      "article_id": "2026-12-11_1500_C_csdn",
+      "content_sha256": "9ac49b03e4df7ef0d7aaf3147572a80f737e16de78a69ab7bb4bbf203b275210",
+      "source_body_sha256": "e89f3c476960a2580da2b85669736431b0106621b0c76dafed5df46524191ed3",
+      "source_sheet": "Sheet2",
+      "source_row": 95,
+      "source_chars": 2906,
+      "article_chars": 5857,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/250根forward与HLC日期清洗",
+        "prior-mid shift1、clip0、26价差/27价格、分母状态表",
+        "普通无偏移MA10/20与36/46预热，传统四线约定区分",
+        "40/160/300及400参考、≤60独立候选规则、NaN不误分类",
+        "五股batch60/指定收盘日/错误与空结果、CR和BR区别、4FAQ"
+      ],
+      "technical_notes": "修正分母0/NaN被当正常区、CR有限范围/真实能量误读及均线代码无移位却声称复刻传统线。未捏造传统a/b/c/d参数，明确普通MA且禁止负shift未来偏差；五股例子不称全市场，门槛非底顶概率。首行未知保留，26需27价格，所有行情与计算仅静态检查未执行，两版独立改写。"
+    },
+    {
+      "article_id": "2026-12-11_1500_C_tencent-cloud",
+      "content_sha256": "1d9e6b30427c613d7e5d78c630636bbfb97072f1b0186efdc3bea3b97e858d79",
+      "source_body_sha256": "0fab31534941a86737e6bffa0d1a1d0d042488d398b76c3e702c8677c1d099cc",
+      "source_sheet": "腾讯云",
+      "source_row": 72,
+      "source_chars": 3155,
+      "article_chars": 6393,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "EMA adjustFalse第一价种子、DIF/DEA12/26/9和参数表",
+        "500根forward清洗、35预热、严格上下交叉/下一开盘完整回测",
+        "同起点开盘基准/末日收盘估值、成本、MDD/单边与轮数",
+        "历史三股-16.3/-13.5/19、4.7/7.3/17、-0.6/13.4/20表",
+        "周线完整性/ADX25或均线过滤是新系统/现实执行限制/4FAQ"
+      ],
+      "technical_notes": "修正已知同收盘信号又按该收盘成交，事件时序改i-1到i开盘，旧同日历史表不当新结果。基准同评价区间/买入成本/末日估值，动作数非轮数；35仅预热约定非完全收敛。不能从历史表独立归因或宣称所有样本跑输/周线必更稳；未执行行情、回测或新增指标API。"
+    },
+    {
+      "article_id": "2026-12-11_1500_C_zhihu",
+      "content_sha256": "a41202b92a9cdbb82a6e0d5ed859ff7b6917c7b3ec8c34a8b89bb378fcb0a6ed",
+      "source_body_sha256": "e89f3c476960a2580da2b85669736431b0106621b0c76dafed5df46524191ed3",
+      "source_sheet": "Sheet2",
+      "source_row": 95,
+      "source_chars": 2906,
+      "article_chars": 5688,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "600519/250根forward与HLC日期清洗",
+        "prior-mid shift1、clip0、26价差/27价格、分母状态表",
+        "普通无偏移MA10/20与36/46预热，传统四线约定区分",
+        "40/160/300及400参考、≤60独立候选规则、NaN不误分类",
+        "五股batch60/指定收盘日/错误与空结果、CR和BR区别、4FAQ"
+      ],
+      "technical_notes": "修正分母0/NaN被当正常区、CR有限范围/真实能量误读及均线代码无移位却声称复刻传统线。未捏造传统a/b/c/d参数，明确普通MA且禁止负shift未来偏差；五股例子不称全市场，门槛非底顶概率。首行未知保留，26需27价格，所有行情与计算仅静态检查未执行，两版独立改写。"
+    },
+    {
+      "article_id": "2026-12-11_1500_D_csdn",
+      "content_sha256": "a48338b84bdd4d9998c87fcfe5a2860d6441fab75df46cd915214cf39cc9cc3d",
+      "source_body_sha256": "8360a5cdee0d37dffa8adaacfbd9d53baafebd7d6b84fe2961791d0e8dc71692",
+      "source_sheet": "Sheet2",
+      "source_row": 96,
+      "source_chars": 2880,
+      "article_chars": 5788,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "五股batch250/forward，逐股日期价格校验与失败空列",
+        "dict宽表与长表严格pivot等价、拒绝重复键、形状缺失统计",
+        "观察日并集非权威日历、停牌/上市前/退市后/漏数表",
+        "显式pct_change(None)、bfill前视、有限ffill估值/外部允许掩码",
+        "共同价格/共同收益区别、逐对样本数/cov与4FAQ"
+      ],
+      "technical_notes": "修正pct_change自动安全跳过缺失、任意ffill安全、pivot_table默认平均可直接等价、并集即完整交易日历与dropna必更稳等说法。保留NaN，严格唯一键；估值掩码需真实状态资料不凭缺价猜停牌，估值数字不等于可交易。收益先按原始相邻日期计算再取共同样本，未执行数据取回/对齐或统计。"
+    },
+    {
+      "article_id": "2026-12-11_1500_D_tencent-cloud",
+      "content_sha256": "34caff1e46b85af6f03fe5e1a2ac193d561e630a9ae6d7662f56a526d382eb7c",
+      "source_body_sha256": "840fb1347fb167cff7799821e738f13bfadef63b264148382c6402ded6ca4a85",
+      "source_sheet": "腾讯云",
+      "source_row": 73,
+      "source_chars": 3073,
+      "article_chars": 6376,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根forward/OHLC、entry20/exit10/fee.0013参数表",
+        "rolling-max/min shift1排除信号当日、收盘阈值规则",
+        "完整i-1信号到i开盘、订单/轮数/期末仓位/净值与同区间基准",
+        "历史三股-2.5/-1.9/7、1.9/25.1/9、2.0/32.3/10表",
+        "55/20、震荡成本/多品种加仓仓位/幸存者与4FAQ"
+      ],
+      "technical_notes": "修正把收盘时已知当日high一概称未来信息：含当日high的严格收盘突破通常无法触发，与盘中提前用全日高点的时间泄露分开。明确前N日阈值再下一开盘，旧同收盘历史表不当新结果；动作数非完整交易数，退出不一概止损。模型未包含完整海龟或实盘撮合，不保证分散后稳定；行情与回测均未执行。"
     }
   ]
 }

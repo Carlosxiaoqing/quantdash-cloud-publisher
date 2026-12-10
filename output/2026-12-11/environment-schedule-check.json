@@ -44,5 +44,14 @@
       }
     ]
   },
-  "read_only_observation": true
+  "read_only_observation": true,
+  "completion_environment_check": {
+    "checked_at_utc": "2026-12-10T21:35:05.170529+00:00",
+    "observed_phase": "running",
+    "observations_current": true,
+    "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+    "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+    "matches_initial_check": true,
+    "read_only_observation": true
+  }
 }
