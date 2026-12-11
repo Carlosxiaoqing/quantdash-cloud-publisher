@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:15:07.967915+00:00",
+  "updated_at": "2026-12-11T21:08:42.519417+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -1365,11 +1365,21 @@
       "title": "如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）",
       "source_key": "腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284",
       "source_body_sha256": "766ade3aa135c90d54ce2df8617abc95268d65fda7b55eb7d18f63bbac0bc884",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1377,11 +1387,21 @@
       "title": "如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）",
       "source_key": "腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692",
       "source_body_sha256": "d800cb6f284bc1ec70d7b37a20f1251deb7b5a0658df14fd8391142d84a141c4",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1389,11 +1409,21 @@
       "title": "如何用 Python 回测 RSI 超卖反弹策略？（RSI<30 买入的真实收益与陷阱）",
       "source_key": "腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e",
       "source_body_sha256": "32e106a204320d841e7273ea4c112ad3f0dc8caa7239b61df51d3f5d30bd442d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1401,11 +1431,21 @@
       "title": "如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）",
       "source_key": "腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50",
       "source_body_sha256": "d7bf1ed546d4550767db4c6d3b7b439c1a657e9b4890b566d94e5bc27584a24b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1413,11 +1453,13 @@
       "title": "如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）",
       "source_key": "腾讯云:29cc126f757f5fc9081552b0cdc94601b866f0d7cbfd976c3784a218c71a2bb8",
       "source_body_sha256": "f8b719aba4c1b1ff8e764ff2560e84d8564d7270484d748aa186546327866f77",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1425,11 +1467,21 @@
       "title": "如何用 Python 筛选均线多头排列的股票？（MA5>MA10>MA20>MA60 全市场选股）",
       "source_key": "腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7",
       "source_body_sha256": "2da378503909163bfc97085e9746468a34eacc7bdf125b7aebec4dcc1519bb21",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1437,11 +1489,13 @@
       "title": "如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）",
       "source_key": "腾讯云:c951cf9303b9744b6dda9a378fce74afd31396a9200bdfbd976a73edc0dcdc9b",
       "source_body_sha256": "21e66a92a080d298039224fd742c447eac4bd58714f5302715eda0b4c414463b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1449,11 +1503,21 @@
       "title": "如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF）",
       "source_key": "腾讯云:8d7f7e58c5e6d459345f52c5037864922ea9a4d9135ea46e7a2a07e891e2a14c",
       "source_body_sha256": "9a5073b4aa9391198acf3401820c560f36fc723f37dcfe4020c74b5ec00bc9ba",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1461,11 +1525,13 @@
       "title": "本地 A股量化数据库怎么设计？（方便做因子计算的表结构）",
       "source_key": "腾讯云:6b36bcf9cb4cdbcd7b2f76b57e514e9faf3107d01a3a3ad3c4be65a7893f3890",
       "source_body_sha256": "714312137883156224e2948358deb48d6bdeddcdc7bd3678b52b6d9fe41de3e0",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1473,11 +1539,21 @@
       "title": "A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证）",
       "source_key": "腾讯云:9244e0588462e677e9d5bf175cac391a153df3f19b390041236a87dd4e60a795",
       "source_body_sha256": "27c9663f6b995f1eb0a884f0f0afb44df30d7f9ce5a2de8e92edab71ea398a98",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1485,11 +1561,13 @@
       "title": "复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？",
       "source_key": "腾讯云:77146f0a57b94e3ba37645f7fb18029a8a542496362c9454c056fd1c50069b33",
       "source_body_sha256": "080b0bcb4a37d572eb77c47543c0382a81deaf612fd19b109cf60da2a29fd162",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1497,11 +1575,21 @@
       "title": "爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK）",
       "source_key": "腾讯云:96fc8c9a4eb691bfc7dd2c8384055518bf2ba4bf60f4c07f85dbf41169dd7aec",
       "source_body_sha256": "6e6755e2a75ebadc6447b609d75dec9051a5ecd78e8782eea2a1bc0721a88214",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -4566,11 +4654,28 @@
       "title": "如何用 Python 筛选连续上涨（N 连阳）的股票？",
       "source_key": "Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692",
       "source_body_sha256": "a256a6178da2e4d6abc95df82ddb4279c2694df3d68e994d4955ce6b935e6400",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-12_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4578,11 +4683,28 @@
       "title": "如何用 Python 计算索提诺比率和卡玛比率？",
       "source_key": "Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778",
       "source_body_sha256": "a673093fab8b76967bb0a68d0f6304f8f927aea5f04d8d1855a98549e688e6f4",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-12_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4716,11 +4838,28 @@
       "title": "如何用 Python 计算 TRIX 三重指数平滑均线指标？",
       "source_key": "Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845",
       "source_body_sha256": "33ac774c644e9590f765927798be28399e7a98ad4c3c9f0a69a57106390632b6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-12_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-12",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -4952,11 +5091,21 @@
       "title": "如何用 Python 做乖离率（BIAS）选股？（全市场筛负乖离超跌股）",
       "source_key": "Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de",
       "source_body_sha256": "d7542a68f13b8d10ac47908b865ab1a0b40ccf33084f964fc5a51096256baa64",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5020,11 +5169,13 @@
       "title": "如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）",
       "source_key": "Sheet2:0b62596f5ac50f09ff0199646b66fd5d2d407bf555f120b44e0c59b979c4e43c",
       "source_body_sha256": "7b690bb0a0fa54eae6d49272fe07849cede89486cd27d8a4236c486def95363e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5032,11 +5183,13 @@
       "title": "如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）",
       "source_key": "Sheet2:592486ce5992737c0f2ada68dc8961c669ed83b1aab686bd59df1430c25c0220",
       "source_body_sha256": "020b461a04ef21f1619bc3d1cc88bb4ba9d2ed7928d87992e9093bea179c7a83",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5044,11 +5197,13 @@
       "title": "如何用 Python 回测 RSI 超卖反弹策略？（RSI＜30 买入的真实收益与陷阱）",
       "source_key": "Sheet2:54272555cf6841562a65c62b7d1e812db88bcf1c29617f3185e69de0fd045fe8",
       "source_body_sha256": "8229bac8754ad3aeaf04dae0627a038069d65d56acb1d97b451382be42128aaa",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5056,11 +5211,13 @@
       "title": "如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）",
       "source_key": "Sheet2:b1d7a1cdc36784b9b37f81b1e6cffa270ca7073528377a52a861feffcf0d0048",
       "source_body_sha256": "de1ca0e4e99430c87c06108fb73973873f8e9cdb05d4ba678834e588e5c4e96c",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5068,11 +5225,28 @@
       "title": "如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）",
       "source_key": "Sheet2:bf0d4e81a1a10cb3b3fbff17e227285fbca9c18a7914f75812270af9e1808778",
       "source_body_sha256": "0ba02ee85a1fc5f833978d58d0423862e13f76d0c88a27870391e72d2caf123c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-12_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5080,11 +5254,13 @@
       "title": "如何用 Python 筛选均线多头排列的股票？（MA5＞MA10＞MA20＞MA60 全市场选股）",
       "source_key": "Sheet2:738f57ac78b5f66d175068434c4f2143ef82a17570da9356fdd396b9ebc5590c",
       "source_body_sha256": "905f299f23db778d96f4202be5c462e556e3eb6e136d95d2585a9572f397c20d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5092,11 +5268,28 @@
       "title": "如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）",
       "source_key": "Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be",
       "source_body_sha256": "09de172bc93ae30725651e9d523c6c002272f5167d4fdd6d9f909d0191d9faa5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-12_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5104,11 +5297,13 @@
       "title": "如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF）",
       "source_key": "Sheet2:9b9f2516a4952af7075e2614202e070ce683c20bf98682ccf6eeadf88c5be6af",
       "source_body_sha256": "d5c8bc16e7e56054c2868488eea51b29ee394896c2d0957bf333b1323f8aaaaa",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5116,11 +5311,28 @@
       "title": "本地 A股量化数据库怎么设计？（方便做因子计算的表结构）",
       "source_key": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
       "source_body_sha256": "64ec607c0da5dd76e459baadc2980e1735e9837095ea05fcc8a2a3480348d329",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-12_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5128,11 +5340,13 @@
       "title": "A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证）",
       "source_key": "Sheet2:25ccac9392ba00985dcc4ce42689ded664dad26235f131ac581de00511d0a967",
       "source_body_sha256": "8e0cbf9ec2211aca33ba6af2894dacfef4acc6350c702c3ac5d8ce3c3c884586",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5140,11 +5354,21 @@
       "title": "复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？",
       "source_key": "Sheet2:b56e37bf102a301a81c9deac0fbd2345b09ede94cc3f439fc876e5017584dd48",
       "source_body_sha256": "24bb0abb979ed8d7e4114beffb13c3ab4adffb18413bf2bcbe83ecb75f430ea4",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-12_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-12",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5152,11 +5376,13 @@
       "title": "爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK）",
       "source_key": "Sheet2:4bdbbcc3ff607ea004966cfdefc6752650df09872eec35b418eadf59fc9dc852",
       "source_body_sha256": "6201833742b2a00aed7b6aab1dc11dcc3087a59fa7bd8cb4f691222d74e70528",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",

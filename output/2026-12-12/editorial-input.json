@@ -1,0 +1,109 @@
+{
+  "1300_A_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "60根forward单股与连阳/连涨严格定义",
+      "current_streak与首行未知、平盘中断、截断下界",
+      "CN_Stock、300分批、count10、N3完整扫描与逐股审计",
+      "末日对齐/零量/新股/停牌限制、量能均值非逐日递增",
+      "连阴连跌变换、一字板、复权区别与全部4FAQ"
+    ],
+    "technical_notes": "纠正同日open/close同向复权通常不改变阴阳，除权主要影响跨日收益；一字涨停开收相等不算严格阳线。均值含当日的末日量过滤不证明逐日放量；有限窗口全真只报下界，观察序列连续非自然日或完整交易日连续。代码拒绝缺数/重复与零量，未执行联网、筛选或任何示例。",
+    "source_body_sha256": "a256a6178da2e4d6abc95df82ddb4279c2694df3d68e994d4955ce6b935e6400"
+  },
+  "1300_A_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "60根forward单股与连阳/连涨严格定义",
+      "current_streak与首行未知、平盘中断、截断下界",
+      "CN_Stock、300分批、count10、N3完整扫描与逐股审计",
+      "末日对齐/零量/新股/停牌限制、量能均值非逐日递增",
+      "连阴连跌变换、一字板、复权区别与全部4FAQ"
+    ],
+    "technical_notes": "纠正同日open/close同向复权通常不改变阴阳，除权主要影响跨日收益；一字涨停开收相等不算严格阳线。均值含当日的末日量过滤不证明逐日放量；有限窗口全真只报下界，观察序列连续非自然日或完整交易日连续。代码拒绝缺数/重复与零量，未执行联网、筛选或任何示例。",
+    "source_body_sha256": "a256a6178da2e4d6abc95df82ddb4279c2694df3d68e994d4955ce6b935e6400"
+  },
+  "1300_A_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "60根600519前复权日线与DatetimeIndex/OHLCV转换",
+      "默认列映射/日期重复/数值高低价检查",
+      "candle/volume/mav5和20/charles/savefig完整绘制",
+      "MACD12/26/9 make_addplot附图，Agg与字体/分钟时间",
+      "历史50KB限定、全部4FAQ"
+    ],
+    "technical_notes": "修正一律前复权、默认列名绝对化和60根必得50KB的说法；附图代码是显式完整EMA示例，未声称运行或精确预热收敛。日线日期与分钟timestamp区分，不捏造intraday参数。删除平台版权/邮箱页脚、套餐和推广，所有SDK及绘图代码未执行，只检查语法。",
+    "source_body_sha256": "766ade3aa135c90d54ce2df8617abc95268d65fda7b55eb7d18f63bbac0bc884"
+  },
+  "1300_B_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "500根forward、252日年化和零日无风险示例",
+      "Sharpe样本标准差与Sortino全样本下行平方偏差/条件RMS对照",
+      "CAGR按价格间隔n-1、MDD、Calmar零分母与负收益",
+      "四股batch和相同日期逐股校验、失败审计",
+      "风险口径/区间/复权限制、全部4FAQ"
+    ],
+    "technical_notes": "标准目标下行偏差按全样本均值，保留仅负样本条件均方根作为不同口径而非冒充同一Sortino；没有下行或零波动返回NaN不报无限好。CAGR用n-1收益间隔，500价格不等于3年；Sortino不必高于Sharpe尤其均值负时。年化252为约定、rf须日频且目标含义明确，前复权不等于含分红总收益；所有示例均未执行。",
+    "source_body_sha256": "a673093fab8b76967bb0a68d0f6304f8f927aea5f04d8d1855a98549e688e6f4"
+  },
+  "1300_B_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "500根forward、252日年化和零日无风险示例",
+      "Sharpe样本标准差与Sortino全样本下行平方偏差/条件RMS对照",
+      "CAGR按价格间隔n-1、MDD、Calmar零分母与负收益",
+      "四股batch和相同日期逐股校验、失败审计",
+      "风险口径/区间/复权限制、全部4FAQ"
+    ],
+    "technical_notes": "标准目标下行偏差按全样本均值，保留仅负样本条件均方根作为不同口径而非冒充同一Sortino；没有下行或零波动返回NaN不报无限好。CAGR用n-1收益间隔，500价格不等于3年；Sortino不必高于Sharpe尤其均值负时。年化252为约定、rf须日频且目标含义明确，前复权不等于含分红总收益；所有示例均未执行。",
+    "source_body_sha256": "a673093fab8b76967bb0a68d0f6304f8f927aea5f04d8d1855a98549e688e6f4"
+  },
+  "1300_B_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "120根forward/HLC清洗、WR14和6/10参数表",
+      "经典负值公式、严格-20/-80、等号与零范围未知",
+      "两股状态函数、末日日期和历史-87.2/-43.3限定",
+      "WR=RSV-100平移关系、KDJ平滑与钝化、4FAQ"
+    ],
+    "technical_notes": "修正WR与RSV符号相反的数学错误，区分正值WR；NaN不落中性，零高低范围不填值。阈值依据原始值、等号明确，平滑不保证假信号更少。历史数值未刷新；本文所有行情、指标和打印示例未执行，只做语法复核。",
+    "source_body_sha256": "d800cb6f284bc1ec70d7b37a20f1251deb7b5a0658df14fd8391142d84a141c4"
+  },
+  "1300_C_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "250根forward清洗、三层EMA12/25、百分比变化和MATRIX9",
+      "EMA首价种子、3n+m显式遮罩与非收敛保证",
+      "严格金死叉/零轴/0与NaN状态",
+      "五股batch120、末日/缺样本/审计，全市场需真实池另分批",
+      "MACD差异、噪声滞后及全部4FAQ"
+    ],
+    "technical_notes": "明确adjust=False首价种子并不天然三层各N行NaN，变化率首行与滚动MATRIX才产生缺失；3n+m是显式展示预热约定非收敛证明。5股例子不冒充全市场；0不是空头、NaN不是有效信号。三重平滑不保证假信号更少，未执行SDK、EMA、筛选或断言。",
+    "source_body_sha256": "33ac774c644e9590f765927798be28399e7a98ad4c3c9f0a69a57106390632b6"
+  },
+  "1300_C_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "250根forward清洗、三层EMA12/25、百分比变化和MATRIX9",
+      "EMA首价种子、3n+m显式遮罩与非收敛保证",
+      "严格金死叉/零轴/0与NaN状态",
+      "五股batch120、末日/缺样本/审计，全市场需真实池另分批",
+      "MACD差异、噪声滞后及全部4FAQ"
+    ],
+    "technical_notes": "明确adjust=False首价种子并不天然三层各N行NaN，变化率首行与滚动MATRIX才产生缺失；3n+m是显式展示预热约定非收敛证明。5股例子不冒充全市场；0不是空头、NaN不是有效信号。三重平滑不保证假信号更少，未执行SDK、EMA、筛选或断言。",
+    "source_body_sha256": "33ac774c644e9590f765927798be28399e7a98ad4c3c9f0a69a57106390632b6"
+  },
+  "1300_C_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "Wilder14均值种子/递归、单边涨跌与恒价50约定",
+      "500根forward、30/55严格状态规则与单边.0013",
+      "i-1 RSI到i开盘、同区间含买费基准、净值/MDD/订单/入场退出",
+      "三股历史9.4/3.2/4、14.8/35.2/4、5.1/52.1/3完整保留",
+      "幸存者/参数过拟合/可成交性限制和全部4FAQ"
+    ],
+    "technical_notes": "纠正初值与Wilder一致性、单边涨跌零分母、收盘信号同收盘成交、基准区间费用不一致；买入使用按名义金额收取费用的cash/(price*(1+fee))，区别旧资金直接乘1-fee，历史表不当新输出。trades旧表实际为入场次数，改列entries/exits/orders；不由3样本推断行情适用性。所有行情、回测、构造和订单示例未执行，只作AST检查。",
+    "source_body_sha256": "32e106a204320d841e7273ea4c112ad3f0dc8caa7239b61df51d3f5d30bd442d"
+  }
+}

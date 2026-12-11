@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "automation_id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+  "started_at_utc": "2026-12-11T21:00:19.506552+00:00",
+  "status": "preparing",
+  "source_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+  "loaded_file_sha256": {
+    "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb"
+  },
+  "prior_final_receipt_sha256": {
+    "output/2026-12-11/final-receipts/2026-12-11_1300_A_csdn.json": "99b3300f581da3a31b5fad4989959bfd91e28e0e7fdc6b59d1724e74864fea3c",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_A_tencent-cloud.json": "cbc7b267eac369334c7de7bd0c089ed4e8b5228c8bd7957b1c1f811f453f8745",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_A_zhihu.json": "7e887da80bedb63605f829b572dd74139bda394823ffd02b7b561bfddf91f481",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_B_csdn.json": "263fa2e038212d89f6eda482dda6f71bd611c0b1ea477bc04c546c273f7fcf9a",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_B_tencent-cloud.json": "6e9440e197e7cf3c61f2420153465b86fe1120d5c641eecf63879b5d1bb8fccf",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_B_zhihu.json": "2c6ab1449191522cd39b94daa96ca01271f1681470b6c9e85cd18b100261115f",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_C_csdn.json": "110d3f5162cc008676a6146473716d82aa4763694784cf718c1ca29b478a476a",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_C_tencent-cloud.json": "9ef902f66e588a0ff78f8fc6385216f3b4c51e83fac3608b886ab64e1f02f439",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_C_zhihu.json": "b4f0aa9b7c4553fec7b3fc1f4dfbe27e40239a1747ef638a11e9f83ec6725558",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_D_csdn.json": "4ea9cfbf8e1765a145289cf4eb99349274cf244536eb3a63e5723070429619dd",
+    "output/2026-12-11/final-receipts/2026-12-11_1300_D_tencent-cloud.json": "c6a5f5fd2b74afe2a17df9897726bbe550fac08adc83cc1670443d34c6ad8064",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_A_csdn.json": "8a4cf1233b05a08c973531fc4d7c3eea971a7a638e29adca85c98670013e9023",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_A_tencent-cloud.json": "1943d36404c690b9050e218a31fa65d6545d68ad123c05cdf4702f69ae899d26",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_A_zhihu.json": "532b89fac14ef0e65bf3eaa1f9de155908ac6223d9caf8692f0c6430789e3daf",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_B_csdn.json": "607ce39631ef67aa167b25b44d6d86c9a3ad08a42c8526617f3f248804af4fb0",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_B_tencent-cloud.json": "a10a052c871405bd358174a1ad73c9fb1b1025e1418cf9b97830d81712f14ada",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_B_zhihu.json": "65038571b43c271c4f9d92dc1e45fc88fe4be10815c09d6f0ebeac0ce826ffef",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_C_csdn.json": "bfbc0d0c37fdb5993fc521338c9a7772fb4171c3fb819bd9e52a32e290ed1f20",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_C_tencent-cloud.json": "3ced2f09864d6dff90c24cdddbaff9422498ee0c1f16391527ffa09a159a746e",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_C_zhihu.json": "100027390b1331479c1dae181e5e1fff1046d4508d4e29b33e8af64e90b972a4",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_D_csdn.json": "b0013a5b72eb87746a6935d53f4bbb9a968b0fdd1d5c26977d0ab98435baad91",
+    "output/2026-12-11/final-receipts/2026-12-11_1500_D_tencent-cloud.json": "c35c04adf94efdd84430deefd19ed11b85d6ab26b0e9d1cedb6d29a147a03903"
+  },
+  "platform_drafts_created": 0,
+  "platform_submissions_attempted": 0,
+  "ssh_used": false,
+  "new_schedules_created": 0,
+  "plan_sha256": "c875a1a7b68f0c1cecc3140dc1acb34c809ee44ea64153ac96065c9eaa0eb60d"
+}

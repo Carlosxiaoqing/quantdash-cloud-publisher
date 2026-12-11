@@ -1,6 +1,6 @@
 # 已用标题与素材台账
 
-更新时间（UTC）：2026-12-11T07:15:07.967915+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
+更新时间（UTC）：2026-12-11T21:08:42.519417+00:00。原表不回写。已用包括历史交付、已占用、已生成、失败和未知，不等于发布成功。同名重复记录另标禁选，不冒充已生成。
 
 全量可检索数据见 `source_usage.csv` / `source_usage.json`；下面列出已用记录。
 
@@ -78,6 +78,18 @@
 | 腾讯云 | 71 | 如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股） | 已用，勿复用 | output/2026-12-11 |
 | 腾讯云 | 72 | 如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价） | 已用，勿复用 | output/2026-12-11 |
 | 腾讯云 | 73 | 如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现） | 已用，勿复用 | output/2026-12-11 |
+| 腾讯云 | 74 | 如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 75 | 如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 76 | 如何用 Python 回测 RSI 超卖反弹策略？（RSI<30 买入的真实收益与陷阱） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 77 | 如何用 Python 做放量选股？（全市场扫描成交量突增的异动股） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 78 | 如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib） | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 79 | 如何用 Python 筛选均线多头排列的股票？（MA5>MA10>MA20>MA60 全市场选股） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 80 | 如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib） | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 81 | 如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 82 | 本地 A股量化数据库怎么设计？（方便做因子计算的表结构） | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 83 | A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证） | 已用，勿复用 | output/2026-12-12 |
+| 腾讯云 | 84 | 复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？ | 同名题已用，本记录禁选 | same_title_already_used |
+| 腾讯云 | 85 | 爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK） | 已用，勿复用 | output/2026-12-12 |
 | 腾讯云 | 115 | 如何用 Python 自动生成每日 A 股市场复盘报告？ | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 121 | 如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口） | 同名题已用，本记录禁选 | same_title_already_used |
 | 腾讯云 | 122 | 如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准） | 同名题已用，本记录禁选 | same_title_already_used |
@@ -184,6 +196,8 @@
 | Sheet2 | 98 | 如何用 Python 计算BRAR 情绪指标（AR/BR）？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 99 | 如何用 Python 回测海龟交易法则？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 100 | 如何用 Python 计算 VR 成交量变异率指标？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 101 | 如何用 Python 筛选连续上涨（N 连阳）的股票？ | 已用，勿复用 | output/2026-12-12 |
+| Sheet2 | 102 | 如何用 Python 计算索提诺比率和卡玛比率？ | 已用，勿复用 | output/2026-12-12 |
 | Sheet2 | 103 | 如何用 Python 计算 DPO 去趋势价格振荡器？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 104 | 如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 105 | 如何用 Python 回测动量轮动策略？ | 同名题已用，本记录禁选 | same_title_already_used |
@@ -193,6 +207,7 @@
 | Sheet2 | 109 | AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 110 | 如何用 Python 回测 KDJ 金叉死叉策略？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 111 | 如何用 Python 计算 DMA 平行线差指标？ | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 112 | 如何用 Python 计算 TRIX 三重指数平滑均线指标？ | 已用，勿复用 | output/2026-12-12 |
 | Sheet2 | 113 | 如何把 A 股行情高效存成 Parquet/Feather？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 114 | AlphaFeed 支持哪些 K 线周期？period参数怎么传？ | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 115 | 批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速 | 同名题已用，本记录禁选 | same_title_already_used |
@@ -209,7 +224,20 @@
 | Sheet2 | 126 | 如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 127 | 如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 128 | 如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 129 | 如何用 Python 做乖离率（BIAS）选股？（全市场筛负乖离超跌股） | 已用，勿复用 | output/2026-12-12 |
 | Sheet2 | 130 | 如何用 Python 分析股票收益率分布？（偏度、峰度与“尖峰厚尾“） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 131 | 如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 132 | 如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价） | 同名题已用，本记录禁选 | same_title_already_used |
 | Sheet2 | 133 | 如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 134 | 如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 135 | 如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 136 | 如何用 Python 回测 RSI 超卖反弹策略？（RSI＜30 买入的真实收益与陷阱） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 137 | 如何用 Python 做放量选股？（全市场扫描成交量突增的异动股） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 138 | 如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib） | 已用，勿复用 | output/2026-12-12 |
+| Sheet2 | 139 | 如何用 Python 筛选均线多头排列的股票？（MA5＞MA10＞MA20＞MA60 全市场选股） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 140 | 如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib） | 已用，勿复用 | output/2026-12-12 |
+| Sheet2 | 141 | 如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 142 | 本地 A股量化数据库怎么设计？（方便做因子计算的表结构） | 已用，勿复用 | output/2026-12-12 |
+| Sheet2 | 143 | A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证） | 同名题已用，本记录禁选 | same_title_already_used |
+| Sheet2 | 144 | 复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？ | 已用，勿复用 | output/2026-12-12 |
+| Sheet2 | 145 | 爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK） | 同名题已用，本记录禁选 | same_title_already_used |

@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-12",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692",
+        "tencent-cloud": "腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778",
+        "tencent-cloud": "腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845",
+        "tencent-cloud": "腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de",
+        "tencent-cloud": "腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:bf0d4e81a1a10cb3b3fbff17e227285fbca9c18a7914f75812270af9e1808778",
+        "tencent-cloud": "腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be",
+        "tencent-cloud": "腾讯云:8d7f7e58c5e6d459345f52c5037864922ea9a4d9135ea46e7a2a07e891e2a14c"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
+        "tencent-cloud": "腾讯云:9244e0588462e677e9d5bf175cac391a153df3f19b390041236a87dd4e60a795"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:b56e37bf102a301a81c9deac0fbd2345b09ede94cc3f439fc876e5017584dd48",
+        "tencent-cloud": "腾讯云:96fc8c9a4eb691bfc7dd2c8384055518bf2ba4bf60f4c07f85dbf41169dd7aec"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-12_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692",
+      "source_row": 101,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 筛选连续上涨（N 连阳）的股票？"
+    },
+    {
+      "article_id": "2026-12-12_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284",
+      "source_row": 74,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）"
+    },
+    {
+      "article_id": "2026-12-12_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692",
+      "source_row": 101,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 筛选连续上涨（N 连阳）的股票？"
+    },
+    {
+      "article_id": "2026-12-12_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778",
+      "source_row": 102,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算索提诺比率和卡玛比率？"
+    },
+    {
+      "article_id": "2026-12-12_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692",
+      "source_row": 75,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）"
+    },
+    {
+      "article_id": "2026-12-12_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778",
+      "source_row": 102,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算索提诺比率和卡玛比率？"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845",
+      "source_row": 112,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 TRIX 三重指数平滑均线指标？"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e",
+      "source_row": 76,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 回测 RSI 超卖反弹策略？（RSI<30 买入的真实收益与陷阱）"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845",
+      "source_row": 112,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 TRIX 三重指数平滑均线指标？"
+    },
+    {
+      "article_id": "2026-12-12_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de",
+      "source_row": 129,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做乖离率（BIAS）选股？（全市场筛负乖离超跌股）"
+    },
+    {
+      "article_id": "2026-12-12_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50",
+      "source_row": 77,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）"
+    },
+    {
+      "article_id": "2026-12-12_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:bf0d4e81a1a10cb3b3fbff17e227285fbca9c18a7914f75812270af9e1808778",
+      "source_row": 138,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）"
+    },
+    {
+      "article_id": "2026-12-12_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7",
+      "source_row": 79,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 筛选均线多头排列的股票？（MA5>MA10>MA20>MA60 全市场选股）"
+    },
+    {
+      "article_id": "2026-12-12_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:bf0d4e81a1a10cb3b3fbff17e227285fbca9c18a7914f75812270af9e1808778",
+      "source_row": 138,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）"
+    },
+    {
+      "article_id": "2026-12-12_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be",
+      "source_row": 140,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）"
+    },
+    {
+      "article_id": "2026-12-12_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:8d7f7e58c5e6d459345f52c5037864922ea9a4d9135ea46e7a2a07e891e2a14c",
+      "source_row": 81,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 获取全部 ETF 列表与行情？（按成交额筛选活跃 ETF）"
+    },
+    {
+      "article_id": "2026-12-12_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be",
+      "source_row": 140,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）"
+    },
+    {
+      "article_id": "2026-12-12_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
+      "source_row": 142,
+      "source_sheet": "Sheet2",
+      "source_title": "本地 A股量化数据库怎么设计？（方便做因子计算的表结构）"
+    },
+    {
+      "article_id": "2026-12-12_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:9244e0588462e677e9d5bf175cac391a153df3f19b390041236a87dd4e60a795",
+      "source_row": 83,
+      "source_sheet": "腾讯云",
+      "source_title": "A股数据源是否全覆盖、准确吗？（停牌/除权/覆盖度怎么自己验证）"
+    },
+    {
+      "article_id": "2026-12-12_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
+      "source_row": 142,
+      "source_sheet": "Sheet2",
+      "source_title": "本地 A股量化数据库怎么设计？（方便做因子计算的表结构）"
+    },
+    {
+      "article_id": "2026-12-12_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:b56e37bf102a301a81c9deac0fbd2345b09ede94cc3f439fc876e5017584dd48",
+      "source_row": 144,
+      "source_sheet": "Sheet2",
+      "source_title": "复权价和同花顺对不上？前/后复权哪家准、复权因子怎么用？"
+    },
+    {
+      "article_id": "2026-12-12_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:96fc8c9a4eb691bfc7dd2c8384055518bf2ba4bf60f4c07f85dbf41169dd7aec",
+      "source_row": 85,
+      "source_sheet": "腾讯云",
+      "source_title": "爬新浪/东财接口稳定吗？会不会封 IP？（vs 正规数据 API/SDK）"
+    }
+  ]
+}
