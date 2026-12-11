@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-11",
+  "slot": "13:00",
+  "automation_id": "Automation_8e1c27d569288191bf0068a91ee66409",
+  "started_at": "2026-12-11T05:08:10.112246+00:00",
+  "status": "completed_with_unresolved_platform_results",
+  "baseline_sha256": {
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/plan.json": "76781b9f3fa767171d783fbef8d8446fc2f2bd4483eac57f44c1fa469dd2d302",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/inputs.json": "65d2124ac306c0d9bfc10c1259ecfae4249fdfacba46825eba4fcde5a7256a26",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/articles.json": "c7e65afeef111303e8e6f0c8c753b2e8bd16c01ce5adc90e189b2386c1d8b120",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/articles.md": "9cd4a0c6e18e69d4053b6cd7281121eb94ffa1056b0c643d6cb1f7246a25fb05",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/quality-review.json": "dac097714ab191112641f1ba9d5375e6f035aa81b2d0a95c97891ac9341ecef3",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/editorial-input.json": "b1674377b34a242d3ed3aa57039980e5bf3356e1cbf3d66689901e8839545ad7",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-11/validated.json": "2d391d60b2ce0c5f60321baa5677b917159faf2426f28340b19e0384ce342f0f",
+    "/workspace/quantdash-cloud-publisher/config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "/workspace/quantdash-cloud-publisher/config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+  },
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "groups_eligible": {
+    "A": 2,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "paused_accounts": [
+    "zhihu_a"
+  ],
+  "ssh_target": "ubuntu@100.119.224.76:22",
+  "host_key_alias": "111.229.157.34",
+  "strict_host_key_checking": true,
+  "host_key_fingerprint": "SHA256:FvYT+uB6vMYFDADty6jCcuqlmHfMSJrbQwbHhmSrRkA",
+  "transport": "Tailscale TCP CONNECT proxy:8088",
+  "production_enabled": false,
+  "preexisting_local_receipts": 0,
+  "preexisting_remote_article_directories": 0,
+  "repeat_submissions": 0,
+  "preflight_completed_at": "2026-12-11T05:13:51.433261+00:00",
+  "preflight_statuses": {
+    "2026-12-11_1300_A_csdn": "ready_to_publish",
+    "2026-12-11_1300_A_tencent-cloud": "failed_or_unknown",
+    "2026-12-11_1300_A_zhihu": "account_paused",
+    "2026-12-11_1300_B_csdn": "ready_to_publish",
+    "2026-12-11_1300_B_tencent-cloud": "ready_to_publish",
+    "2026-12-11_1300_B_zhihu": "failed_or_unknown",
+    "2026-12-11_1300_C_csdn": "ready_to_publish",
+    "2026-12-11_1300_C_tencent-cloud": "ready_to_publish",
+    "2026-12-11_1300_C_zhihu": "publish_controls_validated",
+    "2026-12-11_1300_D_csdn": "ready_to_publish",
+    "2026-12-11_1300_D_tencent-cloud": "ready_to_publish"
+  },
+  "preflight_passed": 8,
+  "excluded_query_only_article_ids": [
+    "2026-12-11_1300_A_tencent-cloud",
+    "2026-12-11_1300_B_zhihu"
+  ],
+  "exclusion_reasons": [
+    {
+      "article_id": "2026-12-11_1300_A_tencent-cloud",
+      "reasons": [
+        "preflight_not_passed",
+        "preflight_final_click_not_false"
+      ]
+    },
+    {
+      "article_id": "2026-12-11_1300_B_zhihu",
+      "reasons": [
+        "preflight_not_passed",
+        "preflight_final_click_not_false",
+        "remote_phase_not_draft",
+        "native_receipt_not_one_unsubmitted_draft"
+      ]
+    }
+  ],
+  "commit_selected_active_articles": 8,
+  "commit_article_ids": [
+    "2026-12-11_1300_A_csdn",
+    "2026-12-11_1300_B_csdn",
+    "2026-12-11_1300_B_tencent-cloud",
+    "2026-12-11_1300_C_csdn",
+    "2026-12-11_1300_C_tencent-cloud",
+    "2026-12-11_1300_C_zhihu",
+    "2026-12-11_1300_D_csdn",
+    "2026-12-11_1300_D_tencent-cloud"
+  ],
+  "commit_started_at": "2026-12-11T05:14:09.477846+00:00",
+  "commit_finished_at": "2026-12-11T05:20:58.912911+00:00",
+  "verification_completed_at_utc": "2026-12-11T05:25:05.868834+00:00",
+  "actual_state_counts": {
+    "unknown": 5,
+    "draft": 1,
+    "account_paused": 1,
+    "published": 4
+  },
+  "unknown_draft_creation_count": 1,
+  "unresolved_submission_results": 4,
+  "query_only_article_ids": [
+    "2026-12-11_1300_A_csdn",
+    "2026-12-11_1300_A_tencent-cloud",
+    "2026-12-11_1300_B_csdn",
+    "2026-12-11_1300_B_tencent-cloud",
+    "2026-12-11_1300_B_zhihu",
+    "2026-12-11_1300_C_csdn",
+    "2026-12-11_1300_C_tencent-cloud",
+    "2026-12-11_1300_C_zhihu",
+    "2026-12-11_1300_D_csdn",
+    "2026-12-11_1300_D_tencent-cloud"
+  ],
+  "retry_policy": "All processed active article IDs are query-only on rerun; no automatic retry of failed preflight, rejected or uncertain records",
+  "native_final_button_clicked_count": 8,
+  "paused_account_draft_or_submission_actions": 0,
+  "source_and_content_hashes_unchanged": true,
+  "remaining_items": [
+    "2026-12-11_1300_A_csdn: unknown 公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+    "2026-12-11_1300_A_tencent-cloud: draft 只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 真实预检错误：Tencent Cloud draft differs from the approved file; draft_detail_received=True; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/13-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-content-mismatch-20261211T050931Z.json",
+    "2026-12-11_1300_A_zhihu: account_paused 用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+    "2026-12-11_1300_B_csdn: unknown 公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+    "2026-12-11_1300_B_zhihu: unknown 草稿创建阶段没有取得可验证原生收据，平台草稿状态未知；未执行最终提交，不再次创建。 No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "2026-12-11_1300_C_csdn: unknown 公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+    "2026-12-11_1300_D_csdn: unknown 公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。"
+  ]
+}

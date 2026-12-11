@@ -1,0 +1,20 @@
+{
+  "required_variable_presence": {
+    "PUBLISH_SSH_HOST": true,
+    "PUBLISH_SSH_USER": true,
+    "PUBLISH_SSH_PORT": true,
+    "PUBLISH_SSH_USE_VPN_PROXY": true,
+    "PUBLISH_SSH_HOST_KEY_ALIAS": true,
+    "PUBLISH_SSH_PRIVATE_KEY_B64": true,
+    "PUBLISH_SSH_KNOWN_HOSTS": true
+  },
+  "socat_path": "/workspace/.quantdash-cache/cloud-environment/socat-1.8.0.3-1+deb13u1-libwrap0-7.6.q-36-amd64/socat",
+  "socat_version": [
+    "socat by Gerhard Rieger and contributors - see www.dest-unreach.org",
+    "socat version 1.8.0.3 on 03 Sep 2026 20:58:48",
+    "   running on Linux version #1 SMP Fri Nov 20 00:21:14 UTC 2026, release 6.18.64, machine x86_64"
+  ],
+  "installation_needed": false,
+  "private_values_displayed": false,
+  "vpn_connectivity": "proven by successful strict-host-key SSH over managed TCP CONNECT"
+}

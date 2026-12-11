@@ -1,64 +1,58 @@
-# 2026-12-11 每日完整稿：22/22已归档
+# 2026-12-11 当前状态
 
-日期按Asia/Shanghai：本次05:00生成对应2026-12-11；启动时UTC仍为12月10日，没有用静态宿主日期覆盖上一日批次。
+完整稿22/22篇已按full-source-r1归档，16条固定来源；正文4287–8898字符、88组FAQ。render与来源/内容哈希校验通过。05:00纯生成任务事实见generation-run.json及generation-validation.json；当时平台动作0不覆盖本次午间发布。
 
-22篇完整稿、两轮各11篇、每轮A/B/C/D=3/3/3/2。固定16个唯一来源：Sheet2第87–92、95–96行；腾讯云第66–73行，每表8条。没有重抽已固定计划，来源标识与规范化原标题排重通过。
+13:00轮原计划11篇，zhihu_a暂停跳过1篇，其他10篇预检；通过最终提交资格检查8篇，取得原生最终按钮标记8篇。真实统计：{"unknown": 5, "draft": 1, "account_paused": 1, "published": 4}。15:00轮尚未执行，不把整天22篇称为已发布。
 
-Sheet2第96与97行具有相同来源标识，计划仅选96，台账两行共同禁选；16个唯一来源关联17个工作簿行，不是生成17个题。统计来源与规范化原标题排重，不宣称相关领域之间绝无语义交集，具体说明见generation-validation.json。
+逐篇真实结果、链接和错误见PUBLICATION-RESULT-1300.md、publication-result-1300.json与final-receipts/。预检、提交及独立回查证据在publication-evidence/1300-*，预检/提交收据备份在receipt-history/。
 
-full-source-r1逐篇覆盖及技术复核、render通过。正文4287–8898字符，88组显式FAQ；88段Python、22段Shell静态语法检查，2段cron配置text保留。77项仓库测试通过。文章里的行情、构造样本、统计、绘图、回测、文件更新和调度示例均未执行，没有声称新的实测结果。
+## 当前逐篇状态
 
-本次只生成归档：平台草稿/发布预检/提交/SSH均为0；没有创建或修改日程。APScheduler与cron仅作为文章代码文本保存，不是为本仓库安装新任务。未联系DOT、未运行旧生成器/run-cycle、模型CLI或付费API。production_enabled=false，workflow与account-pauses逐字节未变。
+| 文章ID | 账号 | 当前实际状态 |
+| --- | --- | --- |
+| 2026-12-11_1300_A_csdn | csdn_a | 未知 |
+| 2026-12-11_1300_A_tencent-cloud | tencent_a | 草稿 |
+| 2026-12-11_1300_A_zhihu | zhihu_a | 账号暂停，未创建草稿/提交 |
+| 2026-12-11_1300_B_csdn | csdn_b | 未知 |
+| 2026-12-11_1300_B_tencent-cloud | tencent_b | 已公开 |
+| 2026-12-11_1300_B_zhihu | zhihu_b | 未知 |
+| 2026-12-11_1300_C_csdn | csdn_c | 未知 |
+| 2026-12-11_1300_C_tencent-cloud | tencent_c | 已公开 |
+| 2026-12-11_1300_C_zhihu | zhihu_c | 已公开 |
+| 2026-12-11_1300_D_csdn | csdn_d | 未知 |
+| 2026-12-11_1300_D_tencent-cloud | tencent_d | 已公开 |
+| 2026-12-11_1500_A_csdn | csdn_a | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_A_tencent-cloud | tencent_a | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_A_zhihu | zhihu_a | 仅归档、账号暂停 |
+| 2026-12-11_1500_B_csdn | csdn_b | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_B_tencent-cloud | tencent_b | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_B_zhihu | zhihu_b | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_C_csdn | csdn_c | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_C_tencent-cloud | tencent_c | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_C_zhihu | zhihu_c | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_D_csdn | csdn_d | 已生成，15:00尚未执行 |
+| 2026-12-11_1500_D_tencent-cloud | tencent_d | 已生成，15:00尚未执行 |
 
-## 账号与后续执行边界
+## 未完成与重跑保护
 
-zhihu_a两篇继续仅归档，不能创建平台草稿、执行平台预检或最终提交；须用户确认后才可恢复，不按12天自动恢复。全部掘金和知乎D禁用。11账号授权为上限，实际每轮最多10篇、每日最多20篇，不为凑数转投或补发。
+- 2026-12-11_1300_A_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-11_1300_A_tencent-cloud：草稿。只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 真实预检错误：Tencent Cloud draft differs from the approved file; draft_detail_received=True; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/13-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-content-mismatch-20261211T050931Z.json
+- 2026-12-11_1300_A_zhihu：账号暂停，未创建草稿/提交。用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。
+- 2026-12-11_1300_B_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-11_1300_B_zhihu：未知。草稿创建阶段没有取得可验证原生收据，平台草稿状态未知；未执行最终提交，不再次创建。 No verified native draft receipt; inspect existing diagnostics, do not recreate
+- 2026-12-11_1300_C_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-11_1300_D_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
 
-截至本次生成完成，12月11日13:00/15:00两轮均尚未发布。后续任务恢复本目录plan、完整稿与绑定验收，不新选题、不改写已签名稿。先检查本地和服务器持久收据，已提交、创建中、提交中、失败或未知的已处理稿件仅查询，审核驳回不重投；不能把本次完整稿验收当平台结果。
+下午恢复既有11篇，知乎A不得创建草稿/预检/最终提交，实际最多10篇；不为凑数转投或补发。本轮所有已处理账号在重跑中只查询，预检失败草稿不自动再发；审核驳回不自动重投，不能因跨天或重新进入会话而重复点发布。知乎A必须等用户确认，不按12天自动恢复。
 
-## 逐篇归档清单
+12月10日全天当时13公开/6未知/1草稿/2暂停。CSDN B/C/D两轮公开验证受HTTP521阻断；腾讯云C午间不一致草稿未提交，下午独立稿公开。12月9日腾讯云C两篇恢复授权已消费；历史未知、草稿及审核驳回均未重投，上一日22份最终收据哈希未改。
 
-| 文章ID | 账号 | 来源 | 正文字符 | 状态 |
-| --- | --- | --- | --- | --- |
-| 2026-12-11_1300_A_csdn | csdn_a | Sheet2:87 | 6370 | 已生成，未提交 |
-| 2026-12-11_1300_A_tencent-cloud | tencent_a | 腾讯云:66 | 4591 | 已生成，未提交 |
-| 2026-12-11_1300_A_zhihu | zhihu_a | Sheet2:87 | 6477 | 仅归档，账号暂停 |
-| 2026-12-11_1300_B_csdn | csdn_b | Sheet2:88 | 6393 | 已生成，未提交 |
-| 2026-12-11_1300_B_tencent-cloud | tencent_b | 腾讯云:67 | 5941 | 已生成，未提交 |
-| 2026-12-11_1300_B_zhihu | zhihu_b | Sheet2:88 | 6451 | 已生成，未提交 |
-| 2026-12-11_1300_C_csdn | csdn_c | Sheet2:89 | 6283 | 已生成，未提交 |
-| 2026-12-11_1300_C_tencent-cloud | tencent_c | 腾讯云:68 | 4287 | 已生成，未提交 |
-| 2026-12-11_1300_C_zhihu | zhihu_c | Sheet2:89 | 6126 | 已生成，未提交 |
-| 2026-12-11_1300_D_csdn | csdn_d | Sheet2:90 | 5445 | 已生成，未提交 |
-| 2026-12-11_1300_D_tencent-cloud | tencent_d | 腾讯云:69 | 5502 | 已生成，未提交 |
-| 2026-12-11_1500_A_csdn | csdn_a | Sheet2:91 | 5682 | 已生成，未提交 |
-| 2026-12-11_1500_A_tencent-cloud | tencent_a | 腾讯云:70 | 5032 | 已生成，未提交 |
-| 2026-12-11_1500_A_zhihu | zhihu_a | Sheet2:91 | 5703 | 仅归档，账号暂停 |
-| 2026-12-11_1500_B_csdn | csdn_b | Sheet2:92 | 8898 | 已生成，未提交 |
-| 2026-12-11_1500_B_tencent-cloud | tencent_b | 腾讯云:71 | 7375 | 已生成，未提交 |
-| 2026-12-11_1500_B_zhihu | zhihu_b | Sheet2:92 | 8717 | 已生成，未提交 |
-| 2026-12-11_1500_C_csdn | csdn_c | Sheet2:95 | 5857 | 已生成，未提交 |
-| 2026-12-11_1500_C_tencent-cloud | tencent_c | 腾讯云:72 | 6393 | 已生成，未提交 |
-| 2026-12-11_1500_C_zhihu | zhihu_c | Sheet2:95 | 5688 | 已生成，未提交 |
-| 2026-12-11_1500_D_csdn | csdn_d | Sheet2:96 | 5788 | 已生成，未提交 |
-| 2026-12-11_1500_D_tencent-cloud | tencent_d | 腾讯云:73 | 6376 | 已生成，未提交 |
+## 台账、环境与校验
 
-## 素材、历史收据与环境
+16条来源均已占用/生成，成功、未发、失败和未知都不再用于新题。已更新data/SOURCE-USAGE.md、CSV/JSON及source_usage_marked.xlsx，原始Excel不回写。来源、完整稿、plan、quality-review、原表、workflow与暂停配置逐字节保持原状。
 
-原始source_articles.xlsx逐字节不变；data/SOURCE-USAGE.md、CSV/JSON和source_usage_marked.xlsx已同步。全表354行，实际已用146行、同名禁选61行、合计禁选207行，剩余147行；这是素材行计数，不是平台成功计数。已占用、已生成、失败、未知和尚未发布都不再分配。
+实例运行中，源配置版本与最新发布版本一致。SSH经Tailscale TCP CONNECT proxy:8088，StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34，公钥与CLOUD-SSH.md一致；只输出安全状态，不打印密钥。服务器身份ubuntu/VM-0-13-ubuntu、Python3.12.3及既有发布目录已验证。
 
-上一日12月10日最新22份final-receipts逐份哈希核对未改。它们保留各自观察时点：全天13公开、6未知、1草稿、2暂停，最终按钮标记19篇。CSDN B/C/D两轮公开验证受HTTP521阻断；腾讯云C午间内容不一致草稿未提交，下午独立稿已公开。这里没有再次查询平台或补发历史稿，不把历史公开状态冒充本次重新验证。
+77项仓库测试通过；稿件中的88段Python/22段Shell此前只作静态语法检查，没有执行行情、回测或其他文章代码。保持production_enabled=false，按精确recurring_authorization及暂停覆盖执行；全部掘金和知乎D禁用。
 
-12月9日腾讯云C两篇单次恢复授权已消费，不可重复使用；历史不一致草稿、未知和SAR/BRAR驳回观察继续保留。知乎A历史未知提交也不能因新会话或跨天而重投。
-
-Cloud实例已等到ready/running，源配置版本与最新发布版本一致；初始和完成观察在environment-schedule-check.json，本次没有更改环境或使用SSH。
-
-## 文件索引
-
-- 全日交付：[articles.md](articles.md)，独立完整稿在manuscripts/。
-- 计划和来源：plan.json、inputs.json；结构化完整稿：articles.json、validated.json。
-- 逐篇来源覆盖与技术修正：[QUALITY-REVIEW.md](QUALITY-REVIEW.md)、quality-review.json。
-- 整批检查及任务记录：generation-validation.json、generation-run.json、environment-schedule-check.json、unit-tests.log。
-- 最近真实平台结果：../2026-12-10/PUBLICATION-RESULT.md和final-receipts/。
-
-本轮生成没有剩余缺篇。后续待独立13:00/15:00任务对账、提交与回查；本次不执行。Git同步以实际推送结果为准。
+本次无重复提交、DOT联系、旧生成器/run-cycle、模型CLI或付费API调用；未创建或修改日程。仓库同步以实际Git推送结果为准。
