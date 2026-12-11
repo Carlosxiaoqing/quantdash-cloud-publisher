@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "automation_id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
   "started_at_utc": "2026-12-11T21:00:19.506552+00:00",
-  "status": "preparing",
+  "status": "completed",
   "source_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
   "loaded_file_sha256": {
     "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
@@ -36,5 +36,15 @@
   "platform_submissions_attempted": 0,
   "ssh_used": false,
   "new_schedules_created": 0,
-  "plan_sha256": "c875a1a7b68f0c1cecc3140dc1acb34c809ee44ea64153ac96065c9eaa0eb60d"
+  "plan_sha256": "c875a1a7b68f0c1cecc3140dc1acb34c809ee44ea64153ac96065c9eaa0eb60d",
+  "completed_at_utc": "2026-12-11T21:23:15.910722+00:00",
+  "articles": 22,
+  "source_records": 16,
+  "quality_standard": "full-source-r1",
+  "quality_status": "passed",
+  "validation_path": "output/2026-12-12/generation-validation.json",
+  "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+  "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "paid_api_or_model_cli_called": false
 }

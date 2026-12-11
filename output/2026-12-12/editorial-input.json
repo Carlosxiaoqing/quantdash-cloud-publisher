@@ -200,5 +200,65 @@
     ],
     "technical_notes": "不承诺当前ETF固定数量或全部覆盖，高amount不保证流动性/小冲击，名称非权威类型。复用一份快照，异常与空结果明确，客户端接收时间不充当行情时间；比例单位沿输入契约且要求核对。未猜基金/指数/净值SDK字段，所有API与过滤代码未执行。",
     "source_body_sha256": "9a5073b4aa9391198acf3401820c560f36fc723f37dcfe4020c74b5ec00bc9ba"
+  },
+  "1500_C_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "原始none价/事件因子/元数据三核心表与可选基本面",
+      "长表symbol/date联合主键、日期索引、SQLite完整建表和幂等upsert",
+      "两股batch250 dict键注入symbol、验证和事务前检查",
+      "ex_factors/instruments.batch原始响应与版本快照审计，不猜ext映射",
+      "索引非分区/PostgreSQL选择、点时公告日/退市/缺数、全部3FAQ"
+    ],
+    "technical_notes": "原始价+当前因子+同adjust重取不能单独保证复现，补不可覆盖批次快照、SDK版本、字段契约与事件版本记录。因子是事件非累乘因子，不虚构算法；元数据静态覆盖不能用于历史点时。SQL放python字符串仅AST检查，未执行建库/upsert或取数。dict键注入symbol，保留响应形状，ex/meta解析映射未确认项如实标记未完成；3FAQ完整保留。",
+    "source_body_sha256": "64ec607c0da5dd76e459baadc2980e1735e9837095ea05fcc8a2a3480348d329"
+  },
+  "1500_C_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "原始none价/事件因子/元数据三核心表与可选基本面",
+      "长表symbol/date联合主键、日期索引、SQLite完整建表和幂等upsert",
+      "两股batch250 dict键注入symbol、验证和事务前检查",
+      "ex_factors/instruments.batch原始响应与版本快照审计，不猜ext映射",
+      "索引非分区/PostgreSQL选择、点时公告日/退市/缺数、全部3FAQ"
+    ],
+    "technical_notes": "原始价+当前因子+同adjust重取不能单独保证复现，补不可覆盖批次快照、SDK版本、字段契约与事件版本记录。因子是事件非累乘因子，不虚构算法；元数据静态覆盖不能用于历史点时。SQL放python字符串仅AST检查，未执行建库/upsert或取数。dict键注入symbol，保留响应形状，ex/meta解析映射未确认项如实标记未完成；3FAQ完整保留。",
+    "source_body_sha256": "64ec607c0da5dd76e459baadc2980e1735e9837095ea05fcc8a2a3480348d329"
+  },
+  "1500_C_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "广度/深度/完整性/准确性四维与数据类别表",
+      "CN_Stock行数/唯一代码/零量缺失负值审计",
+      "250根forward排序/唯一日期/正价/30%待查/metadata",
+      "历史5565/12/.086与2001-08-27限定，集合差函数",
+      "同口径交叉验证/点时退市与全部3FAQ"
+    ],
+    "technical_notes": "零量不等停牌、无异常跳空不证明正确；30%非通用异常界，按市场/板块/缺日核对。日期排序后明确无填充收益，接收时间非行情时间，数量一致非集合一致。历史值仅保留为旧演示，不再声称本次验证全覆盖或准确；所有代码未执行。",
+    "source_body_sha256": "27c9663f6b995f1eb0a884f0f0afb44df30d7f9ce5a2de8e92edab71ea398a98"
+  },
+  "1500_D_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "前/后、比例/加法、基准/最新事件差别",
+      "五adjust模式与历史1257.12/9641.55表完整限定",
+      "250根五模式按日期对齐、非正加法价格审计",
+      "ex_factors trade_date/ex_factor事件审计、版本/哈希快照",
+      "同口径比较不预判对错、默认与可复现限制、3FAQ"
+    ],
+    "technical_notes": "修正对不上几乎都非数据错、任意查询末价必相等、后复权等于分红再投等断言。原始价+同参数重取不能保证复现，需冻结事件/软件版本；加法可产生非正价，不无条件拒绝。事件因子不猜累计算法；历史1257.12/9641.55未重算、全部代码未执行。",
+    "source_body_sha256": "24bb0abb979ed8d7e4114beffb13c3ab4adffb18413bf2bcbe83ecb75f430ea4"
+  },
+  "1500_D_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "页面/积分API/行情SDK六维中性对照",
+      "三股batch120/forward/max_workers5与dict/缺失/日期价格审计",
+      "klines/quotes/depth/instruments、batch/universes和五复权事件范围",
+      "有限只读重试/真实异常契约/Retry-After/多层负载",
+      "不保证不封/稳定SLA/商用权、全部3FAQ"
+    ],
+    "technical_notes": "删除个人爬取必然许可、SDK不封IP、超频必固定错误码、内置重试万能和商用自动合规等无依据保证。仅给内建网络异常重试骨架，不捏造SDK异常类，不绕过限制；三股样例保留count120和并发5但不称实测。所有读取、等待与过滤代码均作为文本未执行。",
+    "source_body_sha256": "6e6755e2a75ebadc6447b609d75dec9051a5ecd78e8782eea2a1bc0721a88214"
   }
 }

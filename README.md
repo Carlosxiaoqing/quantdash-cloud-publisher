@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+最新归档（2026-12-12）：[22篇完整合稿](output/2026-12-12/articles.md)、[状态与交接](output/2026-12-12/STATUS.md)、[整批验收](output/2026-12-12/generation-validation.json)。16条来源已标用，83组FAQ，39段Python/22段Shell静态检查、77项仓库测试通过。本次仅生成，无平台草稿/预检/提交；知乎A两篇仅归档，每轮发布上限10篇。以下较早记录保留历史时点。
+
 新会话先读 [当前上下文](docs/START-HERE.md)、[完整写作标准](docs/CONTENT-STANDARD.md)、[已用标题台账](data/SOURCE-USAGE.md)。2026-12-07用户确认旧DOT写稿及发布任务已全部停用；后续仅本流程执行固定11账号，日程实态见config/automations.json。
 
 本仓库承接用户在 2026-12-06 确认的自动发布流程：使用 ChatGPT 账号的 Codex 套餐额度改写现有原稿，输出每天 22 篇 Markdown 合稿，再调用腾讯云服务器已有的三个平台发布适配器，并回填真实结果。电脑睡眠或关机不应影响正式任务。

@@ -1,0 +1,454 @@
+{
+  "standard": "full-source-r1",
+  "status": "passed",
+  "reviewed_at": "2026-12-11T21:21:34.240186+00:00",
+  "articles": 22,
+  "expected_articles": 22,
+  "source_records": 16,
+  "python_blocks_syntax_checked": 39,
+  "bash_blocks_syntax_checked": 22,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0,
+  "live_article_code_executed": false,
+  "static_check_limits": "Python AST and bash -n only. SQL strings were not executed; SDK calls, prices, statistics, plots, backtests, retries, database writes and filesystem examples were not run.",
+  "reviews": [
+    {
+      "article_id": "2026-12-12_1300_A_csdn",
+      "content_sha256": "03b481bbab4f222371421600c5001577b2f930f5ccf6084b35170bbdca980f18",
+      "source_body_sha256": "a256a6178da2e4d6abc95df82ddb4279c2694df3d68e994d4955ce6b935e6400",
+      "source_sheet": "Sheet2",
+      "source_row": 101,
+      "source_chars": 2937,
+      "article_chars": 5297,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "60根forward单股与连阳/连涨严格定义",
+        "current_streak与首行未知、平盘中断、截断下界",
+        "CN_Stock、300分批、count10、N3完整扫描与逐股审计",
+        "末日对齐/零量/新股/停牌限制、量能均值非逐日递增",
+        "连阴连跌变换、一字板、复权区别与全部4FAQ"
+      ],
+      "technical_notes": "纠正同日open/close同向复权通常不改变阴阳，除权主要影响跨日收益；一字涨停开收相等不算严格阳线。均值含当日的末日量过滤不证明逐日放量；有限窗口全真只报下界，观察序列连续非自然日或完整交易日连续。代码拒绝缺数/重复与零量，未执行联网、筛选或任何示例。"
+    },
+    {
+      "article_id": "2026-12-12_1300_A_tencent-cloud",
+      "content_sha256": "736c3f43ae3ac12d47247aeaae906dc1cb580f9675fe4ffe31c1f792dc7f6300",
+      "source_body_sha256": "766ade3aa135c90d54ce2df8617abc95268d65fda7b55eb7d18f63bbac0bc884",
+      "source_sheet": "腾讯云",
+      "source_row": 74,
+      "source_chars": 2661,
+      "article_chars": 4320,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "60根600519前复权日线与DatetimeIndex/OHLCV转换",
+        "默认列映射/日期重复/数值高低价检查",
+        "candle/volume/mav5和20/charles/savefig完整绘制",
+        "MACD12/26/9 make_addplot附图，Agg与字体/分钟时间",
+        "历史50KB限定、全部4FAQ"
+      ],
+      "technical_notes": "修正一律前复权、默认列名绝对化和60根必得50KB的说法；附图代码是显式完整EMA示例，未声称运行或精确预热收敛。日线日期与分钟timestamp区分，不捏造intraday参数。删除平台版权/邮箱页脚、套餐和推广，所有SDK及绘图代码未执行，只检查语法。"
+    },
+    {
+      "article_id": "2026-12-12_1300_A_zhihu",
+      "content_sha256": "2d9c932348a71643bd51a33a4326dcf9575da714c2b6235d17dbc9df86cf7ca4",
+      "source_body_sha256": "a256a6178da2e4d6abc95df82ddb4279c2694df3d68e994d4955ce6b935e6400",
+      "source_sheet": "Sheet2",
+      "source_row": 101,
+      "source_chars": 2937,
+      "article_chars": 5169,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "60根forward单股与连阳/连涨严格定义",
+        "current_streak与首行未知、平盘中断、截断下界",
+        "CN_Stock、300分批、count10、N3完整扫描与逐股审计",
+        "末日对齐/零量/新股/停牌限制、量能均值非逐日递增",
+        "连阴连跌变换、一字板、复权区别与全部4FAQ"
+      ],
+      "technical_notes": "纠正同日open/close同向复权通常不改变阴阳，除权主要影响跨日收益；一字涨停开收相等不算严格阳线。均值含当日的末日量过滤不证明逐日放量；有限窗口全真只报下界，观察序列连续非自然日或完整交易日连续。代码拒绝缺数/重复与零量，未执行联网、筛选或任何示例。"
+    },
+    {
+      "article_id": "2026-12-12_1300_B_csdn",
+      "content_sha256": "3f708af779afec4cd6e4353f06ce4b56634fb4db995cadc327fee67ca5c554aa",
+      "source_body_sha256": "a673093fab8b76967bb0a68d0f6304f8f927aea5f04d8d1855a98549e688e6f4",
+      "source_sheet": "Sheet2",
+      "source_row": 102,
+      "source_chars": 3221,
+      "article_chars": 4822,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根forward、252日年化和零日无风险示例",
+        "Sharpe样本标准差与Sortino全样本下行平方偏差/条件RMS对照",
+        "CAGR按价格间隔n-1、MDD、Calmar零分母与负收益",
+        "四股batch和相同日期逐股校验、失败审计",
+        "风险口径/区间/复权限制、全部4FAQ"
+      ],
+      "technical_notes": "标准目标下行偏差按全样本均值，保留仅负样本条件均方根作为不同口径而非冒充同一Sortino；没有下行或零波动返回NaN不报无限好。CAGR用n-1收益间隔，500价格不等于3年；Sortino不必高于Sharpe尤其均值负时。年化252为约定、rf须日频且目标含义明确，前复权不等于含分红总收益；所有示例均未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1300_B_tencent-cloud",
+      "content_sha256": "000a429b5da88b0735bc17b9e38004dc7137252e17aa88342b2fcecf8f239acc",
+      "source_body_sha256": "d800cb6f284bc1ec70d7b37a20f1251deb7b5a0658df14fd8391142d84a141c4",
+      "source_sheet": "腾讯云",
+      "source_row": 75,
+      "source_chars": 2640,
+      "article_chars": 3865,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "120根forward/HLC清洗、WR14和6/10参数表",
+        "经典负值公式、严格-20/-80、等号与零范围未知",
+        "两股状态函数、末日日期和历史-87.2/-43.3限定",
+        "WR=RSV-100平移关系、KDJ平滑与钝化、4FAQ"
+      ],
+      "technical_notes": "修正WR与RSV符号相反的数学错误，区分正值WR；NaN不落中性，零高低范围不填值。阈值依据原始值、等号明确，平滑不保证假信号更少。历史数值未刷新；本文所有行情、指标和打印示例未执行，只做语法复核。"
+    },
+    {
+      "article_id": "2026-12-12_1300_B_zhihu",
+      "content_sha256": "b864cae6f9531c3d75e878c87426fc031a6948e8d4ec1df80a6514004c50a472",
+      "source_body_sha256": "a673093fab8b76967bb0a68d0f6304f8f927aea5f04d8d1855a98549e688e6f4",
+      "source_sheet": "Sheet2",
+      "source_row": 102,
+      "source_chars": 3221,
+      "article_chars": 4752,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "500根forward、252日年化和零日无风险示例",
+        "Sharpe样本标准差与Sortino全样本下行平方偏差/条件RMS对照",
+        "CAGR按价格间隔n-1、MDD、Calmar零分母与负收益",
+        "四股batch和相同日期逐股校验、失败审计",
+        "风险口径/区间/复权限制、全部4FAQ"
+      ],
+      "technical_notes": "标准目标下行偏差按全样本均值，保留仅负样本条件均方根作为不同口径而非冒充同一Sortino；没有下行或零波动返回NaN不报无限好。CAGR用n-1收益间隔，500价格不等于3年；Sortino不必高于Sharpe尤其均值负时。年化252为约定、rf须日频且目标含义明确，前复权不等于含分红总收益；所有示例均未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_csdn",
+      "content_sha256": "d1c79711881901a72b88ef21c09d78714d656206be0ffa846afebd6c9e4494ac",
+      "source_body_sha256": "33ac774c644e9590f765927798be28399e7a98ad4c3c9f0a69a57106390632b6",
+      "source_sheet": "Sheet2",
+      "source_row": 112,
+      "source_chars": 3051,
+      "article_chars": 4854,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根forward清洗、三层EMA12/25、百分比变化和MATRIX9",
+        "EMA首价种子、3n+m显式遮罩与非收敛保证",
+        "严格金死叉/零轴/0与NaN状态",
+        "五股batch120、末日/缺样本/审计，全市场需真实池另分批",
+        "MACD差异、噪声滞后及全部4FAQ"
+      ],
+      "technical_notes": "明确adjust=False首价种子并不天然三层各N行NaN，变化率首行与滚动MATRIX才产生缺失；3n+m是显式展示预热约定非收敛证明。5股例子不冒充全市场；0不是空头、NaN不是有效信号。三重平滑不保证假信号更少，未执行SDK、EMA、筛选或断言。"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_tencent-cloud",
+      "content_sha256": "576dc69e9d96161a7f476d818ff7c86e92a55bbeebb87c4729aaccfdc15f042e",
+      "source_body_sha256": "32e106a204320d841e7273ea4c112ad3f0dc8caa7239b61df51d3f5d30bd442d",
+      "source_sheet": "腾讯云",
+      "source_row": 76,
+      "source_chars": 3124,
+      "article_chars": 5582,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "Wilder14均值种子/递归、单边涨跌与恒价50约定",
+        "500根forward、30/55严格状态规则与单边.0013",
+        "i-1 RSI到i开盘、同区间含买费基准、净值/MDD/订单/入场退出",
+        "三股历史9.4/3.2/4、14.8/35.2/4、5.1/52.1/3完整保留",
+        "幸存者/参数过拟合/可成交性限制和全部4FAQ"
+      ],
+      "technical_notes": "纠正初值与Wilder一致性、单边涨跌零分母、收盘信号同收盘成交、基准区间费用不一致；买入使用按名义金额收取费用的cash/(price*(1+fee))，区别旧资金直接乘1-fee，历史表不当新输出。trades旧表实际为入场次数，改列entries/exits/orders；不由3样本推断行情适用性。所有行情、回测、构造和订单示例未执行，只作AST检查。"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_zhihu",
+      "content_sha256": "7bd3418beadc7f64ce233faecfe8bf8e9148df9a2c2185056a0b20252f2a7b93",
+      "source_body_sha256": "33ac774c644e9590f765927798be28399e7a98ad4c3c9f0a69a57106390632b6",
+      "source_sheet": "Sheet2",
+      "source_row": 112,
+      "source_chars": 3051,
+      "article_chars": 4740,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "250根forward清洗、三层EMA12/25、百分比变化和MATRIX9",
+        "EMA首价种子、3n+m显式遮罩与非收敛保证",
+        "严格金死叉/零轴/0与NaN状态",
+        "五股batch120、末日/缺样本/审计，全市场需真实池另分批",
+        "MACD差异、噪声滞后及全部4FAQ"
+      ],
+      "technical_notes": "明确adjust=False首价种子并不天然三层各N行NaN，变化率首行与滚动MATRIX才产生缺失；3n+m是显式展示预热约定非收敛证明。5股例子不冒充全市场；0不是空头、NaN不是有效信号。三重平滑不保证假信号更少，未执行SDK、EMA、筛选或断言。"
+    },
+    {
+      "article_id": "2026-12-12_1300_D_csdn",
+      "content_sha256": "0166dae6a46382da9552c48801c3c13209f27f546894bd2e152b044e055fb990",
+      "source_body_sha256": "d7542a68f13b8d10ac47908b865ab1a0b40ccf33084f964fc5a51096256baa64",
+      "source_sheet": "Sheet2",
+      "source_row": 129,
+      "source_chars": 2847,
+      "article_chars": 4855,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "BIAS公式/6与12/24、±8参数表",
+        "batch60/150分块/CN_Stock完整流程、全局排序与空结果",
+        "末日/缺样本/正价/失败审计与未舍入阈值",
+        "历史10股-5.5至.7不达-8、波动组/分位数/下行持续",
+        "固定n正价数学界限及全部4FAQ"
+      ],
+      "technical_notes": "修复空候选sort/concat错误、count随n不足及静默漏检查；单BIAS只需n价格。正价含当前SMA的BIAS并非数学完全无界；10股旧样例最低-5.5未满足-8，不称已筛中。150分块非防限频保证，当前池非点时历史。所有数据、计算和筛选代码仅静态检查，未运行。"
+    },
+    {
+      "article_id": "2026-12-12_1300_D_tencent-cloud",
+      "content_sha256": "5b90e2976cf4315806fc2b1ee51fdfd75ee2527f7cc156aca130c92beb867512",
+      "source_body_sha256": "d7bf1ed546d4550767db4c6d3b7b439c1a657e9b4890b566d94e5bc27584a24b",
+      "source_sheet": "腾讯云",
+      "source_row": 77,
+      "source_chars": 2973,
+      "article_chars": 5339,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "末日量/前20日均量、至少21根、阈值1.5/2/3",
+        "batch30与随n扩容、150分块、CN_Stock完整流程",
+        "排除当日/零分母/单位/末日/空名单/失败审计/全局排序",
+        "chg_pct与资金行为分离、停复牌与日历、全部4FAQ"
+      ],
+      "technical_notes": "修复concat空集合与分块后不全局排序，扩大n时同步count，NaN均量不当未命中。长度不能识别复牌，价格复权不自行推断量复权；放量涨跌不证明抢筹出货。接口和筛选、统计均未执行，仅静态检查；无虚构当前结果。"
+    },
+    {
+      "article_id": "2026-12-12_1500_A_csdn",
+      "content_sha256": "76d2403f352a2ac297a4d091038c89f14ce4ab6ac627815999b011a56a605a9f",
+      "source_body_sha256": "0ba02ee85a1fc5f833978d58d0423862e13f76d0c88a27870391e72d2caf123c",
+      "source_sheet": "Sheet2",
+      "source_row": 138,
+      "source_chars": 2821,
+      "article_chars": 4200,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "TP=(H+L+C)/3、N14/20、同窗口MD与.015公式表",
+        "120根forward、日期/数值检查、零MD和预热NaN",
+        "严格±100状态与两观察穿越、0边界和日期",
+        "历史-140.6/41.6限定、突破/反转两种策略区别",
+        "非0-100固定区间、尺度66.7与4FAQ"
+      ],
+      "technical_notes": "MD必须相对每个滚动窗口自身均值，不能用rolling(abs(TP-rollingmean))替代；零MD和不足样本不可判定而非中性。0.015经验尺度不保证70%-80%分布，漏系数缩小66.7倍。CCI无通用0-100显示界，不宣称固定窗口数学无限；KDJ的J也可越界。历史数值未刷新，不承诺与所有终端完全一致，全部代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_A_tencent-cloud",
+      "content_sha256": "384181de55e66b27f4fa0c3a3b37430f86e385baaa67bbfbeea84206cf52ed97",
+      "source_body_sha256": "2da378503909163bfc97085e9746468a34eacc7bdf125b7aebec4dcc1519bb21",
+      "source_sheet": "腾讯云",
+      "source_row": 79,
+      "source_chars": 2955,
+      "article_chars": 5036,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "四条5/10/20/60严格顺序和close>MA5、完整返回MA10",
+        "batch120/150分块/CN_Stock、空结果和失败审计",
+        "MA60仅需60价格、窗口10/20/60/120同步扩容",
+        "历史10股招商例缺MA10不作完整验证、排列/事件/斜率区分",
+        "复权/流动性/点时样本限制与全部4FAQ"
+      ],
+      "technical_notes": "纠正均线相对位置证明资金一致做多、必然各线向上等推断；60与65区分。旧例未列MA10不足证明四线规则，保留为历史描述。分块不保证防限频，当前池非历史，所有取数与筛选代码未执行，只静态检查。"
+    },
+    {
+      "article_id": "2026-12-12_1500_A_zhihu",
+      "content_sha256": "1f48c1f059da2b5d3b0679b7a0d26056a24036b1f555bc3180ff2600486b0401",
+      "source_body_sha256": "0ba02ee85a1fc5f833978d58d0423862e13f76d0c88a27870391e72d2caf123c",
+      "source_sheet": "Sheet2",
+      "source_row": 138,
+      "source_chars": 2821,
+      "article_chars": 4070,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "TP=(H+L+C)/3、N14/20、同窗口MD与.015公式表",
+        "120根forward、日期/数值检查、零MD和预热NaN",
+        "严格±100状态与两观察穿越、0边界和日期",
+        "历史-140.6/41.6限定、突破/反转两种策略区别",
+        "非0-100固定区间、尺度66.7与4FAQ"
+      ],
+      "technical_notes": "MD必须相对每个滚动窗口自身均值，不能用rolling(abs(TP-rollingmean))替代；零MD和不足样本不可判定而非中性。0.015经验尺度不保证70%-80%分布，漏系数缩小66.7倍。CCI无通用0-100显示界，不宣称固定窗口数学无限；KDJ的J也可越界。历史数值未刷新，不承诺与所有终端完全一致，全部代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_B_csdn",
+      "content_sha256": "256b0858b29ac58740989a5c184982136abef40312f8099b2d1cc17d72c61818",
+      "source_body_sha256": "09de172bc93ae30725651e9d523c6c002272f5167d4fdd6d9f909d0191d9faa5",
+      "source_sheet": "Sheet2",
+      "source_row": 140,
+      "source_chars": 3260,
+      "article_chars": 5169,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "RSV9/3/3、2/3+1/3递推与J=3K-2D",
+        "120根forward清洗、零区间NaN并重启有效段",
+        "首RSV种子与50种子显式可选、有限窗口敏感性",
+        "严格金死叉/按K80/20状态、未知与历史24.7/38/-1.8",
+        "K/D范围与J越界、钝化及4FAQ"
+      ],
+      "technical_notes": "明确ewm首有效RSV种子与50递推不同，不保证120根或对齐参数后必同软件；零区间不能让ewm沿旧值伪造当前有效K/D，本实现未知并重启。J可越0/100，历史K/D/J分别舍入可能有.1差异不倒推新数。K低位交叉可靠性未经验证，不作买入保证；全部代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_B_tencent-cloud",
+      "content_sha256": "d058a4627aa368d3d16c735b014a0e8192210c57843c8098aab1d3acd70adc3a",
+      "source_body_sha256": "9a5073b4aa9391198acf3401820c560f36fc723f37dcfe4020c74b5ec00bc9ba",
+      "source_sheet": "腾讯云",
+      "source_row": 81,
+      "source_chars": 2684,
+      "article_chars": 4331,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "CN_ETF快照与历史1577x18限定、ext字段/比例/元单位表",
+        "单次快照复用、1e8过滤与2e8前20、60根forward batch",
+        "缺列/唯一代码/异常数据/空名单检查、客户端时刻非行情时刻",
+        "债券货币历史排行、权益白名单/分类、last_price非NAV/IOPV",
+        "动量相关性输入边界与全部4FAQ"
+      ],
+      "technical_notes": "不承诺当前ETF固定数量或全部覆盖，高amount不保证流动性/小冲击，名称非权威类型。复用一份快照，异常与空结果明确，客户端接收时间不充当行情时间；比例单位沿输入契约且要求核对。未猜基金/指数/净值SDK字段，所有API与过滤代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_B_zhihu",
+      "content_sha256": "3906654851624415742db94bf8c89b4414efb31e854f5ad56d7123a236ff55cb",
+      "source_body_sha256": "09de172bc93ae30725651e9d523c6c002272f5167d4fdd6d9f909d0191d9faa5",
+      "source_sheet": "Sheet2",
+      "source_row": 140,
+      "source_chars": 3260,
+      "article_chars": 5054,
+      "source_faq_count": 4,
+      "article_faq_count": 4,
+      "editorial_status": "passed",
+      "coverage": [
+        "RSV9/3/3、2/3+1/3递推与J=3K-2D",
+        "120根forward清洗、零区间NaN并重启有效段",
+        "首RSV种子与50种子显式可选、有限窗口敏感性",
+        "严格金死叉/按K80/20状态、未知与历史24.7/38/-1.8",
+        "K/D范围与J越界、钝化及4FAQ"
+      ],
+      "technical_notes": "明确ewm首有效RSV种子与50递推不同，不保证120根或对齐参数后必同软件；零区间不能让ewm沿旧值伪造当前有效K/D，本实现未知并重启。J可越0/100，历史K/D/J分别舍入可能有.1差异不倒推新数。K低位交叉可靠性未经验证，不作买入保证；全部代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_C_csdn",
+      "content_sha256": "cbeef86724637f91bed36feb23171c5e8c91704d55b478b0b6485097d1c98c07",
+      "source_body_sha256": "64ec607c0da5dd76e459baadc2980e1735e9837095ea05fcc8a2a3480348d329",
+      "source_sheet": "Sheet2",
+      "source_row": 142,
+      "source_chars": 2811,
+      "article_chars": 5868,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "原始none价/事件因子/元数据三核心表与可选基本面",
+        "长表symbol/date联合主键、日期索引、SQLite完整建表和幂等upsert",
+        "两股batch250 dict键注入symbol、验证和事务前检查",
+        "ex_factors/instruments.batch原始响应与版本快照审计，不猜ext映射",
+        "索引非分区/PostgreSQL选择、点时公告日/退市/缺数、全部3FAQ"
+      ],
+      "technical_notes": "原始价+当前因子+同adjust重取不能单独保证复现，补不可覆盖批次快照、SDK版本、字段契约与事件版本记录。因子是事件非累乘因子，不虚构算法；元数据静态覆盖不能用于历史点时。SQL放python字符串仅AST检查，未执行建库/upsert或取数。dict键注入symbol，保留响应形状，ex/meta解析映射未确认项如实标记未完成；3FAQ完整保留。"
+    },
+    {
+      "article_id": "2026-12-12_1500_C_tencent-cloud",
+      "content_sha256": "a33e2c9fd980bb8ef8a0451d2b274b92a1addbad4833678445769f22629ae371",
+      "source_body_sha256": "27c9663f6b995f1eb0a884f0f0afb44df30d7f9ce5a2de8e92edab71ea398a98",
+      "source_sheet": "腾讯云",
+      "source_row": 83,
+      "source_chars": 2135,
+      "article_chars": 3994,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "广度/深度/完整性/准确性四维与数据类别表",
+        "CN_Stock行数/唯一代码/零量缺失负值审计",
+        "250根forward排序/唯一日期/正价/30%待查/metadata",
+        "历史5565/12/.086与2001-08-27限定，集合差函数",
+        "同口径交叉验证/点时退市与全部3FAQ"
+      ],
+      "technical_notes": "零量不等停牌、无异常跳空不证明正确；30%非通用异常界，按市场/板块/缺日核对。日期排序后明确无填充收益，接收时间非行情时间，数量一致非集合一致。历史值仅保留为旧演示，不再声称本次验证全覆盖或准确；所有代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_C_zhihu",
+      "content_sha256": "be2a8e0d4203842ee8b8b279d47964ee8f93b6b1d0db074bd9788557824aac1b",
+      "source_body_sha256": "64ec607c0da5dd76e459baadc2980e1735e9837095ea05fcc8a2a3480348d329",
+      "source_sheet": "Sheet2",
+      "source_row": 142,
+      "source_chars": 2811,
+      "article_chars": 5643,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "原始none价/事件因子/元数据三核心表与可选基本面",
+        "长表symbol/date联合主键、日期索引、SQLite完整建表和幂等upsert",
+        "两股batch250 dict键注入symbol、验证和事务前检查",
+        "ex_factors/instruments.batch原始响应与版本快照审计，不猜ext映射",
+        "索引非分区/PostgreSQL选择、点时公告日/退市/缺数、全部3FAQ"
+      ],
+      "technical_notes": "原始价+当前因子+同adjust重取不能单独保证复现，补不可覆盖批次快照、SDK版本、字段契约与事件版本记录。因子是事件非累乘因子，不虚构算法；元数据静态覆盖不能用于历史点时。SQL放python字符串仅AST检查，未执行建库/upsert或取数。dict键注入symbol，保留响应形状，ex/meta解析映射未确认项如实标记未完成；3FAQ完整保留。"
+    },
+    {
+      "article_id": "2026-12-12_1500_D_csdn",
+      "content_sha256": "9439644f416436b0552e220035bf0f7402591389f86be778c3c255dd212e627f",
+      "source_body_sha256": "24bb0abb979ed8d7e4114beffb13c3ab4adffb18413bf2bcbe83ecb75f430ea4",
+      "source_sheet": "Sheet2",
+      "source_row": 144,
+      "source_chars": 2192,
+      "article_chars": 4466,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "前/后、比例/加法、基准/最新事件差别",
+        "五adjust模式与历史1257.12/9641.55表完整限定",
+        "250根五模式按日期对齐、非正加法价格审计",
+        "ex_factors trade_date/ex_factor事件审计、版本/哈希快照",
+        "同口径比较不预判对错、默认与可复现限制、3FAQ"
+      ],
+      "technical_notes": "修正对不上几乎都非数据错、任意查询末价必相等、后复权等于分红再投等断言。原始价+同参数重取不能保证复现，需冻结事件/软件版本；加法可产生非正价，不无条件拒绝。事件因子不猜累计算法；历史1257.12/9641.55未重算、全部代码未执行。"
+    },
+    {
+      "article_id": "2026-12-12_1500_D_tencent-cloud",
+      "content_sha256": "66df2317d39d28143734b03d6a882f516fe566e39e05649d980a7e923c37f090",
+      "source_body_sha256": "6e6755e2a75ebadc6447b609d75dec9051a5ecd78e8782eea2a1bc0721a88214",
+      "source_sheet": "腾讯云",
+      "source_row": 85,
+      "source_chars": 2078,
+      "article_chars": 4139,
+      "source_faq_count": 3,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "页面/积分API/行情SDK六维中性对照",
+        "三股batch120/forward/max_workers5与dict/缺失/日期价格审计",
+        "klines/quotes/depth/instruments、batch/universes和五复权事件范围",
+        "有限只读重试/真实异常契约/Retry-After/多层负载",
+        "不保证不封/稳定SLA/商用权、全部3FAQ"
+      ],
+      "technical_notes": "删除个人爬取必然许可、SDK不封IP、超频必固定错误码、内置重试万能和商用自动合规等无依据保证。仅给内建网络异常重试骨架，不捏造SDK异常类，不绕过限制；三股样例保留count120和并发5但不称实测。所有读取、等待与过滤代码均作为文本未执行。"
+    }
+  ]
+}
