@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-11_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "CR低就意味着筑底吗？Python计算前日中价比值与均线的边界",
+  "source_key": "Sheet2:99675fb75db644af5c69046978d33a268f6d5106ea9236bcb6a10da69e36b0e2",
+  "source_row": 95,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a41202b92a9cdbb82a6e0d5ed859ff7b6917c7b3ec8c34a8b89bb378fcb0a6ed",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2114736725197181102",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2114736725197181102/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-11T07:13:41.445763+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-11_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2114736725197181102",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114736725197181102",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261211070200-66aec090.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-11T07:10:05.430896+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-11_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-11T07:13:41.445763+00:00",
+    "remote_id": "2114736725197181102",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2114736725197181102/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2114736725197181102",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2114736725197181102",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114736725197181102",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261211070200-66aec090.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114736725197181102",
+      "remote_id": "2114736725197181102",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261211070200-66aec090.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2114736725197181102",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2114736725197181102/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2114736725197181102",
+      "final_button_clicked": true,
+      "sha256": "3cf70a688ce292e204adc19efdac413582418b2468c9b33cd48f4af29ba95db9",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/zhihu_c/artifacts/pending/zhihu-20261211070200-66aec090.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -1,0 +1,101 @@
+{
+  "article_id": "2026-12-11_1500_D_csdn",
+  "group": "D",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "Python把多只股票对齐成宽表：日期并集、严格pivot与缺失收益处理",
+  "source_key": "Sheet2:5f96fb5ec7ab590571c96d0d76581d17a3e844fe9007a80e12c197218767762e",
+  "source_row": 96,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a48338b84bdd4d9998c87fcfe5a2860d6441fab75df46cd915214cf39cc9cc3d",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+  "edit_url": "https://editor.csdn.net/md?articleId=172252816",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-11T07:14:53.893231+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-11_1500_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172252816",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_d/artifacts/remote-drafts/csdn-20261211070239-e10f4b11.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-11T07:10:51.589344+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-11_1500_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-11T07:14:53.893231+00:00",
+    "remote_id": "172252816",
+    "edit_url": "https://editor.csdn.net/md?articleId=172252816",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172252816",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_d/artifacts/remote-drafts/csdn-20261211070239-e10f4b11.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-11_1500_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+      "checked_at": "2026-12-11T07:14:53.893231+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+      "expected_title": "Python把多只股票对齐成宽表：日期并集、严格pivot与缺失收益处理",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "5dce857bdb45b7fdb6cdfac77c5c4f4f29eadd51e1dfee70a77f28d620752e6d",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"ir(131)\", 200); function ir(OH) {var qo, mo=\"\", no=\"\", oo = [0x49,0x61,0x58,0x50,0x1c,0xf7,0xe3,0xf1,0xdf,0xa9,0x08,0xff,0xdf,0xbf,0x9a,0x72,0x56,0x42,0x8e,0xfe,0xe0,0x4c,0x16,0xef,0xb1,0x89,0x89,0x4d,0xa8,0x92,0x8a,0x64,0x60,0x44,0x1a,0x8c,0x80,0x5e,0x46,0x32,0x7e,0xce,0xc3,0x06,0x4a,0x9a,0x8e,0x72,0xd0,0x03,0x5d,0x4b,0x37,0x25,0x1f,0x05,0x15,0x01,0xf6,0xe4,0x35,0x2b,0x71,0xd2,0x29,0x7f,0xc3,0xbb,0xa1,0x0e,0x22,0x1c,0x62,0xa6,0xfc,0x59,0xa3,0x0e,0xf5,0xef,0xd3,0x40,0x24,0x7e,0x9f,0x89,0xdf,0x3c,0x90,0xd6,0xca,0x7a,0x62,0x56,0xb0,0xf8,0xe2,0x33,0xf5,0xe1,0x34,0x78,0xd4,0x29,0x79,0xc0,0xf4,0x43,0x87,0xc9,0x1c,0x66,0x2f,0x63,0xb9,0xf1,0x64,0x60,0x12,0x4c,0x1e,0xf1,0xc7,0xb3,0x8b,0xc7,0xa9,0xd7,0xad,0x81,0xeb,0x5e,0xa2,0x4e,0x92,0xfe,0x29,0x15,0x0d,0x69,0xf4,0x4b,0x99,0x0c,0x5e,0x92,0xd8,0x8c,0xe0,0x2b,0x61,0xbd,0x04,0x76,0x33,0x63,0x8f,0x99,0xd1,0x44,0x3e,0x57,0x37,0x13,0x07,0xea,0xc8,0x05,0xe8,0x47,0x3f,0x07,0x00,0xde,0x3d,0xb0,0x8e,0x7a,0x44,0x8c,0xfe,0xd0,0x"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_d/artifacts/remote-drafts/csdn-20261211070239-e10f4b11.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172252816",
+      "edit_url": "https://editor.csdn.net/md?articleId=172252816",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172252816",
+      "final_button_clicked": true,
+      "sha256": "1fc67f5f7542693a47d31b82033dc77bdc13cc8b7cf9c2662f6bfab7ef5bc8d1",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_d/artifacts/pending/csdn-20261211070239-e10f4b11.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

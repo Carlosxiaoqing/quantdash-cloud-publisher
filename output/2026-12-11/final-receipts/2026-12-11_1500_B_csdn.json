@@ -1,0 +1,101 @@
+{
+  "article_id": "2026-12-11_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "Python收盘后增量更新A股数据：幂等合并、原子落盘与调度边界",
+  "source_key": "Sheet2:c2b21d0c04231842a7f94eb930a47f2ebc51036a737b06f35cb7c9df9d82323b",
+  "source_row": 92,
+  "source_sheet": "Sheet2",
+  "content_sha256": "1575d70dc345dd2db5e4d26ff85828c69115bb5c40005f5bf38269b1319b9db1",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+  "edit_url": "https://editor.csdn.net/md?articleId=172252580",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-11T07:14:53.758931+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-11_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172252580",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_b/artifacts/remote-drafts/csdn-20261211065903-db5820fe.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-11T07:06:30.834876+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-11_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-11T07:14:53.758931+00:00",
+    "remote_id": "172252580",
+    "edit_url": "https://editor.csdn.net/md?articleId=172252580",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172252580",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_b/artifacts/remote-drafts/csdn-20261211065903-db5820fe.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-11_1500_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+      "checked_at": "2026-12-11T07:14:53.758931+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+      "expected_title": "Python收盘后增量更新A股数据：幂等合并、原子落盘与调度边界",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "e91d0709d52cc6234023cfb729c4692b87a73938b2f26614b9c22a45b74f4bf3",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"ip(55)\", 200); function ip(QH) {var qo, mo=\"\", no=\"\", oo = [0x65,0x34,0x46,0xfe,0xff,0xa0,0x51,0xe8,0x8d,0x8a,0x30,0xd8,0x71,0x1a,0x19,0xa1,0x32,0xf2,0xd4,0x9e,0x2b,0xab,0xa8,0xa5,0x92,0x8b,0xe3,0xb4,0xdb,0x98,0x41,0xed,0xae,0x5f,0x44,0x1c,0xcc,0x61,0x1a,0xda,0xbc,0xa2,0x2c,0xe8,0xb6,0x7b,0x49,0xf1,0xc3,0xfc,0xea,0x9f,0x50,0x42,0x03,0x09,0xe8,0xd2,0x97,0x54,0x5e,0x60,0x5a,0x38,0x36,0x24,0xe4,0x99,0x6b,0x0d,0x39,0x37,0xef,0xb1,0xb3,0x55,0x53,0x28,0xf9,0xbe,0x63,0x05,0xb5,0x87,0x0f,0x09,0xfa,0x9c,0x59,0x4b,0x10,0x14,0x0a,0xb2,0x90,0x72,0x27,0x15,0x0b,0xbf,0xa9,0x5e,0xff,0xe1,0xeb,0xef,0xb1,0xb7,0x89,0x57,0x45,0x43,0x47,0x19,0x0f,0xd8,0x86,0x47,0x14,0x6e,0x5b,0xeb,0xe0,0x91,0x8a,0x6c,0xbc,0x00,0xe5,0x76,0x14,0xc1,0xb3,0x14,0x06,0xa7,0xe3,0xa4,0x5d,0xfe,0x38,0x2e,0x24,0xd1,0xcf,0x91,0x67,0x76,0x68,0x66,0x3c,0x3e,0x24,0xd1,0xda,0x13,0x33,0xbf,0x89,0x37,0xf3,0xa0,0x39,0xd9,0x8a,0x1b,0xbf,0x91,0xeb,0x81,0x3a,0x23,0xef,0x84,0x2a,0xa8,0x4d,0x0e,0x0b,0xd4,0x82,0x7f,0x5"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_b/artifacts/remote-drafts/csdn-20261211065903-db5820fe.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172252580",
+      "edit_url": "https://editor.csdn.net/md?articleId=172252580",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172252580",
+      "final_button_clicked": true,
+      "sha256": "2564fd146824b2d997562f82cae35a04504e58fd8ceb8bce66914717bd9b313e",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-11/15-00/csdn_b/artifacts/pending/csdn-20261211065903-db5820fe.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
