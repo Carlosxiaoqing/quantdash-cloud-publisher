@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:22:48.306207+00:00",
+  "updated_at": "2026-12-12T21:04:50.377434+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -1478,7 +1478,7 @@
           "account_id": "tencent_a",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -1514,7 +1514,7 @@
           "account_id": "tencent_b",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "unknown"
         }
       ],
       "eligible_for_new_topic": false
@@ -1550,7 +1550,7 @@
           "account_id": "tencent_c",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -1586,7 +1586,7 @@
           "account_id": "tencent_d",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -1597,11 +1597,13 @@
       "title": "每天收盘怎么拿全 A 涨跌停 + 成交额排行？（最简方案）",
       "source_key": "腾讯云:80c1f109405f09bdaae6c48b9dbfaa8c0b4be1ad66f7bc882679635afa7ac093",
       "source_body_sha256": "f970703ef2656317638ba5ef6108da9acf35738f91bc9178056299bcb986f495",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1609,11 +1611,21 @@
       "title": "A股历史分钟线和当日分时数据怎么拿？（1m/5m/15m + Python 代码）",
       "source_key": "腾讯云:06544ca764f029a5307c983ada139172e05ce0030e8186b1e68bb93678335e3f",
       "source_body_sha256": "f4cb35898987a1a4054ab76c2182e65889222c8ec6ff7a82034aedce1ea36e0e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1621,11 +1633,13 @@
       "title": "A股分钟级和 Level-2 数据，个人有正规 API 能买吗？多少钱？",
       "source_key": "腾讯云:4ce6ac2de4e4a3da0f4116e46f5698a3d9e38542e0e830345e365104474be405",
       "source_body_sha256": "2fd4efb3a30f609352d7381e963cb3422d46c35b090676c5e4afa7f7dae72bdd",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1633,11 +1647,21 @@
       "title": "A股数据 API 免费还是付费？（个人预算年 1000 内怎么选）",
       "source_key": "腾讯云:1d67fa7c33e0d2ebf94bb38166c9f31f984fff622c1b4e585a48f6954105b6cd",
       "source_body_sha256": "0d8105e374b6689e22d642c6857cdf363788f94c7e6acfc2776e37b67dadeebe",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1645,11 +1669,13 @@
       "title": "A股实时行情 API 个人能申请吗？延迟、合规、免费实时靠谱吗？",
       "source_key": "腾讯云:422eb921b7aa927a9835488c6cb25c43890414b24e81765fd03a04880fc437a4",
       "source_body_sha256": "ef860f9e94136c829c6519e366814cc7a04424292143e1f0fa36116dcf1cc03e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1657,11 +1683,21 @@
       "title": "A股数据源和 API 怎么选？（2026 全景选型指南 + 决策树）",
       "source_key": "腾讯云:0c725cd245fe353ba2d82da345327039bdee52a87a5120e4f8bf07fa2a8f8436",
       "source_body_sha256": "c2a0834e3c971e0d8354a3e7d9a91036da751b2c4c91c9bcc3c92dbd3bd5a0b6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1669,11 +1705,13 @@
       "title": "如何用 Python 计算 ADX 判断趋势强弱？（区分趋势市与震荡市）",
       "source_key": "腾讯云:09e66ba171299968228e9623fbb2ee914f76ec7f8dd9681efda7a897e96f655c",
       "source_body_sha256": "26dfbf3545495c1470ab717552a409925a821fff017d87c8c33b05f8d99f495b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1681,11 +1719,21 @@
       "title": "如何用 Python 做 RSI 超卖选股？（全市场筛 RSI<30 的抄底候选）",
       "source_key": "腾讯云:eafb23aa84c5e698257b31318a977890712c574539c4dc461bcac9a2f356746d",
       "source_body_sha256": "3352240011cbcede1bec5f49a55e94fcdd0a92b7bc5a217061dfb88bcb22989e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1693,11 +1741,13 @@
       "title": "如何用 Python 计算 A 股涨停价/跌停价与最小变动价位？（含创业板科创板20%）",
       "source_key": "腾讯云:5395285e49fd551f834549d3b29683e42f376131d7abfe05b9d98a9b6ba52e9d",
       "source_body_sha256": "dd99ee45650edc6f798348edf63f0ddd7b2f514eee711876026c28b61e9c027f",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1705,11 +1755,21 @@
       "title": "如何用 Python 把 A 股行情批量导出到 Excel/CSV？（多股票多 Sheet）",
       "source_key": "腾讯云:a39ea94b9e83e818ba10d5c92340cda0432a1614dd001c7182424196672c8282",
       "source_body_sha256": "0663388cc2a21413afd7f5a6b93f409d6a2bb563eff435f43b8a959823092a8c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1717,11 +1777,13 @@
       "title": "如何用 Python 计算已实现波动率（Realized Volatility）？用分钟线更准",
       "source_key": "腾讯云:0f92589d4728e1986f7180fae626b297313bd19ace70574faf6d264d5c56fa6e",
       "source_body_sha256": "57b9801debf639f7f23553863042efbe72624b4b7bc469f142486be273491cf2",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1729,11 +1791,21 @@
       "title": "如何用 Python 自建一个股票指数？（流通市值加权 vs 等权，自选股篮子）",
       "source_key": "腾讯云:983194c8cf78be3dbd158f39b4be979624b596ddb53caf0c38687c7d28cba12c",
       "source_body_sha256": "6214c31ebdc04336046c477b369d4eff2ac38bf51754d850aee47d77ebac7b7f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1741,11 +1813,13 @@
       "title": "如何用 Python 回测布林带均值回归策略？（跌破下轨买入·回中轨止盈）",
       "source_key": "腾讯云:94202e9c4c62843c885901f771f67d41b9574f6c7c8b6a262b17974a0c33644d",
       "source_body_sha256": "9d437bf4903bd4c1f0d6f784099f984619203241dae23b42fbba650135e0d49e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1753,11 +1827,21 @@
       "title": "如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）",
       "source_key": "腾讯云:7d697ea44c3eee01083c01c23464d95918df5babd4516a5c13cc2387ebca0afc",
       "source_body_sha256": "42ef798773cf839639087dee3e9faa35f696cc01877c8e4b3486b8ebccf2a295",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1765,11 +1849,13 @@
       "title": "如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）",
       "source_key": "腾讯云:7907eb84bf6c6fc2e94d1af56347cf1fa3e35b764121b58aa2708efd6e18cdc2",
       "source_body_sha256": "bcb31a0d430519c37364cb2037f4958f60f9c08441d439ad7235fc0af6e5d28b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -1777,11 +1863,21 @@
       "title": "如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势",
       "source_key": "腾讯云:e345fec64b1f7bfdaf54f098174dfb1696c9dc25e4c9e943be583c0611ffa6b4",
       "source_body_sha256": "54d226c896625f03c08404713d3284f9110bbb1bec218dff58ce0b314931d9d1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -5236,14 +5332,14 @@
           "account_id": "csdn_a",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         },
         {
           "article_id": "2026-12-12_1500_A_zhihu",
           "account_id": "zhihu_a",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "account_paused"
         }
       ],
       "eligible_for_new_topic": false
@@ -5279,14 +5375,14 @@
           "account_id": "csdn_b",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         },
         {
           "article_id": "2026-12-12_1500_B_zhihu",
           "account_id": "zhihu_b",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -5322,14 +5418,14 @@
           "account_id": "csdn_c",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "unknown"
         },
         {
           "article_id": "2026-12-12_1500_C_zhihu",
           "account_id": "zhihu_c",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "published"
         }
       ],
       "eligible_for_new_topic": false
@@ -5365,7 +5461,7 @@
           "account_id": "csdn_d",
           "batch_path": "output/2026-12-12",
           "article_status": "generated",
-          "publication_status": "not_submitted"
+          "publication_status": "unknown"
         }
       ],
       "eligible_for_new_topic": false
@@ -5390,11 +5486,28 @@
       "title": "每天收盘怎么拿全 A 涨跌停 + 成交额排行？（最简方案）",
       "source_key": "Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f",
       "source_body_sha256": "b6b811f24697c161fcae50098c264e6d57c5065d14fcf4d173b70d64567af68f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-13_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5402,11 +5515,13 @@
       "title": "A股历史分钟线和当日分时数据怎么拿？（1m/5m/15m + Python 代码）",
       "source_key": "Sheet2:c6ef21bb234f8ba8f24cfca02224aa19e8e6d146e28c9282b5339dc0a8a81605",
       "source_body_sha256": "47a2aa830a738539f130b96ed922b118c644b8d061bcc419e1d7c94033dfdd19",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5414,11 +5529,28 @@
       "title": "A股分钟级和 Level-2 数据，个人有正规 API 能买吗？多少钱？",
       "source_key": "Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f",
       "source_body_sha256": "4720f06feda349f10bda39cb84703575fc291bdc17257aa95bf396f8bc4a5b3c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-13_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5426,11 +5558,13 @@
       "title": "A股数据 API 免费还是付费？（个人预算年 1000 内怎么选）",
       "source_key": "Sheet2:faedc00d50fb3f2a51e7d2d94a624405ee243721c5f551565cca5a10cc328d8e",
       "source_body_sha256": "0bd39428048ff88b0ae41424b9280c6da70df92e5f1b9b86d97483834a7a325a",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5438,11 +5572,28 @@
       "title": "A股实时行情 API 个人能申请吗？延迟、合规、免费实时靠谱吗？",
       "source_key": "Sheet2:497b31f74c067153018fbf51e9d80b74e54a79878f48282aa1e26aaf7019fc89",
       "source_body_sha256": "1641f45750c73f9eb2f5af11931d228a6ab1ed3b69b7e4a3c40cca3f58640fca",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-13_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5450,11 +5601,13 @@
       "title": "A股数据源和 API 怎么选？（2026 全景选型指南 + 决策树）",
       "source_key": "Sheet2:3dee4eacef4bbdb4f845432773ba2c437ce52661da7719330c323dbe3966782c",
       "source_body_sha256": "9df5f4c50e4e4e38808269bce01ce18d16f8997766f701715ebc685d06065c5c",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5462,11 +5615,21 @@
       "title": "如何用 Python 计算 ADX 判断趋势强弱？（区分趋势市与震荡市）",
       "source_key": "Sheet2:6df27d061c04bdc181445557b2db1a492f603ef141079cd33c86d550ec96a437",
       "source_body_sha256": "23b6f855733d2cb5c6b6eaa9ad7e888b88805206a33a7c13a59ba9ba649d773d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5474,11 +5637,13 @@
       "title": "如何用 Python 做 RSI 超卖选股？（全市场筛 RSI＜30 的抄底候选）",
       "source_key": "Sheet2:393638c975bf37c2a72fd019d3ed05b6f574b4c946859d5a92655036863785be",
       "source_body_sha256": "d51719a91b9063cee1254c02132e00f8c4c2ab960b7ce13c956d1ddbe85a18a7",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5486,11 +5651,28 @@
       "title": "如何用 Python 计算 A 股涨停价/跌停价与最小变动价位？（含创业板科创板20%）",
       "source_key": "Sheet2:130487a102c5053980a0a274084b8dd9612374d7a8d8734c2dc63e15cabbe800",
       "source_body_sha256": "7b406e6a93723b6bbb35dcd8657244efc219f4d357966c689f872ae34ee070ba",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-13_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5498,11 +5680,13 @@
       "title": "如何用 Python 把 A 股行情批量导出到 Excel/CSV？（多股票多 Sheet）",
       "source_key": "Sheet2:8b4d1dfcf551b5f754d2ff440a5cf5ae4dc0e1ab81a6b221cf1ab4e7256815c2",
       "source_body_sha256": "901fc74b90fb0d9137eba2f8f814ae52543e8f04389e86533b9ccf3f3aea5ed0",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5510,11 +5694,28 @@
       "title": "如何用 Python 计算已实现波动率（Realized Volatility）？用分钟线更准",
       "source_key": "Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4",
       "source_body_sha256": "c8e0908c1dd9766d0de932fe0803318b0dc343d409a4581537205e77318e7aca",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-13_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5522,11 +5723,13 @@
       "title": "如何用 Python 自建一个股票指数？（流通市值加权 vs 等权，自选股篮子）",
       "source_key": "Sheet2:ee107267ffd80b3382b4375db7dbc623651638bde82efca7cee7d3e5e7e8d9b1",
       "source_body_sha256": "bd0030893f3068b593f5e6a9e6423d4915a4f0d3c1110fcdea85ad8b9c1e9531",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5534,11 +5737,28 @@
       "title": "如何用 Python 回测布林带均值回归策略？（跌破下轨买入·回中轨止盈）",
       "source_key": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
       "source_body_sha256": "55ad2f0e89b20419f86a5d65c815ab7ad9fe62317c0818b213f191f53d78c578",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-13_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5546,11 +5766,13 @@
       "title": "如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）",
       "source_key": "Sheet2:2fd6da291dc6cabdcc0507f57f02a7e8d70694815bc99536dbd56f6db26bbeb9",
       "source_body_sha256": "61eaf42f24a376b3fa53c2aa3bdd209fd009b97e4fc5cf8f86e053414b026142",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5558,11 +5780,21 @@
       "title": "如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）",
       "source_key": "Sheet2:b1eb630b472fd40a73d0c215470ae00b98139796163a7b00cdf9146512882394",
       "source_body_sha256": "ed3e2e84fed23db2a2740846f2469ecbf6fe4d735652b43282e4ce4419736420",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-13_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-13",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -5570,11 +5802,13 @@
       "title": "如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势",
       "source_key": "Sheet2:bd86345af073089e8e768cc9b6c8cd7b5769ef607cc0f8109a8b43581e5efea4",
       "source_body_sha256": "428c1c6f51052bb3c5ec0a974e64d5682c55c014066d92b3e6ae68be604159c1",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",

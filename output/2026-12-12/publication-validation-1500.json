@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "slot": "15:00",
+  "checked_at": "2026-12-12T21:04:23.292629+00:00",
+  "status": "passed_with_unresolved_platform_results",
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "groups_eligible": {
+    "A": 2,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "account_paused": 1,
+  "paused_account": "zhihu_a",
+  "paused_account_server_directory_absent": true,
+  "paused_account_draft_or_submission_actions": 0,
+  "article_ids_accounts_sources_and_hashes_match": true,
+  "preflight_passed": 9,
+  "excluded_query_only_article_ids": [
+    "2026-12-12_1500_B_tencent-cloud"
+  ],
+  "native_final_button_clicked": 9,
+  "commit_selected_active_articles": 9,
+  "actual_state_counts": {
+    "published": 7,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "unknown_draft_creation_count": 1,
+  "unresolved_submission_results": 2,
+  "reported_public_articles_have_live_evidence": true,
+  "source_workbook_and_approved_content_unchanged": true,
+  "prior_day_final_receipts_unchanged": 22,
+  "noon_receipts_unchanged": true,
+  "protected_noon_file_count": 64,
+  "production_enabled": false,
+  "baseline_sha256": {
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/plan.json": "c875a1a7b68f0c1cecc3140dc1acb34c809ee44ea64153ac96065c9eaa0eb60d",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/inputs.json": "81e05e97bf9317b1913e6951af1d6cc6a48542b3984418f186ffef2a416aa474",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/articles.json": "cd700856ab20409480cd36b6d44aaa35a0c1097d7aecfe2175c104f2d546c744",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/articles.md": "f5c7efe68370bce70c58cda6e7f7b27f3ac8bdcc60b9a25ba38f2ccb836d0639",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/quality-review.json": "eb5a41b81eb2a9fe8622a605ece9424d8fb459758c7e7ce79e214997b612cf24",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/editorial-input.json": "565b506c385f4f9f5a9b637a9d6b19552e95398782c31348ea05bd9829389413",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-12/validated.json": "198be3e6e8a510ea38e81db646ea7faa29d3dc428fa8326491f220b456e2d6ed",
+    "/workspace/quantdash-cloud-publisher/config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "/workspace/quantdash-cloud-publisher/config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+  },
+  "unit_tests": {
+    "passed": 77,
+    "failed": 0,
+    "log": "publication-evidence/1500-unit-tests.log"
+  }
+}

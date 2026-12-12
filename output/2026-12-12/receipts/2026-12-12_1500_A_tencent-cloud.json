@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-12_1500_A_tencent-cloud",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 150, in run\n  File \"<string>\", line 102, in cli\n  File \"/usr/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/usr/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/home/ubuntu/pi-workspace/.venv-playwright/bin/python', '-m', 'article_publisher', '--root', '/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_a', 'publish-draft', '--platform', 'tencent-cloud', '--url', 'https://cloud.tencent.com/developer/article/write-new?draftId=362308']' timed out after 150 seconds\n",
+  "checked_at": "2026-12-12T07:10:28.335805+00:00"
+}

@@ -1,0 +1,71 @@
+{
+  "article_id": "2026-12-12_1500_A_tencent-cloud",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "Python筛选均线多头排列：MA5/10/20/60与末日覆盖检查",
+  "source_key": "腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7",
+  "source_row": 79,
+  "source_sheet": "腾讯云",
+  "content_sha256": "384181de55e66b27f4fa0c3a3b37430f86e385baaa67bbfbeea84206cf52ed97",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2809184",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362308",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "failed_or_unknown",
+  "detail": "",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T21:00:26.549205+00:00",
+  "bridge_phase": "committing",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1500_A_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 150, in run\n  File \"<string>\", line 102, in cli\n  File \"/usr/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/usr/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/home/ubuntu/pi-workspace/.venv-playwright/bin/python', '-m', 'article_publisher', '--root', '/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_a', 'publish-draft', '--platform', 'tencent-cloud', '--url', 'https://cloud.tencent.com/developer/article/write-new?draftId=362308']' timed out after 150 seconds\n",
+    "checked_at": "2026-12-12T07:10:28.335805+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1500_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "committing",
+    "status": "published",
+    "checked_at": "2026-12-12T21:00:26.549205+00:00",
+    "remote_id": "362308",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362308",
+    "final_button_clicked": true,
+    "stored_status": "publishing",
+    "public_url": "https://cloud.tencent.com/developer/article/2809184",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2809184",
+      "public_url": "https://cloud.tencent.com/developer/article/2809184",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261212070117-a2160efa.json",
+      "verification": "live_public_page"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261212070117-a2160efa.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "362308",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362308",
+      "public_url": "https://cloud.tencent.com/developer/article/2809184",
+      "final_button_clicked": true,
+      "sha256": "b7fa4a64ef69540a06b21a1002e757c2304d8178d06f2d996fd75ce3a0f1aa0e",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_a/artifacts/pending/tencent-cloud-20261212070117-a2160efa.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

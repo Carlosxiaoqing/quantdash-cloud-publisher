@@ -2,6 +2,18 @@
 
 更新：2026-12-12，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 进行中：2026-12-13提前生成
+
+已恢复固定22篇计划与16条新来源，见 `output/2026-12-13/STATUS.md`。新稿正在编写，未完成全文验收前不得发布；此次不创建草稿或提交。12月12日下午旧任务回查已在本次恢复时完成，回查阶段平台写入0，时间与结果见下节。
+
+## 最新发布：2026-12-12 15:00轮与全天汇总
+
+12月12日15:00提交阶段于当日07:16:06 UTC结束；只读回查于北京时间12月13日05:00生成任务恢复时完成，真实观察时间见逐篇checked_at。恢复阶段没有创建草稿、预检或提交，未重复发布；不能把此次回查时间当原提交时间。
+
+下午实际统计：{"published": 7, "account_paused": 1, "unknown": 3}；全天：{"published": 14, "account_paused": 2, "draft": 1, "unknown": 5}。两轮均已执行并独立只读回查，最终按钮标记共16篇；逐篇ID、账号、哈希、链接、状态与真实错误见 `output/2026-12-12/PUBLICATION-RESULT.md`、两份分轮报告、publication-result.json和final-receipts。下面午间“15:00尚未执行”属于当时记录，由本节覆盖。
+
+知乎A两轮均暂停，没有平台草稿/预检/提交，须用户确认才可恢复。午间腾讯云B不一致草稿及D组两篇创建未知稿没有重试；下午为独立15:00稿件。所有已处理ID重跑仅查询，预检失败稿、未知及审核驳回不自动重发，不转投补发。固定22篇与验收、原Excel、workflow/暂停配置、午间收据和昨天22份最终收据哈希均未改。台账已更新，production_enabled=false，无DOT联系、旧生成器、付费API或日程变更。
+
 ## 最新发布：2026-12-12 13:00轮
 
 午间真实统计：{"published": 7, "account_paused": 1, "draft": 1, "unknown": 2}。原计划11篇、知乎A暂停1篇，10篇预检；7篇通过最终提交资格检查，7篇取得原生最终按钮标记，并独立只读回查。逐篇ID、账号、哈希、实际状态、链接及真实错误见 `output/2026-12-12/PUBLICATION-RESULT-1300.md`、publication-result-1300.json、final-receipts及STATUS.md。stored_receipt不单独当当前公开证明，未知只查询、驳回不重投。

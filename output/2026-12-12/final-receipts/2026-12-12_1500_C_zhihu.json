@@ -1,0 +1,87 @@
+{
+  "article_id": "2026-12-12_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "本地量化数据库为什么会越用越难复现？从原始价、事件和时间版本说起",
+  "source_key": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
+  "source_row": 142,
+  "source_sheet": "Sheet2",
+  "content_sha256": "be2a8e0d4203842ee8b8b279d47964ee8f93b6b1d0db074bd9788557824aac1b",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2115099862840692805",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2115099862840692805/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T21:01:51.225710+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2115099862840692805",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115099862840692805",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261212070500-d583a2c9.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-12T07:14:19.811166+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-12T21:01:51.225710+00:00",
+    "remote_id": "2115099862840692805",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2115099862840692805/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2115099862840692805",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2115099862840692805",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115099862840692805",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261212070500-d583a2c9.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115099862840692805",
+      "remote_id": "2115099862840692805",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261212070500-d583a2c9.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2115099862840692805",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2115099862840692805/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115099862840692805",
+      "final_button_clicked": true,
+      "sha256": "75d1d4cc3ddd0871f50705f97bb8bf928c404f59be45401b141a0726ee14a851",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/zhihu_c/artifacts/pending/zhihu-20261212070500-d583a2c9.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

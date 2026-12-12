@@ -1,0 +1,49 @@
+{
+  "article_id": "2026-12-12_1500_B_tencent-cloud",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "Python获取ETF列表与行情：CN_ETF、成交额筛选和分类边界",
+  "source_key": "腾讯云:8d7f7e58c5e6d459345f52c5037864922ea9a4d9135ea46e7a2a07e891e2a14c",
+  "source_row": 81,
+  "source_sheet": "腾讯云",
+  "content_sha256": "d058a4627aa368d3d16c735b014a0e8192210c57843c8098aab1d3acd70adc3a",
+  "status": "unknown",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "failed_or_unknown",
+  "detail": "草稿创建阶段没有取得可验证原生收据，平台草稿状态未知；未执行最终提交，不再次创建。 No verified native draft receipt; inspect existing diagnostics, do not recreate 真实错误：Tencent Cloud Markdown editor did not expose a unique ready model; readiness={\"wait_timeout_ms\": 45000, \"expected_body_chars\": 4331, \"monaco_editor_count\": 0, \"monaco_model_count\": 0, \"codemirror_count\": 0, \"codemirror_ready_count\": 0, \"plain_textarea_count\": 0, \"codemirror6_count\": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261212T070314Z.json",
+  "verification": "durable_state_no_verified_draft",
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "draft_creation_unknown": true,
+  "preflight_failed": true,
+  "error_stage": "create-draft",
+  "checked_at": "2026-12-12T21:01:06.074589+00:00",
+  "bridge_phase": "creating_draft",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1500_B_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_b/create-draft.stderr\n",
+    "checked_at": "2026-12-12T07:03:14.218615+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1500_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "creating_draft",
+    "status": "unknown",
+    "checked_at": "2026-12-12T21:01:06.074589+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "submission_status": "not_submitted"
+  },
+  "native_receipts": [],
+  "server_errors": {
+    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud Markdown editor did not expose a unique ready model; readiness={\\\"wait_timeout_ms\\\": 45000, \\\"expected_body_chars\\\": 4331, \\\"monaco_editor_count\\\": 0, \\\"monaco_model_count\\\": 0, \\\"codemirror_count\\\": 0, \\\"codemirror_ready_count\\\": 0, \\\"plain_textarea_count\\\": 0, \\\"codemirror6_count\\\": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261212T070314Z.json\"\n}\n"
+  }
+}

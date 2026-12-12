@@ -1,0 +1,100 @@
+{
+  "article_id": "2026-12-12_1500_C_tencent-cloud",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "A股数据覆盖与准确性怎么验：标的清单、零成交和复权抽查",
+  "source_key": "腾讯云:9244e0588462e677e9d5bf175cac391a153df3f19b390041236a87dd4e60a795",
+  "source_row": 83,
+  "source_sheet": "腾讯云",
+  "content_sha256": "a33e2c9fd980bb8ef8a0451d2b274b92a1addbad4833678445769f22629ae371",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2809189",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362309",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP200且H1与批准标题一致，确认公开。",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T21:03:35.293284+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1500_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2809189",
+      "public_url": "https://cloud.tencent.com/developer/article/2809189",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261212070442-e321510e.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261212T071332Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-12T07:13:39.872212+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1500_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-12T21:03:35.293284+00:00",
+    "remote_id": "362309",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362309",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2809189",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "362309",
+      "public_url": "https://cloud.tencent.com/developer/article/2809189",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261212070442-e321510e.json",
+      "verification": "stored_receipt"
+    },
+    "detail": "公开页HTTP200且H1与批准标题一致，确认公开。",
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-12_1500_C_tencent-cloud",
+      "account_id": "tencent_c",
+      "public_url": "https://cloud.tencent.com/developer/article/2809189",
+      "checked_at": "2026-12-12T21:03:35.293284+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 200,
+      "final_url": "https://cloud.tencent.com/developer/article/2809189",
+      "expected_title": "A股数据覆盖与准确性怎么验：标的清单、零成交和复权抽查",
+      "html_titles": [
+        "A股数据覆盖与准确性怎么验：标的清单、零成交和复权抽查-腾讯云开发者社区-腾讯云"
+      ],
+      "h1": [
+        "A股数据覆盖与准确性怎么验：标的清单、零成交和复权抽查"
+      ],
+      "expected_title_in_visible_text": true,
+      "expected_title_in_h1": true,
+      "response_sha256": "c2236d260eba1be466567c93421d66b89ce926ccf9759fc3f87c0969c8940634"
+    },
+    "verification": "live_public_page"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261212070442-e321510e.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "362309",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362309",
+      "public_url": "https://cloud.tencent.com/developer/article/2809189",
+      "final_button_clicked": true,
+      "sha256": "a267778b105d1922f2c0e7edb1f812a9088e1dc18865881de8d4554549e92bc3",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/tencent_c/artifacts/pending/tencent-cloud-20261212070442-e321510e.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-13",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f",
+        "tencent-cloud": "腾讯云:06544ca764f029a5307c983ada139172e05ce0030e8186b1e68bb93678335e3f"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f",
+        "tencent-cloud": "腾讯云:1d67fa7c33e0d2ebf94bb38166c9f31f984fff622c1b4e585a48f6954105b6cd"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:497b31f74c067153018fbf51e9d80b74e54a79878f48282aa1e26aaf7019fc89",
+        "tencent-cloud": "腾讯云:0c725cd245fe353ba2d82da345327039bdee52a87a5120e4f8bf07fa2a8f8436"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:6df27d061c04bdc181445557b2db1a492f603ef141079cd33c86d550ec96a437",
+        "tencent-cloud": "腾讯云:eafb23aa84c5e698257b31318a977890712c574539c4dc461bcac9a2f356746d"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:130487a102c5053980a0a274084b8dd9612374d7a8d8734c2dc63e15cabbe800",
+        "tencent-cloud": "腾讯云:a39ea94b9e83e818ba10d5c92340cda0432a1614dd001c7182424196672c8282"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4",
+        "tencent-cloud": "腾讯云:983194c8cf78be3dbd158f39b4be979624b596ddb53caf0c38687c7d28cba12c"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
+        "tencent-cloud": "腾讯云:7d697ea44c3eee01083c01c23464d95918df5babd4516a5c13cc2387ebca0afc"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:b1eb630b472fd40a73d0c215470ae00b98139796163a7b00cdf9146512882394",
+        "tencent-cloud": "腾讯云:e345fec64b1f7bfdaf54f098174dfb1696c9dc25e4c9e943be583c0611ffa6b4"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-13_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f",
+      "source_row": 146,
+      "source_sheet": "Sheet2",
+      "source_title": "每天收盘怎么拿全 A 涨跌停 + 成交额排行？（最简方案）"
+    },
+    {
+      "article_id": "2026-12-13_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:06544ca764f029a5307c983ada139172e05ce0030e8186b1e68bb93678335e3f",
+      "source_row": 87,
+      "source_sheet": "腾讯云",
+      "source_title": "A股历史分钟线和当日分时数据怎么拿？（1m/5m/15m + Python 代码）"
+    },
+    {
+      "article_id": "2026-12-13_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f",
+      "source_row": 146,
+      "source_sheet": "Sheet2",
+      "source_title": "每天收盘怎么拿全 A 涨跌停 + 成交额排行？（最简方案）"
+    },
+    {
+      "article_id": "2026-12-13_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f",
+      "source_row": 148,
+      "source_sheet": "Sheet2",
+      "source_title": "A股分钟级和 Level-2 数据，个人有正规 API 能买吗？多少钱？"
+    },
+    {
+      "article_id": "2026-12-13_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:1d67fa7c33e0d2ebf94bb38166c9f31f984fff622c1b4e585a48f6954105b6cd",
+      "source_row": 89,
+      "source_sheet": "腾讯云",
+      "source_title": "A股数据 API 免费还是付费？（个人预算年 1000 内怎么选）"
+    },
+    {
+      "article_id": "2026-12-13_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f",
+      "source_row": 148,
+      "source_sheet": "Sheet2",
+      "source_title": "A股分钟级和 Level-2 数据，个人有正规 API 能买吗？多少钱？"
+    },
+    {
+      "article_id": "2026-12-13_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:497b31f74c067153018fbf51e9d80b74e54a79878f48282aa1e26aaf7019fc89",
+      "source_row": 150,
+      "source_sheet": "Sheet2",
+      "source_title": "A股实时行情 API 个人能申请吗？延迟、合规、免费实时靠谱吗？"
+    },
+    {
+      "article_id": "2026-12-13_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:0c725cd245fe353ba2d82da345327039bdee52a87a5120e4f8bf07fa2a8f8436",
+      "source_row": 91,
+      "source_sheet": "腾讯云",
+      "source_title": "A股数据源和 API 怎么选？（2026 全景选型指南 + 决策树）"
+    },
+    {
+      "article_id": "2026-12-13_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:497b31f74c067153018fbf51e9d80b74e54a79878f48282aa1e26aaf7019fc89",
+      "source_row": 150,
+      "source_sheet": "Sheet2",
+      "source_title": "A股实时行情 API 个人能申请吗？延迟、合规、免费实时靠谱吗？"
+    },
+    {
+      "article_id": "2026-12-13_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:6df27d061c04bdc181445557b2db1a492f603ef141079cd33c86d550ec96a437",
+      "source_row": 152,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 ADX 判断趋势强弱？（区分趋势市与震荡市）"
+    },
+    {
+      "article_id": "2026-12-13_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:eafb23aa84c5e698257b31318a977890712c574539c4dc461bcac9a2f356746d",
+      "source_row": 93,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 做 RSI 超卖选股？（全市场筛 RSI<30 的抄底候选）"
+    },
+    {
+      "article_id": "2026-12-13_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:130487a102c5053980a0a274084b8dd9612374d7a8d8734c2dc63e15cabbe800",
+      "source_row": 154,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 A 股涨停价/跌停价与最小变动价位？（含创业板科创板20%）"
+    },
+    {
+      "article_id": "2026-12-13_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:a39ea94b9e83e818ba10d5c92340cda0432a1614dd001c7182424196672c8282",
+      "source_row": 95,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 把 A 股行情批量导出到 Excel/CSV？（多股票多 Sheet）"
+    },
+    {
+      "article_id": "2026-12-13_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:130487a102c5053980a0a274084b8dd9612374d7a8d8734c2dc63e15cabbe800",
+      "source_row": 154,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算 A 股涨停价/跌停价与最小变动价位？（含创业板科创板20%）"
+    },
+    {
+      "article_id": "2026-12-13_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4",
+      "source_row": 156,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算已实现波动率（Realized Volatility）？用分钟线更准"
+    },
+    {
+      "article_id": "2026-12-13_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:983194c8cf78be3dbd158f39b4be979624b596ddb53caf0c38687c7d28cba12c",
+      "source_row": 97,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 自建一个股票指数？（流通市值加权 vs 等权，自选股篮子）"
+    },
+    {
+      "article_id": "2026-12-13_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4",
+      "source_row": 156,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 计算已实现波动率（Realized Volatility）？用分钟线更准"
+    },
+    {
+      "article_id": "2026-12-13_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
+      "source_row": 158,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 回测布林带均值回归策略？（跌破下轨买入·回中轨止盈）"
+    },
+    {
+      "article_id": "2026-12-13_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:7d697ea44c3eee01083c01c23464d95918df5babd4516a5c13cc2387ebca0afc",
+      "source_row": 99,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）"
+    },
+    {
+      "article_id": "2026-12-13_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
+      "source_row": 158,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 回测布林带均值回归策略？（跌破下轨买入·回中轨止盈）"
+    },
+    {
+      "article_id": "2026-12-13_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:b1eb630b472fd40a73d0c215470ae00b98139796163a7b00cdf9146512882394",
+      "source_row": 160,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）"
+    },
+    {
+      "article_id": "2026-12-13_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:e345fec64b1f7bfdaf54f098174dfb1696c9dc25e4c9e943be583c0611ffa6b4",
+      "source_row": 101,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势"
+    }
+  ]
+}

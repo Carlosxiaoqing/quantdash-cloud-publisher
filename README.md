@@ -28,6 +28,8 @@
 
 2026-12-12 13:00轮已执行并回查：{"published": 7, "account_paused": 1, "draft": 1, "unknown": 2}；15:00尚未执行。见[午间逐篇结果](output/2026-12-12/PUBLICATION-RESULT-1300.md)。此前“仅生成、平台动作0”仅描述05:00生成任务。
 
+2026-12-12两轮均已执行并回查，全天实际统计：{"published": 14, "account_paused": 2, "draft": 1, "unknown": 5}。见[全天逐篇结果](output/2026-12-12/PUBLICATION-RESULT.md)，以上“15:00尚未执行”为午间历史时点。
+
 ## 已确认的业务规则
 
 时区统一为 `Asia/Shanghai`。每天两个发布时段：13:00、15:00。

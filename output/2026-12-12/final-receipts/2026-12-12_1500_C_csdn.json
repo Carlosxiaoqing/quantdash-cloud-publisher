@@ -1,0 +1,101 @@
+{
+  "article_id": "2026-12-12_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "本地A股因子库设计：原始日线长表、幂等写入与版本快照",
+  "source_key": "Sheet2:f7638e11a2515551b3cdb0cf6224fdb4f54269d766f3352fc8890e2a1192078d",
+  "source_row": 142,
+  "source_sheet": "Sheet2",
+  "content_sha256": "cbeef86724637f91bed36feb23171c5e8c91704d55b478b0b6485097d1c98c07",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+  "edit_url": "https://editor.csdn.net/md?articleId=172315836",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T21:03:32.742528+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172315836",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c/artifacts/remote-drafts/csdn-20261212070358-926b17f2.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-12T07:12:39.945496+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-12T21:03:32.742528+00:00",
+    "remote_id": "172315836",
+    "edit_url": "https://editor.csdn.net/md?articleId=172315836",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172315836",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c/artifacts/remote-drafts/csdn-20261212070358-926b17f2.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-12_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+      "checked_at": "2026-12-12T21:03:32.742528+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+      "expected_title": "本地A股因子库设计：原始日线长表、幂等写入与版本快照",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "9e4735e2cdc244588b008eca7277839150feef9732e0667e6754141c496d4f72",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"gs(24)\", 200); function gs(TB) {var qo, mo=\"\", no=\"\", oo = [0x78,0x00,0x88,0x89,0x98,0x9f,0x9e,0x49,0x4f,0x5f,0x95,0x96,0x9b,0xa0,0x63,0x6c,0x67,0x66,0xbd,0xfa,0xf6,0x87,0x97,0xa7,0xbb,0xcc,0xf1,0x0d,0x75,0x75,0x76,0x7e,0x7d,0x80,0x82,0x5d,0x60,0x56,0x57,0x56,0xad,0xff,0xec,0xed,0x32,0x8d,0x8c,0xda,0xdc,0x7f,0xd0,0xd0,0x1c,0x1e,0x20,0x61,0xe8,0xe6,0x32,0x81,0xd2,0xd3,0xd6,0xf3,0xf3,0x46,0x47,0x4a,0x99,0xe0,0x2c,0x7e,0xcc,0x11,0x6f,0xa6,0xf6,0xad,0xf1,0xf4,0x41,0x88,0xd4,0xd2,0x40,0x8e,0xdd,0x15,0x64,0xb6,0x03,0x6a,0x6b,0xbd,0x0f,0x5c,0x5e,0xa9,0x0d,0x0d,0x58,0x5b,0x92,0xe5,0x33,0xe0,0x2c,0x79,0xcc,0x20,0x6e,0xbc,0xbd,0x01,0x53,0xac,0xf0,0xef,0xfb,0x08,0x1c,0x17,0x29,0x28,0x39,0x90,0x5c,0x8d,0x90,0xa0,0xd8,0x1d,0x70,0x47,0x99,0xe0,0x00,0xff,0x00,0x38,0xc5,0x18,0x66,0xaa,0xfc,0x4e,0x98,0x95,0xe9,0x3b,0x85,0xd6,0x29,0x6d,0xb6,0xd3,0xfa,0x2b,0x74,0xb8,0xb8,0xa8,0xad,0xa4,0xa7,0xa2,0xa8,0xff,0x56,0x9c,0x9d,0xae,0xae,0xa4,0xea,0xb8,0xbe,0xbd,0xcd,0x17,0x5b,0x6f,0xf"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c/artifacts/remote-drafts/csdn-20261212070358-926b17f2.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172315836",
+      "edit_url": "https://editor.csdn.net/md?articleId=172315836",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172315836",
+      "final_button_clicked": true,
+      "sha256": "80d9a1bd558d3b89fa3798c850156c2a471c3ee17516e81585d3e437c2fb071d",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c/artifacts/pending/csdn-20261212070358-926b17f2.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

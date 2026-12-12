@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-12_1500_C_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "172315836",
+    "edit_url": "https://editor.csdn.net/md/?articleId=172315836",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "以不复权日线长表作为价格底座，按symbol与trade_date建立唯一键，除权事件和标的元数据分开保存。可复现还要求冻结抓取批次、响应、版本和时点；仅保存当前原始价与复权参数，不能保证未来重取完全一致。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c/artifacts/browser/csdn-20261212070358-926b17f2-publish-preflight-20261212T070437Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c/artifacts/remote-drafts/csdn-20261212070358-926b17f2.json",
+    "sha256": "80d9a1bd558d3b89fa3798c850156c2a471c3ee17516e81585d3e437c2fb071d",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_c",
+  "revision_id": null,
+  "checked_at": "2026-12-12T07:04:37.532725+00:00"
+}

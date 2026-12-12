@@ -1,0 +1,104 @@
+{
+  "article_id": "2026-12-12_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "Python实现KDJ：RSV窗口、递推初值与零区间处理",
+  "source_key": "Sheet2:876c76647d8ea8606380dfb7cbc1728a3e3241d3b1c2b62a408430713a7322be",
+  "source_row": 140,
+  "source_sheet": "Sheet2",
+  "content_sha256": "256b0858b29ac58740989a5c184982136abef40312f8099b2d1cc17d72c61818",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+  "edit_url": "https://editor.csdn.net/md?articleId=172315806",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP200且H1与批准标题一致，确认公开。",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T21:03:31.906177+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172315806",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_b/artifacts/remote-drafts/csdn-20261212070138-51f47a1a.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-12T07:11:16.326995+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-12T21:03:31.906177+00:00",
+    "remote_id": "172315806",
+    "edit_url": "https://editor.csdn.net/md?articleId=172315806",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172315806",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_b/artifacts/remote-drafts/csdn-20261212070138-51f47a1a.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-12_1500_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+      "checked_at": "2026-12-12T21:03:31.906177+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 200,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+      "expected_title": "Python实现KDJ：RSV窗口、递推初值与零区间处理",
+      "html_titles": [
+        "Python实现KDJ：RSV窗口、递推初值与零区间处理-CSDN博客"
+      ],
+      "h1": [
+        "Python实现KDJ：RSV窗口、递推初值与零区间处理"
+      ],
+      "expected_title_in_visible_text": true,
+      "expected_title_in_h1": true,
+      "response_sha256": "4a02669bf52d198fea59f35d2638374dcaf9e988b747ae1c1dbab11c745242a5"
+    },
+    "verification": "live_public_page",
+    "detail": "公开页HTTP200且H1与批准标题一致，确认公开。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_b/artifacts/remote-drafts/csdn-20261212070138-51f47a1a.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172315806",
+      "edit_url": "https://editor.csdn.net/md?articleId=172315806",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172315806",
+      "final_button_clicked": true,
+      "sha256": "26a912d434625cc791ea9cb48b519ed7dcb2c2afde885140bc1b92670a0119a1",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/15-00/csdn_b/artifacts/pending/csdn-20261212070138-51f47a1a.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
