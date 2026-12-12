@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "automation_id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
   "started_at_utc": "2026-12-12T21:00:57.737013+00:00",
-  "status": "preparing",
+  "status": "completed",
   "source_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
   "loaded_file_sha256": {
     "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
@@ -39,5 +39,16 @@
     "output/2026-12-12/final-receipts/2026-12-12_1500_D_csdn.json": "1d80de4373556fec957e1b29c69f96f20b61b2b4b4728065029deb500d3cea34",
     "output/2026-12-12/final-receipts/2026-12-12_1500_D_tencent-cloud.json": "5ad9a1ed01d9a14cbb2c5f0e9305a029c1e087f6b39842c9f359324acf7beeb5"
   },
-  "prior_afternoon_recovery_complete": true
+  "prior_afternoon_recovery_complete": true,
+  "completed_at_utc": "2026-12-12T21:27:39.169270+00:00",
+  "articles": 22,
+  "source_records": 16,
+  "quality_standard": "full-source-r1",
+  "quality_status": "passed",
+  "validation_path": "output/2026-12-13/generation-validation.json",
+  "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+  "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "ssh_used_for_new_manuscript_generation": false,
+  "paid_api_or_model_cli_called": false
 }

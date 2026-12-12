@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "articles": 22,
+  "slots": {
+    "13:00": 11,
+    "15:00": 11
+  },
+  "groups": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 4
+  },
+  "platforms": {
+    "csdn": 8,
+    "tencent-cloud": 8,
+    "zhihu": 6
+  },
+  "source_records": 16,
+  "source_sheets": {
+    "Sheet2": 8,
+    "腾讯云": 8
+  },
+  "source_titles_unique_across_sheets": true,
+  "no_prior_source_key_reuse": true,
+  "no_prior_normalized_title_reuse": true,
+  "semantic_topic_note": "来源标识与规范化原标题排重通过；行情接口选型、技术指标、复权和回测与既有内容存在领域关联，不声称所有主题语义绝无交集。",
+  "article_account_mapping_matches_config": true,
+  "source_bodies_match_original_workbook": true,
+  "source_and_content_hashes_match": true,
+  "source_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+  "source_workbook_unchanged": true,
+  "plan_sha256": "dc625cf71347cc435863ae54b49ec996e11fa754e3408472b86e718d838363b8",
+  "manuscript_min_chars": 3079,
+  "manuscript_max_chars": 6459,
+  "explicit_faq_total": 79,
+  "article_code_executed": false,
+  "model_cli_or_paid_api_called": false,
+  "platform_drafts_created": 0,
+  "platform_submissions_attempted": 0,
+  "ssh_used_in_this_automation_run": true,
+  "ssh_used_for_prior_receipt_read_only_recovery": true,
+  "ssh_used_for_new_manuscript_generation": false,
+  "new_schedules_created": 0,
+  "production_enabled": false,
+  "paused_archival_only_articles": [
+    "2026-12-13_1300_A_zhihu",
+    "2026-12-13_1500_A_zhihu"
+  ],
+  "publication_eligible_account_upper_limit_per_slot": 10,
+  "prior_final_receipts_unchanged": 22,
+  "receipt_baseline_note": "Prior-day final receipts were frozen after separately logged read-only recovery in this automation; unchanged since that recovery.",
+  "workflow_and_account_pauses_unchanged": true,
+  "private_key_value_scan": "passed; checked current bound key and decoded value without displaying either",
+  "tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 77,
+    "failed": 0
+  },
+  "remaining_generation_items": [],
+  "resolved_generation_checks": [],
+  "global_repeated_explanatory_paragraphs_over_60_chars": 0,
+  "source_alias_note": "本日16个唯一来源来自每表8行；按source_key与规范化原标题排除所有已占用、已生成、失败和未知记录。",
+  "checked_at_utc": "2026-12-12T21:27:39.169270+00:00",
+  "python_blocks_syntax_checked": 24,
+  "bash_blocks_syntax_checked": 10,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0
+}

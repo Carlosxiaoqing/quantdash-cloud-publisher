@@ -106,5 +106,148 @@
     ],
     "technical_notes": "不对未测产品作稳定性排名或最全断言，不猜价格/SLA，约3秒只是历史刷新资料。保留输入已确认的QuantDash行情边界，不扩充财务/Level2能力。跨源价格和财务时点要核对；SDK示例未执行，没有新实测或采购动作。",
     "source_body_sha256": "c2a0834e3c971e0d8354a3e7d9a91036da751b2c4c91c9bcc3c92dbd3bd5a0b6"
+  },
+  "1300_D_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "TR→ATR→DM→DI→DX→ADX完整计算与前复权250根日线",
+      "保留20/25阈值、两标的调用、计算表和全部4个FAQ",
+      "演示35.7/14.2明确是假设解释，不冒充实测",
+      "补充Wilder均值种子、预热、零ATR与时序限制"
+    ],
+    "technical_notes": "Python围栏仅AST静态检查；未调用SDK或执行指标。纠正ewm首值初始化等同经典Wilder、ADX高必然多头、固定免费套餐承诺；全平/内部缺失返回不可判断或拒绝，历史示例不认定为当前行情。",
+    "source_body_sha256": "23b6f855733d2cb5c6b6eaa9ad7e888b88805206a33a7c13a59ba9ba649d773d"
+  },
+  "1300_D_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "保留RSI周期与30/20、70/80阈值表",
+      "完整120根前复权、CN_Stock、150分批和4个FAQ",
+      "补充首期均值、零涨跌、空concat、日期一致性与逐只错误",
+      "八只示例不认作本次实测；超卖钝化、复权、次新停牌和限额均覆盖"
+    ],
+    "technical_notes": "全部Python代码仅AST解析；未访问SDK和全市场。修正RSI零分母与ewm初始化、空筛选concat和硬编码rsi14；expected_date需真实交易日，150非限额保证。价格和套餐未核验，不作承诺。",
+    "source_body_sha256": "3352240011cbcede1bec5f49a55e94fcdd0a92b7bc5a217061dfb88bcb22989e"
+  },
+  "1500_A_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "保留三只证券价格示例、字段表、上下限空间与反推比例",
+      "完整instruments.batch/get、quotes与全市场分批路径，4个FAQ",
+      "纠正点位round、ST一律5%、前缀推定与元数据天然官方结论",
+      "新股复牌除权、零字段、日期证据和费用限制覆盖"
+    ],
+    "technical_notes": "代码仅AST；未查询SDK与交易所现行规则。表为无日期数学示例，不作当前实测。dates_verified需外部证据；Decimal半入只表达所列规则，None/0不自动视为无涨跌幅。",
+    "source_body_sha256": "7b406e6a93723b6bbb35dcd8657244efc219f4d357966c689f872ae34ee070ba"
+  },
+  "1500_A_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "涵盖全部4个FAQ、三行示例与元数据字段含义",
+      "保留批量读取、单只封板空间和近似比例复核完整代码",
+      "以问答说明参考价、tick、板块历史规则、新股复牌与全市场限制",
+      "无实测冒充；元数据时效和风险警示变更明确保留"
+    ],
+    "technical_notes": "Python仅静态解析，未运行查询。展示价格是数学说明；不确认2026年具体规则。半入舍入不泛化全部品种；无日期证明阻断空间函数，公开范围和费用须另验。",
+    "source_body_sha256": "7b406e6a93723b6bbb35dcd8657244efc219f4d357966c689f872ae34ee070ba"
+  },
+  "1500_A_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "完整batch参数表、三证券60根、Excel多Sheet和分CSV及长表",
+      "保留4个FAQ、openpyxl依赖与多周期路径",
+      "修正点号非法、SDK重试和批大小保证，补充重名、空concat、行数与拒绝覆盖",
+      "复权、中文编码、时区、失败清单与数据库选型均覆盖"
+    ],
+    "technical_notes": "Python围栏AST、bash安装命令仅bash -n；未安装依赖、调用SDK或导出真实数据。字符点号合法，UTF-8 BOM非所有区域自动识别保证。代码可部分失败，需另存issues及生产原子输出，未做集成验证。",
+    "source_body_sha256": "0663388cc2a21413afd7f5a6b93f409d6a2bb563eff435f43b8a959823092a8c"
+  },
+  "1500_B_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "240根5m、60根日频对照、48/16根量级、字段表与4个FAQ",
+      "完整日度平方和、年化和20有效日滚动函数",
+      "修正跨夜shift与len(r)/bars年化，说明首段缺失、午间、排除日",
+      "14.23%仅解释示例，未虚构实测；频率噪声、复权、费用均覆盖"
+    ],
+    "technical_notes": "Python围栏仅AST，未执行指标或SDK。expected_times需供应商标签证据；close网格排除首段/隔夜且含午间相邻价变化，非全天RV。日频60根与分钟240根窗口不等，需正式对齐后比较。",
+    "source_body_sha256": "c8e0908c1dd9766d0de932fe0803318b0dc343d409a4581537205e77318e7aca"
+  },
+  "1500_B_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "四个FAQ完整重述，含RV/HV/IV、异常值、滚动及费用",
+      "全文覆盖取数参数、字段、48/16数量、日频对照与完整实现",
+      "独立解释首根丢失、午间、隔夜及真实有效日年化",
+      "保留0.1423为非实测说明，不宣称高频必然更准"
+    ],
+    "technical_notes": "仅Python AST，无实时请求和计算。函数要求外部确认时刻列表；不完整日被剔除，20有效日不等连续20交易日，日内close网格非全天方差；费用、复权可用性和统计稳定性未实测。",
+    "source_body_sha256": "c8e0908c1dd9766d0de932fe0803318b0dc343d409a4581537205e77318e7aca"
+  },
+  "1500_B_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "保留五成分、250根前复权、元数据字段表与4FAQ",
+      "完整读取/对齐/指数函数与1000基点、两条序列对照",
+      "纠正当前股本前复权价直接求真实市值及等权每日再平衡误称",
+      "969.78/923.50仅历史演示；股本时点、缺失日、动态成分和官方指数区别覆盖"
+    ],
+    "technical_notes": "Python AST静态检查，未取数或构建指数。base_raw_close须外部提供同日真实值；当前股本只能回溯描述，非历史可用信息。前复权相对数非当然总收益，代码固定成分且缺失日剔除，不含动态除数维护。",
+    "source_body_sha256": "6214c31ebdc04336046c477b369d4eff2ac38bf51754d850aee47d77ebac7b7f"
+  },
+  "1500_C_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "保留500根、20/2参数、三轨、前日/次日逻辑与4FAQ",
+      "完整现金数量回测、基准和最大回撤，历史1.242/0.974/−0.048明确非新输出",
+      "纠正2sigma95%、止盈必赚、费用双边混称及开盘必成交",
+      "趋势失效、过拟合、复权、做空限制与权限费用齐全"
+    ],
+    "technical_notes": "仅AST；没有SDK请求、回测或收益验证。executable须独立核验，单一双边成交标记为教学简化；分数量/前复权与比例费用不含真实整手和最低费。历史数不绑定修订实现。",
+    "source_body_sha256": "55ad2f0e89b20419f86a5d65c815ab7ad9fe62317c0818b213f191f53d78c578"
+  },
+  "1500_C_zhihu": {
+    "editorial_status": "passed",
+    "coverage": [
+      "独立问答编排，全部4FAQ、前日信号和次日成交完整保留",
+      "含20/2三轨、500根、费用现金记账、基准和回撤代码",
+      "保留历史演示及不绑定当前实现说明",
+      "涵盖趋势风险、样本外、反向做空、复权与套餐边界"
+    ],
+    "technical_notes": "Python AST静态校验；没有执行回测、接口或交易。单一executable布尔只示意，真实买卖限制应分开；未计整手和最低收费，期末市值非强制清算值，旧数不构成新绩效。",
+    "source_body_sha256": "55ad2f0e89b20419f86a5d65c815ab7ad9fe62317c0818b213f191f53d78c578"
+  },
+  "1500_C_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "500根日线、OHLCV表、W-FRI、ME月线与20期共振完整保留",
+      "代码保留日周均线布尔输出与4FAQ",
+      "纠正周开必周一、周收必周五、500=107周、自动对齐软件",
+      "补充外部日历完整周、首周残日、历史as-of与版本费用边界"
+    ],
+    "technical_notes": "仅Python AST，不重采样或请求数据。finished_week_ends由外部证据提供，函数不验证交易日完整覆盖或真实收官时点；日线也须已结束。无历史as-of自动回测，ME依赖pandas版本。",
+    "source_body_sha256": "42ef798773cf839639087dee3e9faa35f696cc01877c8e4b3486b8ebccf2a295"
+  },
+  "1500_D_csdn": {
+    "editorial_status": "passed",
+    "coverage": [
+      "保留CN_Stock、batch、字段表、250/260/150参数、5000万元过滤与4FAQ",
+      "完整全市场与单批函数，补空结果和错误列表",
+      "修正60根冒充52周、260非交易日缓冲、near仍含已突破与幸存偏差误解",
+      "复权、收盘时点、窗口不含当日、批量限额与费用齐全"
+    ],
+    "technical_notes": "Python AST检查；未请求全市场或筛选。lookback为250根有效日线近似非自然52周，停牌/缺口需外部核验。150非限额保证，amount单位待确认；当前池不能消除幸存者偏差。",
+    "source_body_sha256": "ed3e2e84fed23db2a2740846f2469ecbf6fe4d735652b43282e4ce4419736420"
+  },
+  "1500_D_tencent-cloud": {
+    "editorial_status": "passed",
+    "coverage": [
+      "完整TR/Wilder ATR、500根、ATR14/K3/20与60交叉回测、参数表和4FAQ",
+      "补止损max单调、真实金叉、入场后峰值、前日旧线触发与pending持久化",
+      "保留0.82/0.976/−21.5%/−27.9%为非当前输出，纠正回撤符号比较",
+      "跳空、成本、震荡损耗、样本外、复权与权限全部覆盖"
+    ],
+    "technical_notes": "Python仅AST，未回测/取数/验证收益。日线触线为次日开盘退出，非实时止损；旧线先检查、新线次日生效，避免同日high/low前后歧义。executable单一门槛为简化，分数量及比例费用不含实际整手最低费。",
+    "source_body_sha256": "54d226c896625f03c08404713d3284f9110bbb1bec218dff58ce0b314931d9d1"
   }
 }

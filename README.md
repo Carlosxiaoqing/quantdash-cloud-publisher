@@ -1,6 +1,8 @@
 # QuantDash 云端文章改写与发布
 
-最新归档（2026-12-12）：[22篇完整合稿](output/2026-12-12/articles.md)、[状态与交接](output/2026-12-12/STATUS.md)、[整批验收](output/2026-12-12/generation-validation.json)。16条来源已标用，83组FAQ，39段Python/22段Shell静态检查、77项仓库测试通过。本次仅生成，无平台草稿/预检/提交；知乎A两篇仅归档，每轮发布上限10篇。以下较早记录保留历史时点。
+最新归档（2026-12-13）：[22篇完整合稿](output/2026-12-13/articles.md)、[状态与交接](output/2026-12-13/STATUS.md)、[整批验收](output/2026-12-13/generation-validation.json)。16条来源已标用，79组FAQ，24段Python/10段Shell静态检查及77项仓库测试通过。新稿只归档，无平台草稿/预检/提交；知乎A两篇只归档，每轮实际发布上限10篇。同次任务另行恢复12月12日下午只读状态回查，未重复发布；详见最新交接。以下较早记录保留历史时点。
+
+2026-12-12归档（该日05:00时点）：[22篇完整合稿](output/2026-12-12/articles.md)、[状态与交接](output/2026-12-12/STATUS.md)、[整批验收](output/2026-12-12/generation-validation.json)。16条来源已标用，83组FAQ，39段Python/22段Shell静态检查、77项仓库测试通过。本次仅生成，无平台草稿/预检/提交；知乎A两篇仅归档，每轮发布上限10篇。以下较早记录保留历史时点。
 
 新会话先读 [当前上下文](docs/START-HERE.md)、[完整写作标准](docs/CONTENT-STANDARD.md)、[已用标题台账](data/SOURCE-USAGE.md)。2026-12-07用户确认旧DOT写稿及发布任务已全部停用；后续仅本流程执行固定11账号，日程实态见config/automations.json。
 
