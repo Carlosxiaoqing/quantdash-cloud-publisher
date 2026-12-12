@@ -1,0 +1,104 @@
+{
+  "article_id": "2026-12-12_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "Python计算Sortino与Calmar：下行偏差口径、年化和零分母",
+  "source_key": "Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778",
+  "source_row": 102,
+  "source_sheet": "Sheet2",
+  "content_sha256": "3f708af779afec4cd6e4353f06ce4b56634fb4db995cadc327fee67ca5c554aa",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+  "edit_url": "https://editor.csdn.net/md?articleId=172311834",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP200且H1与批准标题一致，确认公开。",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T05:21:13.609362+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172311834",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_b/artifacts/remote-drafts/csdn-20261212050720-df00670b.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-12T05:15:01.676976+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-12T05:21:13.609362+00:00",
+    "remote_id": "172311834",
+    "edit_url": "https://editor.csdn.net/md?articleId=172311834",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172311834",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_b/artifacts/remote-drafts/csdn-20261212050720-df00670b.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-12_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "checked_at": "2026-12-12T05:21:13.609362+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 200,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "expected_title": "Python计算Sortino与Calmar：下行偏差口径、年化和零分母",
+      "html_titles": [
+        "Python计算Sortino与Calmar：下行偏差口径、年化和零分母-CSDN博客"
+      ],
+      "h1": [
+        "Python计算Sortino与Calmar：下行偏差口径、年化和零分母"
+      ],
+      "expected_title_in_visible_text": true,
+      "expected_title_in_h1": true,
+      "response_sha256": "3f9cd5824686f3ef3486b2d253e3468881190709020356ccaa3f6f0fab231415"
+    },
+    "verification": "live_public_page",
+    "detail": "公开页HTTP200且H1与批准标题一致，确认公开。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_b/artifacts/remote-drafts/csdn-20261212050720-df00670b.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172311834",
+      "edit_url": "https://editor.csdn.net/md?articleId=172311834",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "final_button_clicked": true,
+      "sha256": "8a861410152e0fc638b45cc0e8e29de8b626102251798a9bf9b019574f041b66",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_b/artifacts/pending/csdn-20261212050720-df00670b.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

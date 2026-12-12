@@ -1,0 +1,104 @@
+{
+  "article_id": "2026-12-12_1300_C_csdn",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "Python实现TRIX与MATRIX：三重EMA、交叉信号和预热审计",
+  "source_key": "Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845",
+  "source_row": 112,
+  "source_sheet": "Sheet2",
+  "content_sha256": "d1c79711881901a72b88ef21c09d78714d656206be0ffa846afebd6c9e4494ac",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+  "edit_url": "https://editor.csdn.net/md?articleId=172311897",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP200且H1与批准标题一致，确认公开。",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-12T05:22:15.455557+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-12_1300_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172311897",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c/artifacts/remote-drafts/csdn-20261212050910-3f8a6e3e.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-12T05:16:29.884689+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-12_1300_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-12T05:22:15.455557+00:00",
+    "remote_id": "172311897",
+    "edit_url": "https://editor.csdn.net/md?articleId=172311897",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172311897",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c/artifacts/remote-drafts/csdn-20261212050910-3f8a6e3e.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-12_1300_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+      "checked_at": "2026-12-12T05:22:15.455557+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 200,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+      "expected_title": "Python实现TRIX与MATRIX：三重EMA、交叉信号和预热审计",
+      "html_titles": [
+        "Python实现TRIX与MATRIX：三重EMA、交叉信号和预热审计-CSDN博客"
+      ],
+      "h1": [
+        "Python实现TRIX与MATRIX：三重EMA、交叉信号和预热审计"
+      ],
+      "expected_title_in_visible_text": true,
+      "expected_title_in_h1": true,
+      "response_sha256": "adc2fb66f9859ab444927bed046cb8c8239e4610c7e5e57575fedc8e49559364"
+    },
+    "verification": "live_public_page",
+    "detail": "公开页HTTP200且H1与批准标题一致，确认公开。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c/artifacts/remote-drafts/csdn-20261212050910-3f8a6e3e.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172311897",
+      "edit_url": "https://editor.csdn.net/md?articleId=172311897",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+      "final_button_clicked": true,
+      "sha256": "13994abdec3ab6e3975dcccee80cf48f1eeae3b97e841509f4c4f50793a1ecc0",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c/artifacts/pending/csdn-20261212050910-3f8a6e3e.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

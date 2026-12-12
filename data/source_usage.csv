@@ -71,10 +71,10 @@
 腾讯云,71,如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）,已使用,否,planned_or_generated,output/2026-12-11,2026-12-11_1500_B_tencent-cloud,tencent_b,published,腾讯云:a28d27f39908d7f01aba13980ba5355348d75d6d21ef9112551f83cad5146a03
 腾讯云,72,如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）,已使用,否,planned_or_generated,output/2026-12-11,2026-12-11_1500_C_tencent-cloud,tencent_c,published,腾讯云:38fc06663f5217bcb41ef585deb506bcd89d81cd22bf955d7ed4d419bd6529e9
 腾讯云,73,如何用 Python 回测唐奇安通道突破策略？（海龟交易思路与真实表现）,已使用,否,planned_or_generated,output/2026-12-11,2026-12-11_1500_D_tencent-cloud,tencent_d,published,腾讯云:e75684b81ff1a2707225228d37faa55fe1d094c0ab62518e118d5ce02b486e06
-腾讯云,74,如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_A_tencent-cloud,tencent_a,not_submitted,腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284
-腾讯云,75,如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_B_tencent-cloud,tencent_b,not_submitted,腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692
-腾讯云,76,如何用 Python 回测 RSI 超卖反弹策略？（RSI<30 买入的真实收益与陷阱）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_C_tencent-cloud,tencent_c,not_submitted,腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e
-腾讯云,77,如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_D_tencent-cloud,tencent_d,not_submitted,腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50
+腾讯云,74,如何用 Python 画 K 线图（蜡烛图）？（mplfinance + 均线 + 成交量）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_A_tencent-cloud,tencent_a,published,腾讯云:d4f54bab0dbafbc189b11efff4770493472b0bb4f670f705b15d2cb077747284
+腾讯云,75,如何用 Python 计算威廉指标 WR（%R）？（超买超卖判断，不用 TA-Lib）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_B_tencent-cloud,tencent_b,draft,腾讯云:baf7ffb13b5fc905b3d083c6087638401bcecceb3610090ff83441cb635fa692
+腾讯云,76,如何用 Python 回测 RSI 超卖反弹策略？（RSI<30 买入的真实收益与陷阱）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_C_tencent-cloud,tencent_c,published,腾讯云:57f63ba22f108c479b83b3a1e1ef6eec49316deed672ce2d0fcbfeba0a6c527e
+腾讯云,77,如何用 Python 做放量选股？（全市场扫描成交量突增的异动股）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_D_tencent-cloud,tencent_d,unknown,腾讯云:4258c5fbaaa45c7e84fbe272f3875b35d7096c7bef369805414bf85a094c2e50
 腾讯云,78,如何用 Python 计算 CCI 顺势指标？（超买超卖与背离，不用 TA-Lib）,同名禁选,否,same_title_already_used,,,,,腾讯云:29cc126f757f5fc9081552b0cdc94601b866f0d7cbfd976c3784a218c71a2bb8
 腾讯云,79,如何用 Python 筛选均线多头排列的股票？（MA5>MA10>MA20>MA60 全市场选股）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1500_A_tencent-cloud,tencent_a,not_submitted,腾讯云:92f0e482ee9b394eacee430df31d6a8d73c9519fc0e43ac0b328abea565a11f7
 腾讯云,80,如何用 Python 计算 KDJ 随机指标？（金叉死叉与超买超卖，不用 TA-Lib）,同名禁选,否,same_title_already_used,,,,,腾讯云:c951cf9303b9744b6dda9a378fce74afd31396a9200bdfbd976a73edc0dcdc9b
@@ -267,8 +267,8 @@ Sheet2,97,如何用 Python 把多只股票对齐成一张宽表？,已使用,否
 Sheet2,98,如何用 Python 计算BRAR 情绪指标（AR/BR）？,同名禁选,否,same_title_already_used,,,,,Sheet2:5d5291c26c24896a0a128f9c42aa9a8ae96f8f3678ead24ae1be97412f904541
 Sheet2,99,如何用 Python 回测海龟交易法则？,同名禁选,否,same_title_already_used,,,,,Sheet2:d567ff7a08a6b9e3714aa4f5273e6263b52e92563f6d3953627f0ffc35be115b
 Sheet2,100,如何用 Python 计算 VR 成交量变异率指标？,同名禁选,否,same_title_already_used,,,,,Sheet2:0d6c3cc8d774486e88d75a025cd59a021692882c089769d4fcebdd67e0c10e22
-Sheet2,101,如何用 Python 筛选连续上涨（N 连阳）的股票？,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_A_csdn;2026-12-12_1300_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692
-Sheet2,102,如何用 Python 计算索提诺比率和卡玛比率？,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_B_csdn;2026-12-12_1300_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778
+Sheet2,101,如何用 Python 筛选连续上涨（N 连阳）的股票？,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_A_csdn;2026-12-12_1300_A_zhihu,csdn_a;zhihu_a,published;account_paused,Sheet2:737abfa79e06823a67cf54356af232c7bacd9ecd85e16a2af18e6d71994a0692
+Sheet2,102,如何用 Python 计算索提诺比率和卡玛比率？,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_B_csdn;2026-12-12_1300_B_zhihu,csdn_b;zhihu_b,published;published,Sheet2:77a1d9bd394d3e63fea08ac99dbfa5d58777c5cc254d0007c1e8b7d37e5d5778
 Sheet2,103,如何用 Python 计算 DPO 去趋势价格振荡器？,同名禁选,否,same_title_already_used,,,,,Sheet2:5db8382de177bd7c1c1dab925bc48ea8c731438bb404513566390a9ee7c29689
 Sheet2,104,如何给 AlphaFeed 取数加本地缓存？（省额度、提速、离线复用）,同名禁选,否,same_title_already_used,,,,,Sheet2:ca8aca9ba3cb3004fec5e77216fa31a0a22e8f89eccd1806eb516c7ac55a9586
 Sheet2,105,如何用 Python 回测动量轮动策略？,同名禁选,否,same_title_already_used,,,,,Sheet2:7ed29eb0b95d5a022e3db871959511b418570a774c4914778a7a042846d93105
@@ -278,7 +278,7 @@ Sheet2,108,如何用 Python 计算 BBI 多空指标？,同名禁选,否,same_tit
 Sheet2,109,AlphaFeed K 线的时间字段怎么用？（timestamp / trade_date / trade_time）,同名禁选,否,same_title_already_used,,,,,Sheet2:e7b89044084ceb400e28ca8a4a720907f1e518c2635e213bbac70af6973ea98b
 Sheet2,110,如何用 Python 回测 KDJ 金叉死叉策略？,同名禁选,否,same_title_already_used,,,,,Sheet2:367e7645853d6f0e0165d8103d6ee0800b30291431439e77d4ad33e0e8dcf9b7
 Sheet2,111,如何用 Python 计算 DMA 平行线差指标？,同名禁选,否,same_title_already_used,,,,,Sheet2:1b37e6c6e77d3650d837a1b965b484f74b34a403257edcedcda1d43faba66256
-Sheet2,112,如何用 Python 计算 TRIX 三重指数平滑均线指标？,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_C_csdn;2026-12-12_1300_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845
+Sheet2,112,如何用 Python 计算 TRIX 三重指数平滑均线指标？,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_C_csdn;2026-12-12_1300_C_zhihu,csdn_c;zhihu_c,published;published,Sheet2:6deceedebe4c64a1086f542e249ac0a4edcdefcae76780ab366bd44f91b86845
 Sheet2,113,如何把 A 股行情高效存成 Parquet/Feather？,同名禁选,否,same_title_already_used,,,,,Sheet2:b14aaf5601e85ccf41302edc46461fc28601ec333ba1dba4a9b3fce86ae21bbc
 Sheet2,114,AlphaFeed 支持哪些 K 线周期？period参数怎么传？,同名禁选,否,same_title_already_used,,,,,Sheet2:3578024f6f6bbcbbff2ae0b7bca913a6021a63a176b6c5f6a23fea758f6cb835
 Sheet2,115,批量取数比循环单取快多少？用 AlphaFeed klines.batch给多股票取数提速,同名禁选,否,same_title_already_used,,,,,Sheet2:3bc3be34f9393b3cb6994681c1c8e0cbae2e6892c5b1f10ee2d0b433471cf3ca
@@ -295,7 +295,7 @@ Sheet2,125,如何用 Python 计算 PSY 心理线指标？（用上涨天数占�
 Sheet2,126,如何用 Python 做股价历史分位选股？（筛出处于历史低位的股票）,同名禁选,否,same_title_already_used,,,,,Sheet2:7051280e451f9c9f3645f5d82a276c657d034f4999a034afdade1eaeb5d5d7bd
 Sheet2,127,如何用 Python 分析股票的日历效应？（星期效应与月份效应，附数据挖掘陷阱）,同名禁选,否,same_title_already_used,,,,,Sheet2:98d09bd7d02b5f93230fd9696b5fbca241f695096a80cb705248644d2463abdf
 Sheet2,128,如何用 Python 回测定投策略（定期定额 DCA）？（和一次性买入对比）,同名禁选,否,same_title_already_used,,,,,Sheet2:3819cd975bb7254e242eaf73b18fb887788b3b54b7b0263390fb8526e31793f2
-Sheet2,129,如何用 Python 做乖离率（BIAS）选股？（全市场筛负乖离超跌股）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_D_csdn,csdn_d,not_submitted,Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de
+Sheet2,129,如何用 Python 做乖离率（BIAS）选股？（全市场筛负乖离超跌股）,已使用,否,planned_or_generated,output/2026-12-12,2026-12-12_1300_D_csdn,csdn_d,unknown,Sheet2:fb0227470fe8a50c780600e8f8f524ee4a71db5527a13935f52b068bf2fcb1de
 Sheet2,130,如何用 Python 分析股票收益率分布？（偏度、峰度与“尖峰厚尾“）,同名禁选,否,same_title_already_used,,,,,Sheet2:22e37be61e912d43c7c8292f9105cb9e0e84f3deaae394f03885e20a0d84ae1f
 Sheet2,131,如何用 Python 做低波动率选股？（全市场按年化波动率排名筛低波股）,同名禁选,否,same_title_already_used,,,,,Sheet2:ae7a36aabf5deed9379606486813367a25c26b71e8b882dec4771753271a9625
 Sheet2,132,如何用 Python 回测 MACD 金叉死叉策略？（真实收益与频繁交易的代价）,同名禁选,否,same_title_already_used,,,,,Sheet2:4e1f2ef196202045377a6923352afe550393b0dbdff5d4c8fa25fb5dd9a342ed

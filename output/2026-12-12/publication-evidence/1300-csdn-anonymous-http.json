@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "article_id": "2026-12-12_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "checked_at": "2026-12-12T05:21:13.609362+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 200,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172311834",
+      "expected_title": "Python计算Sortino与Calmar：下行偏差口径、年化和零分母",
+      "html_titles": [
+        "Python计算Sortino与Calmar：下行偏差口径、年化和零分母-CSDN博客"
+      ],
+      "h1": [
+        "Python计算Sortino与Calmar：下行偏差口径、年化和零分母"
+      ],
+      "expected_title_in_visible_text": true,
+      "expected_title_in_h1": true,
+      "response_sha256": "3f9cd5824686f3ef3486b2d253e3468881190709020356ccaa3f6f0fab231415"
+    },
+    {
+      "article_id": "2026-12-12_1300_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172311897",
+      "checked_at": "2026-12-12T05:21:14.403543+00:00",
+      "verification": "anonymous_http_readonly",
+      "error": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    }
+  ]
+}

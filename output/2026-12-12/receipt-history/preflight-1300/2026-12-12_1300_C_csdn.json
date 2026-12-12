@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-12_1300_C_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "172311897",
+    "edit_url": "https://editor.csdn.net/md/?articleId=172311897",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "对收盘价连续做三次EMA，再对第三层序列计算百分比变化率，即为TRIX；MATRIX是它的m期简单均线。实现必须同时公布EMA初值、信号线口径和预热规则，交叉只是一项历史形态观察。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c/artifacts/browser/csdn-20261212050910-3f8a6e3e-publish-preflight-20261212T050949Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c/artifacts/remote-drafts/csdn-20261212050910-3f8a6e3e.json",
+    "sha256": "13994abdec3ab6e3975dcccee80cf48f1eeae3b97e841509f4c4f50793a1ecc0",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-12/13-00/csdn_c",
+  "revision_id": null,
+  "checked_at": "2026-12-12T05:09:50.299488+00:00"
+}
