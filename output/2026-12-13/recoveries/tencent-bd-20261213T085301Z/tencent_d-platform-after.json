@@ -1,0 +1,922 @@
+{
+  "account_id": "tencent_d",
+  "checked_at": "2026-12-13T08:59:00.154082+00:00",
+  "read_only": true,
+  "drafts_complete": true,
+  "draft_total": 5,
+  "draft_records": [
+    {
+      "id": 356593,
+      "articleId": 0,
+      "title": "LangChain 工具调用接入 A 股行情：使用 QuantDash 封装查询函数",
+      "writeTime": 1796251671,
+      "updateTime": 1796251671
+    },
+    {
+      "id": 355015,
+      "articleId": 0,
+      "title": "A 股免费数据怎么选？Baostock 与 efinance 的取数差异",
+      "writeTime": 1796044567,
+      "updateTime": 1796044567
+    },
+    {
+      "id": 355010,
+      "articleId": 0,
+      "title": "universes 取美股、港股报 PermissionError？A 股、ETF 与美港股标的池的取数边界",
+      "writeTime": 1796044409,
+      "updateTime": 1796044409
+    },
+    {
+      "id": 354402,
+      "articleId": 0,
+      "title": "自选股行情看板怎么做：Streamlit 取数、展示与限频处理",
+      "writeTime": 1795994959,
+      "updateTime": 1795994959
+    },
+    {
+      "id": 354148,
+      "articleId": 0,
+      "title": "给 Dify / Coze Agent 配一个查 A 股行情的工具：后端、注册与核对",
+      "writeTime": 1795906774,
+      "updateTime": 1795906792
+    }
+  ],
+  "creator_inventory_complete": true,
+  "creator_total": 83,
+  "creator_records": [
+    {
+      "articleId": 2809703,
+      "title": "Python全市场RSI超卖筛选：批量日线、Wilder口径与异常清单",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797152212
+    },
+    {
+      "articleId": 2809652,
+      "title": "Python实现ATR吊灯止损：单调抬线、金叉入场与次日退出回测",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797145873
+    },
+    {
+      "articleId": 2809193,
+      "title": "网页取数与行情SDK怎么选：字段契约、限频和失败审计",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-12 15:16:07",
+        "createTime": "2026-12-12 15:15:27",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1797059727
+    },
+    {
+      "articleId": 2808491,
+      "title": "Python回测唐奇安20/10突破：排除当日通道、下一开盘与历史对照",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796973075
+    },
+    {
+      "articleId": 2808397,
+      "title": "Python回测定期定额DCA：每20条观察投入1000元与一次性买入对照",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796966419
+    },
+    {
+      "articleId": 2807500,
+      "title": "Python回测肯特纳通道突破：EMA、Wilder ATR与下一开盘成交",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796886870
+    },
+    {
+      "articleId": 2807350,
+      "title": "统一沪深京港美证券代码：格式转换与标的身份验证分开做",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-10 13:18:37",
+        "createTime": "2026-12-10 13:18:17",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796879897
+    },
+    {
+      "articleId": 2806513,
+      "title": "Python 自动识别支撑与压力：局部极值、价格聚类和成交量分箱",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796800777
+    },
+    {
+      "articleId": 2806335,
+      "title": "DMA平行线差怎样计算：10/50/10参数、零轴和交叉分开判断",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796793598
+    },
+    {
+      "articleId": 2805346,
+      "title": "K线 OHLCV 的字段与单位：成交均价和复权怎样正确核对",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-08 15:16:02",
+        "createTime": "2026-12-08 15:15:57",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796714157
+    },
+    {
+      "articleId": 2805157,
+      "title": "为行情取数增加本地 Parquet 缓存：键、有效期与批量一致性",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796707171
+    },
+    {
+      "articleId": 2804530,
+      "title": "用 Python 回测简化海龟系统：唐奇安突破、ATR 头寸与分批加仓",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-07 18:55:44",
+        "createTime": "2026-12-07 18:55:00",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796640900
+    },
+    {
+      "articleId": 2804115,
+      "title": "从 Tushare 迁移交易型行情：日线、快照与盘口接口对照",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796623938
+    },
+    {
+      "articleId": 2803400,
+      "title": "通达信行情接口能代替付费数据源吗？从 pytdx 试跑到生产验收",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-06 15:29:16",
+        "createTime": "2026-12-06 15:28:48",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796542128
+    },
+    {
+      "articleId": 2802966,
+      "title": "盘中放量怎么扫：用全 A 快照和交易时间折算量比",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796461301
+    },
+    {
+      "articleId": 2796756,
+      "title": "Python 实现 A 股自选股到价提醒：轮询、去重与群机器人推送",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795932693
+    },
+    {
+      "articleId": 2796331,
+      "title": "把行情查询函数交给别人用：Gradio 股票查询页的搭建与访问边界",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795854558
+    },
+    {
+      "articleId": 2763270,
+      "title": "Pandas 如何按照股票代码拆分行情数据？构建可校验的多股票研究流程",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1792241433
+    },
+    {
+      "articleId": 2762070,
+      "title": "复权数据准备最容易踩的坑：回测收益看起来正确，实际价格口径却变了",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1792070380
+    },
+    {
+      "articleId": 2762058,
+      "title": "实时选股最危险的故障，是程序一直在运行，策略却拿着过期行情做决定",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1792069552
+    },
+    {
+      "articleId": 2762049,
+      "title": "股票数据没有缺行，复权之后的价格为什么还是不对？",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1792069180
+    },
+    {
+      "articleId": 2760532,
+      "title": "前复权回测为什么一到实盘就对不上？问题可能出在未来数据和成交时点",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1791898539
+    },
+    {
+      "articleId": 2760527,
+      "title": "A股、美股和港股的复权数据怎么统一？别让价格口径拖垮跨市场回测",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1791897882
+    },
+    {
+      "articleId": 2758902,
+      "title": "从 A 股扩展到港美股，分钟 K 线批量接口不该塞满 if-else",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1791718920
+    },
+    {
+      "articleId": 2758898,
+      "title": "跨市场量化选股为什么不能只维护一份股票列表？从代码映射到统一行情数据层",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1791717869
+    },
+    {
+      "articleId": 2758884,
+      "title": "全市场 A 股实时行情越拉越慢？问题可能出在采集链路的设计上",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1791716610
+    },
+    {
+      "articleId": 2750271,
+      "title": "实时行情不是为了看盘：量化策略从信号到执行为什么离不开实时数据",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1790204890
+    },
+    {
+      "articleId": 2750258,
+      "title": "Python 如何获取股票 1 分钟 K 线：解决盘中数据与历史回测数据衔接问题",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1790204383
+    },
+    {
+      "articleId": 2750156,
+      "title": "回测收益很好，实盘却对不上：股票数据源可靠性到底怎么判断？",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1790167584
+    },
+    {
+      "articleId": 2750150,
+      "title": "Python 股票数据转 DataFrame 的工程化实践：回测、复权和实盘为什么总会出现数据不一致",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1790166782
+    },
+    {
+      "articleId": 2748664,
+      "title": "量化回测前的数据质量检查：如何建立一套可复用的数据验证流程",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1790031446
+    },
+    {
+      "articleId": 2747151,
+      "title": "回测与实盘数据不一致怎么办：我为什么让量化 API 直接进入 Pandas",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789860328
+    },
+    {
+      "articleId": 2747148,
+      "title": "A股、美股、港股数据如何统一？股票代码格式设计的工程实践",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789859858
+    },
+    {
+      "articleId": 2746797,
+      "title": "如何用 Python 获取股票五档盘口：从单只股票到批量盘口采集的工程实践",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789776237
+    },
+    {
+      "articleId": 2746789,
+      "title": "Python 获取股票实时行情后，如何避免实盘与回测数据不一致",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789775040
+    },
+    {
+      "articleId": 2745232,
+      "title": "五档盘口数据怎么接入 Python 量化系统？从原始数组到可分析 DataFrame",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789599446
+    },
+    {
+      "articleId": 2745227,
+      "title": "Python 如何统一获取 A 股、美股、港股历史 K 线？我的量化数据接口实践",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789598421
+    },
+    {
+      "articleId": 2744395,
+      "title": "量化系统里行情数据怎么分层？我把实时行情、五档和 K 线重新设计了一遍",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789513003
+    },
+    {
+      "articleId": 2744391,
+      "title": "量化策略临时选股时，我为什么坚持先确定股票池再请求行情",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789512531
+    },
+    {
+      "articleId": 2742649,
+      "title": "回测与实盘数据不一致怎么办？我从时间、复权和数据口径三个层面排查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789341251
+    },
+    {
+      "articleId": 2742646,
+      "title": "回测和实盘数据不一致怎么办？我从复权和时间区间查询踩过的坑说起",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789340811
+    },
+    {
+      "articleId": 2742539,
+      "title": "从 A 股到美股港股：为什么量化系统离不开统一的实时行情 API",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789291027
+    },
+    {
+      "articleId": 2742453,
+      "title": "回测与实盘数据不一致怎么办？我从复权价格踩坑中总结了一套数据工程方法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789281659
+    },
+    {
+      "articleId": 2742441,
+      "title": "别让坏K线进入回测：我在量化数据管道里建立的断层检测机制",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789279021
+    },
+    {
+      "articleId": 2741974,
+      "title": "真正上线以后，我最担心的不是 API 报错，而是少返回一只股票",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789175646
+    },
+    {
+      "articleId": 2741856,
+      "title": "回测与实盘数据不一致怎么办？我从前复权和后复权入手重构量化数据管道",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789130329
+    },
+    {
+      "articleId": 2741850,
+      "title": "量化数据 API 选型 Checklist：别只看数据覆盖率，我更关注这 8 个工程指标",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1789129430
+    },
+    {
+      "articleId": 2740460,
+      "title": "量化研究中如何处理数据缺口：真正难的不是补数据，而是统一时间轴",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788995830
+    },
+    {
+      "articleId": 2740456,
+      "title": "五档盘口数据对量化交易有什么价值：量化策略为什么总是买贵卖便宜",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788995440
+    },
+    {
+      "articleId": 2740338,
+      "title": "五档盘口接入量化系统最容易踩的坑：我为什么不再用爬虫抓盘口",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788960713
+    },
+    {
+      "articleId": 2739588,
+      "title": "量化OHLCV 数据进入策略前要检查价格关系",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788911004
+    },
+    {
+      "articleId": 2739585,
+      "title": "量化交易行情 API 如何进入量化研究流程：从原始数据到可计算 DataFrame",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788910532
+    },
+    {
+      "articleId": 2739447,
+      "title": "量化开发到底该自己爬股票数据，还是直接用数据 API？我从架构角度重新算了一笔账",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788872342
+    },
+    {
+      "articleId": 2739427,
+      "title": "量化数据源怎么选？我踩过一次回测与实盘不一致的坑后，重新理解了稳定性、实时性和完整性",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788870943
+    },
+    {
+      "articleId": 2738744,
+      "title": "分钟数据越存越多怎么办？我的量化数据长期存储与增量更新方案",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788787451
+    },
+    {
+      "articleId": 2738731,
+      "title": "盘中1000只股票到底慢在哪里？我的5分钟K线策略性能排查实录",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788785804
+    },
+    {
+      "articleId": 2737755,
+      "title": "我如何给 A 股、美股、港股数据做统一质检：从单只股票到批量数据管道",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788589250
+    },
+    {
+      "articleId": 2737675,
+      "title": "为什么我的回测结果总和实盘对不上？我从复权数据开始排查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788572481
+    },
+    {
+      "articleId": 2737666,
+      "title": "回测收益突然变了？我如何排查批量 K 线与复权数据问题",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788571565
+    },
+    {
+      "articleId": 2736990,
+      "title": "Python 量化数据工程实践：如何正确处理 A 股、美股、港股的复权价格",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788475702
+    },
+    {
+      "articleId": 2736118,
+      "title": "股票历史数据为什么会出现缺失？别急着补数据，我先检查是不是复权口径出了问题",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788351645
+    },
+    {
+      "articleId": 2735542,
+      "title": "A股、美股、港股数据怎么统一？我踩过代码格式和数据口径的坑",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788304649
+    },
+    {
+      "articleId": 2735490,
+      "title": "回测与实盘数据不一致怎么办？我从数据工程事故中总结出的 API 选型原则",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788267881
+    },
+    {
+      "articleId": 2734931,
+      "title": "回测收益为什么会被“复权”悄悄改变？我用一次数据排查搞清楚了",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788218038
+    },
+    {
+      "articleId": 2734928,
+      "title": "复权数据为什么会让量化回测失真？我用一个真实排坑过程搞懂了",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788217590
+    },
+    {
+      "articleId": 2734862,
+      "title": "量化交易为什么总在实盘阶段出问题？我从分钟K线和盘口数据踩过的坑",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788181239
+    },
+    {
+      "articleId": 2734384,
+      "title": "回测和实盘为什么总对不上？从 K 线时间、复权到数据接口统一排查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788132669
+    },
+    {
+      "articleId": 2734287,
+      "title": "回测数据正常、实盘却出问题：我如何处理量化 API 超时造成的数据不一致",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788081406
+    },
+    {
+      "articleId": 2734248,
+      "title": "A股、美股、港股量化数据 API 怎么选？我最看重的其实是数据口径统一",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788073240
+    },
+    {
+      "articleId": 2734174,
+      "title": "从“数据缝合怪”到统一数据基座——量化数据API的多市场能力拆解",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1788058188
+    },
+    {
+      "articleId": 2733903,
+      "title": "300只股票日线数据多久能拿完？我从一次回测数据事故开始重新设计API Benchmark",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787970931
+    },
+    {
+      "articleId": 2733847,
+      "title": "美股盘前盘后行情怎么接入 Python 量化系统？我把数据验证拆成了 4 步",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787967557
+    },
+    {
+      "articleId": 2733263,
+      "title": "从15行到1行：我重新设计了A股全市场实时行情扫描",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787874380
+    },
+    {
+      "articleId": 2732675,
+      "title": "当股票发生代码变更（如吸收合并）时，如何保证回测数据前后拼接不断层？",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787788661
+    },
+    {
+      "articleId": 2731389,
+      "title": "回测与实盘数据不一致？一场除权除息让我重新理解了复权的工程本质",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787610944
+    },
+    {
+      "articleId": 2730795,
+      "title": "港股通与A股数据合并回测的“交易日历陷阱”——一次因假期错配导致的未来函数排查纪实",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787529278
+    },
+    {
+      "articleId": 2730658,
+      "title": "回测年化30%，实盘却亏钱？——量化回测与实盘数据不一致的工程真相",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1787465447
+    },
+    {
+      "articleId": 2725226,
+      "title": "跨市场量化盘后清洗管道设计：服务器端复权对齐与标准化数据落地实践",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1786574190
+    },
+    {
+      "articleId": 2724434,
+      "title": "盘中指数异动归因与成分股极速拉取：基于 Python 的多市场分时与盘口抓取实战",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1786491345
+    },
+    {
+      "articleId": 2723736,
+      "title": "多市场高频量化架构实践：基于 Python 获取与处理跨国市场分钟级盘口与 K 线数据",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1786401986
+    },
+    {
+      "articleId": 2723181,
+      "title": "实时行情与多盘口数据分析：轻量级 Python 量化架构实践",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1786316256
+    },
+    {
+      "articleId": 2723048,
+      "title": "解决量化数据管道中的 CSV 前导零丢失：从 Pandas 类型转换到零拷贝数据源架构",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1786250778
+    },
+    {
+      "articleId": 2723046,
+      "title": "高并发量化数据管道构建：基于 QuantDash batch 的多市场 K 线批量拉取与内存优化",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1786250324
+    }
+  ],
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/user/notify/unread"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/getAds"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/rb/config"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getClientUserInfo"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/confighub/ads/get-multi-creative-recommend"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/api/reportEvent"
+    }
+  ]
+}

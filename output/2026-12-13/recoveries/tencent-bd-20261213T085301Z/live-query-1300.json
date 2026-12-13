@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "slot": "13:00",
+  "records": [
+    {
+      "article_id": "2026-12-13_1300_B_tencent-cloud",
+      "account_id": "tencent_b",
+      "platform": "tencent-cloud",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-13T08:57:26.887151+00:00",
+      "remote_id": "362633",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362633",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2809701",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "362633",
+        "public_url": "https://cloud.tencent.com/developer/article/2809701",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261213050800-3fc29a6f.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2809701",
+        "remote_id": "2809701",
+        "verification": "live_adapter_check"
+      }
+    },
+    {
+      "article_id": "2026-12-13_1300_D_tencent-cloud",
+      "account_id": "tencent_d",
+      "platform": "tencent-cloud",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-13T08:57:33.295315+00:00",
+      "remote_id": "362635",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362635",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2809703",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "362635",
+        "public_url": "https://cloud.tencent.com/developer/article/2809703",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261213051203-d8ce7de7.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2809703",
+        "remote_id": "2809703",
+        "verification": "live_adapter_check"
+      }
+    }
+  ]
+}

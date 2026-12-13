@@ -1,0 +1,62 @@
+{
+  "recovery_id": "tencent-bd-20261213T085301Z",
+  "date": "2026-12-13",
+  "authorized_article_ids": [
+    "2026-12-13_1300_B_tencent-cloud",
+    "2026-12-13_1500_B_tencent-cloud",
+    "2026-12-13_1300_D_tencent-cloud"
+  ],
+  "approved_content_hashes": {
+    "2026-12-13_1300_B_tencent-cloud": "8758bd2c2f992d90d7f6d209209598454e0c775f6bc6c25c314da488c40b4ea6",
+    "2026-12-13_1300_D_tencent-cloud": "24cfa5481fff5be2df6020be7a570676c0ffdaf33d43c1f01e3a5c0d368a91e2",
+    "2026-12-13_1500_B_tencent-cloud": "73f9c2d3898201eb30d90df709288a49ce0924136d849d9a06ba27000127e10a"
+  },
+  "publication_authorized": true,
+  "status": "committing",
+  "authorized_by": "用户于2026-12-13明确要求修复脚本、同步服务器并补发前述B两篇与D午间缺稿；不重投已有最终提交标记的CSDN稿。",
+  "created_at": "2026-12-13T08:53:01.532672+00:00",
+  "production_enabled": false,
+  "protected_other_final_receipts_sha256": {
+    "output/2026-12-13/final-receipts/2026-12-13_1300_D_csdn.json": "7ef55909acc88d3739a72a33144d23ad4ee3bf56573df162b9ea246d5f0db5b2",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_A_csdn.json": "424692fee3b4e3f17939752695d2caa76383a38d1ebf1bd4973408fc2416f968",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_C_tencent-cloud.json": "6e5cdb0c57692eb0fce0b1ec934b0afcb504846b75c7c7ced41bf2f2ee57f084",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_B_zhihu.json": "fff314b1fbdb3add1892f80cabc240923c9a3daacc6a8f5f307d88ef46ea76ac",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_C_zhihu.json": "c15b0fdf4f26d9f279b1f144dfebd1471de20b9b47bee1f369e3a7f0f1cbbe70",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_A_csdn.json": "2e05e2b99f49c40c9a5228ba78fbb3307eadcf8de3450743ef3c469eedb4b0fd",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_C_zhihu.json": "68bcec609863db271d0d9b95efd7ecbe46f8786206e4287da8d393809ba11407",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_A_zhihu.json": "6a4cb213401e4d185eb9d3b2675ced6403788aecb2e2884f815c1b613fa4555a",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_B_csdn.json": "7ffebce2e08699c28091a4ad41d1ce5c7eff1c563aceec4504237580a7223606",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_D_tencent-cloud.json": "b5cfc304c39fbc3927d644645896c155f23b6135b4fc4922b01e5cd0533af279",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_B_zhihu.json": "301eff4897456d921f59e1f6b648bd32b1351213ce103c741a8c744c6bf25a6c",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_C_tencent-cloud.json": "81f65cdd17932facae43813c33d97770e186de82a8a45d5030232c7dc312bd33",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_A_tencent-cloud.json": "82c22d272de63d00193d3a916ca3404562c3e2db72f4c53ccfe92aa78e882246",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_A_zhihu.json": "acd66c2eb3a7581bc8d90fcd3654604bb999d1760c95744377d688034e6e114c",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_C_csdn.json": "d015f3bc2d4681aff59459aa620d2792c8cd0359119718ba0d2f315cc28209f5",
+    "output/2026-12-13/final-receipts/2026-12-13_1300_B_csdn.json": "4f3863ae02f366c6108cb32d07029fd7a24407621b26f9d3f0e3de544eaabe93",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_A_tencent-cloud.json": "54449fb485e03cbd2a883b24edfc6e1605cd33dcbcf313dc06cc3b113cca266e",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_D_csdn.json": "3e963567c1b6b49176ccbedbd5eec01a19ae340650f1b62d92d5be8a721b5fa9",
+    "output/2026-12-13/final-receipts/2026-12-13_1500_C_csdn.json": "0b83a2f376674695c2b5910b46ef8bda1f29d70184747f5c4d326bfd5bfc1a4e"
+  },
+  "baseline_sha256": {
+    "output/2026-12-13/plan.json": "dc625cf71347cc435863ae54b49ec996e11fa754e3408472b86e718d838363b8",
+    "output/2026-12-13/inputs.json": "6fb8b2de3aebc94347da8e8632e5fd5e065e15f1c70dc808374d72a862af5a45",
+    "output/2026-12-13/articles.json": "44b8df6cacf04d8feb09a23e9cb4162e8be7d6fc5b3f2f1779cf67ba5d28e04b",
+    "output/2026-12-13/articles.md": "ac433b5cbb42be59e5fd61df74ad064381fc58d56b09d3cd4d92451984c6f2dc",
+    "output/2026-12-13/quality-review.json": "4f8a628c23250960dc9e4347aa49eb7b8a385c42a33d71f4cc13f377047c5568",
+    "output/2026-12-13/validated.json": "10091c7abf4899ab2d4573f163be30542958bd38289eee83a8c41e2ffb53d6d4",
+    "config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+  },
+  "preflight_statuses": {
+    "2026-12-13_1300_B_tencent-cloud": "ready_to_publish",
+    "2026-12-13_1500_B_tencent-cloud": "ready_to_publish",
+    "2026-12-13_1300_D_tencent-cloud": "ready_to_publish"
+  },
+  "commit_selected_article_ids": [
+    "2026-12-13_1300_B_tencent-cloud",
+    "2026-12-13_1500_B_tencent-cloud",
+    "2026-12-13_1300_D_tencent-cloud"
+  ],
+  "excluded_query_only_article_ids": []
+}

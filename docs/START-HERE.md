@@ -2,6 +2,14 @@
 
 更新：2026-12-13，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新修复及恢复：2026-12-13腾讯云B/D三篇
+
+修复与部署说明见[TENCENT-MARKDOWN-MODE-FIX-2026-12-13.md](TENCENT-MARKDOWN-MODE-FIX-2026-12-13.md)。
+
+用户明确要求修复脚本、同步服务器并补发。模式准备步骤现需确认唯一可写Markdown模型，空白页只切换一次；原正文写入/回读校验不变，84项测试通过，已备份部署。先完整核对B 2草稿/95文章、D 5草稿/82文章无匹配，再恢复原ID/原稿。三篇真实回查：{"published": 3}；全天最新：{"published": 14, "account_paused": 2, "unknown": 6}。逐篇链接、原错误备份及授权消费记录见 `output/2026-12-13/recoveries/tencent-bd-20261213T085301Z/RESULT.md`、result.json及全天PUBLICATION-RESULT.md。其余19篇最终收据及原稿不变。
+
+本次授权已消费，不可再重复使用。剩余CSDN六篇已有最终提交标记，HTTP521公开结果未知，只查不重投；知乎A两篇仍暂停。production_enabled=false，原Excel/原稿/quality-review/账号暂停不变，无DOT、旧生成器、付费模型或日程变更。下文“未补发/未部署”等说明属于本次新授权之前的历史观察。
+
 ## 最新排查：腾讯云B两篇和D午间缺稿（2026-12-13）
 
 三篇完整稿已生成，但均在正文写入前等待Markdown编辑器就绪45秒失败，未走到保存草稿。当前只读完整草稿列表（B 2/2、D 5/5）均无目标缺稿标题；D下午ATR稿独立公开。部署代码存在“切换按钮未就绪时跳过切换、通用富文本body却被判就绪”的缺口，隔离控制流验证成立；当前B/D均能只读切换，历史具体触发原因没有页面快照，未完全复现，不宣称已根治。详见[诊断报告](TENCENT-BD-DIAGNOSIS-2026-12-13.md)及evidence/tencent-editor-investigation-2026-12-13/。

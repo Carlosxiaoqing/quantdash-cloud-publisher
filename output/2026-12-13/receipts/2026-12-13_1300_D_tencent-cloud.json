@@ -1,7 +1,15 @@
 {
   "article_id": "2026-12-13_1300_D_tencent-cloud",
-  "status": "failed_or_unknown",
-  "exit_code": 1,
-  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/create-draft.stderr\n",
-  "checked_at": "2026-12-13T05:12:53.496515+00:00"
+  "status": "published",
+  "result": {
+    "status": "published",
+    "remote_id": "2809703",
+    "public_url": "https://cloud.tencent.com/developer/article/2809703",
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261213051203-d8ce7de7.json",
+    "missing_tags": [],
+    "missing_topics": []
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d",
+  "revision_id": null,
+  "checked_at": "2026-12-13T08:57:03.272703+00:00"
 }
