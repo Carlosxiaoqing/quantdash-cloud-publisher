@@ -2,6 +2,12 @@
 
 更新：2026-12-13，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新排查：腾讯云B两篇和D午间缺稿（2026-12-13）
+
+三篇完整稿已生成，但均在正文写入前等待Markdown编辑器就绪45秒失败，未走到保存草稿。当前只读完整草稿列表（B 2/2、D 5/5）均无目标缺稿标题；D下午ATR稿独立公开。部署代码存在“切换按钮未就绪时跳过切换、通用富文本body却被判就绪”的缺口，隔离控制流验证成立；当前B/D均能只读切换，历史具体触发原因没有页面快照，未完全复现，不宣称已根治。详见[诊断报告](TENCENT-BD-DIAGNOSIS-2026-12-13.md)及evidence/tencent-editor-investigation-2026-12-13/。
+
+此次没有写入、保存、提交、补发或部署修改；22份历史最终收据不改，三篇继续保留创建未知，只读列表无匹配不作为自动重投授权。production_enabled=false及知乎A暂停不变。
+
 ## 最新发布：2026-12-13 15:00轮与全天汇总
 
 下午实际统计：{"published": 6, "account_paused": 1, "unknown": 4}；全天：{"published": 11, "account_paused": 2, "unknown": 9}。两轮均已执行并独立只读回查，最终按钮标记共17篇；逐篇ID、账号、哈希、链接、状态与真实错误见 `output/2026-12-13/PUBLICATION-RESULT.md`、两份分轮报告、publication-result.json和final-receipts。下面午间“15:00尚未执行”属于当时记录，由本节覆盖。

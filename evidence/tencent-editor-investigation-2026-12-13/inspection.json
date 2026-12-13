@@ -1,0 +1,298 @@
+{
+  "checked_at": "2026-12-13T07:53:06.561469+00:00",
+  "read_only": true,
+  "adapter_sha256": "4581d3052822d3c92013e51991246f40c2f88a5049e706bf98c95989e1aa663e",
+  "functions": [
+    {
+      "name": "create_draft",
+      "line": 218,
+      "source": "def create_draft(self, article: ArticleDraft) -> RemoteDraft:\n        if article.article_type != \"original\":\n            raise ValueError(\"Tencent Cloud supports original articles only\")\n        if len(article.summary) > 200:\n            raise ValueError(\"Tencent Cloud summary must not exceed 200 characters\")\n        require_calibrated_selectors(\n            self.config, (\"title\", \"body\", \"save_draft\", \"draft_box\")\n        )\n        with self._open_page() as page:\n            page.goto(self.config.editor_url, wait_until=\"domcontentloaded\")\n            self._ensure_logged_in(page)\n            self._prepare_markdown_editor(page)\n            self._wait_visible(page, \"title\").fill(article.title)\n            self._set_editor_body(page, article.body_markdown)\n            self._verify_existing_editor_content(page, article)\n\n            draft_responses: list[dict[str, Any]] = []\n\n            def remember_draft_response(response: Any) -> None:\n                if not _is_tencent_draft_api_url(\n                    response.url, self.config.draft_api_path\n                ):\n                    return\n                try:\n                    payload = response.json()\n                except Exception:\n                    return\n                if isinstance(payload, dict):\n                    draft_responses.append(payload)\n\n            page.on(\"response\", remember_draft_response)\n            self._wait_visible(page, \"save_draft\").click()\n            deadline = time.monotonic() + 20\n            draft_id = \"\"\n            while time.monotonic() < deadline:\n                for response in reversed(draft_responses):\n                    draft_id = _extract_identifier(\n                        response, (\"draftId\", \"draft_id\")\n                    )\n                    if draft_id:\n                        break\n                if draft_id:\n                    break\n                page.wait_for_timeout(200)\n            if not draft_id:\n                diagnostic = self._capture_elements(\n                    page, \"tencent-cloud-draft-save-unconfirmed\"\n                )\n                raise RuntimeError(\n                    \"Tencent Cloud draft save did not return draftId; \"\n                    f\"diagnostic={diagnostic}\"\n                )\n            edit_url = self.config.draft_url_template.format(\n                remote_id=draft_id\n            )\n            _validate_tencent_cloud_edit_url(edit_url)\n            self.artifacts_dir.mkdir(parents=True, exist_ok=True)\n            page.screenshot(\n                path=str(\n                    self.artifacts_dir\n                    / (\n                        f\"{article.job_id}-tencent-cloud-draft-\"\n                        f\"{_timestamp()}.png\"\n                    )\n                ),\n                full_page=True,\n            )\n            return RemoteDraft(\n                remote_id=draft_id,\n                edit_url=edit_url,\n                status=\"draft\",\n            )"
+    },
+    {
+      "name": "_ensure_legacy_editor",
+      "line": 291,
+      "source": "def _ensure_legacy_editor(self, page: Any) -> None:\n        \"\"\"Use the supported old-editor switch before filling a blank compose page.\"\"\"\n        new_title = page.locator(\"textarea.cdc-article-editor__title-input:visible\")\n        new_body = page.locator(\".cm-content[contenteditable=true]:visible\")\n\n        def old_ready() -> bool:\n            return (\n                new_title.count() == 0\n                and self._maybe_first_visible(page, \"title\") is not None\n                and self._maybe_first_visible(page, \"save_draft\") is not None\n            )\n\n        deadline = time.monotonic() + 14\n        while time.monotonic() < deadline:\n            if old_ready():\n                return\n            if new_title.count() == 1 and new_body.count() > 0:\n                break\n            page.wait_for_timeout(200)\n        else:\n            raise RuntimeError(\"Tencent Cloud could not identify the old or new editor\")\n\n        location = urlparse(page.url)\n        if (\n            location.scheme != \"https\"\n            or location.hostname != \"cloud.tencent.com\"\n            or location.path.rstrip(\"/\") != \"/developer/article/write-new\"\n            or location.query\n            or new_title.input_value(timeout=2500).strip()\n            or new_body.count() != 1\n            or new_body.inner_text(timeout=2500).strip()\n        ):\n            raise RuntimeError(\"Tencent Cloud refused to switch a non-blank or unverified editor\")\n\n        # The control itself can be the text-bearing div rather than a child.\n        switch = page.locator(\"div.header-btn:visible\").filter(\n            has_text=re.compile(r\"^\\s*使用旧版编辑器\\s*$\")\n        )\n        if switch.count() != 1:\n            raise RuntimeError(\"Tencent Cloud new editor did not expose one old-editor switch\")\n        switch.click(timeout=5000)\n        modal = page.locator(\".cdc-modal__inner:visible\").filter(\n            has=page.get_by_text(\"切换旧版编辑器\", exact=True)\n        )\n        modal.wait_for(state=\"visible\", timeout=7000)\n        option = modal.locator('input[type=\"radio\"][value=\"仅切换旧版编辑器\"]')\n        if option.count() != 1:\n            raise RuntimeError(\"Tencent Cloud old-editor dialog changed; no preference submitted\")\n        if not option.is_checked(timeout=2500):\n            modal.get_by_text(\"仅切换旧版编辑器\", exact=True).click(timeout=3500)\n        if not option.is_checked(timeout=2500):\n            raise RuntimeError(\"Tencent Cloud could not confirm the switch-only choice\")\n        modal.get_by_role(\"button\", name=\"确认\", exact=True).click(timeout=5000)\n\n        deadline = time.monotonic() + 14\n        while time.monotonic() < deadline:\n            if old_ready():\n                return\n            page.wait_for_timeout(200)\n        raise RuntimeError(\"Tencent Cloud did not reach the old editor after its supported switch\")"
+    },
+    {
+      "name": "_prepare_markdown_editor",
+      "line": 352,
+      "source": "def _prepare_markdown_editor(self, page: Any) -> None:\n        self._ensure_legacy_editor(page)\n        switch = page.get_by_text(\"切换到Markdown编辑器\", exact=True)\n        if switch.count() and switch.first.is_visible():\n            switch.first.click()\n        self._wait_visible(page, \"body\", timeout=15000)"
+    },
+    {
+      "name": "_set_editor_body",
+      "line": 359,
+      "source": "def _set_editor_body(self, page: Any, value: str) -> None:\n        # The textarea can be attached before the asynchronously created model.\n        # It is Monaco's input buffer, not the article's content.\n        find = r\"\"\"() => {\n          const visible = node => Boolean(\n            node && node.getClientRects().length &&\n            getComputedStyle(node).visibility !== 'hidden'\n          );\n          const editors = [...document.querySelectorAll('.monaco-editor.overflow-guard, .monaco-editor[role=\"code\"]')].filter(visible);\n          const models = window.monaco?.editor?.getModels?.() || [];\n          if (editors.length === 1 && models.length === 1) {\n            return {kind: 'model', target: models[0]};\n          }\n          const cm = [...document.querySelectorAll('.CodeMirror')].filter(visible);\n          if (cm.length === 1 && cm[0].CodeMirror) {\n            return {kind: 'model', target: cm[0].CodeMirror};\n          }\n          const inputs = [...document.querySelectorAll('.bytemd-editor textarea')].filter(\n            node => visible(node) && !node.classList.contains('article-title')\n              && !node.closest('.monaco-editor, .CodeMirror')\n          );\n          if (inputs.length === 1) return {kind: 'textarea', target: inputs[0]};\n          return null;\n        }\"\"\"\n        try:\n            page.wait_for_function(f\"() => Boolean(({find})())\", timeout=45000)\n        except Exception as exc:\n            # Counts only: do not put article text, credentials or cookies in diagnostics.\n            details = {\"wait_timeout_ms\": 45000, \"expected_body_chars\": len(value)}\n            try:\n                observed = page.evaluate(r\"\"\"() => {\n                  const visible = node => Boolean(node && node.getClientRects().length &&\n                    getComputedStyle(node).visibility !== 'hidden');\n                  const count = selector => [...document.querySelectorAll(selector)].filter(visible).length;\n                  const models = window.monaco?.editor?.getModels?.() || [];\n                  const cm = [...document.querySelectorAll('.CodeMirror')].filter(visible);\n                  const inputs = [...document.querySelectorAll('.bytemd-editor textarea')].filter(\n                    node => visible(node) && !node.classList.contains('article-title') &&\n                      !node.closest('.monaco-editor, .CodeMirror'));\n                  return {\n                    monaco_editor_count: count('.monaco-editor.overflow-guard, .monaco-editor[role=\"code\"]'),\n                    monaco_model_count: models.length,\n                    codemirror_count: cm.length,\n                    codemirror_ready_count: cm.filter(node => Boolean(node.CodeMirror)).length,\n                    plain_textarea_count: inputs.length,\n                    codemirror6_count: count('.cm-content[contenteditable=true]')\n                  };\n                }\"\"\")\n                if isinstance(observed, dict):\n                    allowed = {\"monaco_editor_count\", \"monaco_model_count\", \"codemirror_count\",\n                               \"codemirror_ready_count\", \"plain_textarea_count\", \"codemirror6_count\"}\n                    details.update({key: number for key, number in observed.items()\n                                    if key in allowed and type(number) is int and number >= 0})\n            except Exception:\n                details[\"inspection_failed\"] = True\n            diagnostic = \"unavailable\"\n            try:\n                self.artifacts_dir.mkdir(parents=True, exist_ok=True)\n                path = self.artifacts_dir / (\"tencent-cloud-editor-readiness-\" + _timestamp() + \".json\")\n                path.write_text(json.dumps(details, ensure_ascii=False, indent=2), encoding=\"utf-8\")\n                diagnostic = str(path)\n            except OSError:\n                details[\"diagnostic_write_failed\"] = True\n            raise RuntimeError(\n                \"Tencent Cloud Markdown editor did not expose a unique ready model; \"\n                + \"readiness=\" + json.dumps(details, ensure_ascii=False)\n                + \"; diagnostic=\" + diagnostic\n            ) from exc\n        written = page.evaluate(\n            f\"\"\"value => {{\n              const editor = ({find})();\n              if (!editor) throw new Error('Tencent Cloud Markdown editor changed before write');\n              if (editor.kind === 'model') {{\n                editor.target.setValue(value);\n                return editor.target.getValue();\n              }}\n              const setter = Object.getOwnPropertyDescriptor(\n                HTMLTextAreaElement.prototype, 'value'\n              ).set;\n              setter.call(editor.target, value);\n              editor.target.dispatchEvent(new Event('input', {{bubbles: true}}));\n              return editor.target.value;\n            }}\"\"\",\n            value,\n        )\n        if _normalize_editor_text(str(written)) != _normalize_editor_text(value):\n            raise RuntimeError(\"Tencent Cloud article body was not written exactly\")"
+    },
+    {
+      "name": "_open_page",
+      "line": 655,
+      "source": "def _open_page(self) -> Iterator[Any]:\n        try:\n            from playwright.sync_api import sync_playwright\n        except ImportError as error:\n            raise RuntimeError(\"Playwright is not installed\") from error\n\n        self.profile_dir.mkdir(parents=True, exist_ok=True)\n        virtual_display = self.remote_login_enabled and self.headless\n        with managed_virtual_display(enabled=virtual_display) as display:\n            browser_environment = None\n            launch_headless = self.headless\n            if virtual_display:\n                browser_environment = dict(os.environ)\n                browser_environment[\"DISPLAY\"] = str(display)\n                launch_headless = False\n            self._active_display = display\n            try:\n                with sync_playwright() as playwright:\n                    context = playwright.chromium.launch_persistent_context(\n                        user_data_dir=str(self.profile_dir),\n                        headless=launch_headless,\n                        locale=\"zh-CN\",\n                        timezone_id=\"Asia/Shanghai\",\n                        viewport={\"width\": 1440, \"height\": 1100},\n                        args=[\"--no-sandbox\", \"--persist-session-cookies\", \"--restore-last-session\"],\n                        env=browser_environment,\n                    )\n                    try:\n                        page = (\n                            context.pages[0]\n                            if context.pages\n                            else context.new_page()\n                        )\n                        yield page\n                    finally:\n                        context.close()\n            finally:\n                self._active_display = None"
+    },
+    {
+      "name": "_ensure_logged_in",
+      "line": 694,
+      "source": "def _ensure_logged_in(self, page: Any) -> None:\n        parsed = urlparse(page.url)\n        if parsed.hostname == \"cloud.tencent.com\" and not _is_login_path(\n            parsed.path\n        ):\n            return\n        if parsed.hostname != \"cloud.tencent.com\" or not _is_login_path(\n            parsed.path\n        ):\n            diagnostic = self._capture_elements(\n                page, \"tencent-cloud-unexpected-login-navigation\"\n            )\n            raise RuntimeError(\n                \"Tencent Cloud navigated to an unexpected login host; \"\n                f\"url={_safe_page_url(page.url)}; diagnostic={diagnostic}\"\n            )\n\n        if self.remote_login_enabled:\n            self._wait_for_remote_login(page)\n            return\n\n        qr_image = self._capture_login_qr(page)\n        timeout_seconds = _login_timeout_seconds()\n        print(\n            json.dumps(\n                {\n                    \"status\": \"login_required\",\n                    \"platform\": \"tencent-cloud\",\n                    \"login_method\": \"wechat_qr\",\n                    \"qr_image\": str(qr_image),\n                    \"expires_in_seconds\": timeout_seconds,\n                    \"message\": \"请使用微信扫描二维码并在手机上确认登录\",\n                },\n                ensure_ascii=False,\n            ),\n            flush=True,\n        )\n        deadline = time.monotonic() + timeout_seconds\n        while time.monotonic() < deadline:\n            current = urlparse(page.url)\n            if (\n                current.hostname == \"cloud.tencent.com\"\n                and not _is_login_path(current.path)\n            ):\n                print(\n                    json.dumps(\n                        {\n                            \"status\": \"login_succeeded\",\n                            \"platform\": \"tencent-cloud\",\n                        },\n                        ensure_ascii=False,\n                    ),\n                    flush=True,\n                )\n                return\n            page.wait_for_timeout(500)\n        raise RuntimeError(\n            \"Tencent Cloud WeChat QR login timed out; request a fresh QR code\"\n        )"
+    }
+  ],
+  "records": [
+    {
+      "slot": "13-00",
+      "account_id": "tencent_b",
+      "title": "个人年预算1000元怎样选A股数据：需求清单与总成本核算",
+      "body_chars": 3079,
+      "phase": "creating_draft",
+      "sha256": "8758bd2c2f992d90d7f6d209209598454e0c775f6bc6c25c314da488c40b4ea6",
+      "draft": null,
+      "diagnostics": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T050852Z.json",
+          "content": {
+            "wait_timeout_ms": 45000,
+            "expected_body_chars": 3079,
+            "monaco_editor_count": 0,
+            "monaco_model_count": 0,
+            "codemirror_count": 0,
+            "codemirror_ready_count": 0,
+            "plain_textarea_count": 0,
+            "codemirror6_count": 0
+          }
+        }
+      ],
+      "errors": {
+        "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud Markdown editor did not expose a unique ready model; readiness={\\\"wait_timeout_ms\\\": 45000, \\\"expected_body_chars\\\": 3079, \\\"monaco_editor_count\\\": 0, \\\"monaco_model_count\\\": 0, \\\"codemirror_count\\\": 0, \\\"codemirror_ready_count\\\": 0, \\\"plain_textarea_count\\\": 0, \\\"codemirror6_count\\\": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T050852Z.json\"\n}\n"
+      },
+      "files": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/article.json",
+          "bytes": 6381
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/create-draft.stderr",
+          "bytes": 549
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/prepare-draft.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/bridge-state.json",
+          "bytes": 522
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T050852Z.json",
+          "bytes": 227
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/platforms/tencent-cloud/platform.json",
+          "bytes": 524
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/platforms/tencent-cloud/browser.json",
+          "bytes": 4095
+        }
+      ]
+    },
+    {
+      "slot": "15-00",
+      "account_id": "tencent_b",
+      "title": "Python自建股票指数：固定成分、基期市值权重与等权买入持有对照",
+      "body_chars": 4807,
+      "phase": "creating_draft",
+      "sha256": "73f9c2d3898201eb30d90df709288a49ce0924136d849d9a06ba27000127e10a",
+      "draft": null,
+      "diagnostics": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T070100Z.json",
+          "content": {
+            "wait_timeout_ms": 45000,
+            "expected_body_chars": 4807,
+            "monaco_editor_count": 0,
+            "monaco_model_count": 0,
+            "codemirror_count": 0,
+            "codemirror_ready_count": 0,
+            "plain_textarea_count": 0,
+            "codemirror6_count": 0
+          }
+        }
+      ],
+      "errors": {
+        "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud Markdown editor did not expose a unique ready model; readiness={\\\"wait_timeout_ms\\\": 45000, \\\"expected_body_chars\\\": 4807, \\\"monaco_editor_count\\\": 0, \\\"monaco_model_count\\\": 0, \\\"codemirror_count\\\": 0, \\\"codemirror_ready_count\\\": 0, \\\"plain_textarea_count\\\": 0, \\\"codemirror6_count\\\": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T070100Z.json\"\n}\n"
+      },
+      "files": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/article.json",
+          "bytes": 8813
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/create-draft.stderr",
+          "bytes": 549
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/prepare-draft.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/bridge-state.json",
+          "bytes": 522
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T070100Z.json",
+          "bytes": 227
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/platforms/tencent-cloud/platform.json",
+          "bytes": 524
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_b/platforms/tencent-cloud/browser.json",
+          "bytes": 4095
+        }
+      ]
+    },
+    {
+      "slot": "13-00",
+      "account_id": "tencent_d",
+      "title": "Python全市场RSI超卖筛选：批量日线、Wilder口径与异常清单",
+      "body_chars": 5533,
+      "phase": "creating_draft",
+      "sha256": "24cfa5481fff5be2df6020be7a570676c0ffdaf33d43c1f01e3a5c0d368a91e2",
+      "draft": null,
+      "diagnostics": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T051253Z.json",
+          "content": {
+            "wait_timeout_ms": 45000,
+            "expected_body_chars": 5533,
+            "monaco_editor_count": 0,
+            "monaco_model_count": 0,
+            "codemirror_count": 0,
+            "codemirror_ready_count": 0,
+            "plain_textarea_count": 0,
+            "codemirror6_count": 0
+          }
+        }
+      ],
+      "errors": {
+        "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud Markdown editor did not expose a unique ready model; readiness={\\\"wait_timeout_ms\\\": 45000, \\\"expected_body_chars\\\": 5533, \\\"monaco_editor_count\\\": 0, \\\"monaco_model_count\\\": 0, \\\"codemirror_count\\\": 0, \\\"codemirror_ready_count\\\": 0, \\\"plain_textarea_count\\\": 0, \\\"codemirror6_count\\\": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T051253Z.json\"\n}\n"
+      },
+      "files": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/article.json",
+          "bytes": 9318
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/create-draft.stderr",
+          "bytes": 549
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/prepare-draft.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/bridge-state.json",
+          "bytes": 522
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T051253Z.json",
+          "bytes": 227
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/platforms/tencent-cloud/platform.json",
+          "bytes": 524
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/platforms/tencent-cloud/browser.json",
+          "bytes": 4095
+        }
+      ]
+    },
+    {
+      "slot": "15-00",
+      "account_id": "tencent_d",
+      "title": "Python实现ATR吊灯止损：单调抬线、金叉入场与次日退出回测",
+      "body_chars": 6459,
+      "phase": "published",
+      "sha256": "3d52e0520b844e24c99e687c8ba8fdc527b99e2b46884cb380798568e464abe7",
+      "draft": {
+        "status": "draft",
+        "remote_id": "362596",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=362596",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261213070411-73becb3b.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "diagnostics": [],
+      "errors": {},
+      "files": [
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/article.json",
+          "bytes": 10466
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/publish-draft.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/create-draft.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/prepare-draft.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/cloud-receipt-query.json",
+          "bytes": 1063
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/bridge-state.json",
+          "bytes": 1089
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/publish-preflight.stderr",
+          "bytes": 0
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261213070411-73becb3b.json",
+          "bytes": 928
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261213070411-73becb3b-tencent-cloud-publish-preflight-20261213T070426Z.png",
+          "bytes": 246020
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261213T071144Z.png",
+          "bytes": 40138
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261213070411-73becb3b-tencent-cloud-prepublish-20261213T071111Z.png",
+          "bytes": 246025
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261213070411-73becb3b-tencent-cloud-draft-20261213T070417Z.png",
+          "bytes": 417418
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261213T071144Z.json",
+          "bytes": 13948
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261213070411-73becb3b-tencent-cloud-publish-preflight-20261213T071102Z.png",
+          "bytes": 246025
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/platforms/tencent-cloud/platform.json",
+          "bytes": 524
+        },
+        {
+          "path": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/tencent_d/platforms/tencent-cloud/browser.json",
+          "bytes": 4095
+        }
+      ]
+    }
+  ]
+}

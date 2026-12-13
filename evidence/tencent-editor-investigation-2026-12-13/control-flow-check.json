@@ -1,0 +1,24 @@
+{
+  "type": "isolated_control_flow_demonstration_not_historical_reproduction",
+  "deployed_function": "def _prepare_markdown_editor(self, page: Any) -> None:\n        self._ensure_legacy_editor(page)\n        switch = page.get_by_text(\"切换到Markdown编辑器\", exact=True)\n        if switch.count() and switch.first.is_visible():\n            switch.first.click()\n        self._wait_visible(page, \"body\", timeout=15000)",
+  "cases": [
+    {
+      "simulated_case": "switch_not_attached_yet",
+      "prepare_returned_successfully": true,
+      "markdown_switch_clicked": 0,
+      "only_body_visibility_checked": [
+        "body"
+      ],
+      "markdown_model_verified": false
+    },
+    {
+      "simulated_case": "switch_attached_but_not_visible_yet",
+      "prepare_returned_successfully": true,
+      "markdown_switch_clicked": 0,
+      "only_body_visibility_checked": [
+        "body"
+      ],
+      "markdown_model_verified": false
+    }
+  ]
+}
