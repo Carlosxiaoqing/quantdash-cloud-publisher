@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-13_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "跌破布林下轨就能抄底吗？用Python把信号、成交和成本分开检验",
+  "source_key": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
+  "source_row": 158,
+  "source_sheet": "Sheet2",
+  "content_sha256": "3102a537201651398142f0c135453b5b22912b27bb421860fa3df4ab038382ff",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2115461698496864503",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2115461698496864503/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-13T07:13:51.775676+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-13_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2115461698496864503",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461698496864503",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261213070248-40c32acb.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-13T07:10:04.871893+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-13_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-13T07:13:51.775676+00:00",
+    "remote_id": "2115461698496864503",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2115461698496864503/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2115461698496864503",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2115461698496864503",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461698496864503",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261213070248-40c32acb.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461698496864503",
+      "remote_id": "2115461698496864503",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261213070248-40c32acb.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2115461698496864503",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2115461698496864503/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461698496864503",
+      "final_button_clicked": true,
+      "sha256": "a2da32fb9954b07b28596dc175414d2d3c5db4bffcfaeda4354e362dd43a8047",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_c/artifacts/pending/zhihu-20261213070248-40c32acb.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

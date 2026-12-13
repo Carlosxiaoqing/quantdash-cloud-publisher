@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-13_1500_B_zhihu",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "分钟线算波动率更准吗？Python实现日内RV并讲清隔夜、窗口和年化",
+  "source_key": "Sheet2:c7ac487fb3ab54fe38b19892ec665a67091d1a5a2a278472fa66bf07310b3de4",
+  "source_row": 156,
+  "source_sheet": "Sheet2",
+  "content_sha256": "eba8fe5a27a1c7db7169aedcb7a3eb6f89225f17c5000b362b8707016d8f8149",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2115461259726435137",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2115461259726435137/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-13T07:13:06.872952+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-13_1500_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2115461259726435137",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461259726435137",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261213070103-94845534.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-13T07:08:09.089505+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-13_1500_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-13T07:13:06.872952+00:00",
+    "remote_id": "2115461259726435137",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2115461259726435137/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2115461259726435137",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2115461259726435137",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461259726435137",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261213070103-94845534.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461259726435137",
+      "remote_id": "2115461259726435137",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261213070103-94845534.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2115461259726435137",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2115461259726435137/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115461259726435137",
+      "final_button_clicked": true,
+      "sha256": "cfb803e35ea57c40456da3b6a7a25bb65fb129c40b1b14c10d83b944a24e9592",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/zhihu_b/artifacts/pending/zhihu-20261213070103-94845534.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -34,6 +34,8 @@
 
 2026-12-13 13:00轮已执行并独立回查：{"published": 5, "account_paused": 1, "unknown": 5}；15:00尚未执行。逐篇结果见[午间发布报告](output/2026-12-13/PUBLICATION-RESULT-1300.md)。此前“新稿只归档”仅描述05:00生成时点。
 
+2026-12-13两轮均已执行并回查，全天实际统计：{"published": 11, "account_paused": 2, "unknown": 9}。见[全天逐篇结果](output/2026-12-13/PUBLICATION-RESULT.md)，以上“15:00尚未执行”为午间历史时点。
+
 ## 已确认的业务规则
 
 时区统一为 `Asia/Shanghai`。每天两个发布时段：13:00、15:00。

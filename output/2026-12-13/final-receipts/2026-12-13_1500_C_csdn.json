@@ -1,0 +1,101 @@
+{
+  "article_id": "2026-12-13_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "Python布林带均值回归回测：前日信号、次日开盘与现金持仓记账",
+  "source_key": "Sheet2:7517f24fd45052dd76050d4c404d55f5565f68bd338c075a0578bb11c4bedd44",
+  "source_row": 158,
+  "source_sheet": "Sheet2",
+  "content_sha256": "bee433f5d32b0cdad521531b34aa0053ab04708fc3bc4ace959318a0f9c6a0f4",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+  "edit_url": "https://editor.csdn.net/md?articleId=172373702",
+  "final_button_clicked": true,
+  "submission_result_unknown": true,
+  "public_verification_unknown": true,
+  "adapter_reported_status": "published",
+  "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。",
+  "verification": "live_verification_blocked_by_waf",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-13T07:15:14.744187+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-13_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172373702",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/csdn_c/artifacts/remote-drafts/csdn-20261213070142-8318e2b3.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-13T07:08:56.318327+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-13_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-13T07:15:14.744187+00:00",
+    "remote_id": "172373702",
+    "edit_url": "https://editor.csdn.net/md?articleId=172373702",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172373702",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/csdn_c/artifacts/remote-drafts/csdn-20261213070142-8318e2b3.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-13_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+      "checked_at": "2026-12-13T07:15:14.744187+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+      "expected_title": "Python布林带均值回归回测：前日信号、次日开盘与现金持仓记账",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "63665554f89aa0c6c9bc147d81738f1861db7b95249f2b218a5ddb552301aa98",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"fy(113)\", 200); function fy(WM) {var qo, mo=\"\", no=\"\", oo = [0x7a,0x89,0x39,0x00,0xf8,0xf2,0x8a,0x42,0xd5,0xc9,0x2d,0xbf,0x7f,0x0f,0x9e,0xbc,0x5c,0x04,0xbb,0x92,0xae,0x5d,0x01,0xfc,0xf8,0x0a,0x16,0x16,0x65,0x4d,0x19,0xd4,0x94,0x30,0xe7,0x8c,0x54,0x58,0x20,0xab,0x9e,0x5e,0x16,0xec,0xa4,0xf1,0xb1,0xbc,0xab,0x92,0x79,0x80,0x6f,0x62,0x65,0x54,0x5f,0x4e,0x16,0x05,0x96,0x99,0x55,0x44,0x43,0x8f,0x8a,0x42,0x39,0x2c,0xba,0xad,0x98,0x83,0x1a,0xc7,0xca,0xb1,0x6d,0x5c,0xc1,0x60,0x53,0x4e,0x02,0x60,0x28,0xbe,0xa5,0xa4,0xed,0x99,0x4d,0xe3,0x97,0xac,0x64,0x6b,0x33,0x1e,0x9d,0xa0,0x58,0x57,0x5e,0x42,0xf9,0xb1,0x9c,0x33,0x0d,0x14,0x03,0xe9,0xe0,0x8f,0x96,0x8d,0x8c,0x8b,0x89,0x98,0x97,0x76,0x39,0xf3,0xab,0x97,0x9b,0x43,0x85,0x81,0x39,0x39,0x18,0xd8,0x58,0x50,0xdb,0x76,0x13,0xdd,0xe4,0xe3,0x7a,0xa6,0xd9,0x91,0x51,0xef,0xcd,0xd0,0xbb,0x86,0x89,0x41,0x30,0x0b,0x12,0x09,0xcb,0xae,0xb5,0xb4,0x7f,0x3c,0x6b,0x82,0xfd,0xdc,0x8c,0x57,0x0b,0x9a,0x32,0x8c,0x54,0xfb,0x8f,0x66,0x61,0xf3,0x"
+    },
+    "verification": "live_verification_blocked_by_waf",
+    "detail": "公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/csdn_c/artifacts/remote-drafts/csdn-20261213070142-8318e2b3.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172373702",
+      "edit_url": "https://editor.csdn.net/md?articleId=172373702",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172373702",
+      "final_button_clicked": true,
+      "sha256": "06836284e56f42dc60570f2884f9b488aa0707043ab9579ff0d3b290907a9794",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/15-00/csdn_c/artifacts/pending/csdn-20261213070142-8318e2b3.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
