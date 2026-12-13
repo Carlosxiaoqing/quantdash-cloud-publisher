@@ -2,6 +2,22 @@
 
 更新：2026-12-13，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新发布：2026-12-13 13:00轮
+
+午间真实统计：{"published": 5, "account_paused": 1, "unknown": 5}。原计划11篇、知乎A暂停1篇，其他10篇预检；8篇通过提交资格检查，8篇有原生最终按钮标记。逐篇ID、账号、哈希、链接、状态和真实错误见 `output/2026-12-13/PUBLICATION-RESULT-1300.md`、publication-result-1300.json、final-receipts/与STATUS.md。stored_receipt不单独当公开证明。
+
+15:00尚未执行，已签名原稿与计划保留；下午恢复对应独立稿件，知乎A继续暂停，实际每轮最多10篇。不转投补发，未知/已处理只查、审核驳回不重投。production_enabled=false，授权与暂停不变；原Excel、固定22篇及验收、12月12日22份最终收据哈希未改，台账已同步。无DOT、旧生成器、付费API或调度变更。下面05:00“尚未发布/平台动作0”是当时记录，不覆盖本轮执行。
+
+2026-12-13_1300_B_csdn / csdn_b：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+
+2026-12-13_1300_B_tencent-cloud / tencent_b：未知。草稿创建阶段没有取得可验证原生收据，平台草稿状态未知；未执行最终提交，不再次创建。 No verified native draft receipt; inspect existing diagnostics, do not recreate 真实错误：Tencent Cloud Markdown editor did not expose a unique ready model; readiness={"wait_timeout_ms": 45000, "expected_body_chars": 3079, "monaco_editor_count": 0, "monaco_model_count": 0, "codemirror_count": 0, "codemirror_ready_count": 0, "plain_textarea_count": 0, "codemirror6_count": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T050852Z.json
+
+2026-12-13_1300_C_csdn / csdn_c：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+
+2026-12-13_1300_D_csdn / csdn_d：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+
+2026-12-13_1300_D_tencent-cloud / tencent_d：未知。草稿创建阶段没有取得可验证原生收据，平台草稿状态未知；未执行最终提交，不再次创建。 No verified native draft receipt; inspect existing diagnostics, do not recreate 真实错误：Tencent Cloud Markdown editor did not expose a unique ready model; readiness={"wait_timeout_ms": 45000, "expected_body_chars": 5533, "monaco_editor_count": 0, "monaco_model_count": 0, "codemirror_count": 0, "codemirror_ready_count": 0, "plain_textarea_count": 0, "codemirror6_count": 0}; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-editor-readiness-20261213T051253Z.json
+
 ## 最新归档：2026-12-13每日完整稿已完成
 
 22/22篇、两轮各11篇和16条固定来源已归档（Sheet2行146/148/150/152/154/156/158/160，腾讯云行87/89/91/93/95/97/99/101）。整天合稿见 `output/2026-12-13/articles.md`，先读同目录STATUS.md、generation-validation.json、quality-review.json和QUALITY-REVIEW.md。正文3079–6459字符、79组显式FAQ，24段Python AST、10段Shell静态检查及77项仓库测试通过；文章代码未执行，无新行情或回测实测。

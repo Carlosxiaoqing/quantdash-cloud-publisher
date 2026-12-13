@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-13_1300_B_zhihu",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "个人需要分钟数据，为什么不一定是在找Level-2？",
+  "source_key": "Sheet2:23e480aee323f56955c93222ace89277d0ac03dce18a6efdd802a43f55ec6b2f",
+  "source_row": 148,
+  "source_sheet": "Sheet2",
+  "content_sha256": "5bc8a45d15b8a7a42abd6d34857300cf530c38447d325742e2e6bbad43923747",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2115433045687788149",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2115433045687788149/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-13T05:20:23.019335+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-13_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2115433045687788149",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115433045687788149",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261213050856-0d03583b.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-13T05:16:33.332890+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-13_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-13T05:20:23.019335+00:00",
+    "remote_id": "2115433045687788149",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2115433045687788149/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2115433045687788149",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2115433045687788149",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115433045687788149",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261213050856-0d03583b.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115433045687788149",
+      "remote_id": "2115433045687788149",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261213050856-0d03583b.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2115433045687788149",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2115433045687788149/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115433045687788149",
+      "final_button_clicked": true,
+      "sha256": "f06ab32ec5950c6c471d2481a6b664ee5d281685db585001fda969a97fc2dbb0",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/zhihu_b/artifacts/pending/zhihu-20261213050856-0d03583b.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

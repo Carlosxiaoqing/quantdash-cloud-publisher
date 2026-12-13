@@ -1,0 +1,84 @@
+{
+  "article_id": "2026-12-13_1300_A_csdn",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "Python做收盘排行：全A成交额Top10与涨跌停候选核对",
+  "source_key": "Sheet2:707b5e03a178d3e80768bf28526a9efb3bd2a499560c30819c388ce793f92f0f",
+  "source_row": 146,
+  "source_sheet": "Sheet2",
+  "content_sha256": "41b4c651219ff4108d689b3f94d99bd5422da57fec498dc3ba7635052a813df6",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172369927",
+  "edit_url": "https://editor.csdn.net/md?articleId=172369927",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-13T05:19:44.404552+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-13_1300_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172369927",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172369927",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/csdn_a/artifacts/remote-drafts/csdn-20261213050612-11822de9.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-13T05:14:03.091173+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-13_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-13T05:19:44.404552+00:00",
+    "remote_id": "172369927",
+    "edit_url": "https://editor.csdn.net/md?articleId=172369927",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172369927",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172369927",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172369927",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/csdn_a/artifacts/remote-drafts/csdn-20261213050612-11822de9.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172369927",
+      "verification": "live_public_page"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/csdn_a/artifacts/remote-drafts/csdn-20261213050612-11822de9.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172369927",
+      "edit_url": "https://editor.csdn.net/md?articleId=172369927",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172369927",
+      "final_button_clicked": true,
+      "sha256": "e3d6bfcc4d22218d93cd1c629437734f317bf384833c11338da583f143886fde",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-13/13-00/csdn_a/artifacts/pending/csdn-20261213050612-11822de9.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
