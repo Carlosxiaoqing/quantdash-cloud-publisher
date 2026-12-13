@@ -1,0 +1,400 @@
+{
+  "account_id": "tencent_a",
+  "checked_at": "2026-12-13T10:40:56.839462+00:00",
+  "read_only": true,
+  "exact_create_order": true,
+  "writes_blocked": true,
+  "body_or_title_written": false,
+  "save_or_publish_clicked": false,
+  "allowed_readonly_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "prepare_elapsed_seconds": 0.88,
+  "prepare_error": null,
+  "exact_deployed_readiness_passed": true,
+  "readiness_wait_error": null,
+  "before_prepare": {
+    "path": "/developer/article/write",
+    "pageTitle": "写文章 - 专栏 - 腾讯云开发者社区-腾讯云",
+    "titleInputs": [
+      {
+        "tag": "TEXTAREA",
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      }
+    ],
+    "exactSwitchCount": 1,
+    "editorControls": [
+      {
+        "tag": "BUTTON",
+        "classes": "c-btn-hole c-btn",
+        "text": "保存草稿"
+      },
+      {
+        "tag": "A",
+        "classes": "",
+        "text": "切换到Markdown编辑器"
+      }
+    ],
+    "monacoRoots": [],
+    "modelCount": 0,
+    "codeMirror5": [],
+    "codeMirror6": [],
+    "textareas": [
+      {
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      }
+    ],
+    "contentEditables": [
+      {
+        "classes": "notranslate public-DraftEditor-content",
+        "role": "textbox",
+        "length": 0
+      }
+    ]
+  },
+  "after_prepare": {
+    "path": "/developer/article/write",
+    "pageTitle": "写文章 - 专栏 - 腾讯云开发者社区-腾讯云",
+    "titleInputs": [
+      {
+        "tag": "TEXTAREA",
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      }
+    ],
+    "exactSwitchCount": 0,
+    "editorControls": [
+      {
+        "tag": "BUTTON",
+        "classes": "c-btn-hole c-btn",
+        "text": "保存草稿"
+      },
+      {
+        "tag": "A",
+        "classes": "",
+        "text": "切换到富文本编辑器"
+      }
+    ],
+    "monacoRoots": [
+      {
+        "classes": "monaco-editor no-user-select  showUnused showDeprecated vs",
+        "role": "code"
+      }
+    ],
+    "modelCount": 1,
+    "codeMirror5": [],
+    "codeMirror6": [],
+    "textareas": [
+      {
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      },
+      {
+        "classes": "inputarea monaco-mouse-cursor-text",
+        "placeholder": null,
+        "length": 1
+      }
+    ],
+    "contentEditables": []
+  },
+  "after_wait": {
+    "path": "/developer/article/write",
+    "pageTitle": "写文章 - 专栏 - 腾讯云开发者社区-腾讯云",
+    "titleInputs": [
+      {
+        "tag": "TEXTAREA",
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      }
+    ],
+    "exactSwitchCount": 0,
+    "editorControls": [
+      {
+        "tag": "BUTTON",
+        "classes": "c-btn-hole c-btn",
+        "text": "保存草稿"
+      },
+      {
+        "tag": "A",
+        "classes": "",
+        "text": "切换到富文本编辑器"
+      }
+    ],
+    "monacoRoots": [
+      {
+        "classes": "monaco-editor no-user-select  showUnused showDeprecated vs",
+        "role": "code"
+      }
+    ],
+    "modelCount": 1,
+    "codeMirror5": [],
+    "codeMirror6": [],
+    "textareas": [
+      {
+        "classes": "article-title",
+        "placeholder": "请输入标题",
+        "length": 0
+      },
+      {
+        "classes": "inputarea monaco-mouse-cursor-text",
+        "placeholder": null,
+        "length": 1
+      }
+    ],
+    "contentEditables": []
+  },
+  "draft_list_responses": [
+    {
+      "http_status": 200,
+      "code": 0,
+      "total": 3,
+      "returned": 3
+    }
+  ],
+  "matching_target_titles": [],
+  "blocked_requests": [
+    {
+      "method": "POST",
+      "path": "/sa",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/sa",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/sa",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/sa",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/sa",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload",
+      "action": null
+    }
+  ],
+  "failed_requests": [
+    {
+      "path": "/sa",
+      "resource_type": "ping",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/sa",
+      "resource_type": "ping",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/developer/api/common/editor/code",
+      "resource_type": "xhr",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/sa",
+      "resource_type": "ping",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/sa",
+      "resource_type": "ping",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "ping",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/sa",
+      "resource_type": "ping",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/developer/api/common/editor/code",
+      "resource_type": "xhr",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/ccm/collect",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/ccm/s/collect",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/ccm/s/collect",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "path": "/rmkt/collect/940175154/",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/rmkt/collect/940175154/",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/ccm/collect",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "path": "/ccm/collect",
+      "resource_type": "image",
+      "failure": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "path": "/rmkt/collect/940175154/",
+      "resource_type": "image",
+      "failure": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "path": "/rmkt/collect/940175154/",
+      "resource_type": "image",
+      "failure": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "path": "/analytics/v2_upload",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    }
+  ],
+  "page_errors": [
+    "Uncaught (in promise) #<Object>",
+    "Uncaught (in promise) #<Object>"
+  ]
+}

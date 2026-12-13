@@ -2,6 +2,12 @@
 
 更新：2026-12-13，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新复核：明日任务使用v2冷启动修复（2026-12-13）
+
+后续四账号冷启动复核发现v1仍会在富文本控件晚挂载时提前拒绝；已补齐“控件未挂载继续等待、非空/歧义仍拒绝”，部署markdown-mode-ready-v2。服务器实际加载哈希20a0778031ea7e22d3a6feed41b28acd41748fb0c4549356b11895f26672c4d4，89项测试、A/B/C/D空白编辑页只读就绪验证全部通过；未再次发文，22份最终收据不改。详见[明日任务复核](TENCENT-SCHEDULE-READINESS-2026-12-13.md)及evidence/tencent-schedule-audit-2026-12-13/。
+
+明日现有任务实际下次时间为北京时间2026-12-14 05:00/13:00/15:00，均启用并继承当前Cloud环境、先拉main。发布经相同remote_python和PYTHONPATH加载服务器持久v2文件；不复制旧Python适配器。不能承诺网络/登录/平台变更等其他错误绝不发生；未知只查询，不重投。production_enabled=false，知乎A暂停及其余禁用范围不变。下文v1部署/84项测试是此前时点，由本节最新版本覆盖。
+
 ## 最新修复及恢复：2026-12-13腾讯云B/D三篇
 
 修复与部署说明见[TENCENT-MARKDOWN-MODE-FIX-2026-12-13.md](TENCENT-MARKDOWN-MODE-FIX-2026-12-13.md)。

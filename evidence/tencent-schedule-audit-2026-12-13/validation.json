@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-13T10:43:00.185729+00:00",
+  "status": "passed",
+  "tests": 89,
+  "runtime_adapter_sha256": "20a0778031ea7e22d3a6feed41b28acd41748fb0c4549356b11895f26672c4d4",
+  "loaded_v2_bytecode_verified": true,
+  "four_account_blank_mode_checks": [
+    {
+      "account": "tencent_a",
+      "ready": true,
+      "prepare_seconds": 0.88
+    },
+    {
+      "account": "tencent_b",
+      "ready": true,
+      "prepare_seconds": 0.89
+    },
+    {
+      "account": "tencent_c",
+      "ready": true,
+      "prepare_seconds": 0.87
+    },
+    {
+      "account": "tencent_d",
+      "ready": true,
+      "prepare_seconds": 0.87
+    }
+  ],
+  "tomorrow_next_runs": {
+    "Automation_7126d3b6ef8c8191bd7789c318f3c1b8": "2026-12-14T05:00:00+08:00",
+    "Automation_8e1c27d569288191bf0068a91ee66409": "2026-12-14T13:00:00+08:00",
+    "Automation_cead9371db888191a298b04a99ae89f3": "2026-12-14T15:00:00+08:00"
+  },
+  "existing_tasks_enabled": true,
+  "schedules_modified": false,
+  "new_platform_drafts": 0,
+  "platform_submissions": 0,
+  "final_receipts_unchanged": 22,
+  "production_enabled": false,
+  "protected_key_scan": "passed; no values displayed",
+  "limits": "No new article body write or final publication was performed. Network/login/platform future failures remain possible."
+}

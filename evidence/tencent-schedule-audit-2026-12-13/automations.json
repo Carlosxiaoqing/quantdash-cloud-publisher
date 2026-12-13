@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-12-13T10:38:39.329Z",
+  "tasks": [
+    {
+      "id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+      "title": "QuantDash 每日完整稿生成",
+      "is_enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T050000\nRRULE:FREQ=DAILY;BYHOUR=5;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "next_run_time": "2026-12-14T05:00:00+08:00",
+      "last_run_time": "2026-12-12T20:58:58.970640+00:00",
+      "default_timezone": "Asia/Shanghai",
+      "environment_selection": "inherited",
+      "environments": [
+        {
+          "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+          "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+          "cwd": "/workspace",
+          "displayName": "quantdash-cloud-publisher"
+        }
+      ],
+      "prompt": "最新账号暂停覆盖（用户2026-12-08要求）：先读config/account-pauses.json，publication_blocked=true的账号不得创建平台草稿、执行平台发布预检或最终提交，只能只读查询已有记录。zhihu_a因用户确认广告营销禁言（截图显示剩余12天）已暂停，不能按12天自动恢复，须等用户确认。原11账号授权是上限；当前每轮最多10篇、每日最多20篇，其他10账号继续，不为凑数转投或补发。已生成22篇归档计划和内容验收保留，不为暂停改写已签名稿件或历史真实收据。下文固定11/22的原计划数量不能覆盖此暂停约束。\n\n这是已创建的定时任务的一次执行，不要再次创建日程。使用用户已发布的QuantDash Cloud环境，等待选定实例启动完成，核对实例配置版本和最新发布版本一致。仓库Carlosxiaoqing/quantdash-cloud-publisher，优先使用/workspace/quantdash-cloud-publisher已有checkout；保留未提交改动，获取origin/main最新并仅快进更新，失败报告不能覆盖。先读docs/START-HERE.md、AGENTS.md、config/workflow.json、docs/CONTENT-STANDARD.md、data/SOURCE-USAGE.md及最近批次的STATUS和真实收据。日期统一Asia/Shanghai。用户已授权固定A/B/C各csdn/tencent/zhihu、D仅csdn/tencent，共11账号；全部掘金和知乎D禁止。旧DOT写稿与发布任务已由用户确认全部停用，不联系DOT。只使用当前云端模型已有Codex额度，不嵌套调用模型CLI、不调用付费模型API，不跑服务器旧生成器或run-cycle。原始data/source_articles.xlsx不回写，已占用/已生成/失败/未知素材同样算已用，不重复选题。production_enabled保持false，只使用config中精确范围的recurring_authorization，不扩大权限。所有成果、错误、状态与收据持久保存，更新素材台账、STATUS及交接文档，git提交并正常推送main，不force push；推送失败保留本地成果并如实报告。\n执行每日提前生成：恢复当天output/YYYY-MM-DD/plan.json；无计划时先运行python3 scripts/sync_source_usage.py，再用pipeline.py prepare分配两轮16条新来源。腾讯云从腾讯云表独立取每组每轮1条，CSDN/知乎共享对应Sheet2源，依plan生成22篇完整文章。逐篇全文读取对应来源及prompts/two-platforms.md或prompts/tencent-cloud.md，严格沿用full-source-r1与已确认完整14篇重写的标准，保留结构、完整代码、表格、参数、限制、全部显式Q/A，不压缩成提纲，不复用大段说明、不虚构实测与产品能力。逐篇保存articles.json，完成来源覆盖及技术复核，写quality-review.json（standard=full-source-r1，status=passed，逐篇article_id/content_sha256/source_body_sha256/editorial_status/coverage/technical_notes，真实记录静态检查与未运行项），运行render检查并交付一个articles.md。用scripts/sync_source_usage.py更新已用标题与生成标记副本，提交完整稿、验收及台账到仓库。本任务只生成归档，不创建平台草稿或提交文章。缺篇、额度或素材不足时保留进度并报告，不降低质量或冒充22篇完成。",
+      "updated_at": "2026-12-12T20:59:19.924028+00:00"
+    },
+    {
+      "id": "Automation_8e1c27d569288191bf0068a91ee66409",
+      "title": "QuantDash 午间发布 11 篇",
+      "is_enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T130000\nRRULE:FREQ=DAILY;BYHOUR=13;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "next_run_time": "2026-12-14T13:00:00+08:00",
+      "last_run_time": "2026-12-13T05:04:08.888297+00:00",
+      "default_timezone": "Asia/Shanghai",
+      "environment_selection": "inherited",
+      "environments": [
+        {
+          "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+          "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+          "cwd": "/workspace",
+          "displayName": "quantdash-cloud-publisher"
+        }
+      ],
+      "prompt": "最新账号暂停覆盖（用户2026-12-08要求）：先读config/account-pauses.json，publication_blocked=true的账号不得创建平台草稿、执行平台发布预检或最终提交，只能只读查询已有记录。zhihu_a因用户确认广告营销禁言（截图显示剩余12天）已暂停，不能按12天自动恢复，须等用户确认。原11账号授权是上限；当前每轮最多10篇、每日最多20篇，其他10账号继续，不为凑数转投或补发。已生成22篇归档计划和内容验收保留，不为暂停改写已签名稿件或历史真实收据。下文固定11/22的原计划数量不能覆盖此暂停约束。\n\n这是已创建的定时任务的一次执行，不要再次创建日程。使用用户已发布的QuantDash Cloud环境，等待选定实例启动完成，核对实例配置版本和最新发布版本一致。仓库Carlosxiaoqing/quantdash-cloud-publisher，优先使用/workspace/quantdash-cloud-publisher已有checkout；保留未提交改动，获取origin/main最新并仅快进更新，失败报告不能覆盖。先读docs/START-HERE.md、AGENTS.md、config/workflow.json、docs/CONTENT-STANDARD.md、data/SOURCE-USAGE.md及最近批次的STATUS和真实收据。日期统一Asia/Shanghai。用户已授权固定A/B/C各csdn/tencent/zhihu、D仅csdn/tencent，共11账号；全部掘金和知乎D禁止。旧DOT写稿与发布任务已由用户确认全部停用，不联系DOT。只使用当前云端模型已有Codex额度，不嵌套调用模型CLI、不调用付费模型API，不跑服务器旧生成器或run-cycle。原始data/source_articles.xlsx不回写，已占用/已生成/失败/未知素材同样算已用，不重复选题。production_enabled保持false，只使用config中精确范围的recurring_authorization，不扩大权限。所有成果、错误、状态与收据持久保存，更新素材台账、STATUS及交接文档，git提交并正常推送main，不force push；推送失败保留本地成果并如实报告。\n执行当天第一轮发布，slot固定13:00。只读取当天已完成的两轮22篇计划、完整稿和quality-review，不临时重选题、不把本轮新主题测试批次当成日常稿。先运行render，核对每组3/3/3/2、平台账号映射、来源与内容哈希；只处理本轮11篇。若缺稿或验收失败，报告缺项，不生成短稿补位。先检查本地与服务器持久收据；提交过、creating_draft/committing或未知状态仅查询，审核驳回不重投。确认必要变量和socat，通过Tailscale TCP CONNECT proxy:8088到ubuntu@100.119.224.76:22，严格StrictHostKeyChecking=yes与HostKeyAlias=111.229.157.34，公钥须匹配docs/CLOUD-SSH.md；密钥值隐藏。对符合条件的文章运行pipeline.py publish --date YYYY-MM-DD --slot 13:00预检，再对预检通过者执行同批次publish --commit到最终提交，授权包含创建草稿与最终提交。失败与未知不再次点发布。通过既有适配器回查真实状态；对每篇保存文章ID、平台、账号、哈希、草稿/已提交/审核中/公开/失败/未知、公开或草稿链接与真实错误，不能把创建成功当公开。账号掉线、平台拒绝或新增必填项时如实记录，继续其余可处理账号，保存收据并同步仓库。",
+      "updated_at": "2026-12-13T05:04:30.019747+00:00"
+    },
+    {
+      "id": "Automation_cead9371db888191a298b04a99ae89f3",
+      "title": "QuantDash 下午发布 11 篇",
+      "is_enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T150000\nRRULE:FREQ=DAILY;BYHOUR=15;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "next_run_time": "2026-12-14T15:00:00+08:00",
+      "last_run_time": "2026-12-13T06:56:00.476603+00:00",
+      "default_timezone": "Asia/Shanghai",
+      "environment_selection": "inherited",
+      "environments": [
+        {
+          "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+          "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+          "cwd": "/workspace",
+          "displayName": "quantdash-cloud-publisher"
+        }
+      ],
+      "prompt": "最新账号暂停覆盖（用户2026-12-08要求）：先读config/account-pauses.json，publication_blocked=true的账号不得创建平台草稿、执行平台发布预检或最终提交，只能只读查询已有记录。zhihu_a因用户确认广告营销禁言（截图显示剩余12天）已暂停，不能按12天自动恢复，须等用户确认。原11账号授权是上限；当前每轮最多10篇、每日最多20篇，其他10账号继续，不为凑数转投或补发。已生成22篇归档计划和内容验收保留，不为暂停改写已签名稿件或历史真实收据。下文固定11/22的原计划数量不能覆盖此暂停约束。\n\n这是已创建的定时任务的一次执行，不要再次创建日程。使用用户已发布的QuantDash Cloud环境，等待选定实例启动完成，核对实例配置版本和最新发布版本一致。仓库Carlosxiaoqing/quantdash-cloud-publisher，优先使用/workspace/quantdash-cloud-publisher已有checkout；保留未提交改动，获取origin/main最新并仅快进更新，失败报告不能覆盖。先读docs/START-HERE.md、AGENTS.md、config/workflow.json、docs/CONTENT-STANDARD.md、data/SOURCE-USAGE.md及最近批次的STATUS和真实收据。日期统一Asia/Shanghai。用户已授权固定A/B/C各csdn/tencent/zhihu、D仅csdn/tencent，共11账号；全部掘金和知乎D禁止。旧DOT写稿与发布任务已由用户确认全部停用，不联系DOT。只使用当前云端模型已有Codex额度，不嵌套调用模型CLI、不调用付费模型API，不跑服务器旧生成器或run-cycle。原始data/source_articles.xlsx不回写，已占用/已生成/失败/未知素材同样算已用，不重复选题。production_enabled保持false，只使用config中精确范围的recurring_authorization，不扩大权限。所有成果、错误、状态与收据持久保存，更新素材台账、STATUS及交接文档，git提交并正常推送main，不force push；推送失败保留本地成果并如实报告。\n执行当天第二轮发布，slot固定15:00。只读取当天已完成的两轮22篇计划、完整稿和quality-review，不临时重选题、不把本轮新主题测试批次当成日常稿。先运行render，核对每组3/3/3/2、平台账号映射、来源与内容哈希；只处理本轮11篇。若缺稿或验收失败，报告缺项，不生成短稿补位。先检查本地与服务器持久收据；提交过、creating_draft/committing或未知状态仅查询，审核驳回不重投。确认必要变量和socat，通过Tailscale TCP CONNECT proxy:8088到ubuntu@100.119.224.76:22，严格StrictHostKeyChecking=yes与HostKeyAlias=111.229.157.34，公钥须匹配docs/CLOUD-SSH.md；密钥值隐藏。对符合条件的文章运行pipeline.py publish --date YYYY-MM-DD --slot 15:00预检，再对预检通过者执行同批次publish --commit到最终提交，授权包含创建草稿与最终提交。失败与未知不再次点发布。通过既有适配器回查真实状态；对每篇保存文章ID、平台、账号、哈希、草稿/已提交/审核中/公开/失败/未知、公开或草稿链接与真实错误，不能把创建成功当公开。账号掉线、平台拒绝或新增必填项时如实记录，继续其余可处理账号，保存收据并同步仓库。",
+      "updated_at": "2026-12-13T06:56:30.580658+00:00"
+    }
+  ]
+}

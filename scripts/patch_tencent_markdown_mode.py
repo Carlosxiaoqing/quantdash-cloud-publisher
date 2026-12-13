@@ -1,5 +1,6 @@
 """Require a unique supported Markdown model before reporting editor readiness."""
 import ast
+import hashlib
 
 
 def patch_source(source):
@@ -7,7 +8,7 @@ def patch_source(source):
     prepare = next(n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == '_prepare_markdown_editor')
     setter = next(n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == '_set_editor_body')
     previous = ast.get_source_segment(source, prepare)
-    if 'markdown-mode-ready-v1' in previous:
+    if 'markdown-mode-ready-v2' in previous:
         return source
     reviewed = '''def _prepare_markdown_editor(self, page: Any) -> None:
         self._ensure_legacy_editor(page)
@@ -15,14 +16,15 @@ def patch_source(source):
         if switch.count() and switch.first.is_visible():
             switch.first.click()
         self._wait_visible(page, "body", timeout=15000)'''
-    if previous != reviewed:
+    reviewed_v1_sha256 = 'ef8cb046a8b672014e2676e0409f55e84be6577be0a1ecbbdfe13501ba2918f0'
+    if previous != reviewed and hashlib.sha256(previous.encode()).hexdigest() != reviewed_v1_sha256:
         raise ValueError('Reviewed Tencent Markdown preparation changed; stop')
     find_node = next(n for n in setter.body if isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id == 'find' for t in n.targets))
     find = ast.literal_eval(find_node.value)
     if "editors.length === 1 && models.length === 1" not in find or "inputs.length === 1" not in find:
         raise ValueError('Reviewed strict Markdown selection changed; stop')
     replacement = '''    def _prepare_markdown_editor(self, page: Any) -> None:
-        # markdown-mode-ready-v1: generic contenteditable is not Markdown readiness.
+        # markdown-mode-ready-v2: generic contenteditable is not Markdown readiness.
         self._ensure_legacy_editor(page)
         find = FIND_LITERAL
         deadline = time.monotonic() + 45
@@ -40,8 +42,17 @@ def patch_source(source):
                 rich = page.locator(".public-DraftEditor-content[contenteditable='true']:visible")
                 if (location.scheme != "https" or location.hostname != "cloud.tencent.com"
                         or location.path.rstrip("/") not in ("/developer/article/write", "/developer/article/write-new")
-                        or location.query or title.count() != 1 or rich.count() != 1
-                        or title.input_value(timeout=2500).strip() or rich.inner_text(timeout=2500).strip()):
+                        or location.query):
+                    raise RuntimeError("Tencent Cloud refused Markdown switch on a nonblank or unverified editor")
+                title_count, rich_count = title.count(), rich.count()
+                if title_count > 1 or rich_count > 1:
+                    raise RuntimeError("Tencent Cloud blank editor controls are ambiguous")
+                if title_count != 1 or rich_count != 1:
+                    # The switch/title can render before the rich editor mounts.
+                    # Stay on this same page; do not switch, fill or fail early.
+                    page.wait_for_timeout(200)
+                    continue
+                if title.input_value(timeout=2500).strip() or rich.inner_text(timeout=2500).strip():
                     raise RuntimeError("Tencent Cloud refused Markdown switch on a nonblank or unverified editor")
                 occupied = page.evaluate(r"""() => {
                   const visible = n => Boolean(n && n.getClientRects().length && getComputedStyle(n).visibility !== 'hidden');
