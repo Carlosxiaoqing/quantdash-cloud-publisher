@@ -1,6 +1,12 @@
 # 新会话先读：QuantDash 当前上下文
 
-更新：2026-12-13，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+更新：2026-12-14，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+
+## 最新阻断：2026-12-14 13:00缺少当天完整稿
+
+本轮云实例已恢复running且配置版本匹配最新发布，仓库main已拉取确认。此前完整稿生成任务因实例配置能力查询失败未执行；本轮仍无当天plan/inputs/articles/quality-review，完整稿0/22，render因缺少plan.json退出1。发布任务没有重选题、临时生成或替用旧批次；草稿、平台预检、最终提交均0，没有SSH操作。详情见[当天STATUS](../output/2026-12-14/STATUS.md)及publication-blocked-1300.json（含此前完整错误/环境ID、本次实际render错误）。
+
+台账已同步但消费记录不变、无新占题；172个原表/配置/历史最终收据文件哈希核对不变。production_enabled=false、知乎A暂停、其他禁用范围不变。后续必须先完成当天22篇完整稿及哈希绑定验收；15:00若仍缺稿应同样停止，不承诺自动补发13:00轮。以下12月13日“明日任务就绪”只证明当时适配器与调度配置，不能当作12月14日已生成或已发布。
 
 ## 最新复核：明日任务使用v2冷启动修复（2026-12-13）
 

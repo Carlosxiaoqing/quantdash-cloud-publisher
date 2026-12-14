@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "slot": "13:00",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-14T13:04:01.460312+08:00",
+  "automation_id": "Automation_8e1c27d569288191bf0068a91ee66409",
+  "status": "blocked_missing_daily_content",
+  "missing_files": [
+    "plan.json",
+    "inputs.json",
+    "articles.json",
+    "articles.md",
+    "quality-review.json"
+  ],
+  "expected_daily_articles": 22,
+  "available_daily_articles": 0,
+  "expected_slot_articles": 11,
+  "slot_publication_cap_after_pauses": 10,
+  "paused_accounts": [
+    "zhihu_a"
+  ],
+  "render": {
+    "command": "python3 scripts/pipeline.py render --date 2026-12-14",
+    "exit_code": 1,
+    "error": "Traceback (most recent call last):\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 585, in <module>\n    main()\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 576, in main\n    result = render(args.root, args.date, args.batch)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 300, in render\n    plan = read_json(day / 'plan.json')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 24, in read_json\n    return json.loads(Path(path).read_text(encoding='utf-8'))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-14/plan.json'\n"
+  },
+  "platform_preflights": 0,
+  "platform_drafts_created": 0,
+  "final_submissions": 0,
+  "ssh_performed": false,
+  "server_receipts_checked": false,
+  "server_check_skipped_reason": "Required local daily plan/content/review absent; stopped before SSH or platform operations. No claim about server-side inventory.",
+  "previous_generation_failure": {
+    "source": "preceding daily-generation task result in this conversation",
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+    "error": "failed to query executor configuration capabilities for environment `ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw`"
+  },
+  "current_environment": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "failure": null,
+    "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+    "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd"
+  },
+  "protected_files_unchanged": 172,
+  "source_usage_records_unchanged": true,
+  "source_usage": {
+    "rows": 354,
+    "blocked": 267,
+    "actually_consumed": 178
+  },
+  "production_enabled": false,
+  "schedules_modified": false,
+  "followup": "Generate/archive the full daily batch through the authorized generation workflow and pass render/hash-bound quality review before any future publication; do not generate filler or use historical batches in this publication run."
+}

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 585, in <module>
+    main()
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 576, in main
+    result = render(args.root, args.date, args.batch)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 300, in render
+    plan = read_json(day / 'plan.json')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 24, in read_json
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-14/plan.json'
