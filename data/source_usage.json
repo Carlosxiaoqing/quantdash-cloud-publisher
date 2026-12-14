@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:34:30.924881+00:00",
+  "updated_at": "2026-12-14T20:58:07.543786+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -2159,11 +2159,13 @@
       "title": "调用行情 API 遇到限频（429）怎么办？Python 重试与异常处理最佳实践",
       "source_key": "腾讯云:71d1e6e49e9229d761a2daf1b4167beb547875472852b648ac125b735916af6a",
       "source_body_sha256": "a451510717178847c9975caea83ea4cd39d64ff9b805065bf332322133653cc9",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2171,11 +2173,13 @@
       "title": "如何用 Python 做 A 股全市场扫描选股？（多条件筛选实战）",
       "source_key": "腾讯云:1577518b68779dbccebe8a2880a7f95c815cc2814d870867b0754a2b7a0b8791",
       "source_body_sha256": "caefed316318c775875545ad7e2e03681e11c9bd8d1c99c39b2f5e5bb4ecf03b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2197,11 +2201,13 @@
       "title": "如何获取股票的日内分时数据做盘中分析？（分钟级）",
       "source_key": "腾讯云:fc7155a12de34c6b5c2cabe7b667dfdee78700c0e146158eadf51dcd88f22334",
       "source_body_sha256": "321fb57ffbc65c90c8e709ea45696a8fb14c68705c765b08e348692ee5540abc",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2265,11 +2271,13 @@
       "title": "如何用 Python 写一个均线策略回测？（附避免未来函数的正确姿势）",
       "source_key": "腾讯云:1e69f7dd59f94055d11968f783e3720e9dcf772092e2d824647072aa9fc69e71",
       "source_body_sha256": "ee78f3e8d9adeccb1258526e96a998ea66db691b552a50e246721d504a662198",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2305,11 +2313,13 @@
       "title": "如何用 Python 获取 A 股历史 K 线数据？（前复权/后复权详解）",
       "source_key": "腾讯云:cb29d4bbf8f8cf6717dbb04f1c12491a7a5f880ca6bfebcf1a6709fb69650907",
       "source_body_sha256": "612a46e45aed43b69c49efac75e06d9d240b87d7c94e985bd5935576039a2bf2",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2317,11 +2327,13 @@
       "title": "选择 A 股行情 API 前，先核对这 10 个问题",
       "source_key": "腾讯云:b02735b0ab227ad616b099913a56838a14ac1d31f225ee0b61be1093ff15c656",
       "source_body_sha256": "eb153cfdf576d0d67309180a76bead24e85ee6d52d701ff6505ecbe0613d7081",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2329,11 +2341,21 @@
       "title": "量化数据接口哪个好？别先看价格，先做这份 30 分钟验收",
       "source_key": "腾讯云:21d3bcee54cb712974b311b862c88fa612dcb5b9c60b65a302afcf5246223418",
       "source_body_sha256": "0d12c95f612172c6717fce1e39c2afc1a5d58c622e3ac7066f62b1f5d4e41619",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2341,11 +2363,21 @@
       "title": "Python 获取 A 股实时行情：从安装到全市场 DataFrame",
       "source_key": "腾讯云:49c12f8a91258ff8215137e519cfcc6c9b4820c1caee19c7aced57b7446420bd",
       "source_body_sha256": "b5a5e3a7b2bc82b2fecf485f305d5a82a5c5c45b1a1197b19f2ffe99017a3205",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2353,11 +2385,21 @@
       "title": "A股股票数据 API 怎么选？量化开发者的 7 项检查清单",
       "source_key": "腾讯云:5ffbdd2f85b6586d0448f9ba56a598d063081ee1529d9adecb8afaa5a9eff9b0",
       "source_body_sha256": "6878afc2a4df4d187da5b146cebf35b8d07d7cbcde8e5e9b1db835aba6fa4871",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2365,11 +2407,21 @@
       "title": "想用 AI 写量化策略？先给它一个好用的数据接口",
       "source_key": "腾讯云:b5db561fb429a3fb42cd07a9474ba51cb3f85c11255bdb4ebba8020080b6bcf2",
       "source_body_sha256": "6f35c405eb2aba8e6669a76c4a8707735f0ba3cb8129ccecf3af47e278c02d2c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2377,11 +2429,21 @@
       "title": "不装 TA-Lib，用 Python 从零计算 6 个常用股票技术指标（附完整代码）",
       "source_key": "腾讯云:afe834fa1d885d7b9292acb5ca3d8f3de17f7a9bb0f8a1925173bef84ce74dd8",
       "source_body_sha256": "7265a1fa5d8894fef6f95970746452b155b748b1f259d9d28b5f54e158627bfa",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2389,11 +2451,21 @@
       "title": "周末花 10 分钟，用 Python 自动复盘上周 A 股行情",
       "source_key": "腾讯云:12443e4d9cf9700835ca5f0e9d1ab5c4ca4a5e87a108c7d890e3316492a488bd",
       "source_body_sha256": "d1b60bd4b487565c0bd7ec9616d4820d215d3985381c4be7e6c222058769ccff",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2401,11 +2473,21 @@
       "title": "Python 批量获取几百只股票的历史 K 线，最快的方法是什么？",
       "source_key": "腾讯云:a946ed0d63b3e5d782d1be98e72478f31a3e82b884b2a715799bc5470f5892c6",
       "source_body_sha256": "c7f899b6696c2b752efe867486802be664e70cb59ece36ffcc1b0cff70f51de0",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2413,11 +2495,21 @@
       "title": "2026 年用 Python 获取 A 股股票数据的 3 种方式（附完整代码）",
       "source_key": "腾讯云:eb7e8e8fb22d75d407ec94da252bf059b89b2e51309b0b7d0335b813f59ebb2d",
       "source_body_sha256": "0150bcb8ede8b60000fc55b25019408132daabad84e034c01b3c8b86739d6079",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -6240,11 +6332,28 @@
       "title": "调用行情 API 遇到限频（429）怎么办？Python重试与异常处理最佳实践",
       "source_key": "Sheet2:c83fee91a793c8e02510f48ed792b6837919a22836b8bbb1fff06d4b09cafda6",
       "source_body_sha256": "08035d7ccd83b25c1ace9b470057a71628801df2957874e12e8f8a69d5978302",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-15_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6252,11 +6361,28 @@
       "title": "如何用 Python 做 A 股全市场扫描选股？（多条件筛选实战）",
       "source_key": "Sheet2:db35833e58020a467a8687c66e8481cf7a3e6bd9e45a28f438c30b11682eb59f",
       "source_body_sha256": "daef91cf00f75c273336a52e55e6df1b1cba05c8fcbfbd86344fac789eecf30d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-15_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6286,11 +6412,28 @@
       "title": "如何获取股票的日内分时数据做盘中分析？（分钟级）",
       "source_key": "Sheet2:53cd7f82ef87379c7065a798e9df588aa3ad05ef1f7aadd1bc946f707824cf23",
       "source_body_sha256": "fc25bcd6d19fc3d51e519e2ac5910d1a32ac13aad139a57799c86395320895f3",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-15_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6298,11 +6441,21 @@
       "title": "如何用 Python 写一个均线策略回测？（附避免未来函数的正确姿势）",
       "source_key": "Sheet2:ceddef6d830388134d563b7de22b9268badf7f014a0af947916e5ebd118db9ee",
       "source_body_sha256": "5a80bf62baf282b201798d2ec87e8f350e642c0f32aa4adb706a6bca5e3d9cc1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6310,11 +6463,28 @@
       "title": "如何用五档盘口数据判断买卖盘力量？（委比/委差实战）",
       "source_key": "Sheet2:51095ca60e5cbc2184a58541853ce0f3d070c842ceceb9e3bed04e506763057c",
       "source_body_sha256": "b2f3aaef80120006fa918089b6486efe5b04e1d7c1814bd50d87f7ef765a4543",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-15_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6322,11 +6492,28 @@
       "title": "如何用 Python 按市值 / 流通市值筛选股票？（小市值策略数据准备）",
       "source_key": "Sheet2:50987dbb2afac49b1d747b64a99b2afb3bd239838547106a2eb5e1546143372c",
       "source_body_sha256": "d4ae5b5e8fb806ef64acd14839ea9dfaade5c36b7f636763121be47502bc3afb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-15_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6334,11 +6521,28 @@
       "title": "如何用 Python 获取 A 股历史 K 线数据？（前复权/后复权详解）",
       "source_key": "Sheet2:2b44cd0a1671f648f906b3d6d38ffca28d9157293b3e74635eace4f982c2f2b3",
       "source_body_sha256": "83cbfa1e861f5130d6c8caab56b998fcf8d46fe27d5cb8501563c1980092963c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-15_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "Sheet2",
@@ -6346,11 +6550,21 @@
       "title": "选择 A 股行情 API 前，先核对这 10 个问题",
       "source_key": "Sheet2:8273678dd95298a16335298217e4b178917ba44874d9a6e5f81ca2a76488cb02",
       "source_body_sha256": "2a7884f01cd92f39acae939f926ab8602c19a5cd5e9df9df8212b893e5e8ae30",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-15_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-15",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     }
   ]
 }

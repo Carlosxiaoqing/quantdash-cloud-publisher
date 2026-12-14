@@ -134,6 +134,35 @@ class PipelineTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'only 7'):
             p.build_plan('2026-12-07', self.cfg, self.sources, set())
 
+    def test_cross_sheet_overlap_does_not_starve_exact_shared_supply(self):
+        self.sources['Sheet2'] = self.sources['Sheet2'][:8]
+        for n in range(6):
+            self.sources['腾讯云'][n]['title'] = self.sources['Sheet2'][n + 1]['title']
+        plan, inputs = p.build_plan('2026-12-15', self.cfg, self.sources, set())
+        self.assertEqual(len(plan['articles']), 22)
+        self.assertEqual(len({p.title_key(x['title']) for x in inputs.values()}), 16)
+        self.assertEqual([x['source_key'] for x in inputs.values() if x['sheet'] == 'Sheet2'],
+                         [x['source_key'] for x in self.sources['Sheet2']])
+
+    def test_shared_selection_preserves_scarce_tencent_titles(self):
+        self.sources['腾讯云'] = self.sources['腾讯云'][:8]
+        for n in range(8):
+            self.sources['Sheet2'][n]['title'] = self.sources['腾讯云'][n]['title']
+        _, inputs = p.build_plan('2026-12-15', self.cfg, self.sources, set())
+        self.assertEqual([x['source_key'] for x in inputs.values() if x['sheet'] == 'Sheet2'],
+                         [x['source_key'] for x in self.sources['Sheet2'][8:16]])
+        self.assertEqual(len({p.title_key(x['title']) for x in inputs.values()}), 16)
+
+    def test_true_cross_sheet_shortage_still_refuses_reuse(self):
+        for sheet in self.sources:
+            self.sources[sheet] = self.sources[sheet][:8]
+        for n in range(8):
+            self.sources['腾讯云'][n]['title'] = self.sources['Sheet2'][n]['title']
+        original = copy.deepcopy(self.sources)
+        with self.assertRaisesRegex(ValueError, 'cross-sheet title deduplication; no reuse'):
+            p.build_plan('2026-12-15', self.cfg, self.sources, set())
+        self.assertEqual(self.sources, original)
+
     def test_restores_same_day_before_allocating(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

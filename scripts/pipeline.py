@@ -102,22 +102,32 @@ def build_plan(date, cfg, sources, used, test=False):
                 seen_titles.add(title)
         if len(queue) < needed:
             raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need {needed}; no reuse')
-        queues[sheet] = iter(queue)
+        queues[sheet] = queue
+    # Select both complete queues before interleaving assignments. Otherwise an
+    # early Tencent choice can consume a title needed later by scarce Sheet2.
+    # Keep Sheet2 order, skipping a title only when Tencent needs it to retain
+    # its own required supply. Each queue is already unique by normalized title.
+    tencent_titles = {title_key(source['title']) for source in queues['腾讯云']}
+    shared_sources, reserved_titles = [], set()
+    for source in queues['Sheet2']:
+        title = title_key(source['title'])
+        if len(tencent_titles - reserved_titles - {title}) < needed:
+            continue
+        shared_sources.append(source)
+        reserved_titles.add(title)
+        if len(shared_sources) == needed:
+            break
+    if len(shared_sources) != needed:
+        raise ValueError('Sheet2: exhausted sources after cross-sheet title deduplication; no reuse')
+    tencent_sources = [source for source in queues['腾讯云']
+                       if title_key(source['title']) not in reserved_titles][:needed]
+    shared_queue, tencent_queue = iter(shared_sources), iter(tencent_sources)
     assignments, inputs, articles = [], {}, []
-    reserved_titles = set()
-
-    def next_unique(sheet):
-        for source in queues[sheet]:
-            title = title_key(source['title'])
-            if title not in reserved_titles:
-                reserved_titles.add(title)
-                return source
-        raise ValueError(f'{sheet}: exhausted sources after cross-sheet title deduplication; no reuse')
 
     for slot in cfg['publish_slots']:
         for group, platforms in groups.items():
-            shared = next_unique('Sheet2')
-            tencent = next_unique('腾讯云')
+            shared = next(shared_queue)
+            tencent = next(tencent_queue)
             for source in (shared, tencent):
                 inputs[source['source_key']] = source
             assignments.append({'group': group, 'slot': slot,

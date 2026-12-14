@@ -1,0 +1,33 @@
+..E...............E.......
+======================================================================
+ERROR: test_cross_sheet_overlap_does_not_starve_exact_shared_supply (test_pipeline.PipelineTests.test_cross_sheet_overlap_does_not_starve_exact_shared_supply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/quantdash-cloud-publisher/tests/test_pipeline.py", line 141, in test_cross_sheet_overlap_does_not_starve_exact_shared_supply
+    plan, inputs = p.build_plan('2026-12-15', self.cfg, self.sources, set())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 119, in build_plan
+    shared = next_unique('Sheet2')
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 115, in next_unique
+    raise ValueError(f'{sheet}: exhausted sources after cross-sheet title deduplication; no reuse')
+ValueError: Sheet2: exhausted sources after cross-sheet title deduplication; no reuse
+
+======================================================================
+ERROR: test_shared_selection_preserves_scarce_tencent_titles (test_pipeline.PipelineTests.test_shared_selection_preserves_scarce_tencent_titles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/quantdash-cloud-publisher/tests/test_pipeline.py", line 151, in test_shared_selection_preserves_scarce_tencent_titles
+    _, inputs = p.build_plan('2026-12-15', self.cfg, self.sources, set())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 120, in build_plan
+    tencent = next_unique('腾讯云')
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 115, in next_unique
+    raise ValueError(f'{sheet}: exhausted sources after cross-sheet title deduplication; no reuse')
+ValueError: 腾讯云: exhausted sources after cross-sheet title deduplication; no reuse
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.024s
+
+FAILED (errors=2)
