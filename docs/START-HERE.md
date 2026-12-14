@@ -2,6 +2,12 @@
 
 更新：2026-12-14，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新阻断：2026-12-14两轮均无可发布完整稿
+
+15:00复查当天仍为0/22篇，plan/inputs/articles/quality-review缺失；render再次实际退出1。13:00和15:00均停止，创建平台草稿/平台预检/最终提交总计0；未临时生成、替用旧批次或补发午间稿，未连接SSH。云实例本轮正常运行、配置版本匹配最新发布；根本前置缺项是此前生成任务启动失败后稿件未形成，不是本次平台拒绝。完整记录见[当天STATUS](../output/2026-12-14/STATUS.md)、两轮publication-blocked JSON及render错误；午间原始证据保留未改。
+
+台账再次同步但消费记录不变，无新占题，原表/配置/历史最终收据172文件哈希未改。必须先由完整稿生成流程完成当天归档及验收，不能把缺稿记录当plan或质量通过。知乎A暂停、禁用范围、production_enabled=false与精确授权不变，没有改日程或联系DOT。下节“15:00若仍缺稿”是午间记录，已由本节实际结果覆盖。
+
 ## 最新阻断：2026-12-14 13:00缺少当天完整稿
 
 本轮云实例已恢复running且配置版本匹配最新发布，仓库main已拉取确认。此前完整稿生成任务因实例配置能力查询失败未执行；本轮仍无当天plan/inputs/articles/quality-review，完整稿0/22，render因缺少plan.json退出1。发布任务没有重选题、临时生成或替用旧批次；草稿、平台预检、最终提交均0，没有SSH操作。详情见[当天STATUS](../output/2026-12-14/STATUS.md)及publication-blocked-1300.json（含此前完整错误/环境ID、本次实际render错误）。
