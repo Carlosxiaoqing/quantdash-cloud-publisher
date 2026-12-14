@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-14",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469",
+        "tencent-cloud": "腾讯云:a11833b7ed278c59c56fb588226699383d98093f90b1cb59f5ff2683825f9a33"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83",
+        "tencent-cloud": "腾讯云:65f5638a4ba681d9f790fd16a8a71ce17969a4cf4c314a8f5c38d41c450c1fe4"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85",
+        "tencent-cloud": "腾讯云:d930c3bb7c729fb934ad6d1d005aab4995b508b8bb21ec5da239f284da696f21"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:91aa6db12e6dbf80c8185f009d03aa9b6da92c21872ba0f3d47020a1a3b9540b",
+        "tencent-cloud": "腾讯云:41894c158674d91f049b02cc76f4e8fe9c4560163b7100ad9ab5eecb53f16aed"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe",
+        "tencent-cloud": "腾讯云:cf3798867289d4698419d9b498beda0b384095e4b120e0913b0bb08c5b098cf5"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4",
+        "tencent-cloud": "腾讯云:b4a8510dc0aac9de1e158e4c7f31a84a977d500ed006898dfcf6be0054d0c362"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b",
+        "tencent-cloud": "腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f",
+        "tencent-cloud": "腾讯云:20258a0358ddf7df76ec4e988cc3aa91e1ab09c733db4cb09c46d190a042a4fc"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-14_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469",
+      "source_row": 162,
+      "source_sheet": "Sheet2",
+      "source_title": "配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）"
+    },
+    {
+      "article_id": "2026-12-14_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:a11833b7ed278c59c56fb588226699383d98093f90b1cb59f5ff2683825f9a33",
+      "source_row": 103,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 做量价分析？放量突破与 OBV 量价背离识别"
+    },
+    {
+      "article_id": "2026-12-14_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469",
+      "source_row": 162,
+      "source_sheet": "Sheet2",
+      "source_title": "配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）"
+    },
+    {
+      "article_id": "2026-12-14_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83",
+      "source_row": 164,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票"
+    },
+    {
+      "article_id": "2026-12-14_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:65f5638a4ba681d9f790fd16a8a71ce17969a4cf4c314a8f5c38d41c450c1fe4",
+      "source_row": 105,
+      "source_sheet": "腾讯云",
+      "source_title": "网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）"
+    },
+    {
+      "article_id": "2026-12-14_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83",
+      "source_row": 164,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票"
+    },
+    {
+      "article_id": "2026-12-14_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85",
+      "source_row": 166,
+      "source_sheet": "Sheet2",
+      "source_title": "量化回测的幸存者偏差怎么破？用上市日期避免前视，并正视退市股缺失"
+    },
+    {
+      "article_id": "2026-12-14_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:d930c3bb7c729fb934ad6d1d005aab4995b508b8bb21ec5da239f284da696f21",
+      "source_row": 106,
+      "source_sheet": "腾讯云",
+      "source_title": "不用 SDK 也能取 A 股数据：AlphaFeed REST API 用 cURL/HTTP 直连教程"
+    },
+    {
+      "article_id": "2026-12-14_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85",
+      "source_row": 166,
+      "source_sheet": "Sheet2",
+      "source_title": "量化回测的幸存者偏差怎么破？用上市日期避免前视，并正视退市股缺失"
+    },
+    {
+      "article_id": "2026-12-14_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:91aa6db12e6dbf80c8185f009d03aa9b6da92c21872ba0f3d47020a1a3b9540b",
+      "source_row": 168,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？"
+    },
+    {
+      "article_id": "2026-12-14_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:41894c158674d91f049b02cc76f4e8fe9c4560163b7100ad9ab5eecb53f16aed",
+      "source_row": 108,
+      "source_sheet": "腾讯云",
+      "source_title": "A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值"
+    },
+    {
+      "article_id": "2026-12-14_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe",
+      "source_row": 170,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 算多只股票的相关性矩阵与组合波动率？"
+    },
+    {
+      "article_id": "2026-12-14_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:cf3798867289d4698419d9b498beda0b384095e4b120e0913b0bb08c5b098cf5",
+      "source_row": 110,
+      "source_sheet": "腾讯云",
+      "source_title": "如何用 Python 监控 A 股涨停跌停与封板/炸板？"
+    },
+    {
+      "article_id": "2026-12-14_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe",
+      "source_row": 170,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 算多只股票的相关性矩阵与组合波动率？"
+    },
+    {
+      "article_id": "2026-12-14_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4",
+      "source_row": 172,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 获取全部 A 股代码列表与基础信息？"
+    },
+    {
+      "article_id": "2026-12-14_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:b4a8510dc0aac9de1e158e4c7f31a84a977d500ed006898dfcf6be0054d0c362",
+      "source_row": 112,
+      "source_sheet": "腾讯云",
+      "source_title": "如何对齐 A 股/美股/港股的交易日历做跨市场分析？"
+    },
+    {
+      "article_id": "2026-12-14_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4",
+      "source_row": 172,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 获取全部 A 股代码列表与基础信息？"
+    },
+    {
+      "article_id": "2026-12-14_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b",
+      "source_row": 174,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做多因子打分选股？"
+    },
+    {
+      "article_id": "2026-12-14_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf",
+      "source_row": 114,
+      "source_sheet": "腾讯云",
+      "source_title": "如何存原始价+除权因子，随时复现前复权价？"
+    },
+    {
+      "article_id": "2026-12-14_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b",
+      "source_row": 174,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 做多因子打分选股？"
+    },
+    {
+      "article_id": "2026-12-14_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f",
+      "source_row": 175,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用一套代码同时获取 A 股、美股、港股数据？"
+    },
+    {
+      "article_id": "2026-12-14_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:20258a0358ddf7df76ec4e988cc3aa91e1ab09c733db4cb09c46d190a042a4fc",
+      "source_row": 116,
+      "source_sheet": "腾讯云",
+      "source_title": "如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）"
+    }
+  ]
+}

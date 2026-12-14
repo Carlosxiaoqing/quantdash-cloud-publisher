@@ -99,24 +99,24 @@
 腾讯云,99,如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）,已使用,否,planned_or_generated,output/2026-12-13,2026-12-13_1500_C_tencent-cloud,tencent_c,published,腾讯云:7d697ea44c3eee01083c01c23464d95918df5babd4516a5c13cc2387ebca0afc
 腾讯云,100,如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）,同名禁选,否,same_title_already_used,,,,,腾讯云:7907eb84bf6c6fc2e94d1af56347cf1fa3e35b764121b58aa2708efd6e18cdc2
 腾讯云,101,如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势,已使用,否,planned_or_generated,output/2026-12-13,2026-12-13_1500_D_tencent-cloud,tencent_d,published,腾讯云:e345fec64b1f7bfdaf54f098174dfb1696c9dc25e4c9e943be583c0611ffa6b4
-腾讯云,102,配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）,未使用,是,,,,,,腾讯云:028c28f45754fbbc3704c141fd03dc3bb8db9b11f156e3c0298c0fd31a54d0e6
-腾讯云,103,如何用 Python 做量价分析？放量突破与 OBV 量价背离识别,未使用,是,,,,,,腾讯云:a11833b7ed278c59c56fb588226699383d98093f90b1cb59f5ff2683825f9a33
-腾讯云,104,如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票,未使用,是,,,,,,腾讯云:efc75242daaa9f083381434cb79749ae6367f0d1eae7b802742e16613322729d
-腾讯云,105,网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）,未使用,是,,,,,,腾讯云:65f5638a4ba681d9f790fd16a8a71ce17969a4cf4c314a8f5c38d41c450c1fe4
-腾讯云,106,不用 SDK 也能取 A 股数据：AlphaFeed REST API 用 cURL/HTTP 直连教程,未使用,是,,,,,,腾讯云:d930c3bb7c729fb934ad6d1d005aab4995b508b8bb21ec5da239f284da696f21
-腾讯云,107,如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？,未使用,是,,,,,,腾讯云:6de760d9e228f50af7987084abfef5453e8fa622f626537090c3368daa82872a
-腾讯云,108,A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值,未使用,是,,,,,,腾讯云:41894c158674d91f049b02cc76f4e8fe9c4560163b7100ad9ab5eecb53f16aed
-腾讯云,109,如何用 Python 算多只股票的相关性矩阵与组合波动率？,未使用,是,,,,,,腾讯云:e7319fa1b2a6dc0ff8c3e6c1f6009f317e7653c06b0174661d197b781f6b0f42
-腾讯云,110,如何用 Python 监控 A 股涨停跌停与封板/炸板？,未使用,是,,,,,,腾讯云:cf3798867289d4698419d9b498beda0b384095e4b120e0913b0bb08c5b098cf5
-腾讯云,111,如何用 Python 获取全部 A 股代码列表与基础信息？,未使用,是,,,,,,腾讯云:8b81144abaf81bef274b06fe158a329d5ce3110b5144c9b0c4fb312046c13b37
-腾讯云,112,如何对齐 A 股/美股/港股的交易日历做跨市场分析？,未使用,是,,,,,,腾讯云:b4a8510dc0aac9de1e158e4c7f31a84a977d500ed006898dfcf6be0054d0c362
-腾讯云,113,如何用 Python 做多因子打分选股？,未使用,是,,,,,,腾讯云:39701a06b53a5fe236705b863072400f4bdedd3ad66f332b52e004330d312d03
-腾讯云,114,如何存原始价+除权因子，随时复现前复权价？,未使用,是,,,,,,腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf
+腾讯云,102,配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）,同名禁选,否,same_title_already_used,,,,,腾讯云:028c28f45754fbbc3704c141fd03dc3bb8db9b11f156e3c0298c0fd31a54d0e6
+腾讯云,103,如何用 Python 做量价分析？放量突破与 OBV 量价背离识别,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_A_tencent-cloud,tencent_a,not_submitted,腾讯云:a11833b7ed278c59c56fb588226699383d98093f90b1cb59f5ff2683825f9a33
+腾讯云,104,如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票,同名禁选,否,same_title_already_used,,,,,腾讯云:efc75242daaa9f083381434cb79749ae6367f0d1eae7b802742e16613322729d
+腾讯云,105,网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_B_tencent-cloud,tencent_b,not_submitted,腾讯云:65f5638a4ba681d9f790fd16a8a71ce17969a4cf4c314a8f5c38d41c450c1fe4
+腾讯云,106,不用 SDK 也能取 A 股数据：AlphaFeed REST API 用 cURL/HTTP 直连教程,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_C_tencent-cloud,tencent_c,not_submitted,腾讯云:d930c3bb7c729fb934ad6d1d005aab4995b508b8bb21ec5da239f284da696f21
+腾讯云,107,如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？,同名禁选,否,same_title_already_used,,,,,腾讯云:6de760d9e228f50af7987084abfef5453e8fa622f626537090c3368daa82872a
+腾讯云,108,A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_D_tencent-cloud,tencent_d,not_submitted,腾讯云:41894c158674d91f049b02cc76f4e8fe9c4560163b7100ad9ab5eecb53f16aed
+腾讯云,109,如何用 Python 算多只股票的相关性矩阵与组合波动率？,同名禁选,否,same_title_already_used,,,,,腾讯云:e7319fa1b2a6dc0ff8c3e6c1f6009f317e7653c06b0174661d197b781f6b0f42
+腾讯云,110,如何用 Python 监控 A 股涨停跌停与封板/炸板？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_A_tencent-cloud,tencent_a,not_submitted,腾讯云:cf3798867289d4698419d9b498beda0b384095e4b120e0913b0bb08c5b098cf5
+腾讯云,111,如何用 Python 获取全部 A 股代码列表与基础信息？,同名禁选,否,same_title_already_used,,,,,腾讯云:8b81144abaf81bef274b06fe158a329d5ce3110b5144c9b0c4fb312046c13b37
+腾讯云,112,如何对齐 A 股/美股/港股的交易日历做跨市场分析？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_B_tencent-cloud,tencent_b,not_submitted,腾讯云:b4a8510dc0aac9de1e158e4c7f31a84a977d500ed006898dfcf6be0054d0c362
+腾讯云,113,如何用 Python 做多因子打分选股？,同名禁选,否,same_title_already_used,,,,,腾讯云:39701a06b53a5fe236705b863072400f4bdedd3ad66f332b52e004330d312d03
+腾讯云,114,如何存原始价+除权因子，随时复现前复权价？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_C_tencent-cloud,tencent_c,not_submitted,腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf
 腾讯云,115,如何用 Python 自动生成每日 A 股市场复盘报告？,同名禁选,否,same_title_already_used,,,,,腾讯云:bcd957ca4900991dd73ccb36f7cd075afd519374e1b703223d329965a65022f4
-腾讯云,116,如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）,未使用,是,,,,,,腾讯云:20258a0358ddf7df76ec4e988cc3aa91e1ab09c733db4cb09c46d190a042a4fc
+腾讯云,116,如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_D_tencent-cloud,tencent_d,not_submitted,腾讯云:20258a0358ddf7df76ec4e988cc3aa91e1ab09c733db4cb09c46d190a042a4fc
 腾讯云,117,调用行情 API 遇到限频（429）怎么办？Python 重试与异常处理最佳实践,未使用,是,,,,,,腾讯云:71d1e6e49e9229d761a2daf1b4167beb547875472852b648ac125b735916af6a
 腾讯云,118,如何用 Python 做 A 股全市场扫描选股？（多条件筛选实战）,未使用,是,,,,,,腾讯云:1577518b68779dbccebe8a2880a7f95c815cc2814d870867b0754a2b7a0b8791
-腾讯云,119,如何用一套代码同时获取 A 股、美股、港股数据？,未使用,是,,,,,,腾讯云:75fdc2f36f58fe40e55521d9bbdd43782c530e160a58bc0becf1920c560c0d38
+腾讯云,119,如何用一套代码同时获取 A 股、美股、港股数据？,同名禁选,否,same_title_already_used,,,,,腾讯云:75fdc2f36f58fe40e55521d9bbdd43782c530e160a58bc0becf1920c560c0d38
 腾讯云,120,如何获取股票的日内分时数据做盘中分析？（分钟级）,未使用,是,,,,,,腾讯云:fc7155a12de34c6b5c2cabe7b667dfdee78700c0e146158eadf51dcd88f22334
 腾讯云,121,如何给 A 股 K 线数据做清洗与异常检测？（停牌、跳空、缺口）,同名禁选,否,same_title_already_used,,,,,腾讯云:ea3e3055024216c5d13b1a9e603d2bf50bdd86784293b0e6d135d24f5240a890
 腾讯云,122,如何用 Python 计算个股的 Beta 和相关性？（以沪深300为基准）,同名禁选,否,same_title_already_used,,,,,腾讯云:7427914b4832e34220e61f1c916e8db6823ce62c1f486a5e5bf12af014f15bfb
@@ -328,25 +328,25 @@ Sheet2,158,如何用 Python 回测布林带均值回归策略？（跌破下轨�
 Sheet2,159,如何用 Python 把日线合成周线？做多周期共振分析（日线+周线）,同名禁选,否,same_title_already_used,,,,,Sheet2:2fd6da291dc6cabdcc0507f57f02a7e8d70694815bc99536dbd56f6db26bbeb9
 Sheet2,160,如何用 Python 筛选创 52 周新高的股票？（全市场新高突破选股）,已使用,否,planned_or_generated,output/2026-12-13,2026-12-13_1500_D_csdn,csdn_d,unknown,Sheet2:b1eb630b472fd40a73d0c215470ae00b98139796163a7b00cdf9146512882394
 Sheet2,161,如何用 Python 做 ATR 移动止损（吊灯止损）回测？控回撤的正确姿势,同名禁选,否,same_title_already_used,,,,,Sheet2:bd86345af073089e8e768cc9b6c8cd7b5769ef607cc0f8109a8b43581e5efea4
-Sheet2,162,配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）,未使用,是,,,,,,Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469
-Sheet2,163,如何用 Python 做量价分析？放量突破与 OBV 量价背离识别,未使用,是,,,,,,Sheet2:5c570b9fad7cac69cc468e62a6f99755f6c055e49d525921b3d94b298ae0945e
-Sheet2,164,如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票,未使用,是,,,,,,Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83
-Sheet2,165,网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）,未使用,是,,,,,,Sheet2:34a81061e3d49dda3d291cb02c4806aa6182367b01853860236e9865de70f461
-Sheet2,166,量化回测的幸存者偏差怎么破？用上市日期避免前视，并正视退市股缺失,未使用,是,,,,,,Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85
-Sheet2,167,不用 SDK 也能取 A 股数据：AlphaFeed REST API用 cURL/HTTP 直连教程,未使用,是,,,,,,Sheet2:2a3f3372114fbb62a972fe8b12e3537f6271d9eb7020ef2c2a9106e7d1278cb1
-Sheet2,168,如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？,未使用,是,,,,,,Sheet2:91aa6db12e6dbf80c8185f009d03aa9b6da92c21872ba0f3d47020a1a3b9540b
-Sheet2,169,A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值,未使用,是,,,,,,Sheet2:5afa105878b0270b6cdaf453b5003722c55519b1c6fb039f1ed4e415ce613ca5
-Sheet2,170,如何用 Python 算多只股票的相关性矩阵与组合波动率？,未使用,是,,,,,,Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe
-Sheet2,171,如何用 Python 监控 A 股涨停跌停与封板/炸板？,未使用,是,,,,,,Sheet2:75fa322a6ff268749877ccf13ff941012948856148b05bf20ba95fe782894ab9
-Sheet2,172,如何用 Python 获取全部 A 股代码列表与基础信息？,未使用,是,,,,,,Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4
-Sheet2,173,如何对齐 A 股/美股/港股的交易日历做跨市场分析？,未使用,是,,,,,,Sheet2:1bb86ecdf3d7f60658c6cd0c085da3763b9f0bf52a1b61a021a829725f0e3420
-Sheet2,174,如何用 Python 做多因子打分选股？,未使用,是,,,,,,Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b
-Sheet2,175,如何用一套代码同时获取 A 股、美股、港股数据？,未使用,是,,,,,,Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f
-Sheet2,176,如何存原始价+除权因子，随时复现前复权价？,未使用,是,,,,,,Sheet2:4594f77977e57674c1912f5077c569357923805efd58a1afcabe905a07a484d1
-Sheet2,177,如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）,未使用,是,,,,,,Sheet2:8d0fc35244ceb8126a7ad54f51a27517c6f132fcff1147bb14d7c59400f9b4e4
+Sheet2,162,配对交易怎么用 Python 做？价差 z-score 回测（附 A 股做空的现实限制）,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_A_csdn;2026-12-14_1300_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:dd8d7d4413d4cf785b81394505db6365df99aea93a6eb323d6c133e0697b1469
+Sheet2,163,如何用 Python 做量价分析？放量突破与 OBV 量价背离识别,同名禁选,否,same_title_already_used,,,,,Sheet2:5c570b9fad7cac69cc468e62a6f99755f6c055e49d525921b3d94b298ae0945e
+Sheet2,164,如何用 Python 做动量选股（相对强弱排名）？找出近期最强势的股票,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_B_csdn;2026-12-14_1300_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83
+Sheet2,165,网格交易怎么用 Python 准备数据并回测？（含手续费才是真相）,同名禁选,否,same_title_already_used,,,,,Sheet2:34a81061e3d49dda3d291cb02c4806aa6182367b01853860236e9865de70f461
+Sheet2,166,量化回测的幸存者偏差怎么破？用上市日期避免前视，并正视退市股缺失,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_C_csdn;2026-12-14_1300_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:4897c35e9e11c1a3d251c9d8111aa9f8d4b73074f093fbbfc13e604ad588cd85
+Sheet2,167,不用 SDK 也能取 A 股数据：AlphaFeed REST API用 cURL/HTTP 直连教程,同名禁选,否,same_title_already_used,,,,,Sheet2:2a3f3372114fbb62a972fe8b12e3537f6271d9eb7020ef2c2a9106e7d1278cb1
+Sheet2,168,如何用 Python 扫描 A 股跳空缺口并统计缺口回补概率？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1300_D_csdn,csdn_d,not_submitted,Sheet2:91aa6db12e6dbf80c8185f009d03aa9b6da92c21872ba0f3d47020a1a3b9540b
+Sheet2,169,A 股怎么做 T（T+0）？用 Python 回测日内高抛低吸值不值,同名禁选,否,same_title_already_used,,,,,Sheet2:5afa105878b0270b6cdaf453b5003722c55519b1c6fb039f1ed4e415ce613ca5
+Sheet2,170,如何用 Python 算多只股票的相关性矩阵与组合波动率？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_A_csdn;2026-12-14_1500_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:fce07cf50aa75a517f8a1048f94e08d895439031ce7b6b2bc39334f98b7cf7fe
+Sheet2,171,如何用 Python 监控 A 股涨停跌停与封板/炸板？,同名禁选,否,same_title_already_used,,,,,Sheet2:75fa322a6ff268749877ccf13ff941012948856148b05bf20ba95fe782894ab9
+Sheet2,172,如何用 Python 获取全部 A 股代码列表与基础信息？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_B_csdn;2026-12-14_1500_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:2ee9961579f64db2d8468df11de9c776d14cdbce74df692e47ff18742e83eef4
+Sheet2,173,如何对齐 A 股/美股/港股的交易日历做跨市场分析？,同名禁选,否,same_title_already_used,,,,,Sheet2:1bb86ecdf3d7f60658c6cd0c085da3763b9f0bf52a1b61a021a829725f0e3420
+Sheet2,174,如何用 Python 做多因子打分选股？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_C_csdn;2026-12-14_1500_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:38cd7ed61ef0dc9802aa63cd127418858f7d9bd0b5b625c963b24e33dc5a774b
+Sheet2,175,如何用一套代码同时获取 A 股、美股、港股数据？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_D_csdn,csdn_d,not_submitted,Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f
+Sheet2,176,如何存原始价+除权因子，随时复现前复权价？,同名禁选,否,same_title_already_used,,,,,Sheet2:4594f77977e57674c1912f5077c569357923805efd58a1afcabe905a07a484d1
+Sheet2,177,如何批量下载全市场历史数据并搭建本地行情数据库？（增量更新）,同名禁选,否,same_title_already_used,,,,,Sheet2:8d0fc35244ceb8126a7ad54f51a27517c6f132fcff1147bb14d7c59400f9b4e4
 Sheet2,178,调用行情 API 遇到限频（429）怎么办？Python重试与异常处理最佳实践,未使用,是,,,,,,Sheet2:c83fee91a793c8e02510f48ed792b6837919a22836b8bbb1fff06d4b09cafda6
 Sheet2,179,如何用 Python 做 A 股全市场扫描选股？（多条件筛选实战）,未使用,是,,,,,,Sheet2:db35833e58020a467a8687c66e8481cf7a3e6bd9e45a28f438c30b11682eb59f
-Sheet2,180,如何用一套代码同时获取 A 股、美股、港股数据？,未使用,是,,,,,,Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f
+Sheet2,180,如何用一套代码同时获取 A 股、美股、港股数据？,已使用,否,planned_or_generated,output/2026-12-14,2026-12-14_1500_D_csdn,csdn_d,not_submitted,Sheet2:ccab7b036bfe867bd6de36f0472eb6b58e0806addb1f48ceff40171232c4fb5f
 Sheet2,181,如何获取股票的日内分时数据做盘中分析？（分钟级）,未使用,是,,,,,,Sheet2:53cd7f82ef87379c7065a798e9df588aa3ad05ef1f7aadd1bc946f707824cf23
 Sheet2,182,如何用 Python 写一个均线策略回测？（附避免未来函数的正确姿势）,未使用,是,,,,,,Sheet2:ceddef6d830388134d563b7de22b9268badf7f014a0af947916e5ebd118db9ee
 Sheet2,183,如何用五档盘口数据判断买卖盘力量？（委比/委差实战）,未使用,是,,,,,,Sheet2:51095ca60e5cbc2184a58541853ce0f3d070c842ceceb9e3bed04e506763057c

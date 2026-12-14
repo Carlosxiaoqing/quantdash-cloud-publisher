@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "authorized_by": "用户当前明确要求重新生成22篇，生成后立即发送一批、第二批今天17:30发送；明确日常定时任务不变，只是今天临时任务。",
+  "recorded_at": "2026-12-14T17:16:22.450417+08:00",
+  "generate_articles": 22,
+  "slots": [
+    "13:00",
+    "15:00"
+  ],
+  "logical_ids_preserved": true,
+  "effective_execution": {
+    "first_batch_logical_slot": "13:00",
+    "first_batch_execution": "immediately after full daily content approval",
+    "second_batch_logical_slot": "15:00",
+    "second_batch_execution": "2026-12-14T17:30:00+08:00",
+    "recurring_schedules_changed": false
+  },
+  "draft_and_final_submission_authorized": true,
+  "paused_accounts": [
+    "zhihu_a"
+  ],
+  "active_accounts_per_batch": 10,
+  "maximum_active_daily_submissions": 20,
+  "production_enabled": false,
+  "permission_scope": "仅今天这22篇既有固定计划，暂停/未知仅查询/驳回不重投等原有边界不变；不启用旧生成器，不联系DOT，不改变每日调度。"
+}

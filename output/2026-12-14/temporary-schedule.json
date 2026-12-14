@@ -1,0 +1,19 @@
+{
+  "id": "Automation_60b4bde87b088191be989e0355995578",
+  "title": "QuantDash 今日第二批补发",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261214T173000\nEND:VEVENT",
+  "next_run_time": "2026-12-14T17:30:00+08:00",
+  "default_timezone": "Asia/Shanghai",
+  "is_enabled": true,
+  "environment_selection": "inherited",
+  "environments": [
+    {
+      "environmentConfigId": "d6182982-ef2a-43c6-949d-9acfb262391c~asenvcfg_6befd5bbe16081918f24d522af4b0634",
+      "environmentId": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+      "cwd": "/workspace",
+      "displayName": "quantdash-cloud-publisher"
+    }
+  ],
+  "prompt": "用户于2026-12-14明确授权当天恢复生成22篇完整稿，生成后立即发送第一批，第二批北京时间17:30发送。这是本次一次性补发执行，不创建更多日程、不改变原每日任务。使用当前QuantDash Cloud环境并核对配置版本，仓库Carlosxiaoqing/quantdash-cloud-publisher，优先/workspace/quantdash-cloud-publisher，保留改动、fetch main仅快进。先读AGENTS.md、docs/START-HERE.md、output/2026-12-14/STATUS.md、recovery-authorization.json（若存在）、config/account-pauses.json和workflow.json。只恢复2026-12-14已生成22篇计划中的第二批，逻辑slot仍为15:00，article_id和哈希不改；此次用户明确将其实际执行时间移至17:30。不得发布13:00轮、其他日期或测试批次。先核实完整22篇及quality-review与render通过；若尚未完成，报告缺项，不临时生成短稿或替换来源。知乎A仍暂停，不创建草稿、不平台预检、不最终提交，其他10账号为上限；全部掘金/知乎D禁用，不转投凑数。production_enabled=false，仅用精确recurring_authorization及用户此次移时授权。先核对本地与服务器持久收据；creating_draft/committing/已提交/未知只查询，失败不重复点击，审核拒绝不重投。必要变量与socat确认后，经proxy:8088 TCP CONNECT严格HostKeyAlias=111.229.157.34/StrictHostKeyChecking=yes到ubuntu@100.119.224.76:22，公钥须匹配CLOUD-SSH.md，隐藏密钥。只对符合提交条件的本轮稿件执行pipeline.py publish --date 2026-12-14 --slot 15:00预检与--commit，授权含草稿及最终提交；用服务器现有适配器回查真实结果。保存逐篇实际收据、错误、公开/草稿链接，不把存储成功当公开。台账、STATUS、交接文档更新并正常提交推送main，不force push。不要联系DOT，不调用旧生成器、嵌套模型CLI或付费模型API。不自动恢复暂停账号。若遇任务并发，先检查平台锁和正在运行进程，避免与第一批争用；按已有状态恢复，不能重复提交。",
+  "recurring_tasks_unchanged": true
+}

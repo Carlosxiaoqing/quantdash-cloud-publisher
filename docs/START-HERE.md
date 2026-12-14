@@ -2,6 +2,12 @@
 
 更新：2026-12-14，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新恢复：2026-12-14完整22篇已完成，按今日临时授权发两批
+
+用户要求重新生成发布22篇，完成后立即发第一批、今天17:30发第二批，并明确原日常定时任务不变。现已固定16条新来源、完成22篇全文、哈希绑定quality-review和render，89项测试通过；见[当天STATUS](../output/2026-12-14/STATUS.md)、articles.md、generation-validation.json及recovery-authorization.json。此前缺稿记录保留为历史，不代表稿件仍缺失。
+
+保持既有逻辑ID/slot：第一批13:00立即恢复，第二批15:00于今天17:30执行；temporary-schedule.json为已创建的单次任务，原每日三任务不改。知乎A仍暂停，仅归档，因此22篇成稿/最多20篇实发；不恢复掘金或知乎D、不转投补数。production_enabled=false，先对账持久收据再预检与提交，未知只查、驳回不重投。平台状态以真实收据为准，不能把内容验收通过当发布成功。
+
 ## 最新阻断：2026-12-14两轮均无可发布完整稿
 
 15:00复查当天仍为0/22篇，plan/inputs/articles/quality-review缺失；render再次实际退出1。13:00和15:00均停止，创建平台草稿/平台预检/最终提交总计0；未临时生成、替用旧批次或补发午间稿，未连接SSH。云实例本轮正常运行、配置版本匹配最新发布；根本前置缺项是此前生成任务启动失败后稿件未形成，不是本次平台拒绝。完整记录见[当天STATUS](../output/2026-12-14/STATUS.md)、两轮publication-blocked JSON及render错误；午间原始证据保留未改。
