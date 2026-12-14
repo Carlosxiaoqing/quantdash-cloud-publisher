@@ -1,6 +1,14 @@
 # 新会话先读：QuantDash 当前上下文
 
-更新：2026-12-14，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+更新：2026-12-15，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+
+## 最新归档：2026-12-15完整22篇已完成
+
+22/22篇、16条新来源、full-source-r1与render验收通过，96项测试通过，63组FAQ、117段Python/9段Shell静态检查。合稿[articles.md](../output/2026-12-15/articles.md)，先读当天STATUS、generation-validation.json与quality-review.json；未执行文章代码或新实测。
+
+修复跨表交替贪心造成有料却误报耗尽，先完整选择双方队列并保留稀缺题；真不足仍拒绝，历史plan恢复不重抽，原Excel不改。无标签FAQ问句计入验收，无独立FAQ不强加模板，行内排错仍覆盖。仅云端脚本更新，无SSH/平台草稿/预检/提交/日程改动，无DOT或付费API。原表/配置及历史收据183文件哈希未改，production_enabled=false、知乎A暂停及禁用范围不变，22篇归档实际每天最多20篇可发。
+
+本次占用后Sheet2未用来源已为0，下一天必须补充新完整来源，不重复题目、不改用腾讯云表顶替。12月14日第二批在仓库仍无最终收据，不把17:30计划当成功；本任务未补发昨日临时任务，也不把仅限昨日的授权延续到今天。今天常规发布只恢复今天稿件，先对账持久收据，未知只查/驳回不重投。
 
 ## 最新实发：2026-12-14第一批用户授权恢复完成
 

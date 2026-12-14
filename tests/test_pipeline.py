@@ -163,6 +163,21 @@ class PipelineTests(unittest.TestCase):
             p.build_plan('2026-12-15', self.cfg, self.sources, set())
         self.assertEqual(self.sources, original)
 
+    def test_source_faq_explicit_questions_remain_compatible(self):
+        self.assertEqual(p.source_faq_questions('常见问题（FAQ）\nQ：问题一？\nA：说明。\nQ：问题二？\nA：说明。'),
+                         ['问题一？', '问题二？'])
+
+    def test_source_faq_unlabelled_questions_are_required(self):
+        body = '为什么需要数据？\n介绍。\n常见问题\n如何处理限频？\n降低频率。\n需要重试吗？\n按错误判断。\n示例来源\n其他问题？'
+        self.assertEqual(p.source_faq_questions(body), ['如何处理限频？', '需要重试吗？'])
+
+    def test_source_faq_markdown_heading_and_question_format(self):
+        self.assertEqual(p.source_faq_questions('## FAQ\n**Can I retry?**\nYes.\n## 参考\nLink?'),
+                         ['Can I retry?'])
+
+    def test_source_without_faq_does_not_infer_rhetorical_questions(self):
+        self.assertEqual(p.source_faq_questions('为什么要复权？\n说明。\n参考\n如何阅读？'), [])
+
     def test_restores_same_day_before_allocating(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

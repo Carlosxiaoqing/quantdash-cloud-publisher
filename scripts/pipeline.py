@@ -40,6 +40,24 @@ def title_key(value):
     return re.sub(r'[\W_]+', '', value.casefold().replace('alphafeed', 'quantdash'))
 
 
+def source_faq_questions(body):
+    """Count source questions even when the FAQ uses unlabelled question lines."""
+    explicit = re.findall(r'^Q[：:]\s*(.+)$', body, re.M)
+    if explicit:
+        return explicit
+    active, questions = False, []
+    for line in body.splitlines():
+        text = re.sub(r'^#{1,6}\s*', '', line.strip()).strip('*').strip()
+        if re.match(r'^(?:常见问题|FAQ)(?:\s|[（(:：]|$)', text, re.I):
+            active = True
+            continue
+        if active and re.match(r'^(?:小结|总结|示例来源|参考|结语)(?:\s|[：:]|$)', text):
+            break
+        if active and text.endswith(('？', '?')):
+            questions.append(text)
+    return questions
+
+
 def date_value(value):
     return dt.date.fromisoformat(value).isoformat()
 
@@ -332,7 +350,7 @@ def verify_content_review(root, day, date, articles):
         review = reviews.get(aid, {})
         source = inputs[article['source_key']]
         body = article['body_markdown']
-        expected_faq = len(re.findall(r'^Q：', source['body_markdown'], re.M))
+        expected_faq = len(source_faq_questions(source['body_markdown']))
         questions = re.findall(r'^\*\*Q：(\d+)\. .+?\*\*\n\n\*\*A：\*\* .+', body, re.M)
         headings = re.findall(r'^## (\d+)\. (.+)$', body, re.M)
         if (review.get('content_sha256') != article['content_sha256']
@@ -342,7 +360,8 @@ def verify_content_review(root, day, date, articles):
             raise ValueError(f'{aid}: missing or stale editorial coverage review')
         if (not body.startswith('**一句话回答：**')
                 or [int(n) for n, _ in headings] != list(range(1, len(headings) + 1))
-                or not all(any(token in title for _, title in headings) for token in ('FAQ', '小结', '参考'))
+                or not all(any(token in title for _, title in headings)
+                           for token in (('FAQ', '小结', '参考') if expected_faq else ('小结', '参考')))
                 or [int(n) for n in questions] != list(range(1, expected_faq + 1))
                 or len(re.findall(r'^\*\*A：\*\*', body, re.M)) != expected_faq):
             raise ValueError(f'{aid}: incomplete structure or FAQ coverage')

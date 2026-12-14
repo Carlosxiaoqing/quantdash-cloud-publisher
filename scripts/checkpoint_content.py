@@ -45,7 +45,7 @@ def checkpoint(root,date):
                         'source_body_sha256':p.digest(source['body_markdown']),
                         'source_sheet':expected['source_sheet'],'source_row':expected['source_row'],
                         'source_chars':len(source['body_markdown']),'article_chars':len(body),
-                        'source_faq_count':len(re.findall(r'^Q：',source['body_markdown'],re.M)),
+                        'source_faq_count':len(p.source_faq_questions(source['body_markdown'])),
                         'article_faq_count':len(re.findall(r'^\*\*Q：',body,re.M)),
                         'editorial_status':'passed','coverage':meta['coverage'],
                         'technical_notes':meta['technical_notes']})

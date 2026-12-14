@@ -28,6 +28,10 @@ test_restores_same_day_before_allocating (test_pipeline.PipelineTests.test_resto
 test_same_title_with_different_source_hash_is_not_selected_twice (test_pipeline.PipelineTests.test_same_title_with_different_source_hash_is_not_selected_twice) ... ok
 test_shared_selection_preserves_scarce_tencent_titles (test_pipeline.PipelineTests.test_shared_selection_preserves_scarce_tencent_titles) ... ok
 test_shared_source_and_tencent_separation (test_pipeline.PipelineTests.test_shared_source_and_tencent_separation) ... ok
+test_source_faq_explicit_questions_remain_compatible (test_pipeline.PipelineTests.test_source_faq_explicit_questions_remain_compatible) ... ok
+test_source_faq_markdown_heading_and_question_format (test_pipeline.PipelineTests.test_source_faq_markdown_heading_and_question_format) ... ok
+test_source_faq_unlabelled_questions_are_required (test_pipeline.PipelineTests.test_source_faq_unlabelled_questions_are_required) ... ok
+test_source_without_faq_does_not_infer_rhetorical_questions (test_pipeline.PipelineTests.test_source_without_faq_does_not_infer_rhetorical_questions) ... ok
 test_test_batch_sources_are_reserved_and_preview_is_not (test_pipeline.PipelineTests.test_test_batch_sources_are_reserved_and_preview_is_not) ... ok
 test_true_cross_sheet_shortage_still_refuses_reuse (test_pipeline.PipelineTests.test_true_cross_sheet_shortage_still_refuses_reuse) ... ok
 test_used_and_duplicate_source_exclusion (test_pipeline.PipelineTests.test_used_and_duplicate_source_exclusion) ... ok
@@ -92,6 +96,6 @@ test_unrelated_recommendation_is_skipped_without_selecting (test_zhihu_optional_
 test_unselected_question_is_valid_only_with_explicit_skip (test_zhihu_optional_question.OptionalQuestionTests.test_unselected_question_is_valid_only_with_explicit_skip) ... ok
 
 ----------------------------------------------------------------------
-Ran 92 tests in 0.203s
+Ran 96 tests in 0.216s
 
 OK

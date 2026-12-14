@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-15T05:26:17.179879+08:00",
+  "status": "passed",
+  "standard": "full-source-r1",
+  "articles": 22,
+  "source_records": 16,
+  "unique_new_normalized_titles": 16,
+  "old_title_overlap": 0,
+  "source_rows": {
+    "Sheet2": [
+      178,
+      179,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186
+    ],
+    "腾讯云": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ]
+  },
+  "body_characters": {
+    "min": 2422,
+    "max": 12466
+  },
+  "faq_count": 63,
+  "python_blocks_syntax_checked": 117,
+  "bash_blocks_syntax_checked": 9,
+  "text_blocks_not_executed": 9,
+  "article_code_executed": false,
+  "unit_tests": 96,
+  "protected_files_unchanged": 183,
+  "historical_final_receipts_unchanged": 180,
+  "source_workbook_unchanged": true,
+  "existing_plan_restore_checked": true,
+  "platform_drafts_created": 0,
+  "platform_preflights": 0,
+  "platform_submissions": 0,
+  "ssh_calls": 0,
+  "schedules_created_or_modified": 0,
+  "production_enabled": false,
+  "paused_accounts": [
+    "zhihu_a"
+  ],
+  "source_usage": {
+    "total_rows": 354,
+    "blocked": 321,
+    "actually_consumed": 211,
+    "remaining_by_sheet": {
+      "腾讯云": 33
+    }
+  },
+  "remaining_material_requirement": "Sheet2 is exhausted after this complete daily plan; future daily plans require new distinct full sources. Do not reuse consumed, generated, paused, failed or unknown titles.",
+  "planner_fix": "Complete both source queues before interleaving, preserving scarce supply; no historical plan or original workbook rewritten.",
+  "faq_validation_fix": "Unlabelled source FAQ questions are required; sources without a separate FAQ are not forced into an invented FAQ. Inline troubleshooting lists remain covered editorially."
+}
