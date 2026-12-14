@@ -1,0 +1,30 @@
+{
+  "checked_for": "用户澄清原日常任务不变，仅今天临时补发",
+  "tasks": [
+    {
+      "id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+      "title": "QuantDash 每日完整稿生成",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T050000\nRRULE:FREQ=DAILY;BYHOUR=5;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "is_enabled": true,
+      "next_run_time": "2026-12-15T05:00:00+08:00",
+      "default_timezone": "Asia/Shanghai"
+    },
+    {
+      "id": "Automation_8e1c27d569288191bf0068a91ee66409",
+      "title": "QuantDash 午间发布 11 篇",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T130000\nRRULE:FREQ=DAILY;BYHOUR=13;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "is_enabled": true,
+      "next_run_time": "2026-12-15T13:00:00+08:00",
+      "default_timezone": "Asia/Shanghai"
+    },
+    {
+      "id": "Automation_cead9371db888191a298b04a99ae89f3",
+      "title": "QuantDash 下午发布 11 篇",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T150000\nRRULE:FREQ=DAILY;BYHOUR=15;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "is_enabled": true,
+      "next_run_time": "2026-12-15T15:00:00+08:00",
+      "default_timezone": "Asia/Shanghai"
+    }
+  ],
+  "modified_by_this_recovery": false
+}

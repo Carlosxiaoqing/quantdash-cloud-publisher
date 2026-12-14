@@ -50,5 +50,11 @@
   "notes": [
     "官方SDK文档一次读取返回503；没有猜REST基址，文章以明确的应用自定义已核验地址配置为前提，不宣称实际联网通过。",
     "完整代码仅静态语法核验，历史输出保留其教学属性，技术修正和未运行项见quality-review逐篇说明。"
-  ]
+  ],
+  "normalized_source_title_audit": {
+    "new_titles": 16,
+    "overlap_with_prior_blocked_titles": 0,
+    "within_plan_unique": 16
+  },
+  "source_usage_note": "16 unique source keys; exact duplicate source row Sheet2 180 shares the source key of selected row175 and is also blocked by ledger. Not an extra generated topic."
 }
