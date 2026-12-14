@@ -2,6 +2,10 @@
 
 更新：2026-12-14，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新实发：2026-12-14第一批用户授权恢复完成
+
+22篇已生成并验收；第一批逻辑13:00已执行最终提交并真实回查：{"published": 7, "account_paused": 1, "unknown": 3}，最终按钮标记10篇。详见当天STATUS、PUBLICATION-RESULT-1300.md和final-receipts，未知只查不重投。第二批逻辑15:00保留原ID/哈希，按今天17:30单次任务；原每日三任务未改。知乎A仍暂停，因此22篇归档最多20篇实发，production_enabled=false。下文此前缺稿、恢复中状态为历史时点。
+
 ## 最新恢复：2026-12-14完整22篇已完成，按今日临时授权发两批
 
 用户要求重新生成发布22篇，完成后立即发第一批、今天17:30发第二批，并明确原日常定时任务不变。现已固定16条新来源、完成22篇全文、哈希绑定quality-review和render，89项测试通过；见[当天STATUS](../output/2026-12-14/STATUS.md)、articles.md、generation-validation.json及recovery-authorization.json。此前缺稿记录保留为历史，不代表稿件仍缺失。

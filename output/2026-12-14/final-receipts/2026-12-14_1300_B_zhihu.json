@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-14_1300_B_zhihu",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "涨幅榜之外，怎样用Python判断股票的区间相对强弱？",
+  "source_key": "Sheet2:0773fce4bd804f139d9ff6391405f5aedbf4f356ae446a0bc9bb18edb9364b83",
+  "source_row": 164,
+  "source_sheet": "Sheet2",
+  "content_sha256": "2da479508c69f2b141402e933179ce934eb11c8f9c1029cd6b287ec26a9830e5",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2115858347836626542",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2115858347836626542/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "error_stage": "",
+  "checked_at": "2026-12-14T09:31:56.735113+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-14_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2115858347836626542",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115858347836626542",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261214091856-9e01d169.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-14T09:26:47.439869+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-14_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-14T09:31:56.735113+00:00",
+    "remote_id": "2115858347836626542",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2115858347836626542/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2115858347836626542",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2115858347836626542",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115858347836626542",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261214091856-9e01d169.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115858347836626542",
+      "remote_id": "2115858347836626542",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261214091856-9e01d169.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2115858347836626542",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2115858347836626542/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2115858347836626542",
+      "final_button_clicked": true,
+      "sha256": "3e57d1b11b1175c7f5c15ca4b1d21a79adcf8811cea1382d378baa01620f8cb7",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/13-00/zhihu_b/artifacts/pending/zhihu-20261214091856-9e01d169.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}
