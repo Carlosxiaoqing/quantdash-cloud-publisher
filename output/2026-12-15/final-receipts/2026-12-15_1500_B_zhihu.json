@@ -1,0 +1,86 @@
+{
+  "article_id": "2026-12-15_1500_B_zhihu",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "按小市值筛选之前，先分清股数、价格和未知数据",
+  "source_key": "Sheet2:50987dbb2afac49b1d747b64a99b2afb3bd239838547106a2eb5e1546143372c",
+  "source_row": 184,
+  "source_sheet": "Sheet2",
+  "content_sha256": "6a205a6cafd87c0264576c8f8adef829067d8ef09166a1f05cd08cdd2e4c8fe9",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2116185904738051644",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2116185904738051644/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "platform_validation_message": "",
+  "error_stage": "",
+  "checked_at": "2026-12-15T07:13:16.885158+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-15_1500_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2116185904738051644",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116185904738051644",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261215070032-994a17df.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-15T07:07:36.820473+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-15_1500_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-15T07:13:16.885158+00:00",
+    "remote_id": "2116185904738051644",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2116185904738051644/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2116185904738051644",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2116185904738051644",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116185904738051644",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261215070032-994a17df.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116185904738051644",
+      "remote_id": "2116185904738051644",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261215070032-994a17df.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2116185904738051644",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2116185904738051644/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116185904738051644",
+      "final_button_clicked": true,
+      "sha256": "8f3ec9c7829efe386ea43a1f575568fa677f5af116d4f4ace2f1b0cf1519032d",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_b/artifacts/pending/zhihu-20261215070032-994a17df.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

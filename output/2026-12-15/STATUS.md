@@ -1,17 +1,38 @@
-# 2026-12-15 当前状态：午间已执行，下午稿件保留
+# 2026-12-15 当前状态：两轮已执行并回查
 
-真实回查完成时间UTC：2026-12-15T05:20:11.807683+00:00。完整22篇、16来源、full-source-r1与render验收通过；本轮96项测试通过，稿件及质量验收哈希未改。生成阶段的“平台动作0”仅指05:00那次生成，不覆盖本次13:00发布。
+最后回查完成时间UTC：2026-12-15T07:15:19.911063+00:00。22/22篇完整稿、16来源、full-source-r1及render验收通过；本轮96项仓库测试通过，文章中的联网示例、绘图和回测等未执行。生成任务的平台动作0只描述05:00生成时点。
 
-午间原计划11篇，知乎A暂停1篇，其余10篇预检，通过7篇，最终按钮标记7篇。实际回查：{"published": 4, "account_paused": 1, "unknown": 3, "draft": 3}。逐篇ID、平台、账号、内容哈希、真实状态、草稿/公开链接与错误见PUBLICATION-RESULT-1300.md、publication-result-1300.json与final-receipts；创建草稿不等于确认公开。
+13:00：{"published": 4, "account_paused": 1, "unknown": 3, "draft": 3}；午间结果/收据保留原样。15:00：{"published": 6, "account_paused": 1, "unknown": 3, "draft": 1}；下午原计划11篇，知乎A暂停1篇，10篇预检，通过9篇，最终按钮标记9篇。
 
-腾讯云B/C/D预检因平台未认可text代码块语言而阻塞，原生草稿保留且未最终提交；参见TENCENT-PREFLIGHT-1300.md。本次未部署修复，下午若遇相同校验可能仍阻塞。
+全天统计：{"published": 10, "account_paused": 2, "unknown": 6, "draft": 4}；原生最终按钮标记共16篇。创建草稿、已点击提交、审核与公开确认分别记录。
 
-15:00尚未执行，恢复同日已固定的独立11篇原稿；知乎A继续跳过，实际最多10篇，不重选题、不补写短稿、不把午间未确认文章转投。所有已处理ID重跑只查询，预检失败、未知及审核驳回不自动重投。
+逐篇文章ID、平台、账号、来源与内容哈希、实际状态、草稿/公开链接与错误见PUBLICATION-RESULT.md、两份分轮报告、publication-result.json与final-receipts/。
 
-知乎A不按12天自动恢复，须用户确认；全部掘金/知乎D禁用。production_enabled=false与精确recurring_authorization、workflow和暂停配置未改；原Excel、固定plan/inputs/articles/quality-review及历史最终收据哈希未改。已用标题台账与标记副本同步，失败/未知/暂停也继续占用来源。
+## 未完成与重跑保护
 
-经Tailscale TCP CONNECT proxy:8088、StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34，公钥匹配CLOUD-SSH.md；实际服务器ubuntu/VM-0-13-ubuntu、Python3.12.3与发布目录已核验。服务器三平台适配器哈希前后相同。密钥值未显示或入库，未联系DOT、修改日程、运行旧生成器或调用付费API。
+- 2026-12-15_1300_A_zhihu：账号暂停，未创建草稿/提交。用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。
+- 2026-12-15_1300_B_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-15_1300_B_tencent-cloud：草稿。只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 平台页面真实提示：文中第3处代码块未设置语言，请补全后再操作。批准原稿对应代码块已标text，平台未识别；未改稿或自动重试。 真实错误：Tencent Cloud publish settings did not open; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-publish-dialog-error-20261215T050646Z.json
+- 2026-12-15_1300_C_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-15_1300_C_tencent-cloud：草稿。只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 平台页面真实提示：文中第3处代码块未设置语言，请补全后再操作。批准原稿对应代码块已标text，平台未识别；未改稿或自动重试。 真实错误：Tencent Cloud publish settings did not open; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-dialog-error-20261215T050836Z.json
+- 2026-12-15_1300_D_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-15_1300_D_tencent-cloud：草稿。只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 平台页面真实提示：文中第3、4、5、6处代码块未设置语言，请补全后再操作。批准原稿对应代码块已标text，平台未识别；未改稿或自动重试。 真实错误：Tencent Cloud publish settings did not open; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-dialog-error-20261215T051017Z.json
+- 2026-12-15_1500_A_zhihu：账号暂停，未创建草稿/提交。用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。
+- 2026-12-15_1500_B_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-15_1500_B_tencent-cloud：草稿。只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 平台页面真实提示：文中第6处代码块未设置语言，请补全后再操作。批准原稿对应代码块已标text，平台未识别；未改稿或自动重试。 真实错误：Tencent Cloud publish settings did not open; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-publish-dialog-error-20261215T070028Z.json
+- 2026-12-15_1500_C_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
+- 2026-12-15_1500_D_csdn：未知。公开页HTTP521，响应未确认文章标题，无法验证公开可见性。不是审核驳回；只查询、不重投。 已进入提交阶段但最终结果未确认；只查询，不重投。
 
-## 后续边界
+所有已处理ID重跑仅查询；预检失败草稿不自动再发，未知不再次点击，审核驳回不重投，不为凑数转投或补发。知乎A两轮均没有平台草稿/预检/提交，不能按12天自动恢复，须用户确认。全部掘金、知乎D继续禁用。
 
-Sheet2新来源已耗尽，今天下午完整稿已具备，但下一天生成前需补充不同标题的完整新来源。腾讯云表不能顶替指定Sheet2，不复用已占用主题。12月14日过期临时第二批没有被本轮补发；历史缺少收据不冒充成功，也不延长只限昨日的授权。
+午间腾讯云B/C/D原生草稿没有补发。平台未认可原稿text代码块语言的诊断已保留；本轮未修改或部署服务器适配器，不声称兼容问题已修复。服务器适配器哈希前后相同。
+
+## 验收与交接
+
+原Excel、固定计划/来源/22篇完整稿/质量验收、workflow与暂停配置、午间和历史最终收据逐字节未改。16条来源在失败、未知、草稿和暂停时仍算已用；已同步台账和source_usage_marked.xlsx副本，不回写原表。
+
+实例running且配置版本匹配最新发布。经Tailscale TCP CONNECT proxy:8088、StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34连接；公钥匹配CLOUD-SSH.md。服务器ubuntu/VM-0-13-ubuntu、Python3.12.3及发布目录已验证。密钥值隐藏，不入库。
+
+production_enabled=false，仅精确recurring_authorization；没有DOT联系、旧生成器/run-cycle、模型CLI、付费API或日程变更。
+
+Sheet2新来源已耗尽，下一天生成前需补充不同标题的完整新来源。腾讯云表不能代替指定Sheet2，不重复选题。12月14日过期临时第二批没有在本轮补发，不能把历史计划当成功或延长昨日授权。

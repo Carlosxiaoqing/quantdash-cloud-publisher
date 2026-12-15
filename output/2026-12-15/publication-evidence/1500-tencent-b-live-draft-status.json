@@ -1,0 +1,97 @@
+{
+  "article_id": "2026-12-15_1500_B_tencent-cloud",
+  "account_id": "tencent_b",
+  "checked_at": "2026-12-15T07:15:19.260089+00:00",
+  "read_only": true,
+  "allowed_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "response_summaries": [
+    {
+      "http_status": 200,
+      "code": 0,
+      "total": 4,
+      "returned": 4
+    }
+  ],
+  "exact_draft_id": "363631",
+  "matching_records": [
+    {
+      "id": 363631,
+      "articleId": 0,
+      "title": "Python周度行情报告：日历周、ETF代理与自选样本复核",
+      "writeTime": 1797318015,
+      "updateTime": 1797318015
+    }
+  ],
+  "exact_id_title_unpublished_draft_confirmed": true,
+  "status": "draft",
+  "verification": "live_draft_list_exact_id_and_title",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/report"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    }
+  ]
+}

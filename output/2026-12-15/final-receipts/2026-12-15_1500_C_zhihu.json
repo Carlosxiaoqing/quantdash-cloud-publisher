@@ -1,0 +1,86 @@
+{
+  "article_id": "2026-12-15_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "拿到历史价格之前，怎样确认复权和时间范围没有理解错？",
+  "source_key": "Sheet2:2b44cd0a1671f648f906b3d6d38ffca28d9157293b3e74635eace4f982c2f2b3",
+  "source_row": 185,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a705c6e714b371dd631b3f1df97d7fea896307a90cf04b65a9a3f8af8bd8daf4",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2116186338257008427",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2116186338257008427/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "platform_validation_message": "",
+  "error_stage": "",
+  "checked_at": "2026-12-15T07:14:03.849138+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-15_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2116186338257008427",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116186338257008427",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261215070215-75d1096c.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-15T07:10:02.356941+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-15_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-15T07:14:03.849138+00:00",
+    "remote_id": "2116186338257008427",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2116186338257008427/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2116186338257008427",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2116186338257008427",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116186338257008427",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261215070215-75d1096c.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116186338257008427",
+      "remote_id": "2116186338257008427",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261215070215-75d1096c.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2116186338257008427",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2116186338257008427/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116186338257008427",
+      "final_button_clicked": true,
+      "sha256": "9cc75bf7d60b5086a4c7d87a8bcd7ec75e414fa2d530f0ec3d41a0104cafd4ef",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/15-00/zhihu_c/artifacts/pending/zhihu-20261215070215-75d1096c.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+2026-12-15两轮均已执行并真实回查，全天：{"published": 10, "account_paused": 2, "unknown": 6, "draft": 4}，原生最终按钮标记共16篇；见[全天逐篇结果](output/2026-12-15/PUBLICATION-RESULT.md)。下文“15:00尚未执行”属于午间历史时点。知乎A持续暂停，失败/未知只查不重投。
+
 2026-12-15 13:00轮已执行并真实回查：{"published": 4, "account_paused": 1, "unknown": 3, "draft": 3}，最终按钮标记7篇；15:00尚未执行，原稿保留。见[真实结果](output/2026-12-15/PUBLICATION-RESULT.md)。知乎A持续暂停，未知只查不重投。下文生成时平台动作0为历史时点。
 
 2026-12-15完整22篇已生成归档：[整天合稿](output/2026-12-15/articles.md)、[状态与交接](output/2026-12-15/STATUS.md)、[验收](output/2026-12-15/generation-validation.json)。96项测试通过，本次平台草稿/提交均0。跨表分配误报已修复，原表不回写；Sheet2已耗尽，下一天生成前须补充新完整来源。知乎A继续暂停，22篇归档不等于22篇可发。以下是历史记录。
