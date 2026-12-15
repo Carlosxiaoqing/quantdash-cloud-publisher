@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 614, in <module>
+    main()
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 603, in main
+    result = prepare(args.root, args.date, args.preview, args.batch)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 248, in prepare
+    plan, inputs = build_plan(date, cfg, sources, collect_used(root, legacy), test=bool(batch))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quantdash-cloud-publisher/scripts/pipeline.py", line 122, in build_plan
+    raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need {needed}; no reuse')
+ValueError: Sheet2: only 0 eligible sources; need 8; no reuse

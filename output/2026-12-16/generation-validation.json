@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "status": "blocked_source_exhaustion",
+  "expected_articles": 22,
+  "generated_articles": 0,
+  "quality_review_status": "not_started_no_plan",
+  "render_status": "not_run_no_plan",
+  "required_source_records": 16,
+  "required_per_sheet": 8,
+  "eligible_source_counts": {
+    "腾讯云": 33,
+    "Sheet2": 0
+  },
+  "source_shortfall": {
+    "腾讯云": 0,
+    "Sheet2": 8
+  },
+  "prepare_exit_code": 1,
+  "prepare_error": "ValueError: Sheet2: only 0 eligible sources; need 8; no reuse",
+  "protected_historical_artifacts_unchanged": 272,
+  "source_workbook_unchanged": true,
+  "production_enabled": false,
+  "zhihu_a_paused": true,
+  "platform_drafts_created": 0,
+  "platform_submissions": 0,
+  "ssh_calls": 0,
+  "unit_tests_passed": 110,
+  "schedules_changed": false,
+  "new_topics_reserved": 0
+}

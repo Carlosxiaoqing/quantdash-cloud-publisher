@@ -1,6 +1,14 @@
 # 新会话先读：QuantDash 当前上下文
 
-更新：2026-12-15，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+更新：2026-12-16，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
+
+## 最新生成：2026-12-16因Sheet2耗尽阻断，0/22篇
+
+当前没有当天计划或完整稿。同步素材台账后实际prepare退出1：`Sheet2: only 0 eligible sources; need 8; no reuse`。独立计数为Sheet2可用0条、腾讯云33条；完整两轮各需8条。没有预留新来源，不拿旧主题或腾讯云表替代Sheet2，不生成短稿或冒充22篇完成。至少补充8条标题不重复、正文完整的Sheet2新来源后方可重新prepare。完整错误、素材统计、环境版本、110项测试和历史哈希核对见output/2026-12-16/STATUS.md、generation-run.json、source-inventory.json及generation-validation.json。
+
+今日发布任务须在缺少22篇/quality-review时阻断，不临时生成或补投旧批次。本次没有SSH或平台草稿/预检/提交，production_enabled=false，暂停与授权、日程不变；知乎A须用户确认才恢复，掘金/知乎D禁用。原表、历史计划/稿件/验收与最终收据哈希未变，台账和标记副本已同步。
+
+用户已回复“没问题，我验证过了”，确认下节C组新版Markdown真实发布测试；后续新批次继续按此新版流程。该确认不扩大授权、不重发旧稿、不解除素材不足。旧C单篇授权已消费。
 
 ## 最新实发验收：C账号新版Markdown已真实发布一篇
 

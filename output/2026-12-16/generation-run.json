@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "automation_id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "scripts/pipeline.py",
+    "prepare",
+    "--date",
+    "2026-12-16"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 614, in <module>\n    main()\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 603, in main\n    result = prepare(args.root, args.date, args.preview, args.batch)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 248, in prepare\n    plan, inputs = build_plan(date, cfg, sources, collect_used(root, legacy), test=bool(batch))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/quantdash-cloud-publisher/scripts/pipeline.py\", line 122, in build_plan\n    raise ValueError(f'{sheet}: only {len(queue)} eligible sources; need {needed}; no reuse')\nValueError: Sheet2: only 0 eligible sources; need 8; no reuse\n",
+  "eligible_counts": {
+    "腾讯云": 33,
+    "Sheet2": 0
+  },
+  "generated_articles": 0,
+  "plan_exists": false,
+  "inputs_exist": false,
+  "platform_drafts_created": 0,
+  "platform_submissions": 0,
+  "production_enabled": false,
+  "status": "blocked_source_exhaustion",
+  "prepare_finished_at_utc": "2026-12-15T20:59:46.431483+00:00",
+  "task_observed_at_bjt": "2026-12-16T04:58:30+08:00",
+  "user_confirmed_native_editor_live_test": true,
+  "expected_articles": 22,
+  "planned_articles": 0,
+  "allocated_source_records": 0
+}

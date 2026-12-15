@@ -1,0 +1,217 @@
+{
+  "checked_at": "2026-12-15T20:59:45.709950+00:00",
+  "required_per_sheet": 8,
+  "eligible_counts": {
+    "腾讯云": 33,
+    "Sheet2": 0
+  },
+  "shortfall": {
+    "腾讯云": 0,
+    "Sheet2": 8
+  },
+  "eligible_sources": {
+    "腾讯云": [
+      {
+        "row": 138,
+        "title": "从 Excel 手动选股到 Python 自动化：一个散户的进化路径",
+        "source_key": "腾讯云:f60da835e5acaa7a7b035777f49b7e58e0f6598cb026dc0bd4fdd4d7f31fdbf2",
+        "source_body_sha256": "8a706cdff3d96128698f06baa4ceaa391ddc70ad4745c71496423163ab82c6b4"
+      },
+      {
+        "row": 139,
+        "title": "你的量化脚本要跑一年不挂，数据源该怎么选？6 条生产级评估标准",
+        "source_key": "腾讯云:e75eb448c6fbb54897ebcf37b72fabb51e20a954c117aa25649913409a48f3a9",
+        "source_body_sha256": "39f3355b01ab81bb638be956b8042718f04550ac6c192991751d0452e577865c"
+      },
+      {
+        "row": 140,
+        "title": "同一个选股任务，用 akshare、Tushare、AlphaFeed 各实现一遍——代码量差了多少？",
+        "source_key": "腾讯云:c47b427aa2547211e9b879735129e0609ffd50ab1907b5d804105ca311b2e79a",
+        "source_body_sha256": "cfb3973a6ce313c02f1fb1e8628f01b395b25af41d5d6138128854c99fa42838"
+      },
+      {
+        "row": 141,
+        "title": "做量化选股到底需要什么数据？先理清需求，再选数据源",
+        "source_key": "腾讯云:b7eeb4e89169c2efef519fc537165543f499f98100905b2ba126b0963809bfcb",
+        "source_body_sha256": "bf12c99261766898ed568bd5a5037590baf2552c0afc943d467081909a0ec11d"
+      },
+      {
+        "row": 142,
+        "title": "还在手动维护股票代码列表？你的 Python 选股脚本可能已经漏了几百只票",
+        "source_key": "腾讯云:d63dca86b7ee0cd32919d0b59e16df658eb22325de5cb20c56387b947677b217",
+        "source_body_sha256": "ed2cd24d9dba865caa8ad554385ea1d1120f36307fbffd9a725d90bcdf83efe6"
+      },
+      {
+        "row": 143,
+        "title": "你的 Python 量化脚本为什么总在关键时刻挂掉：数据接口稳定性才是量化的地基",
+        "source_key": "腾讯云:457077bae095a789db2a5b3dff61df4322a15635e4597c9b79f8124da1e7c2a6",
+        "source_body_sha256": "f885903d6aac006b5ccaf5cc61ebacb7512c240b8298c80b6321506c2711ef27"
+      },
+      {
+        "row": 144,
+        "title": "用股票分时数据捕捉尾盘异动：最后 30 分钟的量价信号最值得看",
+        "source_key": "腾讯云:f6a337edc656de0b3da497660144503107f00e9e115503078a5e1f8cdbd3e788",
+        "source_body_sha256": "a36ca8ab9af5f9b4c6993d37fb5c351a9a23f0532bd28a025724aedaeb3f774a"
+      },
+      {
+        "row": 145,
+        "title": "A股日线看不出方向？用 Python 多周期 K 线做共振选股，趋势一目了然",
+        "source_key": "腾讯云:0cb65dd9ddacf76ee173c7f3a761fe61d99b0f61c27d6b12cdeff7bdc8000927",
+        "source_body_sha256": "c5089a214ccdbb63aa5a844ac20e563a3174ed4a1f783732801f7ec5a7cb2b0d"
+      },
+      {
+        "row": 146,
+        "title": "每天收盘后 5 分钟，用 Python 扫出A股全市场量价异动",
+        "source_key": "腾讯云:a7ac9ecd2a168b1a6db1bbf1fe057367c3fafbb12bb044ece2b090d1d7f3a0a1",
+        "source_body_sha256": "c83f4f560aba1c28b8cab083f7cef2cfaeca61c1d0d289c64152d810571d292f"
+      },
+      {
+        "row": 147,
+        "title": "量化数据的 batch 接口有多好用？从 1 只到 500 只，批量拉数据的正确姿势",
+        "source_key": "腾讯云:b12dd5e39ee35ad913043bb15ef15de0f27732e3236ddebd178dbebe4bc97423",
+        "source_body_sha256": "b079519a5b51ee2a3f6d994ce9d487434f0d4712ea24d826d7829b57de23f708"
+      },
+      {
+        "row": 148,
+        "title": "你的策略回测很赚钱，实盘为什么亏？7 个陷阱逐个拆解",
+        "source_key": "腾讯云:b90201a8c92aaf7dc1cf08cfc9cef4b18639e104d92b3d4be4b8318a327ccd3f",
+        "source_body_sha256": "43ddcfff4dfc60eab013bb2d7c9f562d444b800c4777a2c4ceeae6c8520e79de"
+      },
+      {
+        "row": 149,
+        "title": "2026 年用 Python 获取 A 股实时行情数据，最稳的方案是什么？",
+        "source_key": "腾讯云:0a3d201b2ddf6f7d883f6da347c4600df02028a1f8f69991f6a4a163a3d830df",
+        "source_body_sha256": "7ef73b8e3aafc347fe99d40507cd2353755e09920f392ebfc352466ac5a5012b"
+      },
+      {
+        "row": 150,
+        "title": "A 股、美股、港股到底谁影响谁？用 Python 做一次跨市场相关性分析",
+        "source_key": "腾讯云:ac65078ec52a8d75ee36263475463279f8253809974ef6cfbe572a4969a777ab",
+        "source_body_sha256": "49fe4cefb30733b86d2cca54542c4a758c70874bf5ac9b28c39d592075984ba9"
+      },
+      {
+        "row": 151,
+        "title": "大盘到底强不强？用 Python 做一个市场温度计",
+        "source_key": "腾讯云:5c7d88cb45bda6bc7e26a4edb23a80d7aa48d82fdf34d4fd37efdef3a9166894",
+        "source_body_sha256": "cdd08825030b4a0ce662d483478f2c5f0328fdc98288af92ec42360a9afa8ca6"
+      },
+      {
+        "row": 152,
+        "title": "散户为什么总是亏钱？我用 Python 模拟了 5 种典型操作，答案很残酷",
+        "source_key": "腾讯云:335b82917248af67355c43e10beab150a91f3d8fa19ba8a09dcf5293358e7948",
+        "source_body_sha256": "dc393227d513eeab2de0eb206071228f99c7fc3e2ef27077b96649f76153c991"
+      },
+      {
+        "row": 153,
+        "title": "回测了 A 股 10 年的\"追涨停\"策略，结果可能和你想的不一样",
+        "source_key": "腾讯云:716f3b5c131eb5ef07b4ebcd036d348c58f60e007252213ca51afc43ef17e7d0",
+        "source_body_sha256": "f428f2d1793c633a04e6caa3e34647ba60f10433f8c5ec7d81dcc56598faac0b"
+      },
+      {
+        "row": 154,
+        "title": "我用 Python 自动生成每日复盘报告，每天收盘后 3 分钟出结果",
+        "source_key": "腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db",
+        "source_body_sha256": "0b7a11eab1f04f70d0b9a45a1724bd9ffd5702ed406aa48d1f1c1b55856a99ec"
+      },
+      {
+        "row": 155,
+        "title": "用 Python 做多因子选股：从单一指标到因子打分体系",
+        "source_key": "腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730",
+        "source_body_sha256": "896b7d3de6bbca7a83a5c76a06ce2f74da1898567c89fe05ddfb4e529251ce04"
+      },
+      {
+        "row": 156,
+        "title": "用 Python + backtrader 做专业级策略回测",
+        "source_key": "腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417",
+        "source_body_sha256": "bf47b1e5b47fe4625af26f1fe04ed48f0744b773747f8808b38c303e9b968ee6"
+      },
+      {
+        "row": 157,
+        "title": "用 Python 做日内分时分析：VWAP、量价分布与盘中节奏",
+        "source_key": "腾讯云:7f7d1ecbe02672d3e4947892bedc59bac0cc8e3a787b426800e4b7de92134ed6",
+        "source_body_sha256": "7ccc73f5579165b3b2519e01f75dc51bc1ab8e4e696cb8392c56cd187228eb25"
+      },
+      {
+        "row": 158,
+        "title": "使用 Python 获取A股五档盘口数据分析流动性与主力行为",
+        "source_key": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825",
+        "source_body_sha256": "698f2ec6ffdc5965bb42abf71c197dd572ebea2eff3235ef133e2ba018163a3e"
+      },
+      {
+        "row": 159,
+        "title": "一套代码跑遍 A 股、美股、港股：Python 跨市场量化实战",
+        "source_key": "腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d",
+        "source_body_sha256": "2826cad55dbbc568e5de0c69af223524f21406af0570347224cbef64a5e5f83c"
+      },
+      {
+        "row": 160,
+        "title": "用 Python 做 A 股全市场扫描选股：从 5000+ 只股票中筛出值得关注的标的",
+        "source_key": "腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3",
+        "source_body_sha256": "f723a501c722e05aedef5cd6ffa245b9aacdc593cb1fb7a9ba9130e17b23a30a"
+      },
+      {
+        "row": 161,
+        "title": "ETF 轮动策略：普通人也能理解的多资产量化入门",
+        "source_key": "腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e",
+        "source_body_sha256": "3ee9285cc98ccc16c5f4315a66ba6e5e94e9ac5966af55f390999cbc987b4b6e"
+      },
+      {
+        "row": 162,
+        "title": "给自己搭一个量化研究工作台：AlphaFeed 管数据，Codex 管代码",
+        "source_key": "腾讯云:4cc39937f516ed5bcce2a47ec348c30ce97499c0af5a27a5461f351d20e22572",
+        "source_body_sha256": "780ac6ab538fb0e02308776cc7f09bb863d7c7fc9f880a5d4e77227b664ecde1"
+      },
+      {
+        "row": 163,
+        "title": "用 Python 写一个A股盘中行情监控器：从实时行情到异动提醒",
+        "source_key": "腾讯云:03d4782673de24d3d6549232be6c538c4fe2817b750c14d95a0b6575a4d6a883",
+        "source_body_sha256": "6193b1addea8e46b2a554ee8ff5a7b471fb20a8f5920e31d06b0d8a28bb2942c"
+      },
+      {
+        "row": 164,
+        "title": "AlphaFeed、akshare、efinance、Tushare 怎么选？从量化数据工程角度聊聊",
+        "source_key": "腾讯云:5be79e7b7c2ea5a8f66c73eda6874e44255bf77deaec8d154e14b8bcc2f5e6e5",
+        "source_body_sha256": "84f792ed368ba0ca5ee4ec4786297350a85044724584294d6502bf9a2c3515e7"
+      },
+      {
+        "row": 165,
+        "title": "不会写量化代码？试试 Codex，让它帮你写策略",
+        "source_key": "腾讯云:cf69e7ca912061295a0453cfe5e30dbbf757047305bbed60bc751c924a674262",
+        "source_body_sha256": "dbd028f53733df8f2c8150d00386afe7abfbd5d369e06e4c10ea44af4a54a169"
+      },
+      {
+        "row": 166,
+        "title": "如何从 0 到 1 跑一个可复现的量化策略",
+        "source_key": "腾讯云:fdfdb0da664928be74bcbf40e6f89f87335bf23de95c022f812bcf7ee97bcbc1",
+        "source_body_sha256": "b93e4f9dba6c982b63cbab3d1c01f2322715ce5fb78dbaf2356ff2ea6ccc9539"
+      },
+      {
+        "row": 167,
+        "title": "被 akshare 限流逼疯之后，我找到了一个能跑全市场的数据方案",
+        "source_key": "腾讯云:d5586b8d5393ca750346bd03a8aa14e45bd7e3766c3e2c75aa0117aa14eecd80",
+        "source_body_sha256": "991b9252b7a400ffb278504cebed6a6e3e9b2e9fe8d1a6117857cd700f187eee"
+      },
+      {
+        "row": 168,
+        "title": "A 股量化数据怎么获取？爬虫和 API 两条路的优劣分析",
+        "source_key": "腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9",
+        "source_body_sha256": "c40241b084ea2c271cb713d3999318be2e3f8fc38f09b3d0e00dfb96519b6117"
+      },
+      {
+        "row": 169,
+        "title": "Python 实现 A 股全市场涨跌幅排行和强势股自动筛选",
+        "source_key": "腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244",
+        "source_body_sha256": "c6e88eb83300c2e9ac4e21e12646afde225a3a732958b408ab52888600f216d4"
+      },
+      {
+        "row": 170,
+        "title": "Python 量化入门：用 pandas 处理 A 股 K 线数据并计算技术指标",
+        "source_key": "腾讯云:bb0c5de7e61dbe918801eca4c64cc761d83fbd721c0db85a80b4a988b038b844",
+        "source_body_sha256": "8ba0d619b95625e54cac6e68db859bfbaabd0f2cf66140515b374b9c0989e724"
+      }
+    ],
+    "Sheet2": []
+  },
+  "basis": "Original A=1, legacy history, all plans/generated/failed/unknown plus normalized-title exclusion",
+  "original_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+}
