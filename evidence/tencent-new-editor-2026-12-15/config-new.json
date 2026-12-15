@@ -1,0 +1,124 @@
+{
+  "editor_url": "https://cloud.tencent.com/developer/article/write-new",
+  "draft_url_template": "https://cloud.tencent.com/developer/article/write-new?draftId={remote_id}",
+  "public_article_url_template": "https://cloud.tencent.com/developer/article/{article_id}",
+  "creator_article_list_url": "https://cloud.tencent.com/developer/creator/article",
+  "draft_api_path": "/developer/api/article/addArticleDraft",
+  "publish_api_paths": [
+    "/developer/services/ajax/column/article?action=CreateArticle",
+    "/developer/api/article/addArticle",
+    "/developer/api/article/publish",
+    "/developer/api/article/publishArticle",
+    "/developer/api/article/updateArticle"
+  ],
+  "selectors": {
+    "title": [
+      {
+        "kind": "css",
+        "value": "textarea.cdc-article-editor__title-input"
+      }
+    ],
+    "body": [
+      {
+        "kind": "css",
+        "value": ".cm-content[contenteditable=true][data-language=markdown]"
+      }
+    ],
+    "publish": [
+      {
+        "kind": "role",
+        "role": "button",
+        "value": "去发布",
+        "exact": true
+      }
+    ],
+    "publish_panel": [
+      {
+        "kind": "css",
+        "value": ".editor-publish-drawer"
+      }
+    ],
+    "source_original": [
+      {
+        "kind": "text",
+        "value": "原创",
+        "exact": true
+      }
+    ],
+    "selected_source": [
+      {
+        "kind": "css",
+        "value": "xpath=//*[normalize-space()='文章来源']/following::*[normalize-space()='原创' and (self::label or self::span or self::div)][1]"
+      }
+    ],
+    "tag_selector": [
+      {
+        "kind": "css",
+        "value": "li.editor-publish-drawer__item:has-text('文章标签') input.cdc-tags-input__input"
+      }
+    ],
+    "tag_option": [
+      {
+        "kind": "css",
+        "value": "li.editor-publish-drawer__item:has-text('文章标签') .cdc-tags-input__dropdown-item"
+      }
+    ],
+    "selected_tag": [
+      {
+        "kind": "css",
+        "value": "li.editor-publish-drawer__item:has-text('文章标签') .cdc-tags-input__tag-text"
+      }
+    ],
+    "keyword_selector": [
+      {
+        "kind": "css",
+        "value": "li.editor-publish-drawer__item:has-text('自定义关键词') input.cdc-tags-input__input"
+      }
+    ],
+    "selected_keyword": [
+      {
+        "kind": "css",
+        "value": "li.editor-publish-drawer__item:has-text('自定义关键词') .cdc-tags-input__tag-text"
+      }
+    ],
+    "summary": [
+      {
+        "kind": "css",
+        "value": ".editor-publish-drawer textarea[placeholder=\"请输入文章摘要\"]"
+      }
+    ],
+    "final_publish": [
+      {
+        "kind": "role",
+        "role": "button",
+        "value": "确认发布",
+        "exact": true
+      }
+    ],
+    "save_draft": [
+      {
+        "kind": "role",
+        "role": "button",
+        "value": "存草稿",
+        "exact": true
+      }
+    ],
+    "draft_box": [
+      {
+        "kind": "text",
+        "value": "草稿箱",
+        "exact": false
+      }
+    ],
+    "creator_title_search": [
+      {
+        "kind": "css",
+        "value": "input[placeholder*='文章标题']"
+      },
+      {
+        "kind": "css",
+        "value": "input[placeholder*='搜索']"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "article_id": "2026-12-15_1300_A_tencent-cloud",
+  "account_id": "tencent_a",
+  "checked_at": "2026-12-15T07:35:15.855490+00:00",
+  "read_only": true,
+  "allowed_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "response_summaries": [
+    {
+      "http_status": 200,
+      "code": 0,
+      "total": 3,
+      "returned": 3
+    }
+  ],
+  "exact_draft_id": "363546",
+  "matching_records": [],
+  "all_drafts_seen": [
+    {
+      "id": 361826,
+      "articleId": 0,
+      "title": "Python计算PSY心理线：上涨天数、12日预热与75/25边界"
+    },
+    {
+      "id": 358542,
+      "articleId": 0,
+      "title": "用 Python 为行情数据建立可追溯的入库校验流程"
+    },
+    {
+      "id": 356590,
+      "articleId": 0,
+      "title": "把行情查询交给 LangChain Agent：用 QuantDash 工具获取 A 股数据"
+    }
+  ],
+  "exact_id_title_unpublished_draft_confirmed": false,
+  "status": "unknown",
+  "verification": "draft_list_not_confirmed",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    }
+  ]
+}

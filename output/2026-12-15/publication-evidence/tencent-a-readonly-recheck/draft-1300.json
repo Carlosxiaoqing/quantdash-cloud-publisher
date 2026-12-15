@@ -1,0 +1,105 @@
+{
+  "article_id": "2026-12-15_1300_A_tencent-cloud",
+  "account_id": "tencent_a",
+  "checked_at": "2026-12-15T07:34:00.146419+00:00",
+  "read_only": true,
+  "allowed_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "response_summaries": [
+    {
+      "http_status": 200,
+      "code": 0,
+      "total": 3,
+      "returned": 3
+    }
+  ],
+  "exact_draft_id": "363546",
+  "matching_records": [],
+  "exact_id_title_unpublished_draft_confirmed": false,
+  "status": "unknown",
+  "verification": "draft_list_not_confirmed",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/verify"
+    },
+    {
+      "method": "POST",
+      "path": "/light/report"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/trpc.beacon.configserver.BeaconConfigService/QueryConfig"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    }
+  ]
+}

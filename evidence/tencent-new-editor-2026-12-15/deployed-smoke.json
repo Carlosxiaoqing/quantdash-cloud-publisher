@@ -1,0 +1,201 @@
+{
+  "status": "passed",
+  "body_chars": 12466,
+  "body_sha256": "98955796cab484857a513e6b529a6c669b3e32394df6a10527894df3fe57b2f3",
+  "full_body_roundtrip_exact": true,
+  "missing_tags": [],
+  "settings": {
+    "checks": {
+      "article_type_original": true,
+      "tags": true,
+      "keywords": true,
+      "summary": true,
+      "summary_within_200": true
+    },
+    "observed": {
+      "article_type": "original",
+      "tags": [
+        "python",
+        "数据分析"
+      ],
+      "keywords": [
+        "量化交易",
+        "股票数据",
+        "API",
+        "QuantDash"
+      ],
+      "summary": "保留市场概览、代码组样本、自选、四类事件和Markdown报告，修正五根等于一周、历史时点与重复取数的混淆。"
+    }
+  },
+  "final_button_text": "确认发布",
+  "final_button_enabled": true,
+  "rendered_text_language_present": true,
+  "final_button_clicked": false,
+  "platform_drafts_created": 0,
+  "platform_submissions": 0,
+  "candidate_adapter_sha256": "ac8e1f4d9d9478b61e59e2107fcfdef7a56f233c732064e24a006c7091094b93",
+  "checked_at": "2026-12-15T07:57:00.832145+00:00",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/trpc.beacon.configserver.BeaconConfigService/QueryConfig"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getClientUserInfo"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    }
+  ],
+  "isolated_cookie_only_context": true
+}
