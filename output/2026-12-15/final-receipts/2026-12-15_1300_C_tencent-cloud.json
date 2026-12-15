@@ -1,0 +1,145 @@
+{
+  "article_id": "2026-12-15_1300_C_tencent-cloud",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "A股数据API接入前的七项检查：覆盖、时效、复权与可用成本",
+  "source_key": "腾讯云:5ffbdd2f85b6586d0448f9ba56a598d063081ee1529d9adecb8afaa5a9eff9b0",
+  "source_row": 132,
+  "source_sheet": "腾讯云",
+  "content_sha256": "7af2c714ce25f7152484732cdcfed2ad81f916223761f183adb3287306ce79ae",
+  "status": "draft",
+  "public_url": "",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363549",
+  "final_button_clicked": false,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "failed_or_unknown",
+  "detail": "只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。 未通过本轮提交资格检查，未进入最终提交；保留现有稿件和错误。 平台页面真实提示：文中第3处代码块未设置语言，请补全后再操作。批准原稿对应代码块已标text，平台未识别；未改稿或自动重试。 真实错误：Tencent Cloud publish settings did not open; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-dialog-error-20261215T050836Z.json",
+  "verification": "live_draft_list_exact_id_and_title",
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "draft_creation_unknown": false,
+  "preflight_failed": true,
+  "platform_validation_message": "文中第3处代码块未设置语言，请补全后再操作",
+  "error_stage": "preflight",
+  "checked_at": "2026-12-15T05:20:02.629466+00:00",
+  "bridge_phase": "draft",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-15_1300_C_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 154, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: publish-preflight failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/publish-preflight.stderr\n",
+    "checked_at": "2026-12-15T05:08:36.904946+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-15_1300_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "draft",
+    "status": "draft",
+    "checked_at": "2026-12-15T05:20:02.629466+00:00",
+    "remote_id": "363549",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363549",
+    "final_button_clicked": false,
+    "stored_status": "draft",
+    "public_url": "",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "not_confirmed",
+      "remote_id": "363549",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261215050817-c744d8e5.json"
+    },
+    "publication_query_status_before_draft_check": "not_confirmed",
+    "live_draft_list_evidence": {
+      "article_id": "2026-12-15_1300_C_tencent-cloud",
+      "account_id": "tencent_c",
+      "checked_at": "2026-12-15T05:20:02.629466+00:00",
+      "read_only": true,
+      "allowed_post_actions": [
+        "FetchArticleDrafts"
+      ],
+      "writes_blocked": true,
+      "response_summaries": [
+        {
+          "http_status": 200,
+          "code": 0,
+          "total": 2,
+          "returned": 2
+        }
+      ],
+      "exact_draft_id": "363549",
+      "matching_records": [
+        {
+          "id": 363549,
+          "articleId": 0,
+          "title": "A股数据API接入前的七项检查：覆盖、时效、复权与可用成本",
+          "writeTime": 1797311304,
+          "updateTime": 1797311304
+        }
+      ],
+      "exact_id_title_unpublished_draft_confirmed": true,
+      "status": "draft",
+      "verification": "live_draft_list_exact_id_and_title",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/developer/api/common/editor/code"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        }
+      ]
+    },
+    "verification": "live_draft_list_exact_id_and_title",
+    "detail": "只读草稿列表按精确ID和标题确认仍为未发布草稿；公开状态接口此前返回not_confirmed，未执行最终提交。"
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261215050817-c744d8e5.json",
+      "platform": "tencent-cloud",
+      "status": "draft",
+      "remote_id": "363549",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363549",
+      "public_url": "",
+      "final_button_clicked": false,
+      "sha256": "8311f098b87d30d5cc411debccf3ffa6d703ad6d5c6c3c8b3240b5f932da4f52",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/artifacts/pending/tencent-cloud-20261215050817-c744d8e5.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {
+    "publish-preflight.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent Cloud publish settings did not open; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-dialog-error-20261215T050836Z.json\"\n}\n"
+  }
+}

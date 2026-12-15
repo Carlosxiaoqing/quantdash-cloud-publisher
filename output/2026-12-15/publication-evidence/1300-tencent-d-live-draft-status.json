@@ -1,0 +1,69 @@
+{
+  "article_id": "2026-12-15_1300_D_tencent-cloud",
+  "account_id": "tencent_d",
+  "checked_at": "2026-12-15T05:20:11.323907+00:00",
+  "read_only": true,
+  "allowed_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "response_summaries": [
+    {
+      "http_status": 200,
+      "code": 0,
+      "total": 6,
+      "returned": 6
+    }
+  ],
+  "exact_draft_id": "363552",
+  "matching_records": [
+    {
+      "id": 363552,
+      "articleId": 0,
+      "title": "让AI写量化代码前，先写清数据合同与验证规则",
+      "writeTime": 1797311405,
+      "updateTime": 1797311405
+    }
+  ],
+  "exact_id_title_unpublished_draft_confirmed": true,
+  "status": "draft",
+  "verification": "live_draft_list_exact_id_and_title",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    }
+  ]
+}

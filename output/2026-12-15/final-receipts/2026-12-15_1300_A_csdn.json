@@ -1,0 +1,85 @@
+{
+  "article_id": "2026-12-15_1300_A_csdn",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "行情API错误处理：429退避、异常分流与批量控速",
+  "source_key": "Sheet2:c83fee91a793c8e02510f48ed792b6837919a22836b8bbb1fff06d4b09cafda6",
+  "source_row": 178,
+  "source_sheet": "Sheet2",
+  "content_sha256": "237a6ac2533679f839752ca141a6393166f5b9a90005dae3a546bd9a0af3b83e",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172494743",
+  "edit_url": "https://editor.csdn.net/md?articleId=172494743",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_public_page",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "platform_validation_message": "",
+  "error_stage": "",
+  "checked_at": "2026-12-15T05:16:28.352012+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-15_1300_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172494743",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172494743",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/csdn_a/artifacts/remote-drafts/csdn-20261215050437-0d4625ab.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-15T05:11:37.683368+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-15_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-15T05:16:28.352012+00:00",
+    "remote_id": "172494743",
+    "edit_url": "https://editor.csdn.net/md?articleId=172494743",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172494743",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172494743",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172494743",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/csdn_a/artifacts/remote-drafts/csdn-20261215050437-0d4625ab.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172494743",
+      "verification": "live_public_page"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/csdn_a/artifacts/remote-drafts/csdn-20261215050437-0d4625ab.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172494743",
+      "edit_url": "https://editor.csdn.net/md?articleId=172494743",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172494743",
+      "final_button_clicked": true,
+      "sha256": "226aa247b2c9a0e21f7950bd29b39d5091a3c465322d26e6673fdde21ee8fc55",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/csdn_a/artifacts/pending/csdn-20261215050437-0d4625ab.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

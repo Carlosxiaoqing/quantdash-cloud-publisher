@@ -1,0 +1,86 @@
+{
+  "article_id": "2026-12-15_1300_A_tencent-cloud",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "量化数据接口怎么验收：从边界样本到有效请求成本",
+  "source_key": "腾讯云:21d3bcee54cb712974b311b862c88fa612dcb5b9c60b65a302afcf5246223418",
+  "source_row": 130,
+  "source_sheet": "腾讯云",
+  "content_sha256": "17fd107a16a73a3ad9d8dc045cd987fcb9c6348668058890715ab15e7d2f39e2",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2811480",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363546",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "platform_validation_message": "",
+  "error_stage": "",
+  "checked_at": "2026-12-15T05:16:29.198620+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-15_1300_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2811480",
+      "public_url": "https://cloud.tencent.com/developer/article/2811480",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261215050521-5a313927.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261215T051229Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-15T05:12:37.192232+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-15_1300_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-15T05:16:29.198620+00:00",
+    "remote_id": "363546",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363546",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2811480",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "363546",
+      "public_url": "https://cloud.tencent.com/developer/article/2811480",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261215050521-5a313927.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2811480",
+      "remote_id": "2811480",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261215050521-5a313927.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "363546",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363546",
+      "public_url": "https://cloud.tencent.com/developer/article/2811480",
+      "final_button_clicked": true,
+      "sha256": "06b609b88fd8a06a7708a4691ba39755e2a13f3b96fbd2b32448b730e36440a8",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/tencent_a/artifacts/pending/tencent-cloud-20261215050521-5a313927.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

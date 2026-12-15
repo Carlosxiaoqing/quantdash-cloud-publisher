@@ -1,0 +1,86 @@
+{
+  "article_id": "2026-12-15_1300_B_zhihu",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "把全A缩小成候选名单：一个Python扫描器解决了什么？",
+  "source_key": "Sheet2:db35833e58020a467a8687c66e8481cf7a3e6bd9e45a28f438c30b11682eb59f",
+  "source_row": 179,
+  "source_sheet": "Sheet2",
+  "content_sha256": "ed66ebf618f4212a550861801c33972c06e5c9a010da0a27329d8966c6ea0920",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2116157294341788927",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2116157294341788927/edit",
+  "final_button_clicked": true,
+  "submission_result_unknown": false,
+  "public_verification_unknown": false,
+  "adapter_reported_status": "published",
+  "detail": "",
+  "verification": "live_adapter_check",
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "draft_creation_unknown": false,
+  "preflight_failed": false,
+  "platform_validation_message": "",
+  "error_stage": "",
+  "checked_at": "2026-12-15T05:17:32.385445+00:00",
+  "bridge_phase": "published",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-15_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2116157294341788927",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116157294341788927",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261215050651-2bc681cb.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-15T05:14:00.934869+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-15_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-15T05:17:32.385445+00:00",
+    "remote_id": "2116157294341788927",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2116157294341788927/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2116157294341788927",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2116157294341788927",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116157294341788927",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261215050651-2bc681cb.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116157294341788927",
+      "remote_id": "2116157294341788927",
+      "verification": "live_adapter_check"
+    }
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261215050651-2bc681cb.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2116157294341788927",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2116157294341788927/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116157294341788927",
+      "final_button_clicked": true,
+      "sha256": "6fe2d2623cdb7f8493bf4872de6fdafdcde298b6e24f77b4a5d5a38607ce1e14",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-15/13-00/zhihu_b/artifacts/pending/zhihu-20261215050651-2bc681cb.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {}
+}

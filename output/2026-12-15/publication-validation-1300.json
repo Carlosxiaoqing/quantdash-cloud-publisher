@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "slot": "13:00",
+  "checked_at": "2026-12-15T05:20:11.807683+00:00",
+  "status": "passed_with_unresolved_platform_results",
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "groups_eligible": {
+    "A": 2,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "preflight_passed": 7,
+  "native_final_button_clicked": 7,
+  "actual_state_counts": {
+    "published": 4,
+    "account_paused": 1,
+    "unknown": 3,
+    "draft": 3
+  },
+  "excluded_query_only_article_ids": [
+    "2026-12-15_1300_B_tencent-cloud",
+    "2026-12-15_1300_C_tencent-cloud",
+    "2026-12-15_1300_D_tencent-cloud"
+  ],
+  "paused_account_draft_or_submission_actions": 0,
+  "production_enabled": false,
+  "source_and_content_hashes_unchanged": true,
+  "historical_final_receipts_unchanged": 180,
+  "unit_tests": 96,
+  "server_adapter_hashes_unchanged": true
+}

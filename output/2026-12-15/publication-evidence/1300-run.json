@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-15",
+  "slot": "13:00",
+  "automation_id": "Automation_8e1c27d569288191bf0068a91ee66409",
+  "started_at": "2026-12-15T05:03:58.591252+00:00",
+  "status": "completed_with_unresolved_platform_results",
+  "baseline_sha256": {
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/plan.json": "6f940926ae86f99b6359a3053e323696558e8bc3bdc2c015f07040ab71b3ef0d",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/inputs.json": "6105e8637b971b7914987887353ef1a9e7f7e92b7077de299abefa92bf6958ca",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/articles.json": "84beabb6b7423d7358e575ca335933ab3539e467dac044f330a44293d79cc513",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/articles.md": "e537c0d7299c865c5cd1164a71a227824ca738167952a37a6f5f5fedec250001",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/quality-review.json": "2b68f5497dfeedc50894d1a7c116c1386835c4f8c467639603d78f444d7c784e",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/editorial-input.json": "fac9e33eb09621ca64eef0f24dcaad43a754aca1fe0f647720857b19c0b66d2b",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-15/validated.json": "ed2f2fd876f1b8bc062075701285432466bc704b1ebff786ed1691fa6a1cc5c1",
+    "/workspace/quantdash-cloud-publisher/config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "/workspace/quantdash-cloud-publisher/config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_D_csdn.json": "85f796f20a588ce1d5bf12d2380005ec2777b0a7fee497601e91be4f9a746614",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_B_csdn.json": "3b18e569df0e239981ed402a45e28068f1ec5816a5198c60289cbd2a795d6fa6",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_B_zhihu.json": "3ced3c3725e6dd511479a7e54652c7242bfb75d85d54a6c3e85c7e53644d665a",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_D_tencent-cloud.json": "ed1105e680b7889ae1cec38ae2030189575505e4f15f091764ebca77fe46c941",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_A_tencent-cloud.json": "b5c1af6b65466857321f5d51c777483ba237947fae00786ad1b2bde01b2534ca",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_B_tencent-cloud.json": "3172033633ea51e660b9f021a2f204943817337ec911b3fbebe60448ee4f7343",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_A_zhihu.json": "e25cc9025b0985ca4a9586835cc9485350e9dd268731bfe36a50ec287f4365a8",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_C_csdn.json": "ad7826f349f85fc343023d0b85c489a68534ac9902d45f79628a593f770bcf20",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_C_zhihu.json": "46c895493ed25767ddf03553981a0a2ac55905f86bfbc1c5e4a7b1b561f2eded",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_A_csdn.json": "5f2cd3c3f910644ed14e3e939c36a3148a8a79709a5624dde3fa240cdae68f10",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-14/final-receipts/2026-12-14_1300_C_tencent-cloud.json": "5469cb3c32156d56a4114a4d71a212134098a8cf965b7338d646763110f6d9e4"
+  },
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "groups_eligible": {
+    "A": 2,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "paused_accounts": [
+    "zhihu_a"
+  ],
+  "ssh_target": "ubuntu@100.119.224.76:22",
+  "host_key_alias": "111.229.157.34",
+  "strict_host_key_checking": true,
+  "host_key_fingerprint": "SHA256:FvYT+uB6vMYFDADty6jCcuqlmHfMSJrbQwbHhmSrRkA",
+  "transport": "Tailscale TCP CONNECT proxy:8088",
+  "production_enabled": false,
+  "preexisting_local_receipts": 0,
+  "preexisting_remote_article_directories": 0,
+  "repeat_submissions": 0,
+  "preflight_completed_at": "2026-12-15T05:10:18.153980+00:00",
+  "preflight_statuses": {
+    "2026-12-15_1300_A_csdn": "ready_to_publish",
+    "2026-12-15_1300_A_tencent-cloud": "ready_to_publish",
+    "2026-12-15_1300_A_zhihu": "account_paused",
+    "2026-12-15_1300_B_csdn": "ready_to_publish",
+    "2026-12-15_1300_B_tencent-cloud": "failed_or_unknown",
+    "2026-12-15_1300_B_zhihu": "publish_controls_validated",
+    "2026-12-15_1300_C_csdn": "ready_to_publish",
+    "2026-12-15_1300_C_tencent-cloud": "failed_or_unknown",
+    "2026-12-15_1300_C_zhihu": "publish_controls_validated",
+    "2026-12-15_1300_D_csdn": "ready_to_publish",
+    "2026-12-15_1300_D_tencent-cloud": "failed_or_unknown"
+  },
+  "preflight_passed": 7,
+  "excluded_query_only_article_ids": [
+    "2026-12-15_1300_B_tencent-cloud",
+    "2026-12-15_1300_C_tencent-cloud",
+    "2026-12-15_1300_D_tencent-cloud"
+  ],
+  "exclusion_reasons": [
+    {
+      "article_id": "2026-12-15_1300_B_tencent-cloud",
+      "reasons": [
+        "preflight_not_passed",
+        "preflight_final_click_not_false"
+      ]
+    },
+    {
+      "article_id": "2026-12-15_1300_C_tencent-cloud",
+      "reasons": [
+        "preflight_not_passed",
+        "preflight_final_click_not_false"
+      ]
+    },
+    {
+      "article_id": "2026-12-15_1300_D_tencent-cloud",
+      "reasons": [
+        "preflight_not_passed",
+        "preflight_final_click_not_false"
+      ]
+    }
+  ],
+  "commit_selected_active_articles": 7,
+  "commit_article_ids": [
+    "2026-12-15_1300_A_csdn",
+    "2026-12-15_1300_A_tencent-cloud",
+    "2026-12-15_1300_B_csdn",
+    "2026-12-15_1300_B_zhihu",
+    "2026-12-15_1300_C_csdn",
+    "2026-12-15_1300_C_zhihu",
+    "2026-12-15_1300_D_csdn"
+  ],
+  "commit_started_at": "2026-12-15T05:10:51.310442+00:00",
+  "commit_finished_at": "2026-12-15T05:16:11.700875+00:00",
+  "verification_completed_at_utc": "2026-12-15T05:20:11.807683+00:00",
+  "actual_state_counts": {
+    "published": 4,
+    "account_paused": 1,
+    "unknown": 3,
+    "draft": 3
+  },
+  "native_final_button_clicked_count": 7,
+  "paused_account_draft_or_submission_actions": 0,
+  "source_and_content_hashes_unchanged": true,
+  "retry_policy": "Processed IDs are query-only; failed preflight/unknown/rejected are not automatically resubmitted"
+}

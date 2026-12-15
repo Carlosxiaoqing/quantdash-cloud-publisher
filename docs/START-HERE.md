@@ -2,6 +2,12 @@
 
 更新：2026-12-15，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新发布：2026-12-15 13:00轮
+
+午间真实回查：{"published": 4, "account_paused": 1, "unknown": 3, "draft": 3}，最终按钮标记7篇。原计划11篇，知乎A暂停1篇，其余10篇预检，通过7篇后仅向符合条件者提交。逐篇ID/账号/来源与哈希/链接/错误见当天STATUS、PUBLICATION-RESULT-1300.md、publication-result-1300.json及final-receipts；stored_receipt不单独当公开证据。
+
+15:00仍待执行，独立稿件和原计划保留；不得重抽题目或补投午间未知。知乎A持续暂停，未知只查/驳回不重投，实际每轮最多10篇。production_enabled=false，原表、完整稿/验收、授权与暂停配置、历史收据哈希未改；台账已同步，无DOT、旧生成器、付费API或日程改动。腾讯云B/C/D本轮平台语言校验阻塞，原稿text标签未被认可，参见当天TENCENT-PREFLIGHT-1300.md；本轮未部署修复，下午同类稿件仍可能受阻。Sheet2已耗尽是下一天素材问题，不影响已完成的今天22篇。下文05:00平台动作0属于生成时点。
+
 ## 最新归档：2026-12-15完整22篇已完成
 
 22/22篇、16条新来源、full-source-r1与render验收通过，96项测试通过，63组FAQ、117段Python/9段Shell静态检查。合稿[articles.md](../output/2026-12-15/articles.md)，先读当天STATUS、generation-validation.json与quality-review.json；未执行文章代码或新实测。
