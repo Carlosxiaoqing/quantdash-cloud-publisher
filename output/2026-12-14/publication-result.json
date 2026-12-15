@@ -9,7 +9,6 @@
   "pending_slots": [
     "15:00"
   ],
-  "pending_execution_time": "2026-12-14T17:30:00+08:00",
   "actual_state_counts_first_batch": {
     "published": 7,
     "account_paused": 1,
@@ -964,6 +963,102 @@
         }
       ],
       "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-14_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "title": "原始行情与除权因子分开存：前复权重建和按日期对账",
+      "source_key": "腾讯云:3900546c721ff63c3c546651d162c9adc5c45a784add1c4b580abcd538f52eaf",
+      "source_row": 114,
+      "source_sheet": "腾讯云",
+      "content_sha256": "9a4fcf650fdadcd7a6a1f70b8d2525e4b1b05dc45383e16911187d5d7c46d96a",
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2811733",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363714",
+      "draft_id": "363714",
+      "public_article_id": "2811733",
+      "author_uid": "12916235",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": false,
+      "public_verification_unknown": false,
+      "verification": "live_public_page_h1_and_author",
+      "checked_at": "2026-12-15T08:11:28.720726+00:00",
+      "executed_on": "2026-12-15",
+      "archive_plan_date": "2026-12-14",
+      "editor": "native_markdown",
+      "live_query": {
+        "article_id": "2026-12-14_1500_C_tencent-cloud",
+        "account_id": "tencent_c",
+        "platform": "tencent-cloud",
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-15T08:11:14.757031+00:00",
+        "remote_id": "363714",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363714",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2811733",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "363714",
+          "public_url": "https://cloud.tencent.com/developer/article/2811733",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261215080847-8e29c84f.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://cloud.tencent.com/developer/article/2811733",
+          "remote_id": "2811733",
+          "verification": "live_adapter_check"
+        }
+      },
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261215080847-8e29c84f.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "363714",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363714",
+          "public_url": "https://cloud.tencent.com/developer/article/2811733",
+          "final_button_clicked": true,
+          "sha256": "d5832aa0558e9544c86ea9121a98fc50136e35d079849b936b8bb06faf15e56c",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/15-00/tencent_c/artifacts/pending/tencent-cloud-20261215080847-8e29c84f.md",
+          "last_error": null
+        }
+      ],
+      "public_page_verification": {
+        "checked_at": "2026-12-15T08:11:28.720726+00:00",
+        "http_status": 200,
+        "public_url": "https://cloud.tencent.com/developer/article/2811733",
+        "h1": [
+          "原始行情与除权因子分开存：前复权重建和按日期对账"
+        ],
+        "expected_title": "原始行情与除权因子分开存：前复权重建和按日期对账",
+        "title_exact": true,
+        "author_uids": [
+          "12916235"
+        ],
+        "expected_account_uid": "12916235",
+        "account_uid_matched": true,
+        "response_sha256": "7559c6bb565770f0b68a5a20eb36762c35507ba3bf5470b5d6aabfb1e6495f13",
+        "verification": "live_public_page_h1_and_author"
+      },
+      "creator_exact_match": {
+        "articleId": 2811733,
+        "title": "原始行情与除权因子分开存：前复权重建和按日期对账",
+        "status": 2,
+        "hostStatus": 2,
+        "rejectInfo": null,
+        "createTime": 1797322205
+      },
+      "authorization_file": "output/2026-12-14/recoveries/tencent-c-native-20261215/authorization.json",
+      "detail": "用户2026-12-15单篇测试授权；沿用未提交归档稿，通过新版Markdown真实保存、回读、预检、最终提交和公开回查。"
     }
   ],
   "pending_article_ids": [
@@ -974,7 +1069,6 @@
     "2026-12-14_1500_B_tencent-cloud",
     "2026-12-14_1500_B_zhihu",
     "2026-12-14_1500_C_csdn",
-    "2026-12-14_1500_C_tencent-cloud",
     "2026-12-14_1500_C_zhihu",
     "2026-12-14_1500_D_csdn",
     "2026-12-14_1500_D_tencent-cloud"
@@ -983,5 +1077,19 @@
   "paused_accounts": [
     "zhihu_a"
   ],
-  "recurring_schedules_changed": false
+  "recurring_schedules_changed": false,
+  "actual_state_counts_recorded": {
+    "published": 8,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "partially_processed_slots": [
+    "15:00"
+  ],
+  "partial_slot_article_ids": [
+    "2026-12-14_1500_C_tencent-cloud"
+  ],
+  "expired_temporary_schedule_time": "2026-12-14T17:30:00+08:00",
+  "latest_execution_authorization": "2026-12-15 user authorized one C account new-editor test; not a resumption of all pending December14 articles",
+  "latest_recovery_result": "output/2026-12-14/recoveries/tencent-c-native-20261215/RESULT.md"
 }

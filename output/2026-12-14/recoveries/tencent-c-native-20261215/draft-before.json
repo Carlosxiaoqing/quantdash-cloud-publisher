@@ -1,0 +1,218 @@
+{
+  "article_id": "2026-12-15_1300_C_tencent-cloud",
+  "account_id": "tencent_c",
+  "checked_at": "2026-12-15T08:05:48.533106+00:00",
+  "read_only": true,
+  "allowed_post_actions": [
+    "FetchArticleDrafts"
+  ],
+  "writes_blocked": true,
+  "response_summaries": [],
+  "exact_draft_id": "363549",
+  "matching_records": [],
+  "exact_id_title_unpublished_draft_confirmed": false,
+  "status": "unknown",
+  "verification": "draft_list_not_confirmed",
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/user/notify/unread"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/rb/config"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/check-article-classify-manager"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/creator/checkUserWhitelist"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/article/getUserArticleDrafts"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/getAds"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/rb/config"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getClientUserInfo"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/api/reportEvent"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    }
+  ]
+}

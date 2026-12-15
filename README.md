@@ -1,6 +1,6 @@
 # QuantDash 云端文章改写与发布
 
-腾讯云新批次已迁移并部署[新版Markdown编辑器适配器](docs/TENCENT-NEW-EDITOR-2026-12-15.md)，110项测试与拦截写请求的完整预检通过；此次未补发，旧批次收据保留。真实新版保存/提交仍待授权执行时验收。
+腾讯云新批次已迁移并部署[新版Markdown编辑器适配器](docs/TENCENT-NEW-EDITOR-2026-12-15.md)，110项测试与拦截写请求的完整预检通过；部署时只做预检，旧批次收据保留。C组随后已于2026-12-15真实保存并发布一篇，[公开文章](https://cloud.tencent.com/developer/article/2811733)的HTTP200、精确H1和作者UID核对通过。
 
 2026-12-15两轮均已执行并真实回查，全天：{"published": 10, "account_paused": 2, "unknown": 6, "draft": 4}，原生最终按钮标记共16篇；见[全天逐篇结果](output/2026-12-15/PUBLICATION-RESULT.md)。下文“15:00尚未执行”属于午间历史时点。知乎A持续暂停，失败/未知只查不重投。
 

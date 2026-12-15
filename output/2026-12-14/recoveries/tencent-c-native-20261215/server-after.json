@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "slot": "15:00",
+  "checked_at": "2026-12-15T08:11:25.504443+00:00",
+  "records": [
+    {
+      "article_id": "2026-12-14_1500_C_tencent-cloud",
+      "account_id": "tencent_c",
+      "directory_exists": true,
+      "phase": "published",
+      "sha256": "9a4fcf650fdadcd7a6a1f70b8d2525e4b1b05dc45383e16911187d5d7c46d96a",
+      "draft": {
+        "status": "draft",
+        "remote_id": "363714",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363714",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261215080847-8e29c84f.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261215080847-8e29c84f.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "363714",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=363714",
+          "public_url": "https://cloud.tencent.com/developer/article/2811733",
+          "final_button_clicked": true,
+          "sha256": "d5832aa0558e9544c86ea9121a98fc50136e35d079849b936b8bb06faf15e56c",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-14/15-00/tencent_c/artifacts/pending/tencent-cloud-20261215080847-8e29c84f.md",
+          "last_error": null
+        }
+      ],
+      "errors": {}
+    }
+  ],
+  "adapter_sha256": {
+    "csdn_browser.py": "ebe5b6fb0f90697bbf6659666326207782d10f1c51a9ed216228bd7d75fa0e24",
+    "tencent_cloud_browser.py": "4cb2cf43bc8c9b1378d7086c636868fa80e640feb467d4876bb02c5690bdec44",
+    "zhihu_browser.py": "847e75228ada2dde50c7b307ff276138e27c19a6f78baf5c3a1423434730ccc6"
+  }
+}

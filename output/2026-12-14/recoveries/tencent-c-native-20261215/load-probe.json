@@ -1,0 +1,131 @@
+{
+  "status": "_TencentCloudDraftLoadIncomplete: Tencent new editor title/full Markdown did not match approved file",
+  "url": "https://cloud.tencent.com/developer/article/write/2811723?draftId=363549",
+  "expected_title": "A股数据API接入前的七项检查：覆盖、时效、复权与可用成本",
+  "observed_title": "",
+  "expected_body_chars": 2422,
+  "observed_body_chars": 0,
+  "body_exact": false,
+  "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "body_tail": "应负载的证据。\nQ：2. 行情API与券商API有何区别？\nA： 行情接口面向读取市场信息，券商接口可能涉及账户、委托和成交。本示例讨论数据读取，不将它描述成交易执行能力。\nQ：3. 第一次接入先验哪些对象？\nA： 至少准备沪、深、北各一个证券，一只ETF和一个停牌或异常边界样本，同时验证坏凭据、无权限和限流响应。具体测试不得超过获准负载。\n9. 小结\n七项检查回答的是“这个接口对这份需求是否有证据支持”，而不是谁在所有场景排名第一。把覆盖、时间、口径、工程、质量和成本分别记录，选择才可以复核。\n10. 参考\nQuantDash Python SDK\n字数: 2121 / 50000\n返回顶部",
+  "responses": [],
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/editor/code"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/runnable-codes"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/services/ajax/column/article"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/s/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    }
+  ],
+  "checked_at": "2026-12-15T08:04:10.022693+00:00"
+}

@@ -1,0 +1,596 @@
+{
+  "account_id": "tencent_c",
+  "checked_at": "2026-12-15T08:12:08.930880+00:00",
+  "read_only": true,
+  "draft_api_observations": [
+    {
+      "endpoint": "https://cloud.tencent.com/developer/services/ajax/column/article",
+      "http_status": 200,
+      "records": [
+        {
+          "id": 351967,
+          "draftId": null,
+          "articleId": 0,
+          "title": "Python 计算 BBI：四条均线合成后，别把预热期标成空头"
+        }
+      ],
+      "top_level_keys": [
+        "code",
+        "msg",
+        "data"
+      ],
+      "total": null
+    },
+    {
+      "endpoint": "https://cloud.tencent.com/developer/api/article/getUserArticleDrafts",
+      "http_status": 200,
+      "records": [
+        {
+          "id": null,
+          "draftId": 351967,
+          "articleId": 0,
+          "title": "Python 计算 BBI：四条均线合成后，别把预热期标成空头"
+        }
+      ],
+      "top_level_keys": [
+        "list",
+        "total"
+      ],
+      "total": 1
+    }
+  ],
+  "identity_links": [
+    "https://cloud.tencent.com/developer/user/12916235"
+  ],
+  "draft_total": 2,
+  "draft_records": [
+    {
+      "id": 351967,
+      "articleId": 0,
+      "title": "Python 计算 BBI：四条均线合成后，别把预热期标成空头",
+      "writeTime": null,
+      "updateTime": null
+    },
+    {
+      "id": null,
+      "articleId": 0,
+      "title": "Python 计算 BBI：四条均线合成后，别把预热期标成空头",
+      "writeTime": null,
+      "updateTime": null
+    }
+  ],
+  "creator_inventory_complete": true,
+  "creator_total": 37,
+  "creator_records": [
+    {
+      "articleId": 2811733,
+      "title": "原始行情与除权因子分开存：前复权重建和按日期对账",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797322205
+    },
+    {
+      "articleId": 2811723,
+      "title": "A股数据API接入前的七项检查：覆盖、时效、复权与可用成本",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797321755
+    },
+    {
+      "articleId": 2811605,
+      "title": "Python批量取历史K线：串行、线程池和原生batch的边界",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797318524
+    },
+    {
+      "articleId": 2810543,
+      "title": "不用SDK如何处理行情REST请求：鉴权、列式JSON与错误分层",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797240473
+    },
+    {
+      "articleId": 2809649,
+      "title": "Python日线合成周线：OHLCV聚合、完整周过滤与日周均线共振",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797145759
+    },
+    {
+      "articleId": 2809607,
+      "title": "2026 A股数据源选型：类型、时效、授权与Python验收清单",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-13 13:18:21",
+        "createTime": "2026-12-13 13:17:40",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1797139060
+    },
+    {
+      "articleId": 2809189,
+      "title": "A股数据覆盖与准确性怎么验：标的清单、零成交和复权抽查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797059580
+    },
+    {
+      "articleId": 2809058,
+      "title": "Python回测RSI超卖反弹：Wilder初值、次日开盘和同区间基准",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1797052612
+    },
+    {
+      "articleId": 2808489,
+      "title": "Python回测MACD金叉死叉：12/26/9、次日开盘、成本与同区间基准",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796972961
+    },
+    {
+      "articleId": 2808395,
+      "title": "Python研究星期效应与月份效应：分组收益、样本数和数据挖掘边界",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796966272
+    },
+    {
+      "articleId": 2807839,
+      "title": "Python统计A股连续涨停：候选阈值、规则日期和区间截断",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796904600
+    },
+    {
+      "articleId": 2807493,
+      "title": "Python计算MFI资金流量指标：14日窗口、零分母与成交量口径",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796886754
+    },
+    {
+      "articleId": 2806694,
+      "title": "klines.batch怎样评估提速：同等工作量、完整性与并发预算",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796808931
+    },
+    {
+      "articleId": 2806691,
+      "title": "KDJ金叉死叉怎样回测：持仓状态、次日开盘与交易胜率",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796808869
+    },
+    {
+      "articleId": 2805345,
+      "title": "SAR 翻转策略回测：次日开盘、费用与完整持仓账本",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-08 15:13:59",
+        "createTime": "2026-12-08 15:13:29",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796714009
+    },
+    {
+      "articleId": 2805153,
+      "title": "DPO 的 shift 方向怎么写：区分标准定义、滞后均线变体与居中显示",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796707024
+    },
+    {
+      "articleId": 2804520,
+      "title": "用 pandas 计算 BRAR：AR、BR 公式、预热样本与异常值处理",
+      "status": 3,
+      "hostStatus": 3,
+      "rejectInfo": {
+        "auditTime": "2026-12-07 18:43:41",
+        "createTime": "2026-12-07 18:42:57",
+        "reason": "内容包含广告/引流信息"
+      },
+      "createTime": 1796640177
+    },
+    {
+      "articleId": 2804106,
+      "title": "从 AkShare 迁移交易型行情：代码、复权和字段对照",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796623807
+    },
+    {
+      "articleId": 2802970,
+      "title": "QuantDash 行情快照字段怎么读：涨跌幅、振幅和换手率的单位",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796461346
+    },
+    {
+      "articleId": 2800644,
+      "title": "function calling 查 A 股行情：从 tools schema 到本地 dispatch 的完整链路",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796266536
+    },
+    {
+      "articleId": 2800336,
+      "title": "使用 PandasData 将 A 股 K 线接入 backtrader",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796254975
+    },
+    {
+      "articleId": 2799743,
+      "title": "列式计算处理 K 线数据：Polars 表达式 API 在 A 股分析中的用法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796192813
+    },
+    {
+      "articleId": 2798953,
+      "title": "QuantDash quotes 接口的 universes 参数：整池快照的字段口径与可用范围",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796117239
+    },
+    {
+      "articleId": 2798739,
+      "title": "Baostock 还是 efinance？先看字段类型、数据范围和稳定性",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796109593
+    },
+    {
+      "articleId": 2797438,
+      "title": "低代码 Agent 取 A 股行情数据：Dify / Coze 接入与上线前排查",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1796014219
+    },
+    {
+      "articleId": 2796755,
+      "title": "A 股价格提醒脚本怎么写？重复推送、限频与 Webhook 配置的处理办法",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795932645
+    },
+    {
+      "articleId": 2796323,
+      "title": "Gradio 查股票网页的实现思路与分享前的检查事项",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795853787
+    },
+    {
+      "articleId": 2796249,
+      "title": "期货用 tqsdk，股票行情怎么取？A 股、美股、港股的数据源分工",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795845962
+    },
+    {
+      "articleId": 2795799,
+      "title": "Python 股票脚本迁移指南：把新浪、东财网页响应解析换成行情 SDK 调用",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795772120
+    },
+    {
+      "articleId": 2794796,
+      "title": "到价提醒为什么需要状态记录：Python 行情轮询加 Telegram 通知",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795687524
+    },
+    {
+      "articleId": 2794305,
+      "title": "股票代码格式对照：不同数据源的证券代码如何统一转换",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795667417
+    },
+    {
+      "articleId": 2793807,
+      "title": "Python 行情脚本更换数据源：用适配函数守住业务层",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795607782
+    },
+    {
+      "articleId": 2792378,
+      "title": "A 股自动收盘复盘：把取数、统计和写作拆开做",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795503993
+    },
+    {
+      "articleId": 2792246,
+      "title": "如何用 Python 做 ETF 动量轮动？用 CN_ETF 快照过滤后，再按未复权 20 日涨幅排名",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795497903
+    },
+    {
+      "articleId": 2791849,
+      "title": "全市场乖离率筛选怎么落地：先取 CN_Stock 快照，再分批用 klines.batch 计算 (收盘−MA)/MA",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795474248
+    },
+    {
+      "articleId": 2790854,
+      "title": "非法或缺后缀代码的空结果处理：先规范化再判空，并用标的类型区分股票与指数",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795389664
+    },
+    {
+      "articleId": 2790471,
+      "title": "量化回测的幸存者偏差怎么处理？用上市日期去掉前视，并正视退市股缺失",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null,
+      "createTime": 1795322282
+    }
+  ],
+  "blocked_write_requests": [
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/user/notify/unread"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/rb/config"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/check-article-classify-manager"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/creator/checkUserWhitelist"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/getAds"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/rb/config"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getClientUserInfo"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/speed/performance"
+    },
+    {
+      "method": "POST",
+      "path": "/speed/webvitals"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/user/notify/unread"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/getAds"
+    },
+    {
+      "method": "POST",
+      "path": "/developer/api/common/rb/config"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getClientUserInfo"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/confighub/ads/get-multi-creative-recommend"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/rmkt/collect/940175154/"
+    },
+    {
+      "method": "POST",
+      "path": "/ccm/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/analytics/v2_upload"
+    },
+    {
+      "method": "POST",
+      "path": "/sa"
+    },
+    {
+      "method": "POST",
+      "path": "/collect"
+    },
+    {
+      "method": "POST",
+      "path": "/speed"
+    }
+  ]
+}
