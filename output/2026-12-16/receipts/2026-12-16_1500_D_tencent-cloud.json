@@ -1,44 +1,15 @@
 {
   "article_id": "2026-12-16_1500_D_tencent-cloud",
-  "status": "ready_to_publish",
+  "status": "published",
   "result": {
-    "status": "ready_to_publish",
-    "remote_id": "364455",
-    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364455",
-    "settings": {
-      "checks": {
-        "article_type_original": true,
-        "tags": true,
-        "keywords": true,
-        "summary": true,
-        "summary_within_200": true
-      },
-      "observed": {
-        "article_type": "original",
-        "tags": [
-          "python",
-          "数据分析"
-        ],
-        "keywords": [
-          "量化交易",
-          "股票数据",
-          "API",
-          "QuantDash"
-        ],
-        "summary": "保留三周期取数、单股解释、五项打分、加权排序、共振分组、动量和完整扫描，并修正窗口与未来信息问题。"
-      }
-    },
-    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261216101246-605c01ad-tencent-cloud-publish-preflight-20261216T101258Z.png",
-    "final_button_clicked": false,
-    "missing_tags": [],
-    "missing_topics": [],
+    "status": "published",
+    "remote_id": "2813025",
+    "public_url": "https://cloud.tencent.com/developer/article/2813025",
     "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261216101246-605c01ad.json",
-    "sha256": "3935f6c20770b7752a8d0da9ce90071c8ca30ba7cb0e9e7294169a7d06c5e1ef",
-    "draft_settings_verified": false,
-    "draft_topics_verified": false,
-    "publish_session_settings_pending": false
+    "verification": "recovered_after_navigation",
+    "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write-new; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261216T102312Z.json"
   },
   "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d",
   "revision_id": null,
-  "checked_at": "2026-12-16T10:12:58.350042+00:00"
+  "checked_at": "2026-12-16T10:23:21.287433+00:00"
 }
