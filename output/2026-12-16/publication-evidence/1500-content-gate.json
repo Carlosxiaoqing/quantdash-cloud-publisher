@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-16T06:59:49.274580+00:00",
+  "date": "2026-12-16",
+  "slot": "15:00",
+  "render_exit_code": 1,
+  "render_error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'",
+  "missing_daily_files": [
+    "plan.json",
+    "inputs.json",
+    "articles.json",
+    "articles.md",
+    "quality-review.json"
+  ],
+  "platform_preflight_permitted": false,
+  "local_persistent_receipts": []
+}

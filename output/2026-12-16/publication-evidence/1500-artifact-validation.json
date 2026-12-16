@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "expected_slot_records": 11,
+  "slot_group_counts": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "daily_expected_records": 22,
+  "daily_execution_counts": {
+    "blocked_missing_content": 20,
+    "account_paused": 2
+  },
+  "content_hashes_unavailable_because_no_manuscripts": true,
+  "original_and_historical_protected_files_unchanged": 284,
+  "repository_tests": 126,
+  "tests_passed": true,
+  "actual_platform_actions": 0,
+  "daily_plan_or_manuscripts_created": false,
+  "no_fake_platform_receipts": true,
+  "production_enabled": false
+}

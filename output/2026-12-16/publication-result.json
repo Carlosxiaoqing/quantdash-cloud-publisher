@@ -2,19 +2,35 @@
   "date": "2026-12-16",
   "timezone": "Asia/Shanghai",
   "status": "blocked_missing_daily_content",
+  "checked_at": "2026-12-16T07:01:45.087238+00:00",
+  "expected_daily_articles": 22,
   "generated_daily_articles": 0,
+  "execution_counts": {
+    "blocked_missing_content": 20,
+    "account_paused": 2
+  },
   "platform_drafts_created": 0,
+  "platform_preflights": 0,
   "final_submission_attempts": 0,
-  "production_enabled": false,
-  "checked_slots": [
-    "13:00"
-  ],
-  "blocked_slots": [
-    "13:00"
-  ],
-  "pending_slots": [
-    "15:00"
-  ],
+  "publications_confirmed": 0,
+  "slots": {
+    "13:00": {
+      "report": "PUBLICATION-RESULT-1300.md",
+      "status": "blocked_missing_daily_content",
+      "execution_counts": {
+        "blocked_missing_content": 10,
+        "account_paused": 1
+      }
+    },
+    "15:00": {
+      "report": "PUBLICATION-RESULT-1500.md",
+      "status": "blocked_missing_daily_content",
+      "execution_counts": {
+        "blocked_missing_content": 10,
+        "account_paused": 1
+      }
+    }
+  },
   "records": [
     {
       "expected_article_id": "2026-12-16_1300_A_csdn",
@@ -180,7 +196,194 @@
       "native_receipt_present": false,
       "public_url": "",
       "edit_url": ""
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_A_csdn",
+      "group": "A",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_A_tencent-cloud",
+      "group": "A",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_A_zhihu",
+      "group": "A",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "account_paused",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_B_csdn",
+      "group": "B",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_B_tencent-cloud",
+      "group": "B",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_B_zhihu",
+      "group": "B",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_C_csdn",
+      "group": "C",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_C_tencent-cloud",
+      "group": "C",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_C_zhihu",
+      "group": "C",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_D_csdn",
+      "group": "D",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
+    },
+    {
+      "expected_article_id": "2026-12-16_1500_D_tencent-cloud",
+      "group": "D",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "article_generated": false,
+      "content_sha256": null,
+      "source_key": null,
+      "execution_status": "blocked_missing_content",
+      "platform_status": null,
+      "platform_preflight_run": false,
+      "final_submission_attempted": false,
+      "native_receipt_present": false,
+      "public_url": "",
+      "edit_url": "",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json'"
     }
   ],
-  "record_identity_note": "expected IDs only; no plan or content exists"
+  "note": "Expected IDs only. No daily signed plan/manuscripts/quality review and no platform receipts. 13:00 source depletion was the historical cause; supplemental ideas active after user update, but by 15:00 complete manuscripts remain missing."
 }

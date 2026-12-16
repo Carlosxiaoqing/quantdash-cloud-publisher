@@ -1,0 +1,23 @@
+{
+  "socat_executable_present": true,
+  "socat_sha256": "2c8b74283b1b6edb97c1699dad1563f2cb2463386e5e62a60a66d28fa02e1acb",
+  "socat_version": "socat version 1.8.0.3 on 03 Sep 2026 20:58:48",
+  "required_variables_present": {
+    "PUBLISH_SSH_HOST": true,
+    "PUBLISH_SSH_USER": true,
+    "PUBLISH_SSH_PORT": true,
+    "PUBLISH_SSH_USE_VPN_PROXY": true,
+    "PUBLISH_SSH_HOST_KEY_ALIAS": true,
+    "PUBLISH_SSH_PRIVATE_KEY_B64": true,
+    "PUBLISH_SSH_KNOWN_HOSTS": true
+  },
+  "credential_values_hidden": true,
+  "host_key_matches_docs": true,
+  "strict_host_key_checking": "yes",
+  "host_key_alias": "111.229.157.34",
+  "host_key_algorithm": "ssh-ed25519",
+  "transport": "Tailscale TCP CONNECT proxy:8088",
+  "destination": "ubuntu@100.119.224.76:22",
+  "ssh_read_only_verified": true,
+  "dependency_install_needed": false
+}
