@@ -58,6 +58,116 @@ def source_faq_questions(body):
     return questions
 
 
+TITLE_ABSTRACT_MODE = 'title-abstract'
+TITLE_ABSTRACT_STANDARD = 'title-abstract-r1'
+TITLE_ABSTRACT_COVERAGE = {'problem', 'method', 'example', 'limitations', 'references'}
+TITLE_ABSTRACT_NEEDS = ('title', 'abstract', 'id', 'source_document', 'source_line',
+                        'supported', 'forbidden', 'references', 'reference_article_status')
+MISSING_FULL_TEXT_FIELDS = {'body_markdown', 'body_sha256', 'source_body_sha256', 'source_sha256'}
+
+
+def abstract_identity(source):
+    """Bind exact intake text and its technical boundaries, never a fake body hash."""
+    label = source.get('id', 'unknown')
+    if ('source_mode' in source and source['source_mode'] != TITLE_ABSTRACT_MODE
+            or source.get('reference_article_status') != 'missing'
+            or MISSING_FULL_TEXT_FIELDS.intersection(source)):
+        raise ValueError(f'{label}: supplemental source must have no reference article or full-body digest')
+    if not all(isinstance(source.get(k), str) and source[k].strip() == source[k] and source[k]
+               for k in ('id', 'title', 'abstract', 'supported', 'forbidden', 'source_document')):
+        raise ValueError(f'{label}: supplemental source fields invalid')
+    if (not re.fullmatch(r'A(?:0[1-9]|1[0-2])', source['id'])
+            or source['source_document'] != 'idea.md'
+            or type(source.get('source_line')) is not int or source['source_line'] < 1
+            or not title_key(source['title']) or len(source['abstract']) < 20):
+        raise ValueError(f'{label}: supplemental source provenance invalid')
+    for field in ('title', 'abstract'):
+        if '\n' in source[field] or '\r' in source[field]:
+            raise ValueError(f'{label}: supplemental source must keep one-line idea.md fields')
+    refs = source.get('references')
+    if (not isinstance(refs, list) or not refs or len(refs) > 4
+            or len(refs) != len(set(str(url) for url in refs))
+            or any(not isinstance(url, str) or not re.fullmatch(
+                r'https://(?:docs\.quantdash\.net/zh-Hans/sdk/[^\s]+|'
+                r'github\.com/(?:quantdash-net/quantdash-akshare-adapter|akfamily/akshare)(?:/[^\s]+)?)', url
+            ) for url in refs)):
+        raise ValueError(f'{label}: supplemental reference allowlist invalid')
+    abstract_sha = digest(source['abstract'])
+    pair_sha = digest(source['title'] + '\n' + source['abstract'])
+    if source.get('abstract_sha256') != abstract_sha or source.get('title_abstract_sha256') != pair_sha:
+        raise ValueError(f'{label}: supplemental title/abstract SHA-256 mismatch')
+    manifest_sha = digest(json.dumps({k: source[k] for k in TITLE_ABSTRACT_NEEDS},
+                                     ensure_ascii=False, sort_keys=True, separators=(',', ':')))
+    return {'source_mode': TITLE_ABSTRACT_MODE, 'review_standard': TITLE_ABSTRACT_STANDARD,
+            'source_abstract_sha256': abstract_sha, 'source_title_abstract_sha256': pair_sha,
+            'source_manifest_sha256': manifest_sha}
+
+
+def load_abstract_sources(path, date, used_titles=()):
+    """Load only explicitly approved, new, Sheet2/CSDN/知乎 inputs."""
+    if not path.exists():
+        return []
+    data = read_json(path)
+    if (data.get('schema_version') != 1 or data.get('source_mode') != TITLE_ABSTRACT_MODE
+            or data.get('schedule_bucket') != 'Sheet2' or not isinstance(data.get('records'), list)):
+        raise ValueError('Invalid supplemental source file schema')
+    if date_value(date) < date_value(data['not_before']):
+        return []
+    seen_ids, seen_titles = set(), set(used_titles)
+    rows = []
+    for row in data['records']:
+        ident = abstract_identity(row)
+        if (row.get('review_status') not in ('eligible', 'hold') or row.get('schedule_bucket') != 'Sheet2'
+                or row.get('platforms') != ['csdn', 'zhihu'] or row['id'] in seen_ids
+                or row.get('title_key') != title_key(row['title'])):
+            raise ValueError(f"{row['id']}: unauthorized or duplicate supplemental intake")
+        seen_ids.add(row['id'])
+        key = title_key(row['title'])
+        if row['review_status'] != 'eligible' or key in seen_titles:
+            continue
+        seen_titles.add(key)
+        rows.append({**row, 'sheet': 'Sheet2', 'row': None,
+                     'source_key': 'Sheet2:title-abstract:' + ident['source_title_abstract_sha256']})
+    return rows
+
+
+def abstract_review_evidence(source, meta):
+    """Require a separate editorial statement for every scope-related test."""
+    evidence = meta.get('abstract_coverage')
+    if (not isinstance(evidence, dict) or set(evidence) != TITLE_ABSTRACT_COVERAGE
+            or any(not isinstance(v, str) or len(v.strip()) < 8 for v in evidence.values())
+            or meta.get('evidence_scope_reviewed') is not True
+            or meta.get('unsupported_claims_reviewed') is not True):
+        raise ValueError('title-abstract: missing technical coverage and boundary review')
+    return {**abstract_identity(source), 'abstract_coverage': evidence,
+            'evidence_scope_reviewed': True, 'unsupported_claims_reviewed': True}
+
+
+def verify_abstract_body(aid, body, source, headings, questions):
+    """New originals keep the house format, without borrowing fiction as a source."""
+    paragraphs = re.sub(r'^\x60\x60\x60[^\n]*\n.*?^\x60\x60\x60\s*$', '', body, flags=re.M | re.S)
+    reference = re.search(r'^## \d+\. 参考\s*\n([\s\S]+)$', paragraphs, re.M)
+    urls = re.findall(r'(?:https?://)[^\s)>、，。；]+', paragraphs)
+    ref_urls = re.findall(r'(?:https?://)[^\s)>、，。；]+', reference.group(1)) if reference else []
+    if (not body.startswith('**一句话回答：**') or len(headings) < 4
+            or [int(n) for n, _ in headings] != list(range(1, len(headings) + 1))
+            or not any('FAQ' in h for _, h in headings)
+            or not any('小结' in h for _, h in headings) or headings[-1][1].strip() != '参考'
+            or not 2 <= len(questions) <= 4
+            or [int(n) for n in questions] != list(range(1, len(questions) + 1))
+            or len(re.findall(r'^\*\*A：\*\*', body, re.M)) != len(questions)):
+        raise ValueError(f'{aid}: title-abstract format/FAQ coverage failed')
+    if not 1 <= len(urls) <= 2 or urls != ref_urls or len(set(urls)) != len(urls) or set(urls) - set(source['references']):
+        raise ValueError(f'{aid}: title-abstract references must be in the verified list and final section')
+    if not re.search(r'^\x60\x60\x60(?:python|bash)\n', body, re.M):
+        raise ValueError(f'{aid}: title-abstract article needs a runnable technical example')
+    if not re.search(r'不支持|未验证|仅支持|只支持|仅适用|不代表', paragraphs):
+        raise ValueError(f'{aid}: title-abstract article needs a visible scope boundary')
+    if re.search(r'已在实盘使用|保证实时|保证可用|百分之百准确|本文由\s*AI\s*生成|'
+                 r'本文依据\s*QuantDash|\b免费额度\s*[0-9]|无(?:需|须)授权可用', paragraphs, re.I):
+        raise ValueError(f'{aid}: unsupported claim in title-abstract article')
+
+
 def date_value(value):
     return dt.date.fromisoformat(value).isoformat()
 
@@ -152,11 +262,17 @@ def build_plan(date, cfg, sources, used, test=False):
                                 'sources': {'default': shared['source_key'], 'tencent-cloud': tencent['source_key']}})
             for platform in platforms:
                 source = tencent if platform == 'tencent-cloud' else shared
-                articles.append({'article_id': article_id(date, slot, group, platform),
-                                 'group': group, 'slot': slot, 'platform': platform,
-                                 'account_id': account_id(platform, group),
-                                 'source_key': source['source_key'], 'source_row': source['row'],
-                                 'source_sheet': source['sheet'], 'source_title': source['title']})
+                article = {'article_id': article_id(date, slot, group, platform),
+                           'group': group, 'slot': slot, 'platform': platform,
+                           'account_id': account_id(platform, group),
+                           'source_key': source['source_key'], 'source_row': source['row'],
+                           'source_sheet': source['sheet'], 'source_title': source['title']}
+                if source.get('source_mode') == TITLE_ABSTRACT_MODE:
+                    if platform not in ('csdn', 'zhihu') or source['sheet'] != 'Sheet2':
+                        raise ValueError('title-abstract cannot change the existing platform routing')
+                    article.update(source_mode=TITLE_ABSTRACT_MODE, source_idea_id=source['id'],
+                                   source_document=source['source_document'], source_line=source['source_line'])
+                articles.append(article)
     count = sum(len(platforms) for platforms in groups.values()) * len(cfg['publish_slots'])
     if len(articles) != count:
         raise ValueError(f'Expected {count} articles, got {len(articles)}')
@@ -164,7 +280,7 @@ def build_plan(date, cfg, sources, used, test=False):
             'timezone': cfg['timezone'], 'assignments': assignments, 'articles': articles}, inputs
 
 
-def collect_used(root, legacy):
+def collect_source_usage(root, legacy):
     used = set(legacy.get('source_keys', []))
     titles = set()
     ledger = root / 'data/source_usage.json'
@@ -189,7 +305,11 @@ def collect_used(root, legacy):
                     titles.add(title_key(source['title']))
         for rows in all_sources.values():
             used.update(a['source_key'] for a in rows if title_key(a['title']) in titles)
-    return used
+    return used, titles
+
+
+def collect_used(root, legacy):
+    return collect_source_usage(root, legacy)[0]
 
 
 def import_history(root, source_csv):
@@ -245,7 +365,10 @@ def prepare(root, date, preview=False, batch=None):
     if not preview and not (cfg['history_migrated'] and legacy.get('complete')):
         raise ValueError('Legacy history not migrated; use --preview for a non-reserving proposal')
     sources = load_sources(root / 'data/source_articles.xlsx')
-    plan, inputs = build_plan(date, cfg, sources, collect_used(root, legacy), test=bool(batch))
+    used, used_titles = collect_source_usage(root, legacy)
+    if not batch:
+        sources['Sheet2'].extend(load_abstract_sources(root / 'data/title_abstract_sources.json', date, used_titles))
+    plan, inputs = build_plan(date, cfg, sources, used, test=bool(batch))
     out = day / ('preview' if preview else '')
     write_json(out / 'plan.json', plan)
     write_json(out / 'inputs.json', inputs)
@@ -280,12 +403,22 @@ def validate_articles(plan, value, disabled_platforms=()):
             raise ValueError(f'{aid}: placeholder content')
         # Only deployment data from the plan can select an account or platform.
         article = {**a, **expected[aid]}
+        for provenance in ('source_mode', 'source_idea_id', 'source_document', 'source_line'):
+            if provenance not in expected[aid]:
+                article.pop(provenance, None)
         article['content_sha256'] = digest(a['title'].strip() + '\n' + body)
         if article['content_sha256'] in hashes:
             raise ValueError(f'{aid}: duplicate title and body')
         hashes.add(article['content_sha256'])
         indexed[aid] = article
     return [indexed[a['article_id']] for a in plan['articles']]
+
+
+def displayed_source(article):
+    if article.get('source_mode') == TITLE_ABSTRACT_MODE:
+        return (f"来源：Sheet2 补充选题 {article['source_document']} "
+                f"{article['source_idea_id']}（第{article['source_line']}行）｜{article['source_title']}")
+    return f"来源：{article['source_sheet']} 第{article['source_row']}行｜{article['source_title']}"
 
 
 def markdown(date, articles):
@@ -299,7 +432,7 @@ def markdown(date, articles):
                 if a['group'] != group or a['slot'] != slot:
                     continue
                 result += [f'<!-- article:{a["article_id"]} -->', f'#### {NAMES[a["platform"]]}', '',
-                           f'来源：{a["source_sheet"]} 第{a["source_row"]}行｜{a["source_title"]}', '',
+                           displayed_source(a), '',
                            f'标题：{a["title"]}', '', f'摘要：{a["summary"]}', '', '正文：', '', combined_body(a['body_markdown']), '', '---', '']
     return '\n'.join(result)
 
@@ -337,6 +470,8 @@ def verify_content_review(root, day, date, articles):
     """Require a hash-bound editorial review for new content; preserve archived batches."""
     policy = read_json(root / 'config/workflow.json').get('content_quality', {})
     if not policy.get('required_from') or date < policy['required_from']:
+        if any(a.get('source_mode') == TITLE_ABSTRACT_MODE for a in articles):
+            raise ValueError('title-abstract cannot proceed without the configured content gate')
         return
     report = read_json(day / 'quality-review.json')
     if report.get('standard') != policy['standard'] or report.get('status') != 'passed':
@@ -350,23 +485,42 @@ def verify_content_review(root, day, date, articles):
         review = reviews.get(aid, {})
         source = inputs[article['source_key']]
         body = article['body_markdown']
-        expected_faq = len(source_faq_questions(source['body_markdown']))
+        source_mode = source.get('source_mode')
         questions = re.findall(r'^\*\*Q：(\d+)\. .+?\*\*\n\n\*\*A：\*\* .+', body, re.M)
         headings = re.findall(r'^## (\d+)\. (.+)$', body, re.M)
         if (review.get('content_sha256') != article['content_sha256']
-                or review.get('source_body_sha256') != digest(source['body_markdown'])
                 or review.get('editorial_status') != 'passed'
                 or not review.get('coverage') or not review.get('technical_notes')):
             raise ValueError(f'{aid}: missing or stale editorial coverage review')
-        if (not body.startswith('**一句话回答：**')
-                or [int(n) for n, _ in headings] != list(range(1, len(headings) + 1))
-                or not all(any(token in title for _, title in headings)
-                           for token in (('FAQ', '小结', '参考') if expected_faq else ('小结', '参考')))
-                or [int(n) for n in questions] != list(range(1, expected_faq + 1))
-                or len(re.findall(r'^\*\*A：\*\*', body, re.M)) != expected_faq):
-            raise ValueError(f'{aid}: incomplete structure or FAQ coverage')
-        if len(body) < len(source['body_markdown']) * 0.9:
-            raise ValueError(f'{aid}: source has been substantially compressed; review required')
+        if source_mode == TITLE_ABSTRACT_MODE:
+            if (article.get('source_mode') != TITLE_ABSTRACT_MODE
+                    or article.get('source_sheet') != 'Sheet2' or article.get('source_row') is not None
+                    or article.get('platform') not in ('csdn', 'zhihu')
+                    or article.get('source_idea_id') != source['id']
+                    or article.get('source_title') != source['title']
+                    or article.get('source_document') != source['source_document']
+                    or article.get('source_line') != source['source_line']
+                    or article['source_key'] != 'Sheet2:title-abstract:' + source['title_abstract_sha256']):
+                raise ValueError(f'{aid}: title-abstract plan and input provenance differ')
+            evidence = abstract_review_evidence(source, review)
+            if (any(review.get(k) != v for k, v in evidence.items())
+                    or MISSING_FULL_TEXT_FIELDS.intersection(review)):
+                raise ValueError(f'{aid}: title-abstract review digest missing or stale')
+            verify_abstract_body(aid, body, source, headings, questions)
+        else:
+            if (source_mode not in (None, 'full-text') or article.get('source_mode') == TITLE_ABSTRACT_MODE
+                    or (review.get('source_body_sha256') != digest(source['body_markdown']))):
+                raise ValueError(f'{aid}: missing or stale editorial coverage review')
+            expected_faq = len(source_faq_questions(source['body_markdown']))
+            if (not body.startswith('**一句话回答：**')
+                    or [int(n) for n, _ in headings] != list(range(1, len(headings) + 1))
+                    or not all(any(token in title for _, title in headings)
+                               for token in (('FAQ', '小结', '参考') if expected_faq else ('小结', '参考')))
+                    or [int(n) for n in questions] != list(range(1, expected_faq + 1))
+                    or len(re.findall(r'^\*\*A：\*\*', body, re.M)) != expected_faq):
+                raise ValueError(f'{aid}: incomplete structure or FAQ coverage')
+            if len(body) < len(source['body_markdown']) * 0.9:
+                raise ValueError(f'{aid}: source has been substantially compressed; review required')
         if re.search(r'原文|原作者|原测试|改编|母稿|采集|AlphaFeed|alphafeed|ALPHAFEED|Starter', body):
             raise ValueError(f'{aid}: editorial or obsolete product text remains')
         blocks = re.findall(r'^```([^\n]*)\n(.*?)^```\s*$', body, re.M | re.S)
