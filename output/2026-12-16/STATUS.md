@@ -1,5 +1,13 @@
 # 2026-12-16当前状态：22篇完整稿补齐并验收，尚未发布
 
+## 用户最新授权：第一批立即发布，第二批今日18:00
+
+用户明确要求现在执行第一批，并将同日第二批实际执行时间设为18:00（Asia/Shanghai）一次性任务；原每日05:00/13:00/15:00不变。逻辑slot仍13:00/15:00，文章ID、来源与内容哈希均不改。授权含创建草稿和最终提交，知乎A继续跳过，各轮实际最多10篇。
+
+第一批正在检查收据并预检，状态见publication-evidence/recovery-1300-run.json；第二批已创建一次性任务并peek核对继承当前QuantDash Cloud环境，详情config/one-off-publications/2026-12-16-1800.json与recovery-authorization.json。旧两轮缺稿检查作为历史保留，本次恢复结果另存recovery-1300-*，第二批另存recovery-1500-*，不覆盖旧报告。
+
+第一批未完成提交和回查时第二批须排队；先核持久收据，已提交/未知只查询，失败或驳回不自动重投。production_enabled=false，暂停和原日程不变，不联系DOT或改稿。
+
 用户追问后立即补齐：22/22篇，CSDN8、腾讯云8、知乎6；两轮各3/3/3/2，固定16个新来源（8思路＋8腾讯云全文），全历史原标题排重通过。合稿articles.md，结构化正文articles.json，质量quality-review.json=passed，详细结果GENERATION-RESULT.md/generation-completion.json。
 
 正文3542–13274字符、42组显式FAQ；70段Python AST和3段Shell bash -n通过，127项仓库测试及整批render通过。实际只读核实官方SDK发布包、固定适配器与AKShare源码，未执行文章中的联网/调度/通知/数据库代码或新实测。输出格式保持原状。

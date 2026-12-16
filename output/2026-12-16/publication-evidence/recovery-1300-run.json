@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "status": "checking_persistent_receipts",
+  "started_at": "2026-12-16T09:09:08.754178+00:00",
+  "baseline_sha256": {
+    "/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json": "aee0599812dbef8434897f12e9db26d7bb881571cee436ac3777b36acabb4c47",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-16/inputs.json": "6bcbd0ceea664fb784af8040132e649f5506af392a5a7875ae9fcc24438c83eb",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-16/articles.json": "9ea78a3f2059144c1622ee8445d79064aa183479d9ef2498c80c2c371b90670f",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-16/articles.md": "0d8820ccaf3f351380fa9f21b874f7acc0635f7d8750e21e61f338f8ecdfefbb",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-16/quality-review.json": "5d4e896382e1b2702048d0689dcf39c2589f2d160c233fd0617b01d831dfe9f0",
+    "/workspace/quantdash-cloud-publisher/output/2026-12-16/editorial-input.json": "999e3a4bd23d89e46b2730eb14734de2152544c37e268742f33731a5b1476f7f",
+    "/workspace/quantdash-cloud-publisher/config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
+    "/workspace/quantdash-cloud-publisher/config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
+    "/workspace/quantdash-cloud-publisher/config/automations.json": "0a94e0c0d845e1d5c6e6d7d4658c7257a722bea8f323f72ded81d6cbfae667d5",
+    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3"
+  },
+  "planned_article_ids": [
+    "2026-12-16_1300_A_csdn",
+    "2026-12-16_1300_A_tencent-cloud",
+    "2026-12-16_1300_A_zhihu",
+    "2026-12-16_1300_B_csdn",
+    "2026-12-16_1300_B_tencent-cloud",
+    "2026-12-16_1300_B_zhihu",
+    "2026-12-16_1300_C_csdn",
+    "2026-12-16_1300_C_tencent-cloud",
+    "2026-12-16_1300_C_zhihu",
+    "2026-12-16_1300_D_csdn",
+    "2026-12-16_1300_D_tencent-cloud"
+  ],
+  "publication_authorized_by": "用户最新明确要求第一批现在发布；第二批仅今日18:00。",
+  "platform_actions_so_far": 0
+}

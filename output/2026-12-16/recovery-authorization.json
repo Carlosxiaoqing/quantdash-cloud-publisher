@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "recorded_at": "2026-12-16T09:09:08.754178+00:00",
+  "user_instruction": "现在开始发布第一批，第二批今天下午6点再发",
+  "timezone": "Asia/Shanghai",
+  "scope": "现有output/2026-12-16/完整22篇，第一批逻辑13:00立即，第二批逻辑15:00今日18:00；最多10个非暂停账号/轮，包含创建草稿与最终提交。",
+  "logical_slot_actual_execution": {
+    "13:00": "immediate_on_user_request",
+    "15:00": "2026-12-16T18:00:00+08:00"
+  },
+  "approved_content_hashes": {
+    "2026-12-16_1300_A_csdn": "d1bb402831eb8e0ff0cbfbc4324dce9a16b198af3c38ac3cf7f41c0b000c26f6",
+    "2026-12-16_1300_A_tencent-cloud": "7a05ca5ae7f92b48c374d0aedddd89492535719fa29109cd1f8eee732842d836",
+    "2026-12-16_1300_A_zhihu": "40b23ce40f9f1169182098f8776e14639d83a60770bbcf22f821dee2c8e3dfa6",
+    "2026-12-16_1300_B_csdn": "a05287ce26c2a5683aae4c61162f985026ab9e52763e07ee3b8fc66a6c1e5ca9",
+    "2026-12-16_1300_B_tencent-cloud": "b0cda2a8e8ee042bcc85324b159028211bdfcf14a951c8a396be46d296e1b209",
+    "2026-12-16_1300_B_zhihu": "02bd8f26abb4712c05990331a46276c7f7068c3d0bcf2bccbcad91cb71975a95",
+    "2026-12-16_1300_C_csdn": "11da3df6e3000cc43fc81795408843f8905414acc6d797d17c0ba2e791cc5c9d",
+    "2026-12-16_1300_C_tencent-cloud": "2dc5a389e06acb106eb969d517f63df1da49ab7cd3a4919025468495808b0298",
+    "2026-12-16_1300_C_zhihu": "2fea4432bb03eff68a39f5757bf20b9d76dcc89eaa19da758222903adea700c6",
+    "2026-12-16_1300_D_csdn": "0344f7072125b84f39f0896b1d27bd5b410d3d78296e505f7421081fdf70a992",
+    "2026-12-16_1300_D_tencent-cloud": "c5e0abb0d0899582c1a9dd31d40de9a5f70114b21c69325ca40dd8ee1eac01f0",
+    "2026-12-16_1500_A_csdn": "7e3962b094248b4ae9bfde9b2a50371fcce3f86fc5c17564f32236eed00ebeac",
+    "2026-12-16_1500_A_tencent-cloud": "677764c9b00447d43a96422dc7b01a799c5452d9184eb65187968918b794f6df",
+    "2026-12-16_1500_A_zhihu": "52bf519f96cea346723ff4659ab342920142b82c485eca91546b4fa154118b74",
+    "2026-12-16_1500_B_csdn": "0302116504d48f5e6f1fe09f05b6bea54a9838d516e0c7ac475c4a42e2eb2893",
+    "2026-12-16_1500_B_tencent-cloud": "7755f34fab67d13aafa61d33c82818cd3c77186fe0bd50553fd8ec4668370923",
+    "2026-12-16_1500_B_zhihu": "51190dcd383390694ba4d0879e3a84d752822d5f118453e2d05b3189b4cece70",
+    "2026-12-16_1500_C_csdn": "283f31f12d8cb36fddaef3ce9928bbdc521e80f5cbca35073e5867eff488ed16",
+    "2026-12-16_1500_C_tencent-cloud": "e7e363a7b43d4b15be0590ded5b20e7dbae7029090bf87ba6e399ddd694097be",
+    "2026-12-16_1500_C_zhihu": "3a6bd18b3f226f875028f01261ba5197949d190d7c7d4bb0b79fbaf718017ff0",
+    "2026-12-16_1500_D_csdn": "2372558722e86cf73f926deafea3ea43906238f1bb17a1d77cef485dbaa01bd3",
+    "2026-12-16_1500_D_tencent-cloud": "be21099f5583bc4a3b4904963ceca1c30ccd5b8fc851cd041f28a6d45585ee85"
+  },
+  "publication_blocked_accounts": [
+    "zhihu_a"
+  ],
+  "production_enabled": false,
+  "daily_schedules_changed": false,
+  "no_automatic_retry_of_failed_unknown_or_submitted": true
+}

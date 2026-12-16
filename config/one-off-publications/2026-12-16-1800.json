@@ -1,0 +1,24 @@
+{
+  "automation": {
+    "id": "Automation_1297b0e5d75c8191894f4c7320c0692c",
+    "team_id": null,
+    "title": "QuantDash 今日18点第二批发布",
+    "prompt": "执行用户明确授权的2026-12-16第二批一次性真实发布；不是新建日程请求，不改变原每日05:00/13:00/15:00任务。用户要求第一批立即发，第二批今天18:00发。本次只恢复Carlosxiaoqing/quantdash-cloud-publisher中output/2026-12-16/已生成并验收的22篇，处理逻辑slot=15:00的11个原article_id（actual最多10，zhihu_a继续暂停）；实际时间移至18:00，不能改稿件ID、来源、哈希或冒充18:00新批次。若实际日期已非2026-12-16则停止并报告，不自动延长。\n等待选定QuantDash Cloud环境启动，核对实例配置版本与最新发布版本一致。优先/workspace/quantdash-cloud-publisher已有checkout，保留改动，fetch origin/main仅快进。先读docs/START-HERE.md、AGENTS.md、docs/CONTENT-STANDARD.md、config/workflow.json、config/account-pauses.json及output/2026-12-16的STATUS、recovery-authorization.json、generation-completion.json、完整稿/quality-review、第一批真实收据与运行状态。正式22篇已于e76ce9b生成；按当前输入模式验证真实指纹，禁止重新选题/生成/更改输出格式。production_enabled=false，精确recurring_authorization与此次临时移时授权一起核对，不扩大权限。zhihu_a不得创建平台草稿、平台预检或最终提交；掘金全部和知乎D禁用，不凑数转投。\n并发：先读publication-evidence/recovery-1300-run.json及STATUS；第一批若仍preflighting/committing/querying，等待其完成且服务器平台锁空闲，再处理第二批，避免争用同账号浏览器。先核本地与服务器持久收据；creating_draft/committing、已提交、未知只查询，不重新创建或点发布；失败不自动重投，审核驳回不重投。先render确认22篇、组3/3/3/2、来源/账号/内容哈希；缺项则报告，不补短稿。通过Tailscale TCP CONNECT proxy:8088到ubuntu@100.119.224.76:22，严格StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34，公钥匹配docs/CLOUD-SSH.md，必要变量和socat检查，密钥隐藏。只对本轮未处理且符合条件的稿件用既有pipeline.py publish --date 2026-12-16 --slot 15:00预检，再对预检通过子集publish --commit，授权包括创建草稿及最终提交；腾讯云新任务使用已部署新版Markdown适配器。不联系DOT、不跑旧生成器/run-cycle、不嵌套模型CLI或付费API。\n真实回查每篇状态，不把草稿或stored_receipt当公开。保存原生收据、文章ID/平台/账号/哈希、草稿/提交/审核中/公开/失败/未知及真实链接与错误。第一批及旧15:00缺稿报告作为历史保留，第二批结果另存recovery-1500-*。更新台账、STATUS和START-HERE，git提交正常推送main、不force push；失败保留成果并报告。只对处理结果报告成功，不能重复提交。",
+    "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261216T180000\nEND:VEVENT",
+    "timing_mode": "exact_schedule",
+    "display_schedule": null,
+    "is_enabled": true,
+    "schedule_status": "active",
+    "thread_mode": "existing_chat",
+    "conversation_id": null,
+    "thread_id": "6b16409d-6fd0-83ea-bc8a-26b1d60a6092",
+    "default_timezone": "Asia/Shanghai",
+    "next_run_time": "2026-12-16T18:00:00+08:00",
+    "last_run_time": null,
+    "updated_at": "2026-12-16T09:08:05.685278+00:00",
+    "environment_selection": "inherited",
+    "environments": null
+  },
+  "saved_at": "2026-12-16T09:08:05.685278+00:00",
+  "user_requested": "2026-12-16 第一批立即发布，第二批18:00一次性发布；原日程不变。"
+}
