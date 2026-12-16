@@ -1,11 +1,15 @@
-## 输入模式：先看本篇 `inputs.json` 的 `source_mode`
+## 2026-12-16 输入规则：标题＋文章思路，结合真实接口能力写完整新稿
 
-没有 `source_mode` 或为 `full-text` 时，按下方全文改写规则执行，仍读 B/I 对应标题和全文。若为 `title-abstract`，只适用本节和既有输出格式/平台差异，不把下方针对全文的指令套到没有全文的选题。
+先读本篇 `inputs.json` 的输入类型。没有 `source_mode` 或为 `full-text` 时，继续完整读取参考全文，按下方全文改写规则执行。`source_mode=title-abstract` 时表示只有标题与文章思路（早期字段名 `abstract` 兼容），不适用下方“沿用原文结构/代码/全部原文FAQ”等以参考全文存在为前提的要求；既有输出格式、篇幅质量、代码与平台差异要求照常执行。
 
-- `reference_article_status=missing` 是明确的缺全文，不要求生成一篇假参考文、不把摘要当作 I 列、不在账上补造来源全文 SHA，也不猜测原文结构、原文 FAQ 或原文代码。先读 `title`、`abstract`、`supported`、`forbidden` 与已核定的 `references`；技术资料用于核查事实，不当作参考文章。保留题意和摘要的主要技术问题；需甄别的功能按证据区分可用接口、方法示例和未验证范围。无法核实时，缩小可证明的范围，不填假实测、免费额度、稳定性或收益。
-- 只有 plan 确定的 CSDN/知乎入口可采用此模式。CSDN 先给结论再给最短可复现流程、参数、失败诊断；知乎从读者决策和取舍切入，再说明怎么验证。两版优先用不同例子或问题组织，不能共享长段落。题目来源行不是组或账号指定。
-- 成稿仍用现有 article_id/title/summary/body_markdown JSON 和原合稿格式。正文从 `**一句话回答：**` 开始，`## 1. …` 起连续编号。具体写功能如何承接、输入与输出、适用限制。至少一个可运行的 Python 或 Bash 例子；离线/合成例子要说明性质。FAQ 提供 2–4 组本文确实回答的问题，格式依旧 `**Q：1. ...**`、空行、`**A：** ...`；末尾保留小结和最后的编号「参考」，仅选本条 `references` 中 1–2 个真实技术链接。不要写创作过程或声明作为正文。
-- 审计沿用批次 `standard=full-source-r1`，这类逐篇标 `source_mode=title-abstract`、`review_standard=title-abstract-r1`。用 `scripts/checkpoint_content.py` 绑定真实摘要/标题及技术口径指纹，严格填写 `abstract_coverage` 的 `problem`、`method`、`example`、`limitations`、`references` 五项实际核查说明，并确认 `evidence_scope_reviewed=true`、`unsupported_claims_reviewed=true`。纯一审结果不得用作发布授权。
+1. 阅读 `title`、`writing_idea`（补充JSON兼容 `abstract`）、`supported`、`forbidden` 与 `references`。思路用于确定问题、读者、讲解路径和重点，本身不证明接口能力；不能把它当作参考全文或伪造全文哈希。只有标题、没有实质思路时报告缺项。
+2. 写作前实际阅读官方接口文档或对应版本源码。逐项核实所用方法、参数、返回字段、单位、日期/时区、频率、复权、覆盖与限制；记录文档章节或源码路径、版本/提交和核实结果。来源记录内的链接是核查入口，不能因列在清单中就视为已验证。不得只凭方法名猜功能，也不把用户示例代码当作产品内置功能。旧兼容层仅支持的范围与原生SDK能力必须分别核对。
+3. 用真实能力支撑标题和思路，写成可独立阅读的完整新文章：解释问题和结论、步骤依赖、输入输出、参数/字段、完整代码、失败诊断及边界。思路含不支持的设想时调整为证据支持的处理方案，说明适用条件；核心能力无法核实时保留进度并报告具体缺口，不虚构功能、端点、额度、性能、测试经历或收益。不把思路扩写成短提纲，不用通用段落填充篇幅。
+4. **禁止改变文章输出格式。** 延续现有 article_id/title/summary/body_markdown JSON、合稿分组与平台区块；标题、摘要、正文保持原合同。正文仍以 `**一句话回答：**` 开始，`## 1. …` 连续编号；保留完整且标注语言的代码、必要表格与限制、2–4组显式FAQ（`**Q：1. ...**`，空行后 `**A：** ...`）、小结和末尾编号「参考」。至少一个完整Python或Bash技术例子；合成/离线示例注明性质。最后引用本条 `references` 中实际核过的1–2条技术资料。正文不加创作过程说明，不增换模板。
+5. 审计继续使用批次 `standard=full-source-r1`，此类逐篇 `source_mode=title-abstract`、`review_standard=title-abstract-r1`，只绑定真实标题/思路/技术边界的指纹，不填 `source_body_sha256`。`editorial-input.json` 记录 `abstract_coverage` 的 problem/method/example/limitations/references 五项实际覆盖，及 `evidence_scope_reviewed=true`、`unsupported_claims_reviewed=true`。新思路须提供非空 `capability_evidence`：每项为 `{claim, reference_url, location, verification_notes, status:"verified"}`，URL须在本条references内，location写具体文档章节或源码版本/路径，notes说明核到了什么及未运行什么。未核实不可标verified；静态检查不等于真实接口实测。
+6. Excel I列可明确命名为“文章思路”；新旧素材混表时保留旧全文列名，并用“输入模式”列逐行标“文章思路”或“参考全文”。不能仅凭文本短长猜类型。原Excel不由生成流程回写，已使用/占用/生成/失败/未知及同名标题仍排除复用。
+
+本提示词仅处理计划指定的Sheet2来源，为CSDN/知乎分别写完整不同版本；D组仅写CSDN。参考思路可共享，长段解释、开头、FAQ答案和小结分别组织，技术事实保持一致。腾讯云仍使用独立工作表和专用提示词。
 
 当前启用范围（2026-12-07）：仅按 plan.json 的平台生成。A/B/C 为 CSDN、知乎；D 仅 CSDN。全部掘金停用。以下“两篇”仅适用于同时启用两平台的组，D 组只写一篇。腾讯云仍独立使用其专用提示词。
 
@@ -246,9 +250,9 @@
 
 【本次输入】
 
-文章主题（填 B 列原文标题）：{{文章主题}}
+文章主题（B列标题）：{{文章主题}}
 
-文章正文（填 I 列原文全文）：
+参考输入（I列；按输入模式填参考全文或文章思路）：
 <source_article>
 {{文章正文}}
 </source_article>

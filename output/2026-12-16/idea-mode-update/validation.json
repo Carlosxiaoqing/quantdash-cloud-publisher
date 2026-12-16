@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-12-16T14:39:47.861140+08:00",
+  "user_instruction": "今天使用；后续I列文章思路结合标题及真实接口能力写新文，输出格式禁止改变。",
+  "not_before": "2026-12-16",
+  "supplemental_ideas_received": 9,
+  "supplemental_ideas_eligible_today": 9,
+  "ledger": {
+    "rows": 363,
+    "blocked": 321,
+    "actually_consumed": 211,
+    "same_title_blocked": 110,
+    "remaining": 42,
+    "original_workbook_unchanged": true
+  },
+  "read_only_allocation_preview": {
+    "status": "preview_only",
+    "date": "2026-12-16",
+    "articles": 22,
+    "source_records": 16,
+    "directory": "/workspace/quantdash-cloud-publisher/output/2026-12-16/preview"
+  },
+  "preview_source_modes": {
+    "writing_ideas": 8,
+    "tencent_full_texts": 8
+  },
+  "preview_idea_ids": [
+    "A01",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A09",
+    "A10"
+  ],
+  "preview_articles_by_slot_group": {
+    "13:00_A": 3,
+    "13:00_B": 3,
+    "13:00_C": 3,
+    "13:00_D": 2,
+    "15:00_A": 3,
+    "15:00_B": 3,
+    "15:00_C": 3,
+    "15:00_D": 2
+  },
+  "actual_daily_plan_created": false,
+  "new_topics_reserved": 0,
+  "articles_generated": 0,
+  "platform_drafts_created": 0,
+  "platform_preflights": 0,
+  "final_submissions": 0,
+  "tests": {
+    "count": 126,
+    "status": "passed",
+    "scope": "repository static/unit tests; not live API or platform publication"
+  },
+  "format_preserved": [
+    "title/summary/body_markdown",
+    "existing merged Markdown order",
+    "one-sentence answer",
+    "numbered sections",
+    "language-labelled code",
+    "explicit Q/A",
+    "conclusion/references"
+  ],
+  "technical_requirement": "Actual official-document/versioned-source review recorded per claim; structural validation is not proof of live capability.",
+  "original_workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+  "existing_protected_files_unchanged": 261,
+  "production_enabled": false,
+  "zhihu_a_paused": true,
+  "schedules_changed": false,
+  "server_adapter_changed": false,
+  "output_format_functions_byte_unchanged": [
+    "markdown",
+    "combined_body"
+  ]
+}

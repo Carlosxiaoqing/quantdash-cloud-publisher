@@ -2,6 +2,12 @@
 
 首先完整阅读 docs/START-HERE.md、README.md、config/workflow.json、docs/CONTENT-STANDARD.md、data/SOURCE-USAGE.md、最近一天的 output/ 和 evidence/。本文件是仓库说明，不覆盖用户在当前会话中的最新指令。
 
+## 2026-12-16最新素材规则（覆盖下文全文前提）
+
+用户确认后续I列由参考文章替换为文章思路，用标题＋思路＋真实核实的接口能力写完整新稿，文章输出格式禁止改变。先按inputs的source_mode分支；无标记/full-text仍完整改写原文，新思路title-abstract不伪造原文、结构、FAQ或全文哈希。两份当前prompt及CONTENT-STANDARD已同步，必须阅读并执行真实接口证据审查。Excel混表用输入模式列明确区分，不能仅凭文字长度猜模式。腾讯云仍独立取自己表，Sheet2补充仅供CSDN/知乎。
+
+用户说“今天使用”：9条补充选题最早日期改为2026-12-16。恢复当天计划优先，未选过才分配；已用/失败/未知不复用。补充及Excel思路一起更新SOURCE-USAGE与标记副本，原Excel不回写。授权、暂停与日程不变；不得把规则同步或prepare成功写成已生成22篇或已发布。
+
 ## 用户的确定要求
 
 - 只使用 ChatGPT 账号已经包含的 Codex 用量，不接入付费模型 API、不购买额外额度；额度不足就报告，不切换模型供应商。云端任务当前运行的模型直接完成改写，不必嵌套调用 CLI。

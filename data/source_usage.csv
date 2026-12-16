@@ -353,3 +353,12 @@ Sheet2,183,如何用五档盘口数据判断买卖盘力量？（委比/委差�
 Sheet2,184,如何用 Python 按市值 / 流通市值筛选股票？（小市值策略数据准备）,已使用,否,planned_or_generated,output/2026-12-15,2026-12-15_1500_B_csdn;2026-12-15_1500_B_zhihu,csdn_b;zhihu_b,unknown;published,Sheet2:50987dbb2afac49b1d747b64a99b2afb3bd239838547106a2eb5e1546143372c
 Sheet2,185,如何用 Python 获取 A 股历史 K 线数据？（前复权/后复权详解）,已使用,否,planned_or_generated,output/2026-12-15,2026-12-15_1500_C_csdn;2026-12-15_1500_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:2b44cd0a1671f648f906b3d6d38ffca28d9157293b3e74635eace4f982c2f2b3
 Sheet2,186,选择 A 股行情 API 前，先核对这 10 个问题,已使用,否,planned_or_generated,output/2026-12-15,2026-12-15_1500_D_csdn,csdn_d,unknown,Sheet2:8273678dd95298a16335298217e4b178917ba44874d9a6e5f81ca2a76488cb02
+Sheet2,补充:A01,AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？,未使用,是,,,,,,Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292
+Sheet2,补充:A03,已有的 Python 选股脚本，换行情接口到底要改多少代码？,未使用,是,,,,,,Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66
+Sheet2,补充:A04,换了股票数据源，如何验证原来的 20 日均线还能用？,未使用,是,,,,,,Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb
+Sheet2,补充:A05,stock_zh_a_spot_em 请求失败，如何排查并迁移全市场快照？,未使用,是,,,,,,Sheet2:title-abstract:2abce39fc459e2cccfec04c1de569810c72a86d72396f8238e871614557cb9e3
+Sheet2,补充:A06,从 5 只自选股到全市场扫描，同一个 pandas 筛选器怎么复用？,未使用,是,,,,,,Sheet2:title-abstract:d9bb5f0d34e96d95e48677b367fbe9e91f9170bc132c21114e51a8bd6e3f9f9e
+Sheet2,补充:A07,两个行情接口都叫“成交量”，为什么结果可能差 100 倍？,未使用,是,,,,,,Sheet2:title-abstract:521efa3e1ade993245fa69798003277c83fc775c74fa5480bc26b52163012abb
+Sheet2,补充:A09,stock_zh_a_hist_min_em 迁移实战，如何对齐 1 分钟和 5 分钟 K 线？,未使用,是,,,,,,Sheet2:title-abstract:d15b249b08b54010b8f881e5ed56f9427931b5b4a06f4ee6e20e9d0161c47768
+Sheet2,补充:A10,从 AKShare 切到 QuantDash，已有 SQLite 行情库如何增量更新？,未使用,是,,,,,,Sheet2:title-abstract:6af59d3a63f5a8a5b93a575151527086b0bf43ed7766c4cbc547767cf0380f69
+Sheet2,补充:A11,保留 AKShare，怎样给 Python 行情脚本加一个可关闭的备用源？,未使用,是,,,,,,Sheet2:title-abstract:3b5e4b0a21d210601ec4021cc276dded0ecf73dcffc9a0f91781981489bd6ab6

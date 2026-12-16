@@ -10,7 +10,7 @@ sys.path.insert(0,str(ROOT/'scripts'))
 import pipeline as p
 import checkpoint_content
 
-CASE_DATE='2026-12-17'
+CASE_DATE='2026-12-16'
 ROLLUP='data/title_abstract_sources.json'
 
 
@@ -24,7 +24,7 @@ class TitleAbstractTests(unittest.TestCase):
         p.write_json(self.file,self.raw)
 
     def test_date_scope_exact_content_and_no_fabricated_reference(self):
-        self.assertEqual(p.load_abstract_sources(self.file,'2026-12-16'),[])
+        self.assertEqual(p.load_abstract_sources(self.file,'2026-12-15'),[])
         eligible=p.load_abstract_sources(self.file,CASE_DATE)
         self.assertEqual([r['id'] for r in eligible],['A01','A03','A04','A05','A06','A07','A09','A10','A11'])
         for r in eligible:
@@ -65,14 +65,14 @@ class TitleAbstractTests(unittest.TestCase):
             target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(ROOT/rel,target)
         for f in (ROOT/'output').rglob('plan.json'):
-            if 'preview' in f.relative_to(ROOT).parts:
+            if 'preview' in f.relative_to(ROOT).parts or f.relative_to(ROOT/'output').parts[0] >= CASE_DATE:
                 continue
             to=self.root/f.relative_to(ROOT)
             to.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(f,to)
+        # Keep the historical cutoff stable after today's topics are reserved.
+        (self.root/'data/source_usage.json').unlink()
         before=(self.root/'data/source_articles.xlsx').read_bytes()
-        with self.assertRaisesRegex(ValueError,'Sheet2: only 0 eligible sources'):
-            p.prepare(self.root,'2026-12-16',preview=True)
         out=p.prepare(self.root,CASE_DATE,preview=True)
         day=self.root/'output'/CASE_DATE
         self.assertEqual(out['status'],'preview_only')
@@ -92,6 +92,9 @@ class TitleAbstractTests(unittest.TestCase):
             else:
                 self.assertIn(item['platform'],('csdn','zhihu'))
                 self.assertEqual(v['source_mode'],p.TITLE_ABSTRACT_MODE)
+        p.prepare(self.root,CASE_DATE)
+        with self.assertRaisesRegex(ValueError,'Sheet2: only 1 eligible sources'):
+            p.prepare(self.root,'2026-12-17',preview=True)
 
     def one_renderable_source(self):
         day=self.root/'output'/CASE_DATE
@@ -108,7 +111,10 @@ class TitleAbstractTests(unittest.TestCase):
             'summary':'这是一个隔离测试夹具，不是待发布稿件。它用于验证标题摘要模式的渲染合同。',
             'editorial_status':'passed','coverage':['流程','例子','技术范围'],'technical_notes':'静态检查夹具',
             'abstract_coverage':{k:'夹具仅测试静态审稿协议' for k in p.TITLE_ABSTRACT_COVERAGE},
-            'evidence_scope_reviewed':True,'unsupported_claims_reviewed':True}})
+            'evidence_scope_reviewed':True,'unsupported_claims_reviewed':True,
+            'capability_evidence':[{'reference_url':source['references'][0], 'status':'verified',
+                'claim':'隔离夹具中的能力边界说明', 'location':'隔离测试预置的文档段落位置',
+                'verification_notes':'此记录只用于校验审稿字段，不表示运行了真实接口。'}]}})
         sections=['**一句话回答：** 先用离线示例核对日线兼容范围。',
                   '## 1. 本地验收\n\n'+('这是隔离的测试夹具，校验内容结构、示例和限制。' * 55),
                   '## 2. 技术边界\n\n适配器仅支持单股日线，不支持快照。\n\n```python\nassert 1 + 1 == 2\n```',

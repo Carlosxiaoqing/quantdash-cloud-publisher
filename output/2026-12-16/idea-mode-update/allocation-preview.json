@@ -1,0 +1,373 @@
+{
+  "notice": "Preview only; no topic reservation, manuscript or platform action.",
+  "date": "2026-12-16",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292",
+        "tencent-cloud": "腾讯云:f60da835e5acaa7a7b035777f49b7e58e0f6598cb026dc0bd4fdd4d7f31fdbf2"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66",
+        "tencent-cloud": "腾讯云:e75eb448c6fbb54897ebcf37b72fabb51e20a954c117aa25649913409a48f3a9"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb",
+        "tencent-cloud": "腾讯云:c47b427aa2547211e9b879735129e0609ffd50ab1907b5d804105ca311b2e79a"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:2abce39fc459e2cccfec04c1de569810c72a86d72396f8238e871614557cb9e3",
+        "tencent-cloud": "腾讯云:b7eeb4e89169c2efef519fc537165543f499f98100905b2ba126b0963809bfcb"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:d9bb5f0d34e96d95e48677b367fbe9e91f9170bc132c21114e51a8bd6e3f9f9e",
+        "tencent-cloud": "腾讯云:d63dca86b7ee0cd32919d0b59e16df658eb22325de5cb20c56387b947677b217"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:521efa3e1ade993245fa69798003277c83fc775c74fa5480bc26b52163012abb",
+        "tencent-cloud": "腾讯云:457077bae095a789db2a5b3dff61df4322a15635e4597c9b79f8124da1e7c2a6"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:d15b249b08b54010b8f881e5ed56f9427931b5b4a06f4ee6e20e9d0161c47768",
+        "tencent-cloud": "腾讯云:f6a337edc656de0b3da497660144503107f00e9e115503078a5e1f8cdbd3e788"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:title-abstract:6af59d3a63f5a8a5b93a575151527086b0bf43ed7766c4cbc547767cf0380f69",
+        "tencent-cloud": "腾讯云:0cb65dd9ddacf76ee173c7f3a761fe61d99b0f61c27d6b12cdeff7bdc8000927"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-16_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A01",
+      "source_document": "idea.md",
+      "source_line": 296
+    },
+    {
+      "article_id": "2026-12-16_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:f60da835e5acaa7a7b035777f49b7e58e0f6598cb026dc0bd4fdd4d7f31fdbf2",
+      "source_row": 138,
+      "source_sheet": "腾讯云",
+      "source_title": "从 Excel 手动选股到 Python 自动化：一个散户的进化路径"
+    },
+    {
+      "article_id": "2026-12-16_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A01",
+      "source_document": "idea.md",
+      "source_line": 296
+    },
+    {
+      "article_id": "2026-12-16_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "已有的 Python 选股脚本，换行情接口到底要改多少代码？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A03",
+      "source_document": "idea.md",
+      "source_line": 306
+    },
+    {
+      "article_id": "2026-12-16_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:e75eb448c6fbb54897ebcf37b72fabb51e20a954c117aa25649913409a48f3a9",
+      "source_row": 139,
+      "source_sheet": "腾讯云",
+      "source_title": "你的量化脚本要跑一年不挂，数据源该怎么选？6 条生产级评估标准"
+    },
+    {
+      "article_id": "2026-12-16_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "已有的 Python 选股脚本，换行情接口到底要改多少代码？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A03",
+      "source_document": "idea.md",
+      "source_line": 306
+    },
+    {
+      "article_id": "2026-12-16_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "换了股票数据源，如何验证原来的 20 日均线还能用？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A04",
+      "source_document": "idea.md",
+      "source_line": 311
+    },
+    {
+      "article_id": "2026-12-16_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:c47b427aa2547211e9b879735129e0609ffd50ab1907b5d804105ca311b2e79a",
+      "source_row": 140,
+      "source_sheet": "腾讯云",
+      "source_title": "同一个选股任务，用 akshare、Tushare、AlphaFeed 各实现一遍——代码量差了多少？"
+    },
+    {
+      "article_id": "2026-12-16_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "换了股票数据源，如何验证原来的 20 日均线还能用？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A04",
+      "source_document": "idea.md",
+      "source_line": 311
+    },
+    {
+      "article_id": "2026-12-16_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:title-abstract:2abce39fc459e2cccfec04c1de569810c72a86d72396f8238e871614557cb9e3",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "stock_zh_a_spot_em 请求失败，如何排查并迁移全市场快照？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A05",
+      "source_document": "idea.md",
+      "source_line": 316
+    },
+    {
+      "article_id": "2026-12-16_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:b7eeb4e89169c2efef519fc537165543f499f98100905b2ba126b0963809bfcb",
+      "source_row": 141,
+      "source_sheet": "腾讯云",
+      "source_title": "做量化选股到底需要什么数据？先理清需求，再选数据源"
+    },
+    {
+      "article_id": "2026-12-16_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:title-abstract:d9bb5f0d34e96d95e48677b367fbe9e91f9170bc132c21114e51a8bd6e3f9f9e",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "从 5 只自选股到全市场扫描，同一个 pandas 筛选器怎么复用？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A06",
+      "source_document": "idea.md",
+      "source_line": 321
+    },
+    {
+      "article_id": "2026-12-16_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:d63dca86b7ee0cd32919d0b59e16df658eb22325de5cb20c56387b947677b217",
+      "source_row": 142,
+      "source_sheet": "腾讯云",
+      "source_title": "还在手动维护股票代码列表？你的 Python 选股脚本可能已经漏了几百只票"
+    },
+    {
+      "article_id": "2026-12-16_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:title-abstract:d9bb5f0d34e96d95e48677b367fbe9e91f9170bc132c21114e51a8bd6e3f9f9e",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "从 5 只自选股到全市场扫描，同一个 pandas 筛选器怎么复用？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A06",
+      "source_document": "idea.md",
+      "source_line": 321
+    },
+    {
+      "article_id": "2026-12-16_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:title-abstract:521efa3e1ade993245fa69798003277c83fc775c74fa5480bc26b52163012abb",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "两个行情接口都叫“成交量”，为什么结果可能差 100 倍？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A07",
+      "source_document": "idea.md",
+      "source_line": 326
+    },
+    {
+      "article_id": "2026-12-16_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:457077bae095a789db2a5b3dff61df4322a15635e4597c9b79f8124da1e7c2a6",
+      "source_row": 143,
+      "source_sheet": "腾讯云",
+      "source_title": "你的 Python 量化脚本为什么总在关键时刻挂掉：数据接口稳定性才是量化的地基"
+    },
+    {
+      "article_id": "2026-12-16_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:title-abstract:521efa3e1ade993245fa69798003277c83fc775c74fa5480bc26b52163012abb",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "两个行情接口都叫“成交量”，为什么结果可能差 100 倍？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A07",
+      "source_document": "idea.md",
+      "source_line": 326
+    },
+    {
+      "article_id": "2026-12-16_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:title-abstract:d15b249b08b54010b8f881e5ed56f9427931b5b4a06f4ee6e20e9d0161c47768",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "stock_zh_a_hist_min_em 迁移实战，如何对齐 1 分钟和 5 分钟 K 线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A09",
+      "source_document": "idea.md",
+      "source_line": 336
+    },
+    {
+      "article_id": "2026-12-16_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:f6a337edc656de0b3da497660144503107f00e9e115503078a5e1f8cdbd3e788",
+      "source_row": 144,
+      "source_sheet": "腾讯云",
+      "source_title": "用股票分时数据捕捉尾盘异动：最后 30 分钟的量价信号最值得看"
+    },
+    {
+      "article_id": "2026-12-16_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:title-abstract:d15b249b08b54010b8f881e5ed56f9427931b5b4a06f4ee6e20e9d0161c47768",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "stock_zh_a_hist_min_em 迁移实战，如何对齐 1 分钟和 5 分钟 K 线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A09",
+      "source_document": "idea.md",
+      "source_line": 336
+    },
+    {
+      "article_id": "2026-12-16_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:title-abstract:6af59d3a63f5a8a5b93a575151527086b0bf43ed7766c4cbc547767cf0380f69",
+      "source_row": null,
+      "source_sheet": "Sheet2",
+      "source_title": "从 AKShare 切到 QuantDash，已有 SQLite 行情库如何增量更新？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "A10",
+      "source_document": "idea.md",
+      "source_line": 341
+    },
+    {
+      "article_id": "2026-12-16_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:0cb65dd9ddacf76ee173c7f3a761fe61d99b0f61c27d6b12cdeff7bdc8000927",
+      "source_row": 145,
+      "source_sheet": "腾讯云",
+      "source_title": "A股日线看不出方向？用 Python 多周期 K 线做共振选股，趋势一目了然"
+    }
+  ]
+}

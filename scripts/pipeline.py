@@ -59,6 +59,13 @@ def source_faq_questions(body):
 
 
 TITLE_ABSTRACT_MODE = 'title-abstract'
+DEFAULT_TECHNICAL_REFERENCES = [
+    'https://docs.quantdash.net/zh-Hans/sdk/python-quickstart',
+    'https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md',
+    'https://github.com/akfamily/akshare',
+]
+IDEA_HEADERS = {'文章思路', '写作思路', '参考思路'}
+TITLE_HEADERS = {'原文标题', '文章标题', '标题'}
 TITLE_ABSTRACT_STANDARD = 'title-abstract-r1'
 TITLE_ABSTRACT_COVERAGE = {'problem', 'method', 'example', 'limitations', 'references'}
 TITLE_ABSTRACT_NEEDS = ('title', 'abstract', 'id', 'source_document', 'source_line',
@@ -76,14 +83,26 @@ def abstract_identity(source):
     if not all(isinstance(source.get(k), str) and source[k].strip() == source[k] and source[k]
                for k in ('id', 'title', 'abstract', 'supported', 'forbidden', 'source_document')):
         raise ValueError(f'{label}: supplemental source fields invalid')
-    if (not re.fullmatch(r'A(?:0[1-9]|1[0-2])', source['id'])
+    workbook_idea = source.get('input_type') == 'workbook-writing-idea'
+    if workbook_idea:
+        sheet = source.get('sheet')
+        row = source.get('row')
+        if (sheet not in ('Sheet2', '腾讯云') or type(row) is not int or row < 2
+                or source['source_document'] != 'data/source_articles.xlsx'
+                or source['source_line'] != row
+                or source['id'] != f'xlsx-{sheet}-{row}'
+                or source.get('writing_idea') != source['abstract']):
+            raise ValueError(f'{label}: workbook writing-idea provenance invalid')
+    elif (not re.fullmatch(r'A[0-9]{2,}', source['id']) or int(source['id'][1:]) == 0
             or source['source_document'] != 'idea.md'
-            or type(source.get('source_line')) is not int or source['source_line'] < 1
-            or not title_key(source['title']) or len(source['abstract']) < 20):
+            or type(source.get('source_line')) is not int or source['source_line'] < 1):
         raise ValueError(f'{label}: supplemental source provenance invalid')
-    for field in ('title', 'abstract'):
-        if '\n' in source[field] or '\r' in source[field]:
-            raise ValueError(f'{label}: supplemental source must keep one-line idea.md fields')
+    if not title_key(source['title']) or len(source['abstract']) < 20:
+        raise ValueError(f'{label}: title and a substantive writing idea are required')
+    if not workbook_idea:
+        for field in ('title', 'abstract'):
+            if '\n' in source[field] or '\r' in source[field]:
+                raise ValueError(f'{label}: supplemental source must keep one-line idea.md fields')
     refs = source.get('references')
     if (not isinstance(refs, list) or not refs or len(refs) > 4
             or len(refs) != len(set(str(url) for url in refs))
@@ -96,7 +115,10 @@ def abstract_identity(source):
     pair_sha = digest(source['title'] + '\n' + source['abstract'])
     if source.get('abstract_sha256') != abstract_sha or source.get('title_abstract_sha256') != pair_sha:
         raise ValueError(f'{label}: supplemental title/abstract SHA-256 mismatch')
-    manifest_sha = digest(json.dumps({k: source[k] for k in TITLE_ABSTRACT_NEEDS},
+    manifest = {k: source[k] for k in TITLE_ABSTRACT_NEEDS}
+    for key in ('input_type', 'writing_idea', 'capability_review_required'):
+        if key in source: manifest[key] = source[key]
+    manifest_sha = digest(json.dumps(manifest,
                                      ensure_ascii=False, sort_keys=True, separators=(',', ':')))
     return {'source_mode': TITLE_ABSTRACT_MODE, 'review_standard': TITLE_ABSTRACT_STANDARD,
             'source_abstract_sha256': abstract_sha, 'source_title_abstract_sha256': pair_sha,
@@ -117,6 +139,8 @@ def load_abstract_sources(path, date, used_titles=()):
     rows = []
     for row in data['records']:
         ident = abstract_identity(row)
+        if row.get('input_type') == 'workbook-writing-idea':
+            raise ValueError('Supplement JSON cannot impersonate an Excel row')
         if (row.get('review_status') not in ('eligible', 'hold') or row.get('schedule_bucket') != 'Sheet2'
                 or row.get('platforms') != ['csdn', 'zhihu'] or row['id'] in seen_ids
                 or row.get('title_key') != title_key(row['title'])):
@@ -139,8 +163,21 @@ def abstract_review_evidence(source, meta):
             or meta.get('evidence_scope_reviewed') is not True
             or meta.get('unsupported_claims_reviewed') is not True):
         raise ValueError('title-abstract: missing technical coverage and boundary review')
-    return {**abstract_identity(source), 'abstract_coverage': evidence,
-            'evidence_scope_reviewed': True, 'unsupported_claims_reviewed': True}
+    capability_evidence = meta.get('capability_evidence', [])
+    if source.get('capability_review_required'):
+        if not isinstance(capability_evidence, list) or not capability_evidence:
+            raise ValueError('Writing idea: verified API capability evidence is required')
+        for item in capability_evidence:
+            if (not isinstance(item, dict) or item.get('reference_url') not in source['references']
+                    or item.get('status') != 'verified'
+                    or any(not isinstance(item.get(k), str) or len(item[k].strip()) < 8
+                           for k in ('claim', 'location', 'verification_notes'))):
+                raise ValueError('Writing idea: incomplete or unverified API capability evidence')
+    reviewed = {**abstract_identity(source), 'abstract_coverage': evidence,
+                'evidence_scope_reviewed': True, 'unsupported_claims_reviewed': True}
+    if source.get('capability_review_required') or 'capability_evidence' in meta:
+        reviewed['capability_evidence'] = capability_evidence
+    return reviewed
 
 
 def verify_abstract_body(aid, body, source, headings, questions):
@@ -188,8 +225,9 @@ def load_sources(book, include_used=False):
         for sheet in ('腾讯云', 'Sheet2'):
             ws = wb[sheet]
             head = next(ws.iter_rows(min_row=1, max_row=1, values_only=True))
-            if len(head) < 9 or head[0] != '使用状态' or head[1] != '原文标题' or head[8] != '原文全文_1':
+            if len(head) < 9 or head[0] != '使用状态' or head[1] not in TITLE_HEADERS or head[8] not in ({'原文全文_1'} | IDEA_HEADERS):
                 raise ValueError(f'{sheet}: unexpected source columns')
+            mode_index = next((i for i, name in enumerate(head) if name == '输入模式'), None)
             rows = []
             for row_num, values in enumerate(ws.iter_rows(min_row=2, values_only=True), 2):
                 original_used = values[0] == 1 or str(values[0]).strip() == '1'
@@ -198,6 +236,26 @@ def load_sources(book, include_used=False):
                 title = str(values[1] or '').strip()
                 body = str(values[8] or '').strip()
                 if not title or not body:
+                    continue
+                row_mode = str(values[mode_index] or '').strip() if mode_index is not None else ''
+                if row_mode and row_mode not in ('文章思路', 'writing-idea', 'title-abstract', '参考全文', 'full-text'):
+                    raise ValueError(f'{sheet}:{row_num}: unknown input mode {row_mode}')
+                is_idea = row_mode in ('文章思路', 'writing-idea', 'title-abstract') or (not row_mode and head[8] in IDEA_HEADERS)
+                if is_idea:
+                    idea = {'id': f'xlsx-{sheet}-{row_num}', 'title': title, 'abstract': body,
+                            'writing_idea': body, 'input_type': 'workbook-writing-idea',
+                            'source_document': 'data/source_articles.xlsx', 'source_line': row_num,
+                            'reference_article_status': 'missing', 'source_mode': TITLE_ABSTRACT_MODE,
+                            'sheet': sheet, 'row': row_num, 'original_used': original_used,
+                            'supported': '须逐项依据官方接口文档和对应版本源码核验，文章思路本身不证明功能存在。',
+                            'forbidden': '禁止编造接口、参数、覆盖、额度、实测和收益；不支持的需求须明确说明。',
+                            'references': list(DEFAULT_TECHNICAL_REFERENCES),
+                            'capability_review_required': True}
+                    idea['abstract_sha256'] = digest(body)
+                    idea['title_abstract_sha256'] = digest(title + '\n' + body)
+                    abstract_identity(idea)
+                    idea['source_key'] = sheet + ':writing-idea:' + idea['title_abstract_sha256']
+                    rows.append(idea)
                     continue
                 sha = str(values[7] or '').strip() or digest(body)
                 rows.append({'sheet': sheet, 'row': row_num, 'source_key': sheet + ':' + sha,
@@ -268,7 +326,8 @@ def build_plan(date, cfg, sources, used, test=False):
                            'source_key': source['source_key'], 'source_row': source['row'],
                            'source_sheet': source['sheet'], 'source_title': source['title']}
                 if source.get('source_mode') == TITLE_ABSTRACT_MODE:
-                    if platform not in ('csdn', 'zhihu') or source['sheet'] != 'Sheet2':
+                    if (source['sheet'] != ('腾讯云' if platform == 'tencent-cloud' else 'Sheet2')
+                            or (platform == 'tencent-cloud' and source.get('input_type') != 'workbook-writing-idea')):
                         raise ValueError('title-abstract cannot change the existing platform routing')
                     article.update(source_mode=TITLE_ABSTRACT_MODE, source_idea_id=source['id'],
                                    source_document=source['source_document'], source_line=source['source_line'])
@@ -415,7 +474,7 @@ def validate_articles(plan, value, disabled_platforms=()):
 
 
 def displayed_source(article):
-    if article.get('source_mode') == TITLE_ABSTRACT_MODE:
+    if article.get('source_mode') == TITLE_ABSTRACT_MODE and article.get('source_row') is None:
         return (f"来源：Sheet2 补充选题 {article['source_document']} "
                 f"{article['source_idea_id']}（第{article['source_line']}行）｜{article['source_title']}")
     return f"来源：{article['source_sheet']} 第{article['source_row']}行｜{article['source_title']}"
@@ -493,15 +552,20 @@ def verify_content_review(root, day, date, articles):
                 or not review.get('coverage') or not review.get('technical_notes')):
             raise ValueError(f'{aid}: missing or stale editorial coverage review')
         if source_mode == TITLE_ABSTRACT_MODE:
+            workbook_idea = source.get('input_type') == 'workbook-writing-idea'
+            expected_sheet = source.get('sheet', 'Sheet2')
+            expected_row = source['row'] if workbook_idea else None
+            expected_key = (expected_sheet + ':writing-idea:' if workbook_idea else 'Sheet2:title-abstract:') + source['title_abstract_sha256']
+            allowed_platforms = ('tencent-cloud',) if expected_sheet == '腾讯云' else ('csdn', 'zhihu')
             if (article.get('source_mode') != TITLE_ABSTRACT_MODE
-                    or article.get('source_sheet') != 'Sheet2' or article.get('source_row') is not None
-                    or article.get('platform') not in ('csdn', 'zhihu')
+                    or article.get('source_sheet') != expected_sheet or article.get('source_row') != expected_row
+                    or article.get('platform') not in allowed_platforms
                     or article.get('source_idea_id') != source['id']
                     or article.get('source_title') != source['title']
                     or article.get('source_document') != source['source_document']
                     or article.get('source_line') != source['source_line']
-                    or article['source_key'] != 'Sheet2:title-abstract:' + source['title_abstract_sha256']):
-                raise ValueError(f'{aid}: title-abstract plan and input provenance differ')
+                    or article['source_key'] != expected_key):
+                raise ValueError(f'{aid}: title/idea plan and input provenance differ')
             evidence = abstract_review_evidence(source, review)
             if (any(review.get(k) != v for k, v in evidence.items())
                     or MISSING_FULL_TEXT_FIELDS.intersection(review)):
