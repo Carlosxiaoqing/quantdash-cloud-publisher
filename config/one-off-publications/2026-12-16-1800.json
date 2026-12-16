@@ -30,5 +30,21 @@
     }
   ],
   "environment_selection": "inherited",
-  "original_recurring_tasks_unchanged": true
+  "original_recurring_tasks_unchanged": true,
+  "execution": {
+    "completed_at": "2026-12-16T10:25:59.744543+00:00",
+    "execution_status": "completed",
+    "actual_started_at": "2026-12-16T10:04:42.654555+00:00",
+    "logical_slot": "15:00",
+    "scheduled_for": "2026-12-16T18:00:00+08:00",
+    "actual_state_counts": {
+      "published": 10,
+      "account_paused": 1
+    },
+    "native_final_button_clicked": 10,
+    "result_file": "output/2026-12-16/PUBLICATION-RESULT-RECOVERY-1500.md",
+    "authorization_consumed": true,
+    "no_automatic_retry": true,
+    "recurring_tasks_changed": false
+  }
 }

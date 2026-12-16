@@ -39,5 +39,20 @@
   "daily_schedules_changed": false,
   "no_automatic_retry_of_failed_unknown_or_submitted": true,
   "second_batch_automation_id": "Automation_1297b0e5d75c8191894f4c7320c0692c",
-  "second_batch_scheduled_for": "2026-12-16T18:00:00+08:00"
+  "second_batch_scheduled_for": "2026-12-16T18:00:00+08:00",
+  "authorization_consumed": true,
+  "completed_at": "2026-12-16T10:25:59.744543+00:00",
+  "actual_results_by_logical_slot": {
+    "13:00": {
+      "published": 8,
+      "account_paused": 1,
+      "unknown": 2
+    },
+    "15:00": {
+      "published": 10,
+      "account_paused": 1
+    }
+  },
+  "remaining_authorized_submissions": 0,
+  "unresolved_results_query_only": true
 }

@@ -1,13 +1,11 @@
-# 2026-12-16当前状态：第一批已执行，第二批今日18:00
+# 2026-12-16当前状态：两批临时发布已执行并回查
 
-完整22篇与哈希绑定quality-review保持不变。用户授权第一批即时发布，现已预检、符合者最终提交并独立回查：{"published": 8, "account_paused": 1, "unknown": 2}；最终按钮标记10篇。逐篇ID/账号/哈希/真实状态/链接/错误见PUBLICATION-RESULT-RECOVERY-1300.md、publication-result-recovery-1300.json和final-receipts；未把草稿或stored_receipt当公开。
+22篇完整稿、16来源、quality-review和原内容哈希保持不变。第一批按用户要求即时发布，第二批原逻辑15:00今天移至18:00；第二批等待第一批提交和回查、平台锁空闲，于北京时间18:04开始，原ID不改。两批实际结果：{"published": 18, "account_paused": 2, "unknown": 2}，原生最终按钮标记20篇；第一批{"published": 8, "account_paused": 1, "unknown": 2}，第二批{"published": 10, "account_paused": 1}。
 
-第二批原逻辑15:00/原ID不改，今天18:00（Asia/Shanghai）一次性任务已创建且peek验证继承当前QuantDash Cloud。原每日三任务不改，详情recovery-authorization.json与config/one-off-publications/2026-12-16-1800.json。第二批实际最多10篇，知乎A持续暂停；第一批未决仅查询不重投，不挪入第二批。
+全部22篇ID/平台/账号/哈希/状态/链接/真实错误见PUBLICATION-RESULT.md、publication-result.json及final-receipts。分别见PUBLICATION-RESULT-RECOVERY-1300/1500.md，逐步证据看publication-evidence/recovery-1300/1500-*。旧定时两轮缺稿记录保留历史时点，不覆盖本次真实收据。草稿、提交、审核、公开与未知分开，没有把stored_receipt当公开证据。
 
-本轮严格Tailscale TCP CONNECT与公钥/HostKeyAlias校验；腾讯云新草稿使用现有新版Markdown适配器，服务器脚本哈希前后不变。production_enabled=false，账号暂停与原每日配置未改，原Excel/稿件/来源/验收哈希不变，旧两轮缺稿报告保留。台账更新，失败未知仍已用；剩Sheet2思路1条、腾讯云全文25条。无DOT、旧生成器、模型CLI或付费API。
+未知仅查不重投、审核驳回不重投；知乎A两篇继续暂停（不创建平台草稿/平台预检/提交），须用户确认恢复；全部掘金/知乎D禁用，不挪账号凑数。本次18:00是当天一次性移时，原每日05:00/13:00/15:00不变，不自动延期。production_enabled=false。
 
-生成详情GENERATION-RESULT.md；18:00任务先读取本文件和recovery-1300-run.json，完成态允许开始第二批，仍运行态须排队。若出现结果未知/审核驳回/账号掉线，不自动重投或恢复暂停账号。
+严格Tailscale CONNECT、公钥/HostKeyAlias校验通过；腾讯云四账号两轮使用新版Markdown，模块前后哈希见证据。本次未更改服务器适配器，未改原Excel、正文、来源和验收，第一批最终收据在第二批前后哈希不变。无DOT、旧生成器、模型CLI或付费API。
 
-## 18:04第二批执行中
-
-第一批已完成独立回查并正常推送main（d69a1d9）：8公开、2个CSDN因HTTP521未知、1知乎A暂停。第二批等第一批回查完成后于18:04开始，原逻辑15:00及原ID/来源/哈希保留；22篇render通过，10个非暂停账号本地及服务器均无持久收据，三个平台锁空闲，现逐篇预检中。实时进度看publication-evidence/recovery-1500-run.json，不重新提交第一批未知稿。
+台账同步；Sheet2思路剩1条、腾讯云25条，下一完整日还需至少7条Sheet2新来源，不重复取已占用/生成/失败/未知素材。生成详情GENERATION-RESULT.md。本文件只报告已观测结果，不承诺平台登录/审核/公开探测在下一轮必定成功。

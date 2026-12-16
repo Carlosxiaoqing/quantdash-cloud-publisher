@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+2026-12-16两批临时发布已执行并独立回查：{"published": 18, "account_paused": 2, "unknown": 2}，原生最终按钮标记20篇。逐篇ID、账号、状态与链接见[当天真实结果](output/2026-12-16/PUBLICATION-RESULT.md)。未知只查不重投，知乎A两篇继续暂停；原每日任务不变，production_enabled=false。下文生成时“尚未发布”为当时快照。
+
 2026-12-16完整22篇已补齐并验收：[整天合稿](output/2026-12-16/articles.md)、[生成结果](output/2026-12-16/GENERATION-RESULT.md)。14篇思路写作＋8篇腾讯云全文，格式不变，127项测试与render通过。本次仅生成、尚未发布，知乎A继续暂停，原日程不改；此前缺稿报告保留历史时点。
 
 2026-12-16两轮发布检查均已完成，实际提交0篇：20个预期位置缺稿阻断、2个知乎A暂停。9条补充思路已生效，当前素材可预排22篇；下午阻塞是正式计划/完整稿/quality-review尚未生成。只读SSH正常，未创建平台草稿或预检，日程不变。见[全天结果](output/2026-12-16/PUBLICATION-RESULT.md)及[下午详情](output/2026-12-16/PUBLICATION-RESULT-1500.md)。

@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-16_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "从1分钟换到5分钟，为什么同一个时间点的K线不能直接对上？",
+  "source_key": "Sheet2:title-abstract:d15b249b08b54010b8f881e5ed56f9427931b5b4a06f4ee6e20e9d0161c47768",
+  "source_row": null,
+  "source_sheet": "Sheet2",
+  "content_sha256": "3a6bd18b3f226f875028f01261ba5197949d190d7c7d4bb0b79fbaf718017ff0",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2116596198886863820",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2116596198886863820/edit",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-16T10:25:00.126287+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261216101054-69cca1c9.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2116596198886863820",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2116596198886863820/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116596198886863820",
+      "final_button_clicked": true,
+      "sha256": "b14776d5400b94ed97cc35cf820a27d43d21265068ef9028bdd2b6af7b57b1f5",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c/artifacts/pending/zhihu-20261216101054-69cca1c9.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-16_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2116596198886863820",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116596198886863820",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261216101054-69cca1c9.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-16T10:20:47.026346+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-16_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-16T10:25:00.126287+00:00",
+    "remote_id": "2116596198886863820",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2116596198886863820/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2116596198886863820",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2116596198886863820",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116596198886863820",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261216101054-69cca1c9.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2116596198886863820",
+      "remote_id": "2116596198886863820",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

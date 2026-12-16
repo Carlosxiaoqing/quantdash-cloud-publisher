@@ -1,5 +1,11 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新真实结果：2026-12-16两批临时发布已执行
+
+完整22篇、原ID/来源/内容/验收哈希未改，两批均已最终提交符合条件稿并独立回查：{"published": 18, "account_paused": 2, "unknown": 2}，原生最终按钮标记20篇。第一批立即执行，第二批今天18:00任务因排队于18:04起执行；详情当天STATUS、PUBLICATION-RESULT.md、两份RECOVERY报告、final-receipts与recovery-1300/1500-run.json。未知只查不重投，HTTP521不能当审核驳回；知乎A两篇持续暂停无平台动作，待用户确认恢复。原每日三任务不变，本次移时仅当天。production_enabled=false，服务器腾讯云新版Markdown模块未修改，原Excel与第一批收据保留。
+
+剩余素材Sheet2思路1条、腾讯云25条，下一完整日还差至少7条Sheet2，不能重复已用标题。下文“当前执行/等待第二批/未发布”等均为先前时点，由本节及当天STATUS覆盖。
+
 ## 最新即时发布：2026-12-16第一批已回查，第二批18:00
 
 第一批实际回查{"published": 8, "account_paused": 1, "unknown": 2}，最终按钮标记10篇；逐篇链接和收据见当天PUBLICATION-RESULT-RECOVERY-1300.md及final-receipts。第二批只处理逻辑15:00原稿，用户授权仅今日18:00一次性执行，原每日三任务不变；知乎A继续暂停，最多10篇/轮。原13/15缺稿记录保留，不能用它们覆盖当前真实收据；也不能重复发布第一批未知或失败。production_enabled=false，来源/正文/验收、服务器脚本及原Excel未改。最新进度看STATUS/recovery-1300-run.json。
