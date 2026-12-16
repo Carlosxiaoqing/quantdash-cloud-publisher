@@ -41,14 +41,18 @@ def checkpoint(root,date):
         if meta.get('editorial_status')!='passed' or not meta.get('coverage') or not meta.get('technical_notes'):
             raise ValueError(f'{key}: editorial review missing')
         articles.append(raw)
-        reviews.append({'article_id':aid,'content_sha256':article['content_sha256'],
-                        'source_body_sha256':p.digest(source['body_markdown']),
-                        'source_sheet':expected['source_sheet'],'source_row':expected['source_row'],
-                        'source_chars':len(source['body_markdown']),'article_chars':len(body),
-                        'source_faq_count':len(p.source_faq_questions(source['body_markdown'])),
-                        'article_faq_count':len(re.findall(r'^\*\*Q：',body,re.M)),
-                        'editorial_status':'passed','coverage':meta['coverage'],
-                        'technical_notes':meta['technical_notes']})
+        review={'article_id':aid,'content_sha256':article['content_sha256'],
+                'source_sheet':expected['source_sheet'],'source_row':expected['source_row'],
+                'article_chars':len(body),'article_faq_count':len(re.findall(r'^\*\*Q：',body,re.M)),
+                'editorial_status':'passed','coverage':meta['coverage'],'technical_notes':meta['technical_notes']}
+        if source.get('source_mode') == p.TITLE_ABSTRACT_MODE:
+            review.update(p.abstract_review_evidence(source, meta))
+            review['source_abstract_chars'] = len(source['abstract'])
+        else:
+            review.update(source_body_sha256=p.digest(source['body_markdown']),
+                          source_chars=len(source['body_markdown']),
+                          source_faq_count=len(p.source_faq_questions(source['body_markdown'])))
+        reviews.append(review)
     complete=len(articles)==plan['expected_articles']
     p.write_json(day/'articles.json',{'date':date,'status':'complete' if complete else 'in_progress','articles':articles})
     report={'standard':'full-source-r1','status':'passed' if complete else 'in_progress',
@@ -71,7 +75,9 @@ def checkpoint(root,date):
     rows=['# '+date+' 内容检查点','',f'完整稿 {len(articles)}/{plan["expected_articles"]} 篇；状态：'+('已完成内容复核' if complete else '生成中，不能发布')+'。',
           '',f'Python语法检查{python_blocks}块，Shell语法检查{shell_blocks}块。未执行文章中的联网命令或模型调用。',
           '', '| 文章ID | 来源字符 | 正文字符 | FAQ 来源/正文 |','| --- | --- | --- | --- |']
-    for r in reviews:rows.append(f"| {r['article_id']} | {r['source_chars']} | {r['article_chars']} | {r['source_faq_count']}/{r['article_faq_count']} |")
+    for r in reviews:
+        src = '摘要 ' + str(r['source_abstract_chars']) if r.get('source_mode') == p.TITLE_ABSTRACT_MODE else r['source_chars']
+        rows.append(f"| {r['article_id']} | {src} | {r['article_chars']} | {r.get('source_faq_count', '无参考原文')}/{r['article_faq_count']} |")
     rows+=['','## 技术复核记录']
     for r in reviews:rows.append(f"- {r['article_id']}：{r['technical_notes']}")
     (day/'QUALITY-REVIEW.md').write_text('\n'.join(rows)+'\n')

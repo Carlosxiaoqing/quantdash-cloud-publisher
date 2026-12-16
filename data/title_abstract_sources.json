@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "source_mode": "title-abstract",
+  "schedule_bucket": "Sheet2",
+  "source_note": "原始 idea.md 第8节。无参考原文，技术链接仅供核查，不是原始成文。",
+  "records": [
+    {
+      "id": "A01",
+      "title": "AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？",
+      "abstract": "从旧教程复制代码后出现的 AttributeError 切入，解释 AKShare 1.20.46 的函数更名，演示查看版本、识别旧名称和改用现行入口。区分函数不存在、网络超时与权限失败。最后说明什么情况下只改函数名就够了，什么情况下值得评估第二数据源。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 296,
+      "reference_article_status": "missing",
+      "category": "本地接口更名排查",
+      "review_status": "eligible",
+      "supported": "先核对 `stock_zh_a_hist` 改名 `stock_zh_a_hist_em`；两别名仅在迁移适配器指向同一函数。",
+      "forbidden": "不声称改名即数据源故障；不建议因改名整体换源。",
+      "references": [
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "https://github.com/akfamily/akshare/blob/main/docs/changelog.md"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "akshare报错找不到stockzhahist先查版本还是换数据源",
+      "abstract_sha256": "b3cd257f3a32602ea72dcdb4fc2463de1be9d66edae58491a75f53dfc02cc359",
+      "title_abstract_sha256": "60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292"
+    },
+    {
+      "id": "A03",
+      "title": "已有的 Python 选股脚本，换行情接口到底要改多少代码？",
+      "abstract": "以一个同时用到日线和其他 AKShare 功能的脚本为例，分离取数、指标与筛选逻辑。展示只换日线函数的真实代码差异，说明何时能换 import、何时需要保留双入口。给出按依赖列和维护成本判断是否值得迁移的清单。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 306,
+      "reference_article_status": "missing",
+      "category": "选股脚本取数层解耦",
+      "review_status": "eligible",
+      "supported": "保留其余 AKShare 调用；只注入消费日期/收盘或 OHLC 的那一处。",
+      "forbidden": "不宣称一行替代全部 AKShare，不能给缺失量额补 0。",
+      "references": [
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "已有的python选股脚本换行情接口到底要改多少代码",
+      "abstract_sha256": "41d7b9052fc664bcca66a710200dae19bb3eec01875d2002743438ab1f583567",
+      "title_abstract_sha256": "d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66"
+    },
+    {
+      "id": "A04",
+      "title": "换了股票数据源，如何验证原来的 20 日均线还能用？",
+      "abstract": "保留同一段 pandas 均线函数，用两个数据源分别取数，按交易日对齐后找出第一个差异点。演示检查重复、缺失、排序、未收盘 K 线和不足 20 天的窗口。解释比较阈值，输出可复现的差异摘要。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 311,
+      "reference_article_status": "missing",
+      "category": "20 日均线迁移验收",
+      "review_status": "eligible",
+      "supported": "`compare_daily` 按两侧各自窗口先算 MA20 再对齐；记录共同日期、单侧缺日，给出合成反例。",
+      "forbidden": "不把合成 11.05/11.5 当实盘，不把三样本相同外推全市场。",
+      "references": [
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/src/quantdash_akshare/compare.py",
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/validation.md",
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "换了股票数据源如何验证原来的20日均线还能用",
+      "abstract_sha256": "b716c6182f63690c0d786283e566b4fef12a5473a7cc86e6d088d3c17a4497ec",
+      "title_abstract_sha256": "57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb"
+    },
+    {
+      "id": "A05",
+      "title": "stock_zh_a_spot_em 请求失败，如何排查并迁移全市场快照？",
+      "abstract": "从连接中断、超时和限流三种情况出发，给出版本、网络、上游状态与重试检查顺序。说明何时停止重试，展示如何用有权限的账户查询 CN_Stock，检查唯一代码数、行情时间和关键列。无付费权限的读者可用自选演示验证数据格式。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 316,
+      "reference_article_status": "missing",
+      "category": "全市场快照故障排查",
+      "review_status": "eligible",
+      "supported": "SDK `quotes.get` 可分别给 `symbols` 或 `universes=[\"CN_Stock\"]`；验证覆盖、时点和字段。",
+      "forbidden": "日线适配器不支持快照；不承诺账号权限和覆盖，不鼓励绕限流。",
+      "references": [
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "stockzhaspotem请求失败如何排查并迁移全市场快照",
+      "abstract_sha256": "5d6b567bf149c7067935b1a389876f4da866eabf304fe150cd29fef8906db970",
+      "title_abstract_sha256": "2abce39fc459e2cccfec04c1de569810c72a86d72396f8238e871614557cb9e3"
+    },
+    {
+      "id": "A06",
+      "title": "从 5 只自选股到全市场扫描，同一个 pandas 筛选器怎么复用？",
+      "abstract": "抽出一个只依赖股票代码、最新价和涨跌幅的筛选函数，先用免费自选验证，再展示按池查询如何替换输入。解释 symbols 与 universes 的区别、空值处理、权限和调用频率。明确两种输入的覆盖面不同，不把自选结果当作市场排名。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 321,
+      "reference_article_status": "missing",
+      "category": "自选与股票池共享筛选规则",
+      "review_status": "eligible",
+      "supported": "SDK `quotes.get` 的指定标的与股票池范围不同；核字段与单位后运行合成 pandas 示例。",
+      "forbidden": "自选结果不能当市场比例/排名；日线适配器不含快照和批量。",
+      "references": [
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "从5只自选股到全市场扫描同一个pandas筛选器怎么复用",
+      "abstract_sha256": "746e143a86b700dbfa3cff7a6f29f32525a3a574e9577456579ce9945ede8df7",
+      "title_abstract_sha256": "d9bb5f0d34e96d95e48677b367fbe9e91f9170bc132c21114e51a8bd6e3f9f9e"
+    },
+    {
+      "id": "A07",
+      "title": "两个行情接口都叫“成交量”，为什么结果可能差 100 倍？",
+      "abstract": "用标注清楚的合成样本解释手、股、元和百分比的表达差异。展示保留股票代码前导零、处理昨收为零、核对成交额与价格数量级的方法。区分普遍可能出现的单位问题和在具体版本中实测到的差异，不预设哪一家数据错误。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 326,
+      "reference_article_status": "missing",
+      "category": "行情字段单位校验",
+      "review_status": "eligible",
+      "supported": "官方 SDK 文档展示 `volume` 列；字段单位以实际合同为准。",
+      "forbidden": "禁止推断供应商实际单位或数据错误；不宣称适配器输出成交量/额。",
+      "references": [
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "两个行情接口都叫成交量为什么结果可能差100倍",
+      "abstract_sha256": "3070ed2e7be256ec9f8658c76c5ea034dfe66f6779da57d1e07e8a7928380a96",
+      "title_abstract_sha256": "521efa3e1ade993245fa69798003277c83fc775c74fa5480bc26b52163012abb"
+    },
+    {
+      "id": "A09",
+      "title": "stock_zh_a_hist_min_em 迁移实战，如何对齐 1 分钟和 5 分钟 K 线？",
+      "abstract": "核对原接口不同周期的历史范围和复权限制，解释分钟周期、上海时区、K 线标签、午休和最后一根未完成数据。用同一交易日的首尾窗口演示检查，区分当日分时与历史分钟线。标出目标套餐、请求上限和分页注意事项。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 336,
+      "reference_article_status": "missing",
+      "category": "1 分钟与 5 分钟 K 线对齐",
+      "review_status": "eligible",
+      "supported": "SDK `klines.get` 官方文档为独立 1m/5m 入口，时间用毫秒；用明示标签的合成分钟验证。",
+      "forbidden": "不宣称日线适配器支持分钟，不编造历史深度/分页额度/对齐实测。",
+      "references": [
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "stockzhahistminem迁移实战如何对齐1分钟和5分钟k线",
+      "abstract_sha256": "a3947767c2eb495d9127b4afe7f408b7aeee763ff40f5d5e8ce319ab7b645940",
+      "title_abstract_sha256": "d15b249b08b54010b8f881e5ed56f9427931b5b4a06f4ee6e20e9d0161c47768"
+    },
+    {
+      "id": "A10",
+      "title": "从 AKShare 切到 QuantDash，已有 SQLite 行情库如何增量更新？",
+      "abstract": "先备份小型样本库，使用临时表写入新源数据，保留来源、标的、周期、时间和复权口径。对重叠区间做差异检查，展示重复执行、断点续传和事务回滚。说明前复权历史可能重算，不能永远只追加最后一天。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 341,
+      "reference_article_status": "missing",
+      "category": "SQLite 迁移写入与回退",
+      "review_status": "eligible",
+      "supported": "用日线适配器提供的价格字段，SQLite 例子为应用层、内存合成。",
+      "forbidden": "适配器不写库，无自动增量、复权重建或迁移全市场已完成。",
+      "references": [
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "从akshare切到quantdash已有sqlite行情库如何增量更新",
+      "abstract_sha256": "ecb8266c58718249b7e050a8ff0c4ffe9a96ff161384d82331b8f39761d34d61",
+      "title_abstract_sha256": "6af59d3a63f5a8a5b93a575151527086b0bf43ed7766c4cbc547767cf0380f69"
+    },
+    {
+      "id": "A11",
+      "title": "保留 AKShare，怎样给 Python 行情脚本加一个可关闭的备用源？",
+      "abstract": "用模拟超时展示主源正常、切换成功和两侧失败三条路径。解释为何参数错误、无权限、限流与合法空表不应触发切换，列出查询会发送给谁、配额消耗、来源日志和关闭方式。附故障测试，避免暗示能保证服务不断线。",
+      "source_mode": "title-abstract",
+      "source_document": "idea.md",
+      "source_line": 346,
+      "reference_article_status": "missing",
+      "category": "默认关闭的备用源",
+      "review_status": "eligible",
+      "supported": "保留 AKShare；QuantDash 可作为独立不复权日线入口，备用逻辑示例只用模拟超时。",
+      "forbidden": "不声称自动切换已上线，不绕过权限或限流，不承诺可用性。",
+      "references": [
+        "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart"
+      ],
+      "schedule_bucket": "Sheet2",
+      "platforms": [
+        "csdn",
+        "zhihu"
+      ],
+      "title_key": "保留akshare怎样给python行情脚本加一个可关闭的备用源",
+      "abstract_sha256": "cff612c9b561af1e8a3b61747657f64c8bd99d31060c9cbb29644df6ed84186c",
+      "title_abstract_sha256": "3b5e4b0a21d210601ec4021cc276dded0ecf73dcffc9a0f91781981489bd6ab6"
+    }
+  ],
+  "not_before": "2026-12-17"
+}
