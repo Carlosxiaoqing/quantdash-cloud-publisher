@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-16_1300_C_csdn",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "换数据源后的MA20验收：先各算窗口，再按交易日对齐",
+  "source_key": "Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb",
+  "source_row": null,
+  "source_sheet": "Sheet2",
+  "content_sha256": "11da3df6e3000cc43fc81795408843f8905414acc6d797d17c0ba2e791cc5c9d",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+  "edit_url": "https://editor.csdn.net/md?articleId=172565701",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-16T10:01:08.202467+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_c/artifacts/remote-drafts/csdn-20261216091525-68e7021e.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172565701",
+      "edit_url": "https://editor.csdn.net/md?articleId=172565701",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+      "final_button_clicked": true,
+      "sha256": "c8b8695304aa1e285216ad4c052a582f355978ab27c76987f23e9771bcb290c8",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_c/artifacts/pending/csdn-20261216091525-68e7021e.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-16_1300_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172565701",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_c/artifacts/remote-drafts/csdn-20261216091525-68e7021e.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-16T09:24:12.824993+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-16_1300_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-16T10:01:08.202467+00:00",
+    "remote_id": "172565701",
+    "edit_url": "https://editor.csdn.net/md?articleId=172565701",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172565701",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_c/artifacts/remote-drafts/csdn-20261216091525-68e7021e.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-16_1300_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+      "checked_at": "2026-12-16T10:03:33.604875+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172565701",
+      "expected_title": "换数据源后的MA20验收：先各算窗口，再按交易日对齐",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "317dbe7910c5476dde07e1563fd763c61ceb8c23ceee457cb400e05ef48bf33f",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"ju(201)\", 200); function ju(WM) {var qo, mo=\"\", no=\"\", oo = [0x28,0x9e,0xd8,0xcb,0x9f,0xf4,0x48,0x1b,0x40,0x04,0x49,0x6a,0x5d,0x92,0xc5,0x75,0xea,0x7e,0x51,0xa1,0x94,0x43,0xc8,0x8c,0x50,0x43,0x47,0x3b,0x71,0x06,0xd1,0x96,0x89,0xce,0xa1,0x52,0x65,0x49,0x5e,0x81,0xa6,0x99,0x6e,0xbe,0x61,0xb9,0xc9,0x99,0x99,0x8e,0x82,0x25,0xc9,0x99,0x39,0xb1,0x96,0x59,0x69,0x09,0x7f,0x10,0xff,0xff,0xcf,0x0d,0xde,0xc1,0xd1,0x91,0x61,0x61,0x21,0x16,0x65,0x06,0x16,0x29,0x39,0x29,0x05,0x56,0x16,0x26,0xb6,0x01,0xb2,0x02,0x92,0x85,0xa9,0xa9,0x2a,0x79,0x8e,0xb5,0xb5,0xb5,0x75,0x8a,0x7f,0x1f,0xc3,0xb3,0x63,0x2c,0xeb,0x8b,0xa0,0xef,0xac,0xbc,0x6c,0xfc,0xac,0x49,0x09,0xea,0xca,0x6a,0xfc,0x0b,0xfc,0x6b,0x6c,0x1a,0xee,0x71,0x75,0x09,0x4e,0x32,0x05,0xfa,0x49,0x02,0xb7,0x8c,0x4f,0x90,0x12,0x11,0x21,0xc2,0x12,0xe7,0xae,0x81,0x76,0xc5,0xd8,0xb8,0x58,0x57,0x67,0xd1,0xb1,0x12,0x12,0x02,0x99,0xf9,0xe9,0xd9,0xda,0x6e,0x23,0x7a,0x40,0xb0,0x70,0x6f,0x34,0x67,0xbc,0x65,0x7a,0x0e,0x31,0x81,0x92,0xb1,0x"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

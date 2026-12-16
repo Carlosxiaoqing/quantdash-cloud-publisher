@@ -1,5 +1,9 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新即时发布：2026-12-16第一批已回查，第二批18:00
+
+第一批实际回查{"published": 8, "account_paused": 1, "unknown": 2}，最终按钮标记10篇；逐篇链接和收据见当天PUBLICATION-RESULT-RECOVERY-1300.md及final-receipts。第二批只处理逻辑15:00原稿，用户授权仅今日18:00一次性执行，原每日三任务不变；知乎A继续暂停，最多10篇/轮。原13/15缺稿记录保留，不能用它们覆盖当前真实收据；也不能重复发布第一批未知或失败。production_enabled=false，来源/正文/验收、服务器脚本及原Excel未改。最新进度看STATUS/recovery-1300-run.json。
+
 ## 当前执行：2026-12-16两批临时移时发布
 
 用户最新要求第一批立即发布、第二批仅今天18:00。使用当天已完成22篇，逻辑slot13:00/15:00与article_id不改。原每日日程不变，知乎A持续暂停（每轮最多10提交）。第二批一次性任务已创建且peek核对继承当前Cloud环境；授权及任务详情见output/2026-12-16/recovery-authorization.json与config/one-off-publications/2026-12-16-1800.json。第一批进度看publication-evidence/recovery-1300-run.json与STATUS，第二批要等待第一批提交/回查及平台锁释放。所有真实收据优先，未知只查不重投，旧缺稿报告保留，production_enabled=false。

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "slot": "13:00",
-  "status": "committing",
+  "status": "completed_with_unresolved_results",
   "started_at": "2026-12-16T09:09:08.754178+00:00",
   "baseline_sha256": {
     "/workspace/quantdash-cloud-publisher/output/2026-12-16/plan.json": "aee0599812dbef8434897f12e9db26d7bb881571cee436ac3777b36acabb4c47",
@@ -99,9 +99,53 @@
     "2026-12-16_1300_D_tencent-cloud"
   ],
   "commit_started_article_ids": [
-    "2026-12-16_1300_A_csdn"
+    "2026-12-16_1300_A_csdn",
+    "2026-12-16_1300_A_tencent-cloud",
+    "2026-12-16_1300_B_csdn",
+    "2026-12-16_1300_B_tencent-cloud",
+    "2026-12-16_1300_B_zhihu",
+    "2026-12-16_1300_C_csdn",
+    "2026-12-16_1300_C_tencent-cloud",
+    "2026-12-16_1300_C_zhihu",
+    "2026-12-16_1300_D_csdn",
+    "2026-12-16_1300_D_tencent-cloud"
   ],
   "excluded_query_only_article_ids": [],
   "exclusion_reasons": [],
-  "commit_started_at": "2026-12-16T09:19:16.464222+00:00"
+  "commit_started_at": "2026-12-16T09:19:16.464222+00:00",
+  "commit_statuses": {
+    "2026-12-16_1300_A_csdn": "published",
+    "2026-12-16_1300_A_tencent-cloud": "published",
+    "2026-12-16_1300_B_csdn": "published",
+    "2026-12-16_1300_B_tencent-cloud": "published",
+    "2026-12-16_1300_B_zhihu": "published",
+    "2026-12-16_1300_C_csdn": "published",
+    "2026-12-16_1300_C_tencent-cloud": "published",
+    "2026-12-16_1300_C_zhihu": "published",
+    "2026-12-16_1300_D_csdn": "published",
+    "2026-12-16_1300_D_tencent-cloud": "published"
+  },
+  "commit_finished_at": "2026-12-16T09:27:26.258557+00:00",
+  "query_statuses": {
+    "2026-12-16_1300_A_csdn": "published",
+    "2026-12-16_1300_A_tencent-cloud": "published",
+    "2026-12-16_1300_A_zhihu": "account_paused",
+    "2026-12-16_1300_B_csdn": "published",
+    "2026-12-16_1300_B_tencent-cloud": "published",
+    "2026-12-16_1300_B_zhihu": "published",
+    "2026-12-16_1300_C_csdn": "unknown",
+    "2026-12-16_1300_C_tencent-cloud": "published",
+    "2026-12-16_1300_C_zhihu": "published",
+    "2026-12-16_1300_D_csdn": "unknown",
+    "2026-12-16_1300_D_tencent-cloud": "published"
+  },
+  "completed_at": "2026-12-16T10:03:39.343124+00:00",
+  "actual_state_counts": {
+    "published": 8,
+    "account_paused": 1,
+    "unknown": 2
+  },
+  "native_final_button_clicked": 10,
+  "repeat_submissions": 0,
+  "paused_platform_actions": 0
 }

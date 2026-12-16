@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-16_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "stock_zh_a_spot_em失败后：先定位故障，再验证原生快照的范围与字段",
+  "source_key": "Sheet2:title-abstract:2abce39fc459e2cccfec04c1de569810c72a86d72396f8238e871614557cb9e3",
+  "source_row": null,
+  "source_sheet": "Sheet2",
+  "content_sha256": "0344f7072125b84f39f0896b1d27bd5b410d3d78296e505f7421081fdf70a992",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+  "edit_url": "https://editor.csdn.net/md?articleId=172565746",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-16T10:02:13.748802+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_d/artifacts/remote-drafts/csdn-20261216091744-8bb00fca.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172565746",
+      "edit_url": "https://editor.csdn.net/md?articleId=172565746",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+      "final_button_clicked": true,
+      "sha256": "6db8af709978511d16266b8f1515a0a45749bbc062d6b2abdc17ce0644e394e6",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_d/artifacts/pending/csdn-20261216091744-8bb00fca.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-16_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172565746",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_d/artifacts/remote-drafts/csdn-20261216091744-8bb00fca.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-16T09:26:19.575992+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-16_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-16T10:02:13.748802+00:00",
+    "remote_id": "172565746",
+    "edit_url": "https://editor.csdn.net/md?articleId=172565746",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172565746",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_d/artifacts/remote-drafts/csdn-20261216091744-8bb00fca.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-16_1300_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+      "checked_at": "2026-12-16T10:03:33.692718+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172565746",
+      "expected_title": "stock_zh_a_spot_em失败后：先定位故障，再验证原生快照的范围与字段",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "a7f42de63fdd7c6699a59fba2c2ee9cdf909232ea31c6c2af5a22bc8d7196faa",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"fx(117)\", 200); function fx(VA) {var qo, mo=\"\", no=\"\", oo = [0x34,0x15,0xa8,0xb5,0x04,0xde,0xab,0x19,0xd5,0x34,0x48,0x01,0x0e,0xda,0x87,0xff,0x6c,0x19,0x66,0x50,0xdb,0x05,0xa1,0x20,0x7e,0x68,0x86,0x94,0x60,0xed,0xec,0x4a,0x57,0x34,0x81,0x0b,0x38,0x36,0x43,0x20,0x61,0x6e,0xdb,0xa5,0x10,0x8e,0xcb,0x65,0xc2,0x0d,0xaf,0xf9,0x83,0x2d,0x5a,0x29,0x43,0xbd,0x47,0xa1,0x0f,0x59,0xb6,0xf0,0x1e,0x86,0x40,0x3a,0x74,0xbe,0x99,0xc3,0x3e,0x58,0x21,0x40,0x9d,0xda,0x74,0xd1,0x01,0xe9,0x44,0x4e,0xbb,0x12,0x0c,0xf4,0x9e,0xa8,0xee,0x19,0x63,0x4c,0x49,0x6a,0xd4,0xe1,0x0c,0x39,0x58,0x65,0xa2,0xbc,0x1a,0x81,0xdb,0x26,0x30,0x19,0x2a,0x54,0x9e,0x28,0x72,0x65,0xdf,0xd9,0xd3,0x0e,0xb0,0xda,0xc4,0x4e,0x67,0x69,0xd6,0x74,0x92,0x3f,0x41,0x5f,0xac,0xba,0x84,0x0d,0x59,0xa6,0x04,0xfc,0x34,0x4d,0x77,0xb1,0x9a,0x04,0x7f,0xcc,0xd9,0xa2,0xf3,0xed,0x28,0x41,0x6b,0x5b,0x55,0xce,0xe8,0xf2,0xc6,0x60,0x4a,0x54,0x6d,0x11,0x5c,0x27,0x83,0x0d,0xec,0x06,0x63,0x30,0x1d,0xd5,0xe2,0x8f,0x4c,0x36,0x3b,0xf3,0x"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

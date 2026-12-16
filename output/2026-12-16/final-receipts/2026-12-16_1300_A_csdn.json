@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-16_1300_A_csdn",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "AKShare找不到stock_zh_a_hist：先定位接口更名，再判断是否需要换源",
+  "source_key": "Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292",
+  "source_row": null,
+  "source_sheet": "Sheet2",
+  "content_sha256": "d1bb402831eb8e0ff0cbfbc4324dce9a16b198af3c38ac3cf7f41c0b000c26f6",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172565617",
+  "edit_url": "https://editor.csdn.net/md?articleId=172565617",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-16T10:00:10.147332+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_a/artifacts/remote-drafts/csdn-20261216091201-1c85bb72.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172565617",
+      "edit_url": "https://editor.csdn.net/md?articleId=172565617",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172565617",
+      "final_button_clicked": true,
+      "sha256": "c369fb6276b595bd98d0ee7d2299325871242ae58341f72c3789c33d50a083d7",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_a/artifacts/pending/csdn-20261216091201-1c85bb72.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-16_1300_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172565617",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172565617",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_a/artifacts/remote-drafts/csdn-20261216091201-1c85bb72.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-16T09:20:06.781317+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-16_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-16T10:00:10.147332+00:00",
+    "remote_id": "172565617",
+    "edit_url": "https://editor.csdn.net/md?articleId=172565617",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172565617",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172565617",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172565617",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_a/artifacts/remote-drafts/csdn-20261216091201-1c85bb72.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172565617",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

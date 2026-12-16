@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-16_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "选股脚本只换日线入口：用依赖注入保留指标和其他AKShare调用",
+  "source_key": "Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66",
+  "source_row": null,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a05287ce26c2a5683aae4c61162f985026ab9e52763e07ee3b8fc66a6c1e5ca9",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172565641",
+  "edit_url": "https://editor.csdn.net/md?articleId=172565641",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-16T10:00:32.606715+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_b/artifacts/remote-drafts/csdn-20261216091322-5c5008eb.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172565641",
+      "edit_url": "https://editor.csdn.net/md?articleId=172565641",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172565641",
+      "final_button_clicked": true,
+      "sha256": "0d7e2dde002097be9bf2538f54bd40924336cdca12e50b81f0f1085ee87aea86",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_b/artifacts/pending/csdn-20261216091322-5c5008eb.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-16_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172565641",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172565641",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_b/artifacts/remote-drafts/csdn-20261216091322-5c5008eb.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-16T09:22:02.630556+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-16_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-16T10:00:32.606715+00:00",
+    "remote_id": "172565641",
+    "edit_url": "https://editor.csdn.net/md?articleId=172565641",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172565641",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172565641",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172565641",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/13-00/csdn_b/artifacts/remote-drafts/csdn-20261216091322-5c5008eb.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172565641",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}
