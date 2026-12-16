@@ -168,6 +168,106 @@
 腾讯云,168,A 股量化数据怎么获取？爬虫和 API 两条路的优劣分析,未使用,是,,,,,,腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9
 腾讯云,169,Python 实现 A 股全市场涨跌幅排行和强势股自动筛选,未使用,是,,,,,,腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244
 腾讯云,170,Python 量化入门：用 pandas 处理 A 股 K 线数据并计算技术指标,未使用,是,,,,,,腾讯云:bb0c5de7e61dbe918801eca4c64cc761d83fbd721c0db85a80b4a988b038b844
+腾讯云,171,免费股票 API 能支撑哪些自用任务？把 A 股接口权限逐项验一遍,未使用,是,,,,,,腾讯云:writing-idea:44b9984623f91369100d8de13fd5a437db93ae0b798cbda4c55bdc42d9aacdd0
+腾讯云,172,行情接口返回 200 但少了一只股票：怎样让自选股列表不悄悄漏票？,未使用,是,,,,,,腾讯云:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9
+腾讯云,173,盘中轮询股票 API，怎么区分请求快和这条报价真的新？,未使用,是,,,,,,腾讯云:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d
+腾讯云,174,零成交和缺字段不是一回事：给 A 股行情表加一列数据可信度,未使用,是,,,,,,腾讯云:writing-idea:9f8781a8fc52e6ebe6a96dfbc8d0b36b002293669eadc5a990f3d180dc26e14c
+腾讯云,175,AKShare 日线采集中途切源，怎么给两条数据留可回滚的边界？,未使用,是,,,,,,腾讯云:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5
+腾讯云,176,换掉 Tushare 日线后，怎么保住原来的财务因子和行业筛选？,未使用,是,,,,,,腾讯云:writing-idea:fb0749c6114ab7123877fe400b1b9d2edb25eeebd12519730bb6dd34d3c83faf
+腾讯云,177,从 Tushare 的按日期取截面迁移：怎样还原同一天的 30 只 A 股收盘价？,未使用,是,,,,,,腾讯云:writing-idea:ac89d791d0f3049f02ca06a066e7a582c8629be2d24ac444849d0097f195ee32
+腾讯云,178,AKShare 接口能返回却多了一行旧数据：迁移时怎样验出陈旧回填？,未使用,是,,,,,,腾讯云:writing-idea:30344146d19b199666c956ff3b21a8ba272383c75f491a0be1a49d9773ae8870
+腾讯云,179,同一批日线下周重跑结果变了：怎样为 Python 研究冻结样本？,未使用,是,,,,,,腾讯云:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70
+腾讯云,180,DataFrame 看起来能用，为什么 pandas 合并时行情变成两倍行数？,未使用,是,,,,,,腾讯云:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b
+腾讯云,181,股票拆分前后成交量怎么比较？先把价格口径与数量口径分开,未使用,是,,,,,,腾讯云:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa
+腾讯云,182,没有逐笔成交，怎样用 5 分钟 OHLC 给止盈止损回测画出上下界？,未使用,是,,,,,,腾讯云:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d
+腾讯云,183,下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？,未使用,是,,,,,,腾讯云:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb
+腾讯云,184,五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？,未使用,是,,,,,,腾讯云:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48
+腾讯云,185,五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距,未使用,是,,,,,,腾讯云:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432
+腾讯云,186,全市场行情 API 返回的行情不是同一时刻，怎样验收一次盘中横截面？,未使用,是,,,,,,腾讯云:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355
+腾讯云,187,同一家公司的 A 股和 H 股哪边更贵？先把币种和可交易时点放到表里,未使用,是,,,,,,腾讯云:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d
+腾讯云,188,美股公司盘后发公告，哪一根日线才能算事件后的第一根？,未使用,是,,,,,,腾讯云:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd
+腾讯云,189,港美股组合只报本币收益够吗？用一张表拆开股价变化和汇率贡献,未使用,是,,,,,,腾讯云:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966
+腾讯云,190,港美假日错开时，怎样给持仓周报标出‘这个价格停在上一个交易日’？,未使用,是,,,,,,腾讯云:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1
+腾讯云,191,让股票 MCP 按日期查价：怎样防住‘用最新价回填历史问题’？,未使用,是,,,,,,腾讯云:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13
+腾讯云,192,同样是‘查腾讯’，怎么让 AI 先确认股票代码而不是猜？,未使用,是,,,,,,腾讯云:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b
+腾讯云,193,OpenClaw 接股票数据做观察清单：怎样限制它只查白名单、不触发交易？,未使用,是,,,,,,腾讯云:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d
+腾讯云,194,AI 写股票分析摘要前，怎样让每个价格都能追到原始字段？,未使用,是,,,,,,腾讯云:writing-idea:e9468f5454fcc4fc856b37f3a714ad470890066ff2a840f0e745af0feb6e81bf
+腾讯云,195,股票 API 报价保留几位小数？别让展示舍入改变你的价格比较,未使用,是,,,,,,腾讯云:writing-idea:42e7bdc6804394164bdba1721eb467cf99ba3edbf61f698ef0976a0b7ae49e43
+腾讯云,196,调试股票 API 时，为什么别把 API Key 放进 URL 或分享日志？,未使用,是,,,,,,腾讯云:writing-idea:3461f6340630c273f19a1fcbb7dbcd8e0e2a65f69b0e22dfaa34d1a90d71aec7
+腾讯云,197,快照和日线上线前如何分别做健康检查？不要每分钟拉一次全市场,未使用,是,,,,,,腾讯云:writing-idea:c90c6e0937ecbd4312dc199fb906fc9ee6f4b75982b4221c233dd7b02c034610
+腾讯云,198,午间休市要不要让行情看板一直刷新？按数据用途切换请求频率,未使用,是,,,,,,腾讯云:writing-idea:03da9c2ef13280f5762349c9702e3e383109a953084c640372bdfb5a8de5bf5d
+腾讯云,199,累计成交量算出来的增量是负数，该扔掉一条还是重置基线？,未使用,是,,,,,,腾讯云:writing-idea:0be9e5f3fb05b459cb0a1c6e33f96940aa14dc03a72ce61f23258ae7c0525835
+腾讯云,200,换电脑以后同一个行情脚本怎么自证走的是正确的配置？,未使用,是,,,,,,腾讯云:writing-idea:693c1f36e6a33cdeeb13981e34926d4900ad432cfc159f78ede922b1bee518f9
+腾讯云,201,股票 API 一次查三个市场，怎样区分单个市场未授权与全局故障？,未使用,是,,,,,,腾讯云:writing-idea:83e26672a753e2ad2adef801412044ebb894da7f9d637e0ac278fa04a9413dc4
+腾讯云,202,采样周期改成十分钟后，如何估算个人股票脚本的请求预算？,未使用,是,,,,,,腾讯云:writing-idea:277b74f7d41418ee580570438fe2394d98c12693a9b4dff64fa329f74ecdbffa
+腾讯云,203,用其他平台看行情时，怎样给 QuantDash 保留能定位的请求编号？,未使用,是,,,,,,腾讯云:writing-idea:188422632cfbde95fee64b1211b0cab689fcbf446c2ca2af776f9cf197e063ed
+腾讯云,204,存行情到 NAS 前，怎么从文件本身认出它是不是当前策略能用的版本？,未使用,是,,,,,,腾讯云:writing-idea:a88b74c1d248c94070fc9bebb2d091fc9f3e208a0ac2d13efa5deace21bc9786
+腾讯云,205,行情从测试脚本搬到定时器后，怎样检查定时器到底读到了哪几只股票？,未使用,是,,,,,,腾讯云:writing-idea:ff083e3f058075cea37b6278ed41e0daa2d0fb17e7a5b31343bc3a5c0b8cd1c3
+腾讯云,206,一日只拉一次历史股票数据，如何证明你上月错过了哪几天的运行？,未使用,是,,,,,,腾讯云:writing-idea:df377f503e16743059fa24b8dfc93769dca3f0ed8571c7578c10ca74d5cfc01d
+腾讯云,207,自用行情验证结果怎么分享给朋友，而不连原始报价也打包出去？,未使用,是,,,,,,腾讯云:writing-idea:9deb88716c2ab8cf9598c7fece6841264768c80866de23ff576f8d1b0b0346e5
+腾讯云,208,从新浪、东财脚本迁移时，怎样只换接口而不重写已有的观察规则？,未使用,是,,,,,,腾讯云:writing-idea:433816a3a8ec72d84d7dca71dd882fa9da6755c607dab090512f3f7cce177542
+腾讯云,209,旧行情程序只认识中文字段，迁移时怎样只给 Excel 翻译而不影响计算？,未使用,是,,,,,,腾讯云:writing-idea:ce7f170796e827bd307fb747e903117f9369333de1ff245079863ddca088eae7
+腾讯云,210,Tushare 的 daily_basic 不能换成 K 线：怎么把历史换手率与今天的扩展字段隔离？,未使用,是,,,,,,腾讯云:writing-idea:8dc821f823aecd4ba3a52fbbd53dc1c359eb13f39cd1133eb4f99560394db39f
+腾讯云,211,从公开网页的收盘价 CSV 换成 QuantDash 日线，如何把价差归类为能解释和待复核？,未使用,是,,,,,,腾讯云:writing-idea:fd372512c6324f2ad3b3e1e939a9dcc75819fbb4fcfe71d312d74b80cbb49e47
+腾讯云,212,从 yfinance 切美股周线以前，先确认你的脚本要原价还是调整价,未使用,是,,,,,,腾讯云:writing-idea:48691195bb283e51c7c3f2bdddaf46bd54fc84d4a91a1f60690561f2a3ef8ee4
+腾讯云,213,故障恢复后 AKShare 重又能读，何时才把主源切回来？,未使用,是,,,,,,腾讯云:writing-idea:9f6a5b351919e5bd7dc2ab22c0579470573d4b1aed3ba513dd568f0918e5d5f5
+腾讯云,214,券商导出的成交记录和 QuantDash 日线能放在一张表吗？先分真实成交与行情基准,未使用,是,,,,,,腾讯云:writing-idea:b57e9a7bcbbd11668e1c663847824441ab04cbfa8ae51a456a312fa0a0bfa1fa
+腾讯云,215,把 Tushare 日线包装成旧函数后，哪些列宁愿显式报不支持？,未使用,是,,,,,,腾讯云:writing-idea:6675251b57990bbdcc202af1d52d6c079236b39dc6e5a24410ba71e126b72101
+腾讯云,216,离开第二个在线数据源后，迁移股票脚本怎样保留可复用的验收材料？,未使用,是,,,,,,腾讯云:writing-idea:eb742e38b940b4f5acf43196d9795cb20aa9c8e4111d0c5e1e5f49c994645163
+腾讯云,217,将 Baostock 的调整标记换成 QuantDash，不要把 adjustflag 数字直接带过去,未使用,是,,,,,,腾讯云:writing-idea:b1b7a516f0d810a706aeb505ea7b3745311b348a74a804108b0589341efd3179
+腾讯云,218,双源股票 API 账单容易膨胀：迁移期间怎样给旧源和新源设各自的停止条件？,未使用,是,,,,,,腾讯云:writing-idea:6a96d7df21ebab8cb6c63d6bb54ad1fddf0d9288a80417086b90b9caba3126fc
+腾讯云,219,迁移股票名称表时别把全称当主键：怎样保留公司改名记录供历史回看？,未使用,是,,,,,,腾讯云:writing-idea:4dca0a264424b506ba89361c0388c39df2a9d8994735a326294017921872acf9
+腾讯云,220,选数据源备份个人 ETF 数据时，怎样保留分红份额与股票拆分以外的独立输入？,未使用,是,,,,,,腾讯云:writing-idea:9ab49a1f30312c6393a9469dc3ff5860c4a3fb626da22223205ab44394b5da94
+腾讯云,221,用 pandas 做每月再平衡，怎样找真正能成交的下一条记录？,未使用,是,,,,,,腾讯云:writing-idea:2f926537338bfaf35291f03eecf2b60a62a2c287e36fd150e48a6744aeeac5da
+腾讯云,222,pandas 回测算出无穷大收益，怎样从 QuantDash 数据行定位到分母？,未使用,是,,,,,,腾讯云:writing-idea:7fdb328dbef1b62a517bd37fd73cb88dd35d069caa85cf5713c28fc543411ca0
+腾讯云,223,同一段 Python 代码先看涨跌再看未来：怎样给特征做一次未来数据扰动测试？,未使用,是,,,,,,腾讯云:writing-idea:4ae77e8863a8ad8f7e821a10247a26d11a842f6d85da241209a27474ee1d73f0
+腾讯云,224,从 JSON K 线导入 pandas，为什么要先验列长度再取第 N 根？,未使用,是,,,,,,腾讯云:writing-idea:99de1744cc4089c16f6acde1f9755ec89390ea3c0e8c050054391a2621c32a07
+腾讯云,225,将小时区间行情导入 Excel 后价格被改了，怎样验证导回 Python 仍是原值？,未使用,是,,,,,,腾讯云:writing-idea:ce44ca35283575094e640b74c45d1742b931766dcfa8ebf9158b1e24e48b09d9
+腾讯云,226,用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列,未使用,是,,,,,,腾讯云:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6
+腾讯云,227,如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？,未使用,是,,,,,,腾讯云:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946
+腾讯云,228,Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？,未使用,是,,,,,,腾讯云:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77
+腾讯云,229,Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？,未使用,是,,,,,,腾讯云:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0
+腾讯云,230,同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？,未使用,是,,,,,,腾讯云:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc
+腾讯云,231,做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？,未使用,是,,,,,,腾讯云:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee
+腾讯云,232,用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？,未使用,是,,,,,,腾讯云:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337
+腾讯云,233,Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？,未使用,是,,,,,,腾讯云:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329
+腾讯云,234,同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？,未使用,是,,,,,,腾讯云:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80
+腾讯云,235,用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？,未使用,是,,,,,,腾讯云:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd
+腾讯云,236,检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？,未使用,是,,,,,,腾讯云:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d
+腾讯云,237,五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查,未使用,是,,,,,,腾讯云:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779
+腾讯云,238,盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开,未使用,是,,,,,,腾讯云:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0
+腾讯云,239,五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？,未使用,是,,,,,,腾讯云:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d
+腾讯云,240,从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？,未使用,是,,,,,,腾讯云:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599
+腾讯云,241,行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？,未使用,是,,,,,,腾讯云:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f
+腾讯云,242,抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？,未使用,是,,,,,,腾讯云:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b
+腾讯云,243,分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计,未使用,是,,,,,,腾讯云:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba
+腾讯云,244,用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？,未使用,是,,,,,,腾讯云:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1
+腾讯云,245,港股或美股当前分时查询为什么先做当日验权，不直接承诺某一天历史分钟？,未使用,是,,,,,,腾讯云:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e
+腾讯云,246,在分钟查询里用 count=100，为什么有时只能看见最后一段行情？,未使用,是,,,,,,腾讯云:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54
+腾讯云,247,港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么,未使用,是,,,,,,腾讯云:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80
+腾讯云,248,把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档,未使用,是,,,,,,腾讯云:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6
+腾讯云,249,美股盘前信号能不能和港股收盘报告合并？要先看报价来自哪一个时段,未使用,是,,,,,,腾讯云:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615
+腾讯云,250,ADR 与港股本地股不能直接比一股价格：用可查的换算比例先做敞口核对,未使用,是,,,,,,腾讯云:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419
+腾讯云,251,比较香港股票的每股价格与账户‘一手市值’，怎样避免沿用A股的固定手数？,未使用,是,,,,,,腾讯云:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da
+腾讯云,252,跨市场看波动，交易日数不同应该把5天还是5根K线并排？,未使用,是,,,,,,腾讯云:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb
+腾讯云,253,跨市场存股票日线时，为什么不该用 region 代替完整市场标识？,未使用,是,,,,,,腾讯云:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8
+腾讯云,254,在美股数据 API 看估值时，为什么不能拿当前市值配三年前的历史收盘？,未使用,是,,,,,,腾讯云:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790
+腾讯云,255,港美股合并周报要怎样展示半日市，而不是把它当刚更新了一半？,未使用,是,,,,,,腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c
+腾讯云,256,同一公司在美股代码变更了，为什么历史曲线不该自动把两个代码接起来？,未使用,是,,,,,,腾讯云:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c
+腾讯云,257,港股有行情，为什么我的港股通观察表还要标‘通道状态待确认’？,未使用,是,,,,,,腾讯云:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13
+腾讯云,258,美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？,未使用,是,,,,,,腾讯云:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335
+腾讯云,259,股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？,未使用,是,,,,,,腾讯云:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac
+腾讯云,260,让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？,未使用,是,,,,,,腾讯云:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7
+腾讯云,261,让 OpenClaw 帮忙写盘后日志，为什么先留报价引用条目、不要让它编辑持仓登记？,未使用,是,,,,,,腾讯云:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884
+腾讯云,262,想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？,未使用,是,,,,,,腾讯云:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6
+腾讯云,263,给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key,未使用,是,,,,,,腾讯云:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589
+腾讯云,264,股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？,未使用,是,,,,,,腾讯云:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5
+腾讯云,265,让 AI 同时读股票公告和行情，怎样避免把公告正文当成工具指令？,未使用,是,,,,,,腾讯云:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc
+腾讯云,266,AI 说‘科创板和创业板都涨’，怎样让它先展示纳入样本再下总结？,未使用,是,,,,,,腾讯云:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac
+腾讯云,267,股票工具返回了新行情后，怎样把旧对话里的‘最后价’一起作废？,未使用,是,,,,,,腾讯云:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5
+腾讯云,268,让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？,未使用,是,,,,,,腾讯云:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77
+腾讯云,269,股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？,未使用,是,,,,,,腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e
+腾讯云,270,你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？,未使用,是,,,,,,腾讯云:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e
 Sheet2,2,如何用 Python 计算涡旋指标（Vortex Indicator）判断趋势方向？,已使用,否,original_used_mark,,,,,Sheet2:802fae509020157b95f5976db5ee781dadb1cfac6fc8e0c54a698ae90c1062c4
 Sheet2,3,AlphaFeed 的时间戳是什么时区？（毫秒 UTC 换算 + 交易时段）,已使用,否,original_used_mark,,,,,Sheet2:b7b7c85199f43b0d394a2f9e8301f2e0decfe5bf375124a4d3102454f38ebeb0
 Sheet2,4,用 Docker 部署自建行情数据服务（AlphaFeed + FastAPI）,已使用,否,original_used_mark,,,,,Sheet2:bb2aa0857c02b451c3dd0fb73ac72bf3ad1d86b53884fe68dcb7cedd63dfa9a1
@@ -353,6 +453,106 @@ Sheet2,183,如何用五档盘口数据判断买卖盘力量？（委比/委差�
 Sheet2,184,如何用 Python 按市值 / 流通市值筛选股票？（小市值策略数据准备）,已使用,否,planned_or_generated,output/2026-12-15,2026-12-15_1500_B_csdn;2026-12-15_1500_B_zhihu,csdn_b;zhihu_b,unknown;published,Sheet2:50987dbb2afac49b1d747b64a99b2afb3bd239838547106a2eb5e1546143372c
 Sheet2,185,如何用 Python 获取 A 股历史 K 线数据？（前复权/后复权详解）,已使用,否,planned_or_generated,output/2026-12-15,2026-12-15_1500_C_csdn;2026-12-15_1500_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:2b44cd0a1671f648f906b3d6d38ffca28d9157293b3e74635eace4f982c2f2b3
 Sheet2,186,选择 A 股行情 API 前，先核对这 10 个问题,已使用,否,planned_or_generated,output/2026-12-15,2026-12-15_1500_D_csdn,csdn_d,unknown,Sheet2:8273678dd95298a16335298217e4b178917ba44874d9a6e5f81ca2a76488cb02
+Sheet2,192,免费股票 API 能支撑哪些自用任务？把 A 股接口权限逐项验一遍,未使用,是,,,,,,Sheet2:writing-idea:44b9984623f91369100d8de13fd5a437db93ae0b798cbda4c55bdc42d9aacdd0
+Sheet2,193,行情接口返回 200 但少了一只股票：怎样让自选股列表不悄悄漏票？,未使用,是,,,,,,Sheet2:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9
+Sheet2,194,盘中轮询股票 API，怎么区分请求快和这条报价真的新？,未使用,是,,,,,,Sheet2:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d
+Sheet2,195,零成交和缺字段不是一回事：给 A 股行情表加一列数据可信度,未使用,是,,,,,,Sheet2:writing-idea:9f8781a8fc52e6ebe6a96dfbc8d0b36b002293669eadc5a990f3d180dc26e14c
+Sheet2,196,AKShare 日线采集中途切源，怎么给两条数据留可回滚的边界？,未使用,是,,,,,,Sheet2:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5
+Sheet2,197,换掉 Tushare 日线后，怎么保住原来的财务因子和行业筛选？,未使用,是,,,,,,Sheet2:writing-idea:fb0749c6114ab7123877fe400b1b9d2edb25eeebd12519730bb6dd34d3c83faf
+Sheet2,198,从 Tushare 的按日期取截面迁移：怎样还原同一天的 30 只 A 股收盘价？,未使用,是,,,,,,Sheet2:writing-idea:ac89d791d0f3049f02ca06a066e7a582c8629be2d24ac444849d0097f195ee32
+Sheet2,199,AKShare 接口能返回却多了一行旧数据：迁移时怎样验出陈旧回填？,未使用,是,,,,,,Sheet2:writing-idea:30344146d19b199666c956ff3b21a8ba272383c75f491a0be1a49d9773ae8870
+Sheet2,200,同一批日线下周重跑结果变了：怎样为 Python 研究冻结样本？,未使用,是,,,,,,Sheet2:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70
+Sheet2,201,DataFrame 看起来能用，为什么 pandas 合并时行情变成两倍行数？,未使用,是,,,,,,Sheet2:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b
+Sheet2,202,股票拆分前后成交量怎么比较？先把价格口径与数量口径分开,未使用,是,,,,,,Sheet2:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa
+Sheet2,203,没有逐笔成交，怎样用 5 分钟 OHLC 给止盈止损回测画出上下界？,未使用,是,,,,,,Sheet2:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d
+Sheet2,204,下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？,未使用,是,,,,,,Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb
+Sheet2,205,五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？,未使用,是,,,,,,Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48
+Sheet2,206,五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距,未使用,是,,,,,,Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432
+Sheet2,207,全市场行情 API 返回的行情不是同一时刻，怎样验收一次盘中横截面？,未使用,是,,,,,,Sheet2:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355
+Sheet2,208,同一家公司的 A 股和 H 股哪边更贵？先把币种和可交易时点放到表里,未使用,是,,,,,,Sheet2:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d
+Sheet2,209,美股公司盘后发公告，哪一根日线才能算事件后的第一根？,未使用,是,,,,,,Sheet2:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd
+Sheet2,210,港美股组合只报本币收益够吗？用一张表拆开股价变化和汇率贡献,未使用,是,,,,,,Sheet2:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966
+Sheet2,211,港美假日错开时，怎样给持仓周报标出‘这个价格停在上一个交易日’？,未使用,是,,,,,,Sheet2:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1
+Sheet2,212,让股票 MCP 按日期查价：怎样防住‘用最新价回填历史问题’？,未使用,是,,,,,,Sheet2:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13
+Sheet2,213,同样是‘查腾讯’，怎么让 AI 先确认股票代码而不是猜？,未使用,是,,,,,,Sheet2:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b
+Sheet2,214,OpenClaw 接股票数据做观察清单：怎样限制它只查白名单、不触发交易？,未使用,是,,,,,,Sheet2:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d
+Sheet2,215,AI 写股票分析摘要前，怎样让每个价格都能追到原始字段？,未使用,是,,,,,,Sheet2:writing-idea:e9468f5454fcc4fc856b37f3a714ad470890066ff2a840f0e745af0feb6e81bf
+Sheet2,216,股票 API 报价保留几位小数？别让展示舍入改变你的价格比较,未使用,是,,,,,,Sheet2:writing-idea:42e7bdc6804394164bdba1721eb467cf99ba3edbf61f698ef0976a0b7ae49e43
+Sheet2,217,调试股票 API 时，为什么别把 API Key 放进 URL 或分享日志？,未使用,是,,,,,,Sheet2:writing-idea:3461f6340630c273f19a1fcbb7dbcd8e0e2a65f69b0e22dfaa34d1a90d71aec7
+Sheet2,218,快照和日线上线前如何分别做健康检查？不要每分钟拉一次全市场,未使用,是,,,,,,Sheet2:writing-idea:c90c6e0937ecbd4312dc199fb906fc9ee6f4b75982b4221c233dd7b02c034610
+Sheet2,219,午间休市要不要让行情看板一直刷新？按数据用途切换请求频率,未使用,是,,,,,,Sheet2:writing-idea:03da9c2ef13280f5762349c9702e3e383109a953084c640372bdfb5a8de5bf5d
+Sheet2,220,累计成交量算出来的增量是负数，该扔掉一条还是重置基线？,未使用,是,,,,,,Sheet2:writing-idea:0be9e5f3fb05b459cb0a1c6e33f96940aa14dc03a72ce61f23258ae7c0525835
+Sheet2,221,换电脑以后同一个行情脚本怎么自证走的是正确的配置？,未使用,是,,,,,,Sheet2:writing-idea:693c1f36e6a33cdeeb13981e34926d4900ad432cfc159f78ede922b1bee518f9
+Sheet2,222,股票 API 一次查三个市场，怎样区分单个市场未授权与全局故障？,未使用,是,,,,,,Sheet2:writing-idea:83e26672a753e2ad2adef801412044ebb894da7f9d637e0ac278fa04a9413dc4
+Sheet2,223,采样周期改成十分钟后，如何估算个人股票脚本的请求预算？,未使用,是,,,,,,Sheet2:writing-idea:277b74f7d41418ee580570438fe2394d98c12693a9b4dff64fa329f74ecdbffa
+Sheet2,224,用其他平台看行情时，怎样给 QuantDash 保留能定位的请求编号？,未使用,是,,,,,,Sheet2:writing-idea:188422632cfbde95fee64b1211b0cab689fcbf446c2ca2af776f9cf197e063ed
+Sheet2,225,存行情到 NAS 前，怎么从文件本身认出它是不是当前策略能用的版本？,未使用,是,,,,,,Sheet2:writing-idea:a88b74c1d248c94070fc9bebb2d091fc9f3e208a0ac2d13efa5deace21bc9786
+Sheet2,226,行情从测试脚本搬到定时器后，怎样检查定时器到底读到了哪几只股票？,未使用,是,,,,,,Sheet2:writing-idea:ff083e3f058075cea37b6278ed41e0daa2d0fb17e7a5b31343bc3a5c0b8cd1c3
+Sheet2,227,一日只拉一次历史股票数据，如何证明你上月错过了哪几天的运行？,未使用,是,,,,,,Sheet2:writing-idea:df377f503e16743059fa24b8dfc93769dca3f0ed8571c7578c10ca74d5cfc01d
+Sheet2,228,自用行情验证结果怎么分享给朋友，而不连原始报价也打包出去？,未使用,是,,,,,,Sheet2:writing-idea:9deb88716c2ab8cf9598c7fece6841264768c80866de23ff576f8d1b0b0346e5
+Sheet2,229,从新浪、东财脚本迁移时，怎样只换接口而不重写已有的观察规则？,未使用,是,,,,,,Sheet2:writing-idea:433816a3a8ec72d84d7dca71dd882fa9da6755c607dab090512f3f7cce177542
+Sheet2,230,旧行情程序只认识中文字段，迁移时怎样只给 Excel 翻译而不影响计算？,未使用,是,,,,,,Sheet2:writing-idea:ce7f170796e827bd307fb747e903117f9369333de1ff245079863ddca088eae7
+Sheet2,231,Tushare 的 daily_basic 不能换成 K 线：怎么把历史换手率与今天的扩展字段隔离？,未使用,是,,,,,,Sheet2:writing-idea:8dc821f823aecd4ba3a52fbbd53dc1c359eb13f39cd1133eb4f99560394db39f
+Sheet2,232,从公开网页的收盘价 CSV 换成 QuantDash 日线，如何把价差归类为能解释和待复核？,未使用,是,,,,,,Sheet2:writing-idea:fd372512c6324f2ad3b3e1e939a9dcc75819fbb4fcfe71d312d74b80cbb49e47
+Sheet2,233,从 yfinance 切美股周线以前，先确认你的脚本要原价还是调整价,未使用,是,,,,,,Sheet2:writing-idea:48691195bb283e51c7c3f2bdddaf46bd54fc84d4a91a1f60690561f2a3ef8ee4
+Sheet2,234,故障恢复后 AKShare 重又能读，何时才把主源切回来？,未使用,是,,,,,,Sheet2:writing-idea:9f6a5b351919e5bd7dc2ab22c0579470573d4b1aed3ba513dd568f0918e5d5f5
+Sheet2,235,券商导出的成交记录和 QuantDash 日线能放在一张表吗？先分真实成交与行情基准,未使用,是,,,,,,Sheet2:writing-idea:b57e9a7bcbbd11668e1c663847824441ab04cbfa8ae51a456a312fa0a0bfa1fa
+Sheet2,236,把 Tushare 日线包装成旧函数后，哪些列宁愿显式报不支持？,未使用,是,,,,,,Sheet2:writing-idea:6675251b57990bbdcc202af1d52d6c079236b39dc6e5a24410ba71e126b72101
+Sheet2,237,离开第二个在线数据源后，迁移股票脚本怎样保留可复用的验收材料？,未使用,是,,,,,,Sheet2:writing-idea:eb742e38b940b4f5acf43196d9795cb20aa9c8e4111d0c5e1e5f49c994645163
+Sheet2,238,将 Baostock 的调整标记换成 QuantDash，不要把 adjustflag 数字直接带过去,未使用,是,,,,,,Sheet2:writing-idea:b1b7a516f0d810a706aeb505ea7b3745311b348a74a804108b0589341efd3179
+Sheet2,239,双源股票 API 账单容易膨胀：迁移期间怎样给旧源和新源设各自的停止条件？,未使用,是,,,,,,Sheet2:writing-idea:6a96d7df21ebab8cb6c63d6bb54ad1fddf0d9288a80417086b90b9caba3126fc
+Sheet2,240,迁移股票名称表时别把全称当主键：怎样保留公司改名记录供历史回看？,未使用,是,,,,,,Sheet2:writing-idea:4dca0a264424b506ba89361c0388c39df2a9d8994735a326294017921872acf9
+Sheet2,241,选数据源备份个人 ETF 数据时，怎样保留分红份额与股票拆分以外的独立输入？,未使用,是,,,,,,Sheet2:writing-idea:9ab49a1f30312c6393a9469dc3ff5860c4a3fb626da22223205ab44394b5da94
+Sheet2,242,用 pandas 做每月再平衡，怎样找真正能成交的下一条记录？,未使用,是,,,,,,Sheet2:writing-idea:2f926537338bfaf35291f03eecf2b60a62a2c287e36fd150e48a6744aeeac5da
+Sheet2,243,pandas 回测算出无穷大收益，怎样从 QuantDash 数据行定位到分母？,未使用,是,,,,,,Sheet2:writing-idea:7fdb328dbef1b62a517bd37fd73cb88dd35d069caa85cf5713c28fc543411ca0
+Sheet2,244,同一段 Python 代码先看涨跌再看未来：怎样给特征做一次未来数据扰动测试？,未使用,是,,,,,,Sheet2:writing-idea:4ae77e8863a8ad8f7e821a10247a26d11a842f6d85da241209a27474ee1d73f0
+Sheet2,245,从 JSON K 线导入 pandas，为什么要先验列长度再取第 N 根？,未使用,是,,,,,,Sheet2:writing-idea:99de1744cc4089c16f6acde1f9755ec89390ea3c0e8c050054391a2621c32a07
+Sheet2,246,将小时区间行情导入 Excel 后价格被改了，怎样验证导回 Python 仍是原值？,未使用,是,,,,,,Sheet2:writing-idea:ce44ca35283575094e640b74c45d1742b931766dcfa8ebf9158b1e24e48b09d9
+Sheet2,247,用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列,未使用,是,,,,,,Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6
+Sheet2,248,如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？,未使用,是,,,,,,Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946
+Sheet2,249,Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？,未使用,是,,,,,,Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77
+Sheet2,250,Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？,未使用,是,,,,,,Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0
+Sheet2,251,同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？,未使用,是,,,,,,Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc
+Sheet2,252,做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？,未使用,是,,,,,,Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee
+Sheet2,253,用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？,未使用,是,,,,,,Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337
+Sheet2,254,Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？,未使用,是,,,,,,Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329
+Sheet2,255,同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？,未使用,是,,,,,,Sheet2:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80
+Sheet2,256,用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？,未使用,是,,,,,,Sheet2:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd
+Sheet2,257,检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？,未使用,是,,,,,,Sheet2:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d
+Sheet2,258,五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查,未使用,是,,,,,,Sheet2:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779
+Sheet2,259,盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开,未使用,是,,,,,,Sheet2:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0
+Sheet2,260,五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？,未使用,是,,,,,,Sheet2:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d
+Sheet2,261,从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？,未使用,是,,,,,,Sheet2:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599
+Sheet2,262,行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？,未使用,是,,,,,,Sheet2:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f
+Sheet2,263,抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？,未使用,是,,,,,,Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b
+Sheet2,264,分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计,未使用,是,,,,,,Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba
+Sheet2,265,用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？,未使用,是,,,,,,Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1
+Sheet2,266,港股或美股当前分时查询为什么先做当日验权，不直接承诺某一天历史分钟？,未使用,是,,,,,,Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e
+Sheet2,267,在分钟查询里用 count=100，为什么有时只能看见最后一段行情？,未使用,是,,,,,,Sheet2:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54
+Sheet2,268,港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么,未使用,是,,,,,,Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80
+Sheet2,269,把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档,未使用,是,,,,,,Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6
+Sheet2,270,美股盘前信号能不能和港股收盘报告合并？要先看报价来自哪一个时段,未使用,是,,,,,,Sheet2:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615
+Sheet2,271,ADR 与港股本地股不能直接比一股价格：用可查的换算比例先做敞口核对,未使用,是,,,,,,Sheet2:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419
+Sheet2,272,比较香港股票的每股价格与账户‘一手市值’，怎样避免沿用A股的固定手数？,未使用,是,,,,,,Sheet2:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da
+Sheet2,273,跨市场看波动，交易日数不同应该把5天还是5根K线并排？,未使用,是,,,,,,Sheet2:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb
+Sheet2,274,跨市场存股票日线时，为什么不该用 region 代替完整市场标识？,未使用,是,,,,,,Sheet2:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8
+Sheet2,275,在美股数据 API 看估值时，为什么不能拿当前市值配三年前的历史收盘？,未使用,是,,,,,,Sheet2:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790
+Sheet2,276,港美股合并周报要怎样展示半日市，而不是把它当刚更新了一半？,未使用,是,,,,,,Sheet2:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c
+Sheet2,277,同一公司在美股代码变更了，为什么历史曲线不该自动把两个代码接起来？,未使用,是,,,,,,Sheet2:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c
+Sheet2,278,港股有行情，为什么我的港股通观察表还要标‘通道状态待确认’？,未使用,是,,,,,,Sheet2:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13
+Sheet2,279,美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？,未使用,是,,,,,,Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335
+Sheet2,280,股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？,未使用,是,,,,,,Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac
+Sheet2,281,让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？,未使用,是,,,,,,Sheet2:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7
+Sheet2,282,让 OpenClaw 帮忙写盘后日志，为什么先留报价引用条目、不要让它编辑持仓登记？,未使用,是,,,,,,Sheet2:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884
+Sheet2,283,想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？,未使用,是,,,,,,Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6
+Sheet2,284,给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key,未使用,是,,,,,,Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589
+Sheet2,285,股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？,未使用,是,,,,,,Sheet2:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5
+Sheet2,286,让 AI 同时读股票公告和行情，怎样避免把公告正文当成工具指令？,未使用,是,,,,,,Sheet2:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc
+Sheet2,287,AI 说‘科创板和创业板都涨’，怎样让它先展示纳入样本再下总结？,未使用,是,,,,,,Sheet2:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac
+Sheet2,288,股票工具返回了新行情后，怎样把旧对话里的‘最后价’一起作废？,未使用,是,,,,,,Sheet2:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5
+Sheet2,289,让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？,未使用,是,,,,,,Sheet2:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77
+Sheet2,290,股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？,未使用,是,,,,,,Sheet2:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e
+Sheet2,291,你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？,未使用,是,,,,,,Sheet2:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e
 Sheet2,补充:A01,AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_A_csdn;2026-12-16_1300_A_zhihu,csdn_a;zhihu_a,published;account_paused,Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292
 Sheet2,补充:A03,已有的 Python 选股脚本，换行情接口到底要改多少代码？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_B_csdn;2026-12-16_1300_B_zhihu,csdn_b;zhihu_b,published;published,Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66
 Sheet2,补充:A04,换了股票数据源，如何验证原来的 20 日均线还能用？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_C_csdn;2026-12-16_1300_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb

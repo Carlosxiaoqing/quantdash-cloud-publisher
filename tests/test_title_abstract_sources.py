@@ -4,6 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 import shutil
+import openpyxl
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
@@ -64,6 +65,15 @@ class TitleAbstractTests(unittest.TestCase):
             target=self.root/rel
             target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(ROOT/rel,target)
+        # This regression covers the pre-intake workbook at the historical
+        # cutoff. Later appended topics must not invalidate its exhaustion case.
+        book = openpyxl.load_workbook(self.root/'data/source_articles.xlsx')
+        for name, last_row in (('腾讯云', 170), ('Sheet2', 191)):
+            sheet = book[name]
+            if sheet.max_row > last_row:
+                sheet.delete_rows(last_row + 1, sheet.max_row - last_row)
+        book.save(self.root/'data/source_articles.xlsx')
+        book.close()
         for f in (ROOT/'output').rglob('plan.json'):
             if 'preview' in f.relative_to(ROOT).parts or f.relative_to(ROOT/'output').parts[0] >= CASE_DATE:
                 continue

@@ -1,0 +1,45 @@
+{
+  "source_commit": "8fa7fa1",
+  "workbook_sha256": "537c55da8670993a19bc64565f94c903f56d8f91425978f349da75746e56444f",
+  "sheets": [
+    {
+      "sheet": "腾讯云",
+      "old_rows": 170,
+      "new_rows": 270,
+      "added": 100,
+      "missing_idea": 0,
+      "modes": {
+        "文章思路": 100
+      },
+      "old_cell_changes": []
+    },
+    {
+      "sheet": "Sheet2",
+      "old_rows": 191,
+      "new_rows": 291,
+      "added": 100,
+      "missing_idea": 0,
+      "modes": {
+        "文章思路": 100
+      },
+      "old_cell_changes": []
+    }
+  ],
+  "checked_at": "2026-12-16T21:46:23+08:00",
+  "unique_new_topics": 100,
+  "new_record_count": 200,
+  "all_new_ideas_present": true,
+  "all_new_input_modes_correct": true,
+  "old_cells_unchanged": true,
+  "eligible_record_counts": {
+    "腾讯云": 125,
+    "Sheet2": 101
+  },
+  "eligible_unique_titles": 126,
+  "readback_passed": true,
+  "raw_workbook_unchanged": true,
+  "export_sha256": "215e7c44e6050baee3f7f50575c4c7bb52a16166ebea023063d0d11e06f935c2",
+  "status": "passed",
+  "tests_passed": 127,
+  "test_fixture_note": "Historical workbook cutoff fixed only in isolated exhaustion regression; production reader unchanged."
+}

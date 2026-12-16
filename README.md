@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+最新素材：已核对追加的100个唯一标题及完整文章思路（两张原表各100行）。[下载已用标记Excel](output/2026-12-16/source-table-check/source-table-review.xlsx) · [阅读完整100题思路](output/2026-12-16/source-table-check/NEW-TOPICS.md) · [核对报告](output/2026-12-16/source-table-check/REPORT.md)。可选记录腾讯云125、Sheet2 101，跨表唯一126题；此前“还缺7条”已被本次更新覆盖。
+
 2026-12-16两批临时发布已执行并独立回查：{"published": 18, "account_paused": 2, "unknown": 2}，原生最终按钮标记20篇。逐篇ID、账号、状态与链接见[当天真实结果](output/2026-12-16/PUBLICATION-RESULT.md)。未知只查不重投，知乎A两篇继续暂停；原每日任务不变，production_enabled=false。下文生成时“尚未发布”为当时快照。
 
 2026-12-16完整22篇已补齐并验收：[整天合稿](output/2026-12-16/articles.md)、[生成结果](output/2026-12-16/GENERATION-RESULT.md)。14篇思路写作＋8篇腾讯云全文，格式不变，127项测试与render通过。本次仅生成、尚未发布，知乎A继续暂停，原日程不改；此前缺稿报告保留历史时点。
