@@ -7,3 +7,7 @@
 本轮严格Tailscale TCP CONNECT与公钥/HostKeyAlias校验；腾讯云新草稿使用现有新版Markdown适配器，服务器脚本哈希前后不变。production_enabled=false，账号暂停与原每日配置未改，原Excel/稿件/来源/验收哈希不变，旧两轮缺稿报告保留。台账更新，失败未知仍已用；剩Sheet2思路1条、腾讯云全文25条。无DOT、旧生成器、模型CLI或付费API。
 
 生成详情GENERATION-RESULT.md；18:00任务先读取本文件和recovery-1300-run.json，完成态允许开始第二批，仍运行态须排队。若出现结果未知/审核驳回/账号掉线，不自动重投或恢复暂停账号。
+
+## 18:04第二批执行中
+
+第一批已完成独立回查并正常推送main（d69a1d9）：8公开、2个CSDN因HTTP521未知、1知乎A暂停。第二批等第一批回查完成后于18:04开始，原逻辑15:00及原ID/来源/哈希保留；22篇render通过，10个非暂停账号本地及服务器均无持久收据，三个平台锁空闲，现逐篇预检中。实时进度看publication-evidence/recovery-1500-run.json，不重新提交第一批未知稿。

@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-16",
+  "slot": "15:00",
+  "commit": false,
+  "receipts": [
+    {
+      "article_id": "2026-12-16_1500_A_csdn",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "172566671",
+        "edit_url": "https://editor.csdn.net/md/?articleId=172566671",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "tags": true,
+            "columns": true,
+            "topics": true,
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "observed": {
+            "summary": "固定输入合同复用pandas筛选，明确指定标的和股票池范围、无效值与统计分母。",
+            "tags": [
+              "python",
+              "pandas",
+              "QuantDash",
+              "量化交易",
+              "股票数据",
+              "数据分析"
+            ],
+            "columns": [
+              "量化交易",
+              "股票数据",
+              "python量化"
+            ],
+            "topics": [
+              "IT疑难杂症诊疗室"
+            ],
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "ai_declaration": "部分内容由AI辅助生成"
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_a/artifacts/browser/csdn-20261216100515-1b0c82f3-publish-preflight-20261216T100554Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_a/artifacts/remote-drafts/csdn-20261216100515-1b0c82f3.json",
+        "sha256": "a1a8d96875b772e4ba05f0bad26e5f20221b382671b77ee050eb4290433134c9",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_a",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:05:55.165892+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_A_tencent-cloud",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "364450",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364450",
+        "settings": {
+          "checks": {
+            "article_type_original": true,
+            "tags": true,
+            "keywords": true,
+            "summary": true,
+            "summary_within_200": true
+          },
+          "observed": {
+            "article_type": "original",
+            "tags": [
+              "python",
+              "数据分析"
+            ],
+            "keywords": [
+              "量化交易",
+              "股票数据",
+              "API",
+              "QuantDash"
+            ],
+            "summary": "把当前股票池获取、差异留档、筛选、收益矩阵、涨跌停边界和板块活跃度连成可核查流程。"
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261216100606-ada50680-tencent-cloud-publish-preflight-20261216T100619Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261216100606-ada50680.json",
+        "sha256": "f81682de2989a75a3283c20d1c7181714c29da700d09b14f3620e5e1df2c5a66",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_a",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:06:20.132239+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_A_zhihu",
+      "status": "account_paused",
+      "detail": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+      "checked_at": "2026-12-16T10:06:20.249449+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_B_csdn",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "172566696",
+        "edit_url": "https://editor.csdn.net/md/?articleId=172566696",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "tags": true,
+            "columns": true,
+            "topics": true,
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "observed": {
+            "summary": "用显式单位合同解释量额百倍差异，保留代码前导零、缺失语义和量纲检查。",
+            "tags": [
+              "python",
+              "pandas",
+              "QuantDash",
+              "量化交易",
+              "股票数据",
+              "数据分析"
+            ],
+            "columns": [
+              "量化交易",
+              "股票数据",
+              "python量化"
+            ],
+            "topics": [
+              "IT疑难杂症诊疗室"
+            ],
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "ai_declaration": "部分内容由AI辅助生成"
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_b/artifacts/browser/csdn-20261216100629-73b9b41f-publish-preflight-20261216T100709Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_b/artifacts/remote-drafts/csdn-20261216100629-73b9b41f.json",
+        "sha256": "4080197424a6db4519e9e40e1ce62d95a5880882d41ef4acb2c76e3e4f349123",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_b",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:07:09.710864+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_B_tencent-cloud",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "364452",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364452",
+        "settings": {
+          "checks": {
+            "article_type_original": true,
+            "tags": true,
+            "keywords": true,
+            "summary": true,
+            "summary_within_200": true
+          },
+          "observed": {
+            "article_type": "original",
+            "tags": [
+              "python",
+              "数据分析"
+            ],
+            "keywords": [
+              "量化交易",
+              "股票数据",
+              "API",
+              "QuantDash"
+            ],
+            "summary": "将启动、取数、空表、合同失败与零匹配区分，保留有限探测器和带失败清单的批量保存实现。"
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-20261216100746-cb14ec73-tencent-cloud-publish-preflight-20261216T100759Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261216100746-cb14ec73.json",
+        "sha256": "df1506d296085f2d9b773a599217a4edc60f8fb3f4bd6cacf40c880cd5a20547",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_b",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:07:59.384484+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_B_zhihu",
+      "status": "publish_controls_validated",
+      "result": {
+        "status": "publish_controls_validated",
+        "remote_id": "2116595596047996563",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2116595596047996563/edit",
+        "settings": {
+          "cover_added": false,
+          "question_query": "量化数据获取",
+          "selected_question": "",
+          "question_selection_skipped": true,
+          "question_skip_reason": "no_selectable_result",
+          "creation_declaration": "包含 AI 辅助创作 作者对内容负责",
+          "topics": [
+            "量化交易",
+            "股票数据",
+            "Python"
+          ],
+          "missing_topics": [],
+          "question_control": "未选择",
+          "verified": true
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_b/artifacts/browser/zhihu/zhihu-20261216100830-52a676af-zhihu-publish-preflight-20261216T100905Z.png",
+        "final_button_clicked": false,
+        "publish_session_settings_verified": true,
+        "publish_session_settings_persisted": false,
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261216100830-52a676af.json",
+        "sha256": "054dd964614448d91647e776151ad4717b3086666ce898aece3b3fe8780a183a",
+        "draft_settings_verified": false,
+        "draft_topics_verified": true,
+        "publish_session_settings_pending": true,
+        "missing_tags": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_b",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:09:06.673301+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_C_csdn",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "172566749",
+        "edit_url": "https://editor.csdn.net/md/?articleId=172566749",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "tags": true,
+            "columns": true,
+            "topics": true,
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "observed": {
+            "summary": "分钟迁移按实际源分支与SDK时间合同，校验标签、午休、完整窗口及历史范围。",
+            "tags": [
+              "python",
+              "pandas",
+              "QuantDash",
+              "量化交易",
+              "股票数据",
+              "数据分析"
+            ],
+            "columns": [
+              "量化交易",
+              "股票数据",
+              "python量化"
+            ],
+            "topics": [
+              "IT疑难杂症诊疗室"
+            ],
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "ai_declaration": "部分内容由AI辅助生成"
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_c/artifacts/browser/csdn-20261216100920-c8e572e2-publish-preflight-20261216T101000Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_c/artifacts/remote-drafts/csdn-20261216100920-c8e572e2.json",
+        "sha256": "61b557ce8a27169a53a9b832b710d3261dcd11f50cf35ea83d8374c7d0e40f71",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_c",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:10:00.646812+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_C_tencent-cloud",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "364454",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364454",
+        "settings": {
+          "checks": {
+            "article_type_original": true,
+            "tags": true,
+            "keywords": true,
+            "summary": true,
+            "summary_within_200": true
+          },
+          "observed": {
+            "article_type": "original",
+            "tags": [
+              "python",
+              "数据分析"
+            ],
+            "keywords": [
+              "量化交易",
+              "股票数据",
+              "API",
+              "QuantDash"
+            ],
+            "summary": "保留尾盘单股与批量扫描，完整检查分钟网格，计算三类量价标记与VWAP近似差异并归档。"
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-20261216101023-6cf098ef-tencent-cloud-publish-preflight-20261216T101037Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261216101023-6cf098ef.json",
+        "sha256": "e99cecdb6fc54df5e422ad898c3cf556c3e87690988793f196ecc4e3d0c700bd",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_c",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:10:37.506658+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_C_zhihu",
+      "status": "publish_controls_validated",
+      "result": {
+        "status": "publish_controls_validated",
+        "remote_id": "2116596198886863820",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2116596198886863820/edit",
+        "settings": {
+          "cover_added": false,
+          "question_query": "量化数据获取",
+          "selected_question": "",
+          "question_selection_skipped": true,
+          "question_skip_reason": "no_selectable_result",
+          "creation_declaration": "包含 AI 辅助创作 作者对内容负责",
+          "topics": [
+            "量化交易",
+            "股票数据",
+            "Python"
+          ],
+          "missing_topics": [],
+          "question_control": "未选择",
+          "verified": true
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c/artifacts/browser/zhihu/zhihu-20261216101054-69cca1c9-zhihu-publish-preflight-20261216T101130Z.png",
+        "final_button_clicked": false,
+        "publish_session_settings_verified": true,
+        "publish_session_settings_persisted": false,
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261216101054-69cca1c9.json",
+        "sha256": "b14776d5400b94ed97cc35cf820a27d43d21265068ef9028bdd2b6af7b57b1f5",
+        "draft_settings_verified": false,
+        "draft_topics_verified": true,
+        "publish_session_settings_pending": true,
+        "missing_tags": []
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/zhihu_c",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:11:31.138252+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_D_csdn",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "172566789",
+        "edit_url": "https://editor.csdn.net/md/?articleId=172566789",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "tags": true,
+            "columns": true,
+            "topics": true,
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "observed": {
+            "summary": "用内存合成SQLite示例保留数据身份、重叠对照、事务、幂等写入和原子检查点。",
+            "tags": [
+              "python",
+              "pandas",
+              "QuantDash",
+              "量化交易",
+              "股票数据",
+              "数据分析"
+            ],
+            "columns": [
+              "量化交易",
+              "股票数据",
+              "python量化"
+            ],
+            "topics": [
+              "IT疑难杂症诊疗室"
+            ],
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "ai_declaration": "部分内容由AI辅助生成"
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_d/artifacts/browser/csdn-20261216101146-4d45983d-publish-preflight-20261216T101225Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_d/artifacts/remote-drafts/csdn-20261216101146-4d45983d.json",
+        "sha256": "6eac694bfbad9ab616817e02473c344cdd5f4e5d9652123776a003cb2f193179",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/csdn_d",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:12:26.066507+00:00"
+    },
+    {
+      "article_id": "2026-12-16_1500_D_tencent-cloud",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "364455",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364455",
+        "settings": {
+          "checks": {
+            "article_type_original": true,
+            "tags": true,
+            "keywords": true,
+            "summary": true,
+            "summary_within_200": true
+          },
+          "observed": {
+            "article_type": "original",
+            "tags": [
+              "python",
+              "数据分析"
+            ],
+            "keywords": [
+              "量化交易",
+              "股票数据",
+              "API",
+              "QuantDash"
+            ],
+            "summary": "保留三周期取数、单股解释、五项打分、加权排序、共振分组、动量和完整扫描，并修正窗口与未来信息问题。"
+          }
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261216101246-605c01ad-tencent-cloud-publish-preflight-20261216T101258Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261216101246-605c01ad.json",
+        "sha256": "3935f6c20770b7752a8d0da9ce90071c8ca30ba7cb0e9e7294169a7d06c5e1ef",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-16/15-00/tencent_d",
+      "revision_id": null,
+      "checked_at": "2026-12-16T10:12:58.350042+00:00"
+    }
+  ]
+}
