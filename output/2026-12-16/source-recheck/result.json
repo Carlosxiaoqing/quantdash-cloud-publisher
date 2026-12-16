@@ -1,0 +1,107 @@
+{
+  "checked_at": "2026-12-16T06:19:29.277790+00:00",
+  "head": "787873d",
+  "supplement_file": "data/title_abstract_sources.json",
+  "not_before": "2026-12-17",
+  "raw_records": 9,
+  "supplement_records": [
+    {
+      "id": "A01",
+      "title": "AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？",
+      "abstract_chars": 127,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A03",
+      "title": "已有的 Python 选股脚本，换行情接口到底要改多少代码？",
+      "abstract_chars": 105,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A04",
+      "title": "换了股票数据源，如何验证原来的 20 日均线还能用？",
+      "abstract_chars": 95,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A05",
+      "title": "stock_zh_a_spot_em 请求失败，如何排查并迁移全市场快照？",
+      "abstract_chars": 108,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A06",
+      "title": "从 5 只自选股到全市场扫描，同一个 pandas 筛选器怎么复用？",
+      "abstract_chars": 114,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A07",
+      "title": "两个行情接口都叫“成交量”，为什么结果可能差 100 倍？",
+      "abstract_chars": 99,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A09",
+      "title": "stock_zh_a_hist_min_em 迁移实战，如何对齐 1 分钟和 5 分钟 K 线？",
+      "abstract_chars": 99,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A10",
+      "title": "从 AKShare 切到 QuantDash，已有 SQLite 行情库如何增量更新？",
+      "abstract_chars": 92,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    },
+    {
+      "id": "A11",
+      "title": "保留 AKShare，怎样给 Python 行情脚本加一个可关闭的备用源？",
+      "abstract_chars": 97,
+      "review_status": "eligible",
+      "reference_article_status": "missing"
+    }
+  ],
+  "workbook_sha256": "f8f63b455a8a713bd3554d723bc3cef40c33cfe56845c698830e1e0dc1d417e3",
+  "date_checks": {
+    "2026-12-16": {
+      "eligible_supplement_records": 0,
+      "eligible_supplement_ids": [],
+      "status": "blocked",
+      "error": "Sheet2: only 0 eligible sources; need 8; no reuse"
+    },
+    "2026-12-17": {
+      "eligible_supplement_records": 9,
+      "eligible_supplement_ids": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A11"
+      ],
+      "status": "read_only_preview_passed",
+      "articles": 22,
+      "sources": 16,
+      "title_abstract_source_count": 8,
+      "tencent_full_text_source_count": 8,
+      "normalized_titles_unique": 16
+    }
+  },
+  "read_only": true,
+  "source_allocations": 0,
+  "articles_generated": 0,
+  "platform_actions": 0,
+  "original_workbook_unchanged": true,
+  "unit_tests_passed": 116
+}
