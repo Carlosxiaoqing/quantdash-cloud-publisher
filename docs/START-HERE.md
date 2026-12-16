@@ -2,6 +2,12 @@
 
 更新：2026-12-16，北京时间。此文件汇总当前要求；日期更早的HANDOFF、CLOUD-SSH进展与output状态属于历史，不得用旧说明覆盖这里的当前状态。进入新会话先读本文件、AGENTS.md、config/workflow.json、CONTENT-STANDARD.md、SOURCE-USAGE.md，再读最近批次的稿件及真实收据。
 
+## 最新发布检查：2026-12-16 13:00因缺稿阻断，0篇提交
+
+午间render实际退出1（缺plan.json），当天inputs/articles JSON、合稿MD和quality-review也缺失。没有进入平台预检、创建草稿或最终提交。今日本地无持久收据；经Tailscale CONNECT proxy:8088、严格公钥/HostKeyAlias校验，只读服务器确认11个预期账号目录及原生收据均无状态。只读SSH不代表平台发布，知乎A未触发任何平台动作。完整错误、11账号阻断状态和证据见output/2026-12-16/STATUS.md与PUBLICATION-RESULT-1300.md。
+
+上游仍为Sheet2可用0/8、腾讯云33。需先补足8条完整且标题不重复的Sheet2来源并完成22篇验收；不临时生成短稿、不拿历史批次或腾讯云来源补位。15:00尚未执行，需重新检查当天文件；当前仍缺稿。production_enabled=false，暂停、授权及日程未改，历史稿件和收据保留。下文05:00没有render/SSH仅描述当时生成阶段。
+
 ## 最新生成：2026-12-16因Sheet2耗尽阻断，0/22篇
 
 当前没有当天计划或完整稿。同步素材台账后实际prepare退出1：`Sheet2: only 0 eligible sources; need 8; no reuse`。独立计数为Sheet2可用0条、腾讯云33条；完整两轮各需8条。没有预留新来源，不拿旧主题或腾讯云表替代Sheet2，不生成短稿或冒充22篇完成。至少补充8条标题不重复、正文完整的Sheet2新来源后方可重新prepare。完整错误、素材统计、环境版本、110项测试和历史哈希核对见output/2026-12-16/STATUS.md、generation-run.json、source-inventory.json及generation-validation.json。
