@@ -1,0 +1,581 @@
+{
+  "1300_A_tencent-cloud": {
+    "summary": "从人工条件到快照初筛、MA5/MA20与放量检查、CSV留档和通知，补齐字段、时点、失败状态与调度边界。",
+    "coverage": [
+      "五阶段工作流与规则表",
+      "完整快照/批量日线筛选代码",
+      "此前10日量/20日高点及CSV",
+      "调度与通知示意",
+      "工具比较与权限/完整性限制"
+    ],
+    "technical_notes": "修复change_rate假定、ext.name字段、21根窗口、零均量与空结果；调度为text示意未创建任务；剔除耗时/全年稳定/免费权益承诺。 SDK 0.1.0发布包与固定版本适配器源码只读核查；Python仅AST、Shell仅bash -n静态检查，未执行联网取数、发送通知或策略实测。",
+    "editorial_status": "passed"
+  },
+  "1300_B_tencent-cloud": {
+    "summary": "按六项标准验收长期运行的数据入口，给出有限探测、失败分类、并发重试预算和固定历史指纹比较代码。",
+    "coverage": [
+      "六项生产评估",
+      "有限探测器完整代码",
+      "错误/限频/重试预算",
+      "固定区间一致性指纹",
+      "跨市场代码与证据表"
+    ],
+    "technical_notes": "不继承供应商星级和时间成本估算；SDK批量实现future.result可能抛错，不能声称任意失败块永不影响整批；统一请求与返回集合核查。 SDK 0.1.0发布包与固定版本适配器源码只读核查；Python仅AST、Shell仅bash -n静态检查，未执行联网取数、发送通知或策略实测。",
+    "editorial_status": "passed"
+  },
+  "1300_C_tencent-cloud": {
+    "summary": "用公共筛选合同连接三种数据入口，保留金额与涨幅换算、AKShare更名、Tushare复权连接和SDK批量实现。",
+    "coverage": [
+      "四步任务及统一条件表",
+      "公共字段/MA20校验",
+      "三套完整取数实现",
+      "Tushare因子左连接与排序",
+      "比较指标与非等价快照时点限制"
+    ],
+    "technical_notes": "AKShare改用stock_zh_a_hist_em；不把Tushare日行情称为实时；修复SDK change_rate假定及时间顺序；金额单位注明合同前提，删除免费与性能排行。 SDK 0.1.0发布包与固定版本适配器源码只读核查；Python仅AST、Shell仅bash -n静态检查，未执行联网取数、发送通知或策略实测。",
+    "editorial_status": "passed"
+  },
+  "1300_D_tencent-cloud": {
+    "summary": "按日线、股票池、分钟盘口、跨市场和长期维护列出需求合同，保留日线批量、快照和深度三个验证任务。",
+    "coverage": [
+      "四层需求与字段表",
+      "批量日线250根示例",
+      "盘口批量结构检验",
+      "快照涨幅检查",
+      "三任务验收及中性工具选择"
+    ],
+    "technical_notes": "修正回测必须只用前复权、全覆盖/不被封等绝对说法；盘口和分钟区别于兼容日线；不继承套餐、完整覆盖或速度承诺。 SDK 0.1.0发布包与固定版本适配器源码只读核查；Python仅AST、Shell仅bash -n静态检查，未执行联网取数、发送通知或策略实测。",
+    "editorial_status": "passed"
+  },
+  "1500_A_tencent-cloud": {
+    "summary": "把当前股票池获取、差异留档、筛选、收益矩阵、涨跌停边界和板块活跃度连成可核查流程。",
+    "coverage": [
+      "手工列表三类问题与变化表",
+      "快照完整读取和时间/集合留档",
+      "全市场筛选与收益矩阵",
+      "真实价格边界统计",
+      "板块活跃度与历史幸存者偏差"
+    ],
+    "technical_notes": "删除新股数量及100%全覆盖/零维护承诺；涨停不用固定9.8%阈值冒充，采用外部已核实边界；成交额聚合不能称净流入，北交所按后缀；20价格只有19收益。 实际只读核对SDK 0.1.0发布包/官方仓库；Python仅AST、Shell仅bash -n静态核验，未联网取数、回测或创建文中调度。",
+    "editorial_status": "passed"
+  },
+  "1500_B_tencent-cloud": {
+    "summary": "将启动、取数、空表、合同失败与零匹配区分，保留有限探测器和带失败清单的批量保存实现。",
+    "coverage": [
+      "三类接口故障与字段/代码合同",
+      "逐标的成功失败清单",
+      "SDK批量与重试边界",
+      "有限探测完整代码",
+      "数据完整性/失败报告和保存示例"
+    ],
+    "technical_notes": "移除无封禁/无需异常处理/固定性能保证；修复旧接口名及省略号伪代码；不把SDK与窄日线适配器混用，日志仅保留脱敏类型；说明示例保存未实现整批原子性。 实际只读核对SDK 0.1.0发布包/官方仓库；Python仅AST、Shell仅bash -n静态核验，未联网取数、回测或创建文中调度。",
+    "editorial_status": "passed"
+  },
+  "1500_C_tencent-cloud": {
+    "summary": "保留尾盘单股与批量扫描，完整检查分钟网格，计算三类量价标记与VWAP近似差异并归档。",
+    "coverage": [
+      "原十模块/单股到批量工作流",
+      "上海时区与左右端标签",
+      "量占比/均量比/突增和多标记",
+      "真实成交额VWAP与收盘加权近似",
+      "完整扫描/名称/CSV/失败清单/调度示意"
+    ],
+    "technical_notes": "标签和完整交易网格为显式前提，不宣称API保证240根；不从量价推断主力和次日方向；突增基准不含候选尾盘；SDK缺amount补0故不能据列存在当真实成交额；调度text仅示意。 实际只读核对SDK 0.1.0发布包/官方仓库；Python仅AST、Shell仅bash -n静态核验，未联网取数、回测或创建文中调度。",
+    "editorial_status": "passed"
+  },
+  "1500_D_tencent-cloud": {
+    "summary": "保留三周期取数、单股解释、五项打分、加权排序、共振分组、动量和完整扫描，并修正窗口与未来信息问题。",
+    "coverage": [
+      "原九模块完整路径",
+      "日周月边界和时间合同",
+      "两种评分区别/五项对称规则",
+      "池去重/三周期批量/失败清单",
+      "3/2/1权重/三类分组/20日8周动量/归档"
+    ],
+    "technical_notes": "月线12根不能标MA20，改请求36且缺20拒绝；N间隔用N+1价格点，缺数不返回0；相等记0；去重重复代码，不把批量数说90请求；完整周期边界需外部核实，不虚构胜率或性能。 实际只读核对SDK 0.1.0发布包/官方仓库；Python仅AST、Shell仅bash -n静态核验，未联网取数、回测或创建文中调度。",
+    "editorial_status": "passed"
+  },
+  "1300_A_csdn": {
+    "summary": "定位AKShare函数更名、环境与错误阶段，区分局部修复和窄日线迁移。",
+    "editorial_status": "passed",
+    "coverage": [
+      "本地查找/网络/数据分层",
+      "1.20.46更名与环境诊断",
+      "完整示例和窄适配范围",
+      "3组独立FAQ"
+    ],
+    "technical_notes": "实际读取AKShare changelog 1.20.46/1.20.55记录，旧名提示不等于自动转发；固定适配器仅finished unadjusted OHLC。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "本地查找/网络/数据分层，正文从真实输入问题展开。",
+      "method": "1.20.46更名与环境诊断，按实际源码/日志确认技术路径。",
+      "example": "完整示例和窄适配范围，合成及接口示例性质明确。",
+      "limitations": "实际读取AKShare changelog 1.20.46/1.20.55记录，旧名提示不等于自动转发；固定适配器仅finished unadjusted OHLC。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/akfamily/akshare/blob/main/docs/changelog.md",
+        "claim": "旧stock_zh_a_hist在1.20.46更名，旧名不保留为透明转发",
+        "location": "changelog.md 的1.20.46及1.20.55章节",
+        "verification_notes": "读取官方原始日志；1.20.55说明旧名错误提示而非自动调用新函数。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "日线兼容模块的两个名称指向同一窄适配器，并非AKShare整库替代",
+        "location": "docs/compatibility.md 原函数名、数据、异常与日线口径表",
+        "verification_notes": "固定提交支持已结束A股不复权OHLC，不包括快照分钟量额；未执行真实调用。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_A_zhihu": {
+    "summary": "定位AKShare函数更名、环境与错误阶段，区分局部修复和窄日线迁移。",
+    "editorial_status": "passed",
+    "coverage": [
+      "本地查找/网络/数据分层",
+      "1.20.46更名与环境诊断",
+      "完整示例和窄适配范围",
+      "3组独立FAQ"
+    ],
+    "technical_notes": "实际读取AKShare changelog 1.20.46/1.20.55记录，旧名提示不等于自动转发；固定适配器仅finished unadjusted OHLC。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "本地查找/网络/数据分层，正文从真实输入问题展开。",
+      "method": "1.20.46更名与环境诊断，按实际源码/日志确认技术路径。",
+      "example": "完整示例和窄适配范围，合成及接口示例性质明确。",
+      "limitations": "实际读取AKShare changelog 1.20.46/1.20.55记录，旧名提示不等于自动转发；固定适配器仅finished unadjusted OHLC。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/akfamily/akshare/blob/main/docs/changelog.md",
+        "claim": "旧stock_zh_a_hist在1.20.46更名，旧名不保留为透明转发",
+        "location": "changelog.md 的1.20.46及1.20.55章节",
+        "verification_notes": "读取官方原始日志；1.20.55说明旧名错误提示而非自动调用新函数。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "日线兼容模块的两个名称指向同一窄适配器，并非AKShare整库替代",
+        "location": "docs/compatibility.md 原函数名、数据、异常与日线口径表",
+        "verification_notes": "固定提交支持已结束A股不复权OHLC，不包括快照分钟量额；未执行真实调用。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_csdn": {
+    "summary": "拆分取数与指标筛选，保留其他AKShare调用，按实际字段估计局部迁移范围。",
+    "editorial_status": "passed",
+    "coverage": [
+      "依赖清单/取数注入",
+      "纯计算与合成样例",
+      "新旧入口共存与异常",
+      "验收成本与3组FAQ"
+    ],
+    "technical_notes": "按固定日线契约只消费日期/收盘或OHLC，量额复权等缺项不补零，其他AKShare功能保留；未给全库一行迁移保证。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "依赖清单/取数注入，正文从真实输入问题展开。",
+      "method": "纯计算与合成样例，按实际源码/日志确认技术路径。",
+      "example": "新旧入口共存与异常，合成及接口示例性质明确。",
+      "limitations": "按固定日线契约只消费日期/收盘或OHLC，量额复权等缺项不补零，其他AKShare功能保留；未给全库一行迁移保证。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "兼容层只返回日期、六位代码和OHLC，其他接口及复权量额不在范围",
+        "location": "docs/compatibility.md 数据/日线口径/异常表；daily.py签名",
+        "verification_notes": "读取固定提交daily.py参数和列映射，验证显式日期、daily、不复权与结束日期约束。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_zhihu": {
+    "summary": "拆分取数与指标筛选，保留其他AKShare调用，按实际字段估计局部迁移范围。",
+    "editorial_status": "passed",
+    "coverage": [
+      "依赖清单/取数注入",
+      "纯计算与合成样例",
+      "新旧入口共存与异常",
+      "验收成本与3组FAQ"
+    ],
+    "technical_notes": "按固定日线契约只消费日期/收盘或OHLC，量额复权等缺项不补零，其他AKShare功能保留；未给全库一行迁移保证。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "依赖清单/取数注入，正文从真实输入问题展开。",
+      "method": "纯计算与合成样例，按实际源码/日志确认技术路径。",
+      "example": "新旧入口共存与异常，合成及接口示例性质明确。",
+      "limitations": "按固定日线契约只消费日期/收盘或OHLC，量额复权等缺项不补零，其他AKShare功能保留；未给全库一行迁移保证。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "兼容层只返回日期、六位代码和OHLC，其他接口及复权量额不在范围",
+        "location": "docs/compatibility.md 数据/日线口径/异常表；daily.py签名",
+        "verification_notes": "读取固定提交daily.py参数和列映射，验证显式日期、daily、不复权与结束日期约束。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_csdn": {
+    "summary": "通过独立窗口和合成缺日反例验证MA20，分别保留价格、日期与指标差异。",
+    "editorial_status": "passed",
+    "coverage": [
+      "先各自滚动再对齐",
+      "11.5/11.05合成反例",
+      "日期缺失与有效比较点",
+      "容差/历史三样本边界/FAQ"
+    ],
+    "technical_notes": "21个1至21合成价格删去第10观测，最后MA20为11.5/11.05；来源compare先各算再对齐，compared_ma20=0不能因差值0当通过。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "先各自滚动再对齐，正文从真实输入问题展开。",
+      "method": "11.5/11.05合成反例，按实际源码/日志确认技术路径。",
+      "example": "日期缺失与有效比较点，合成及接口示例性质明确。",
+      "limitations": "21个1至21合成价格删去第10观测，最后MA20为11.5/11.05；来源compare先各算再对齐，compared_ma20=0不能因差值0当通过。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/src/quantdash_akshare/compare.py",
+        "claim": "compare_daily在各侧独立计算rolling20后对齐，不先裁成交集",
+        "location": "compare.py compare_daily 函数中ma计算与Comparison字段",
+        "verification_notes": "静态阅读完整函数，确认单侧缺日、有效比较点和无有效MA时0值需联合解释；未执行联网对照。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/validation.md",
+        "claim": "已有日线一致性报告只覆盖列出的三个样本与指定配置，不能推广全市场",
+        "location": "docs/validation.md 三样本表和末段未验证范围",
+        "verification_notes": "读取固定提交报告；没有将其描述为本次新的实时行情/分钟/复权/量额验证。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_zhihu": {
+    "summary": "通过独立窗口和合成缺日反例验证MA20，分别保留价格、日期与指标差异。",
+    "editorial_status": "passed",
+    "coverage": [
+      "先各自滚动再对齐",
+      "11.5/11.05合成反例",
+      "日期缺失与有效比较点",
+      "容差/历史三样本边界/FAQ"
+    ],
+    "technical_notes": "21个1至21合成价格删去第10观测，最后MA20为11.5/11.05；来源compare先各算再对齐，compared_ma20=0不能因差值0当通过。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "先各自滚动再对齐，正文从真实输入问题展开。",
+      "method": "11.5/11.05合成反例，按实际源码/日志确认技术路径。",
+      "example": "日期缺失与有效比较点，合成及接口示例性质明确。",
+      "limitations": "21个1至21合成价格删去第10观测，最后MA20为11.5/11.05；来源compare先各算再对齐，compared_ma20=0不能因差值0当通过。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/src/quantdash_akshare/compare.py",
+        "claim": "compare_daily在各侧独立计算rolling20后对齐，不先裁成交集",
+        "location": "compare.py compare_daily 函数中ma计算与Comparison字段",
+        "verification_notes": "静态阅读完整函数，确认单侧缺日、有效比较点和无有效MA时0值需联合解释；未执行联网对照。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/validation.md",
+        "claim": "已有日线一致性报告只覆盖列出的三个样本与指定配置，不能推广全市场",
+        "location": "docs/validation.md 三样本表和末段未验证范围",
+        "verification_notes": "读取固定提交报告；没有将其描述为本次新的实时行情/分钟/复权/量额验证。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_D_csdn": {
+    "summary": "分层排查快照失败，用明确范围和时间合同核对原生quotes入口，合成自选不冒充全市场。",
+    "editorial_status": "passed",
+    "coverage": [
+      "错误分类与停止重试",
+      "symbols/universes范围",
+      "完整快照检查/离线样本",
+      "真实入口与覆盖/3组FAQ"
+    ],
+    "technical_notes": "核对SDK0.1.0 quotes互斥参数、timestamp毫秒、ext前缀；本例不承诺免费权限或全市场覆盖，日线适配器不支持快照。 正文按平台分别组织，所有显式FAQ独立表述；Python仅AST静态检查，无联网取数、回测或新实测。",
+    "abstract_coverage": {
+      "problem": "错误分类与停止重试，正文从真实输入问题展开。",
+      "method": "symbols/universes范围，按实际源码/日志确认技术路径。",
+      "example": "完整快照检查/离线样本，合成及接口示例性质明确。",
+      "limitations": "核对SDK0.1.0 quotes互斥参数、timestamp毫秒、ext前缀；本例不承诺免费权限或全市场覆盖，日线适配器不支持快照。",
+      "references": "末尾引用本条实际核过的技术来源，受固定版本和样本范围限制。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "quotes.get支持symbols或universes互斥查询，DataFrame展开ext字段",
+        "location": "SDK0.1.0 quantdash/resources/quotes.py get与_quotes_to_dataframe",
+        "verification_notes": "只读解包官方发布wheel并阅读方法；涨幅由last_price/prev_close推导，单位与账户未实测。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "固定历史日线适配器没有快照入口，不能接管stock_zh_a_spot_em",
+        "location": "docs/compatibility.md 日线口径、数据与异常表",
+        "verification_notes": "核实首版仅已结束历史日线，不输出成交量/额，不自动重试或备源。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_csdn": {
+    "summary": "固定输入合同复用pandas筛选，明确指定标的和股票池范围、无效值与统计分母。",
+    "editorial_status": "passed",
+    "coverage": [
+      "symbols与universes二选一",
+      "统一字段/涨幅与纯筛选函数",
+      "五项合成样本和范围元数据",
+      "权限/时点/覆盖/3组FAQ"
+    ],
+    "technical_notes": "快照用last_price/prev_close推导小数涨幅，不假设change_rate；不把自选样本变市场率，不承诺免费权益或覆盖。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "symbols与universes二选一，完整回答标题与文章思路。",
+      "method": "统一字段/涨幅与纯筛选函数，已核对真实入口或应用合同。",
+      "example": "五项合成样本和范围元数据，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "快照用last_price/prev_close推导小数涨幅，不假设change_rate；不把自选样本变市场率，不承诺免费权益或覆盖。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "原生quotes.get的指定标的和股票池互斥，数值与ext字段按源码处理",
+        "location": "quantdash0.1.0 resources/quotes.py get和_quotes_to_dataframe",
+        "verification_notes": "实际只读解包检查；字段单位/权限/覆盖未进行线上测量。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "窄日线适配器不支持快照、股票池和批量能力",
+        "location": "固定提交compatibility.md 日线口径/数据/异常",
+        "verification_notes": "未把原生SDK其他能力套在兼容层。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_zhihu": {
+    "summary": "固定输入合同复用pandas筛选，明确指定标的和股票池范围、无效值与统计分母。",
+    "editorial_status": "passed",
+    "coverage": [
+      "symbols与universes二选一",
+      "统一字段/涨幅与纯筛选函数",
+      "五项合成样本和范围元数据",
+      "权限/时点/覆盖/3组FAQ"
+    ],
+    "technical_notes": "快照用last_price/prev_close推导小数涨幅，不假设change_rate；不把自选样本变市场率，不承诺免费权益或覆盖。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "symbols与universes二选一，完整回答标题与文章思路。",
+      "method": "统一字段/涨幅与纯筛选函数，已核对真实入口或应用合同。",
+      "example": "五项合成样本和范围元数据，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "快照用last_price/prev_close推导小数涨幅，不假设change_rate；不把自选样本变市场率，不承诺免费权益或覆盖。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "原生quotes.get的指定标的和股票池互斥，数值与ext字段按源码处理",
+        "location": "quantdash0.1.0 resources/quotes.py get和_quotes_to_dataframe",
+        "verification_notes": "实际只读解包检查；字段单位/权限/覆盖未进行线上测量。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "窄日线适配器不支持快照、股票池和批量能力",
+        "location": "固定提交compatibility.md 日线口径/数据/异常",
+        "verification_notes": "未把原生SDK其他能力套在兼容层。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_csdn": {
+    "summary": "用显式单位合同解释量额百倍差异，保留代码前导零、缺失语义和量纲检查。",
+    "editorial_status": "passed",
+    "coverage": [
+      "股/量单位/元千元/百分比表",
+      "完整规范化或独立合同代码",
+      "10万股105万元合成例",
+      "零昨收/代码/真实SDK字段边界/FAQ"
+    ],
+    "technical_notes": "100只是合成倍率，不据此推断供应商实际单位；SDK0.1.0 volume/amount模型并未确立所有端点单位，K线缺amount可能填0，兼容层明确不输出量额。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "股/量单位/元千元/百分比表，完整回答标题与文章思路。",
+      "method": "完整规范化或独立合同代码，已核对真实入口或应用合同。",
+      "example": "10万股105万元合成例，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "100只是合成倍率，不据此推断供应商实际单位；SDK0.1.0 volume/amount模型并未确立所有端点单位，K线缺amount可能填0，兼容层明确不输出量额。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "SDK声明volume/amount但通用模型不能证明端点单位，K线缺金额时转换器可能补零",
+        "location": "quantdash0.1.0 models.py及resources/klines.py _klines_to_dataframe",
+        "verification_notes": "读取字段定义与转换器，不将列存在等同真实成交额，也不报告新的线上单位实测。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "日线适配器不输出尚未核实计量单位的成交量和成交额",
+        "location": "固定提交compatibility.md 成交量/额行",
+        "verification_notes": "只用它确认不支持范围，合成股手倍率由应用显式传入。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_zhihu": {
+    "summary": "用显式单位合同解释量额百倍差异，保留代码前导零、缺失语义和量纲检查。",
+    "editorial_status": "passed",
+    "coverage": [
+      "股/量单位/元千元/百分比表",
+      "完整规范化或独立合同代码",
+      "10万股105万元合成例",
+      "零昨收/代码/真实SDK字段边界/FAQ"
+    ],
+    "technical_notes": "100只是合成倍率，不据此推断供应商实际单位；SDK0.1.0 volume/amount模型并未确立所有端点单位，K线缺amount可能填0，兼容层明确不输出量额。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "股/量单位/元千元/百分比表，完整回答标题与文章思路。",
+      "method": "完整规范化或独立合同代码，已核对真实入口或应用合同。",
+      "example": "10万股105万元合成例，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "100只是合成倍率，不据此推断供应商实际单位；SDK0.1.0 volume/amount模型并未确立所有端点单位，K线缺amount可能填0，兼容层明确不输出量额。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "SDK声明volume/amount但通用模型不能证明端点单位，K线缺金额时转换器可能补零",
+        "location": "quantdash0.1.0 models.py及resources/klines.py _klines_to_dataframe",
+        "verification_notes": "读取字段定义与转换器，不将列存在等同真实成交额，也不报告新的线上单位实测。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "日线适配器不输出尚未核实计量单位的成交量和成交额",
+        "location": "固定提交compatibility.md 成交量/额行",
+        "verification_notes": "只用它确认不支持范围，合成股手倍率由应用显式传入。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_csdn": {
+    "summary": "分钟迁移按实际源分支与SDK时间合同，校验标签、午休、完整窗口及历史范围。",
+    "editorial_status": "passed",
+    "coverage": [
+      "原1分钟/其他周期参数差异",
+      "SDK1m/5m与毫秒范围",
+      "完整窗口/左右标签/合成例",
+      "历史深度/权限/未完成/FAQ"
+    ],
+    "technical_notes": "实际读取AKShare固定提交：1分钟走ndays5近期分时且adjust未送入请求，其余周期映射复权；SDK分钟是原生接口，窄日线层不支持。未伪造分钟覆盖、分页额度或真实对照。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "原1分钟/其他周期参数差异，完整回答标题与文章思路。",
+      "method": "SDK1m/5m与毫秒范围，已核对真实入口或应用合同。",
+      "example": "完整窗口/左右标签/合成例，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "实际读取AKShare固定提交：1分钟走ndays5近期分时且adjust未送入请求，其余周期映射复权；SDK分钟是原生接口，窄日线层不支持。未伪造分钟覆盖、分页额度或真实对照。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/akfamily/akshare/blob/59d6666ce4c271f904b84667b2c8905f239b6e56/akshare/stock/quote/stock_hist_em.py",
+        "claim": "AKShare1分钟分支请求ndays5且只在返回后切日期，未使用adjust映射",
+        "location": "stock_hist_em.py stock_zh_a_hist_min_em 的period等于1与else分支",
+        "verification_notes": "读取59d6666固定提交函数；其他周期使用fqt映射，源码请求不等于真实历史保证。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "SDK get支持1m/5m与毫秒起止，intraday语义为当日数据",
+        "location": "quantdash0.1.0 resources/klines.py get/intraday签名、模型Period",
+        "verification_notes": "只读源码验证入口，未核实账户历史深度、左右端实际标签或线上可用性；示例标签是显式前提。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_zhihu": {
+    "summary": "分钟迁移按实际源分支与SDK时间合同，校验标签、午休、完整窗口及历史范围。",
+    "editorial_status": "passed",
+    "coverage": [
+      "原1分钟/其他周期参数差异",
+      "SDK1m/5m与毫秒范围",
+      "完整窗口/左右标签/合成例",
+      "历史深度/权限/未完成/FAQ"
+    ],
+    "technical_notes": "实际读取AKShare固定提交：1分钟走ndays5近期分时且adjust未送入请求，其余周期映射复权；SDK分钟是原生接口，窄日线层不支持。未伪造分钟覆盖、分页额度或真实对照。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "原1分钟/其他周期参数差异，完整回答标题与文章思路。",
+      "method": "SDK1m/5m与毫秒范围，已核对真实入口或应用合同。",
+      "example": "完整窗口/左右标签/合成例，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "实际读取AKShare固定提交：1分钟走ndays5近期分时且adjust未送入请求，其余周期映射复权；SDK分钟是原生接口，窄日线层不支持。未伪造分钟覆盖、分页额度或真实对照。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/akfamily/akshare/blob/59d6666ce4c271f904b84667b2c8905f239b6e56/akshare/stock/quote/stock_hist_em.py",
+        "claim": "AKShare1分钟分支请求ndays5且只在返回后切日期，未使用adjust映射",
+        "location": "stock_hist_em.py stock_zh_a_hist_min_em 的period等于1与else分支",
+        "verification_notes": "读取59d6666固定提交函数；其他周期使用fqt映射，源码请求不等于真实历史保证。",
+        "status": "verified"
+      },
+      {
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "claim": "SDK get支持1m/5m与毫秒起止，intraday语义为当日数据",
+        "location": "quantdash0.1.0 resources/klines.py get/intraday签名、模型Period",
+        "verification_notes": "只读源码验证入口，未核实账户历史深度、左右端实际标签或线上可用性；示例标签是显式前提。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_D_csdn": {
+    "summary": "用内存合成SQLite示例保留数据身份、重叠对照、事务、幂等写入和原子检查点。",
+    "editorial_status": "passed",
+    "coverage": [
+      "来源/标的/周期/时间/复权主键",
+      "严格OHLC/日期校验",
+      "临时表/备份/重复写/事务回滚",
+      "重叠历史修订与3组FAQ"
+    ],
+    "technical_notes": "SQLite为应用层内存合成示范，不是适配器功能或已完成生产迁移；仅不复权OHLC，不宣称自动复权重建；检查点在同一事务更新，外部参考与目标历史分别检查。 Python仅AST、Shell仅bash -n静态检查；未执行文章代码、线上行情、通知、回测或数据库迁移。",
+    "abstract_coverage": {
+      "problem": "来源/标的/周期/时间/复权主键，完整回答标题与文章思路。",
+      "method": "严格OHLC/日期校验，已核对真实入口或应用合同。",
+      "example": "临时表/备份/重复写/事务回滚，完整代码与合成/真实调用性质分别注明。",
+      "limitations": "SQLite为应用层内存合成示范，不是适配器功能或已完成生产迁移；仅不复权OHLC，不宣称自动复权重建；检查点在同一事务更新，外部参考与目标历史分别检查。",
+      "references": "引用所选输入允许的实际读取技术资料，固定版本及未运行范围在验收中说明。"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "claim": "日线兼容层只提供结束历史OHLC，不负责SQLite、自动增量、复权重建",
+        "location": "固定提交compatibility.md与daily.py返回列和查询约束",
+        "verification_notes": "核实适配范围；数据库代码作为应用层示例，未执行真实迁移或联网取数。",
+        "status": "verified"
+      }
+    ]
+  }
+}

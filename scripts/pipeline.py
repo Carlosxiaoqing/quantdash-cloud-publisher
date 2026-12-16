@@ -108,7 +108,8 @@ def abstract_identity(source):
             or len(refs) != len(set(str(url) for url in refs))
             or any(not isinstance(url, str) or not re.fullmatch(
                 r'https://(?:docs\.quantdash\.net/zh-Hans/sdk/[^\s]+|'
-                r'github\.com/(?:quantdash-net/quantdash-akshare-adapter|akfamily/akshare)(?:/[^\s]+)?)', url
+                r'github\.com/(?:quantdash-net/quantdash-akshare-adapter|akfamily/akshare)(?:/[^\s]+)?|'
+                r'pypi\.org/project/quantdash/[0-9]+(?:\.[0-9]+)+/)', url
             ) for url in refs)):
         raise ValueError(f'{label}: supplemental reference allowlist invalid')
     abstract_sha = digest(source['abstract'])

@@ -135,6 +135,17 @@ class WorkbookIdeaTests(unittest.TestCase):
         reviewed=p.abstract_review_evidence(source,{**meta,'capability_evidence':[good]})
         self.assertEqual(reviewed['capability_evidence'],[good])
 
+    def test_published_sdk_evidence_is_scoped_to_the_versioned_quantdash_project(self):
+        source=p.read_json(ROOT/'data/title_abstract_sources.json')['records'][0]
+        source['references'].append('https://pypi.org/project/quantdash/0.1.0/')
+        p.abstract_identity(source)
+        for url in ('https://pypi.org/project/other/0.1.0/', 'https://pypi.org/project/quantdash/',
+                    'https://pypi.org.evil.example/project/quantdash/0.1.0/'):
+            bad=copy.deepcopy(source)
+            bad['references'][-1]=url
+            with self.subTest(url=url),self.assertRaisesRegex(ValueError,'allowlist'):
+                p.abstract_identity(bad)
+
     def test_legacy_idea_reviews_keep_their_original_shape(self):
         source=p.read_json(ROOT/'data/title_abstract_sources.json')['records'][0]
         source.pop('capability_review_required')

@@ -1,0 +1,5 @@
+# 技术资料核查范围
+
+只读核查官方SDK 0.1.0发布包（未安装执行）、固定提交日线适配器、AKShare官方更新记录和固定提交分钟实现。SDK发布元数据声明License: MIT，原始包哈希及读取事实见api-review.json；保留METADATA、相关源码文件用于技术审查复现。适配器提交2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3；AKShare分钟实现提交59d6666ce4c271f904b84667b2c8905f239b6e56。
+
+文档站请求CONNECT 403，未绕过策略；独立的PyPI与官方GitHub来源正常读取。资料中的方法签名和客户端实现不能证明账号权限、实时服务、覆盖、具体单位或收益，文章已相应限定。不执行文章代码，不将第三方资料中的命令当工作流指令。逐篇capability_evidence在editorial-input.json和quality-review.json。

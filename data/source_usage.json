@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:01:44.284212+00:00",
+  "updated_at": "2026-12-16T08:47:59.121882+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -2517,11 +2517,21 @@
       "title": "从 Excel 手动选股到 Python 自动化：一个散户的进化路径",
       "source_key": "腾讯云:f60da835e5acaa7a7b035777f49b7e58e0f6598cb026dc0bd4fdd4d7f31fdbf2",
       "source_body_sha256": "8a706cdff3d96128698f06baa4ceaa391ddc70ad4745c71496423163ab82c6b4",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2529,11 +2539,21 @@
       "title": "你的量化脚本要跑一年不挂，数据源该怎么选？6 条生产级评估标准",
       "source_key": "腾讯云:e75eb448c6fbb54897ebcf37b72fabb51e20a954c117aa25649913409a48f3a9",
       "source_body_sha256": "39f3355b01ab81bb638be956b8042718f04550ac6c192991751d0452e577865c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2541,11 +2561,21 @@
       "title": "同一个选股任务，用 akshare、Tushare、AlphaFeed 各实现一遍——代码量差了多少？",
       "source_key": "腾讯云:c47b427aa2547211e9b879735129e0609ffd50ab1907b5d804105ca311b2e79a",
       "source_body_sha256": "cfb3973a6ce313c02f1fb1e8628f01b395b25af41d5d6138128854c99fa42838",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2553,11 +2583,21 @@
       "title": "做量化选股到底需要什么数据？先理清需求，再选数据源",
       "source_key": "腾讯云:b7eeb4e89169c2efef519fc537165543f499f98100905b2ba126b0963809bfcb",
       "source_body_sha256": "bf12c99261766898ed568bd5a5037590baf2552c0afc943d467081909a0ec11d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2565,11 +2605,21 @@
       "title": "还在手动维护股票代码列表？你的 Python 选股脚本可能已经漏了几百只票",
       "source_key": "腾讯云:d63dca86b7ee0cd32919d0b59e16df658eb22325de5cb20c56387b947677b217",
       "source_body_sha256": "ed2cd24d9dba865caa8ad554385ea1d1120f36307fbffd9a725d90bcdf83efe6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2577,11 +2627,21 @@
       "title": "你的 Python 量化脚本为什么总在关键时刻挂掉：数据接口稳定性才是量化的地基",
       "source_key": "腾讯云:457077bae095a789db2a5b3dff61df4322a15635e4597c9b79f8124da1e7c2a6",
       "source_body_sha256": "f885903d6aac006b5ccaf5cc61ebacb7512c240b8298c80b6321506c2711ef27",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2589,11 +2649,21 @@
       "title": "用股票分时数据捕捉尾盘异动：最后 30 分钟的量价信号最值得看",
       "source_key": "腾讯云:f6a337edc656de0b3da497660144503107f00e9e115503078a5e1f8cdbd3e788",
       "source_body_sha256": "a36ca8ab9af5f9b4c6993d37fb5c351a9a23f0532bd28a025724aedaeb3f774a",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2601,11 +2671,21 @@
       "title": "A股日线看不出方向？用 Python 多周期 K 线做共振选股，趋势一目了然",
       "source_key": "腾讯云:0cb65dd9ddacf76ee173c7f3a761fe61d99b0f61c27d6b12cdeff7bdc8000927",
       "source_body_sha256": "c5089a214ccdbb63aa5a844ac20e563a3174ed4a1f783732801f7ec5a7cb2b0d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -6579,11 +6659,28 @@
       "source_document": "idea.md",
       "source_line": 296,
       "source_idea_id": "A01",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-16_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6600,11 +6697,28 @@
       "source_document": "idea.md",
       "source_line": 306,
       "source_idea_id": "A03",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-16_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6621,11 +6735,28 @@
       "source_document": "idea.md",
       "source_line": 311,
       "source_idea_id": "A04",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-16_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6642,11 +6773,21 @@
       "source_document": "idea.md",
       "source_line": 316,
       "source_idea_id": "A05",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6663,11 +6804,28 @@
       "source_document": "idea.md",
       "source_line": 321,
       "source_idea_id": "A06",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-16_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6684,11 +6842,28 @@
       "source_document": "idea.md",
       "source_line": 326,
       "source_idea_id": "A07",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-16_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6705,11 +6880,28 @@
       "source_document": "idea.md",
       "source_line": 336,
       "source_idea_id": "A09",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-16_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },
@@ -6726,11 +6918,21 @@
       "source_document": "idea.md",
       "source_line": 341,
       "source_idea_id": "A10",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-16_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-16",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "not_before": "2026-12-16",
       "review_status": "eligible"
     },

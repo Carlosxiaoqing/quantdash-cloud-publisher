@@ -1,0 +1,23 @@
+{
+  "package": "quantdash",
+  "version": "0.1.0",
+  "wheel_sha256": "31f3e5a03e09056adc79c0d7f59832f3570d59efe3fd8904672d566b70d2c0a5",
+  "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+  "inspection_only": true,
+  "package_executed": false,
+  "live_market_requests": 0,
+  "docs_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+  "docs_fetch_result": "CONNECT tunnel failed, response 403; official published package and repository inspected instead; no policy bypass",
+  "adapter_commit": "2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3",
+  "official_examples_commit": "053ab30d0f7f43b5e33f033d3ee96a1df5f6048f",
+  "facts": {
+    "quotes": "symbols/universes mutually exclusive; list or string accepted; DataFrame flattened ext.*; change_rate not guaranteed, derive fractional change from last_price/prev_close",
+    "klines": "get/batch with millisecond start_time/end_time; 1m/5m,1d/1w/1M and adjustment modes declared; account availability/coverage not tested",
+    "batch": "chunking/thread pool; future.result may raise, therefore no guarantee to silently continue all failed chunks",
+    "volume": "volume and amount fields declared, package docstrings do not establish unit for each endpoint; no supplier-unit inference",
+    "adapter": "only finished A-share unadjusted daily OHLC; no snapshot/minute/volume/DB/fallback; date and request caps explicit",
+    "minute_old_interface": "Pinned AKShare stock_zh_a_hist_min_em uses ndays=5 trends path for 1-minute, slices dates after return and does not use adjust in that branch; other periods pass mapped adjustment. No live coverage conclusion.",
+    "kline_amount_fallback": "SDK 0.1.0 _klines_to_dataframe fills missing raw amount with 0.0; a present DataFrame column is not proof of valid turnover."
+  },
+  "akshare_minute_commit": "59d6666ce4c271f904b84667b2c8905f239b6e56"
+}

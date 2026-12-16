@@ -1,5 +1,13 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新生成完成：2026-12-16用户追问后已补齐22篇
+
+今天完整稿现已22/22并通过quality-review与render，合稿output/2026-12-16/articles.md。固定16个来源（8思路＋8腾讯云独立全文），14篇title-abstract-r1与8篇full-source-r1；CSDN8/腾讯云8/知乎6，两轮3/3/3/2。127项仓库测试、70段Python AST/3段Shell静态检查通过，42组显式FAQ；格式不变。详见当天GENERATION-RESULT.md、generation-completion.json及STATUS。
+
+此前规则更新和素材预排没有继续到正文写作，是执行遗漏；本次已完成补齐。以后用户明确要求今日使用/生成时，素材检查或规则同步后应继续完整写作及验收，不能停在preview并等待发布任务补写。当前已有正式plan、inputs和完整稿，后续直接恢复，不重新占题。
+
+仅生成归档，平台草稿/预检/提交0，没有自动重跑错过时段；知乎A两篇归档但继续暂停，production_enabled=false与原调度不变。旧05:00失败、13:00/15:00缺稿报告与收据仍是当时真实快照，不能当作当前稿件缺失。16来源已标已生成，剩Sheet2思路1条、腾讯云全文25条，下一完整日还需至少7条Sheet2新来源。原Excel与历史记录不改，无DOT或旧生成/付费API。
+
 ## 最新15:00检查：2026-12-16缺完整稿阻断，实际提交0篇
 
 下午render实际退出1，plan/inputs/articles JSON、合稿MD与quality-review仍缺。10个未暂停账号缺稿阻断、知乎A暂停；平台预检/草稿/最终提交均0。只读SSH核对服务器本轮11个预期账号目录与原生收据均无记录，严格公钥/HostKeyAlias与Tailscale CONNECT通过，环境版本与最新发布一致。
