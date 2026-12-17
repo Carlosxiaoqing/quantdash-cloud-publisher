@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-17",
+  "status": "complete",
+  "completed_at": "2026-12-17T12:15:31.365613+08:00",
+  "articles": [
+    {
+      "article_id": "2026-12-17_1300_A_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:44b9984623f91369100d8de13fd5a437db93ae0b798cbda4c55bdc42d9aacdd0",
+      "content_sha256": "cf1f29353fb171a74c6cf0b8c0a6811a5867b32ce3cddf3c299809feb45d9986",
+      "title": "股票API的免费范围怎么验：把权限、数据返回和任务需求分开记录"
+    },
+    {
+      "article_id": "2026-12-17_1300_A_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:a7ac9ecd2a168b1a6db1bbf1fe057367c3fafbb12bb044ece2b090d1d7f3a0a1",
+      "content_sha256": "bcb7bd9d581697712bc15559e9c9a1d843e488f040ab21569ccee22725108f2a",
+      "title": "收盘后量价异动扫描：五类规则、历史基线与完整Python脚本"
+    },
+    {
+      "article_id": "2026-12-17_1300_A_zhihu",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:44b9984623f91369100d8de13fd5a437db93ae0b798cbda4c55bdc42d9aacdd0",
+      "content_sha256": "ddbd6f2f90906766ffa71c18da76495285d7aab17b9f4e6e0f21a6dfa5babdb3",
+      "title": "股票接口“能用”到什么程度，为什么一张免费清单说明不了？"
+    },
+    {
+      "article_id": "2026-12-17_1300_B_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9",
+      "content_sha256": "93ffae8e097c036baf952972d1d82d2724a070af961c5ec9d278c07a79024955",
+      "title": "行情批量请求返回200后：用逐标的对账找出缺失、重复与错位"
+    },
+    {
+      "article_id": "2026-12-17_1300_B_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:b12dd5e39ee35ad913043bb15ef15de0f27732e3236ddebd178dbebe4bc97423",
+      "content_sha256": "62d87130069e231c754dd14e73fba6d7eff2bddceff84ab555535594e5fc58ac",
+      "title": "从单股到批量研究：K线、分时、盘口与失败对账的完整用法"
+    },
+    {
+      "article_id": "2026-12-17_1300_B_zhihu",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9",
+      "content_sha256": "9627b5304fe04dce4c253a7d2d2e50f79dbf232dc8898b143c193c5dee523436",
+      "title": "三只股票返回三条行情，为什么仍然可能漏掉其中一只？"
+    },
+    {
+      "article_id": "2026-12-17_1300_C_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d",
+      "content_sha256": "f41e00fdb5cd274e6fdfbca135ddfdca7dc98de6ed60808a95e2d8732dec241b",
+      "title": "报价价格没变，数据也没变吗：分开记录RTT、行情龄与时间戳推进"
+    },
+    {
+      "article_id": "2026-12-17_1300_C_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:b90201a8c92aaf7dc1cf08cfc9cef4b18639e104d92b3d4be4b8318a327ccd3f",
+      "content_sha256": "d9eaac456972c6ddab6f82e55c7bfca10393612d3b233a48d5ae6b93f5ae351a",
+      "title": "回测与执行为何不同：七类偏差及现金持仓教学模板"
+    },
+    {
+      "article_id": "2026-12-17_1300_C_zhihu",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d",
+      "content_sha256": "acaefed01f315039b57bc632249b8b350060bf35dc67f42aae24743605e76b79",
+      "title": "报价没动，是市场没动，还是你看到的那条记录已经旧了？"
+    },
+    {
+      "article_id": "2026-12-17_1300_D_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:9f8781a8fc52e6ebe6a96dfbc8d0b36b002293669eadc5a990f3d180dc26e14c",
+      "content_sha256": "356ca26c106bb029f13f1aa0da1b704f13c5c01efb41778ded989b83bb3cc69a",
+      "title": "零成交、缺字段和旧快照：给行情输入加一份可解释的质量报告"
+    },
+    {
+      "article_id": "2026-12-17_1300_D_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:0a3d201b2ddf6f7d883f6da347c4600df02028a1f8f69991f6a4a163a3d830df",
+      "content_sha256": "663ac5fde70fe92872a4b94823c5e99bae8ee4f5eb57fac8ba64f4fbd9e772c7",
+      "title": "Python实时行情入口怎么选：四条路径与可复核的轮询验收"
+    },
+    {
+      "article_id": "2026-12-17_1500_A_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5",
+      "content_sha256": "b06f128e5e8a6f386962497ed4c91723dcdd3b8921e1ee3199d443247f39c884",
+      "title": "日线任务中途切源：先验拼接边界，再提交带来源戳的新版本"
+    },
+    {
+      "article_id": "2026-12-17_1500_A_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:ac65078ec52a8d75ee36263475463279f8253809974ef6cfbe572a4969a777ab",
+      "content_sha256": "925bc76c942172c68e54757199c8fdb4228d9c4f730fbc0dd75b330ddc7624a7",
+      "title": "跨市场相关性怎么对齐：收益、交易日、隔夜可得时刻与完整报告"
+    },
+    {
+      "article_id": "2026-12-17_1500_A_zhihu",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5",
+      "content_sha256": "2acbd0de4efd9b965a1dfa6706f1e4de26e46dc7b980c62bc16dc16d4a10e1c5",
+      "title": "日线取数失败后换个入口，为什么不能直接覆盖整段历史？"
+    },
+    {
+      "article_id": "2026-12-17_1500_B_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:fb0749c6114ab7123877fe400b1b9d2edb25eeebd12519730bb6dd34d3c83faf",
+      "content_sha256": "b076e6a465b81edced49c33cf1796aefddab5f3b6c8b017a2283fa5f37dc5f1c",
+      "title": "只替换日线数据层：把财务因子、行业和行情按生效时间分开连接"
+    },
+    {
+      "article_id": "2026-12-17_1500_B_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:5c7d88cb45bda6bc7e26a4edb23a80d7aa48d82fdf34d4fd37efdef3a9166894",
+      "content_sha256": "eaf8cf57090d26b245c2ce16b9af40fe37571c448650b04bce2414ce96eca9fc",
+      "title": "市场温度计怎么计算：广度、成交额与有效样本的完整报告"
+    },
+    {
+      "article_id": "2026-12-17_1500_B_zhihu",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:fb0749c6114ab7123877fe400b1b9d2edb25eeebd12519730bb6dd34d3c83faf",
+      "content_sha256": "06ae8e261bf381b38de02aa4e4b3ee376f366d3cd8757f3f96cbce1c2f2d7a89",
+      "title": "换行情接口时，为什么财务因子和行业筛选最好先别动？"
+    },
+    {
+      "article_id": "2026-12-17_1500_C_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:ac89d791d0f3049f02ca06a066e7a582c8629be2d24ac444849d0097f195ee32",
+      "content_sha256": "e9123554d7993f6cdcaa5b08a1e1a52ebd157e7ebee9e5a720c984ccc21970da",
+      "title": "把逐股日线还原成同日截面：30只研究名单的目标日验收"
+    },
+    {
+      "article_id": "2026-12-17_1500_C_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:335b82917248af67355c43e10beab150a91f3d8fa19ba8a09dcf5293358e7948",
+      "content_sha256": "1a9951c516db8be1f979595a2ec252ef8664e392935210ae376331f7e3baf0de",
+      "title": "五种交易行为如何模拟：完整代码、复利、费用与样本边界"
+    },
+    {
+      "article_id": "2026-12-17_1500_C_zhihu",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:ac89d791d0f3049f02ca06a066e7a582c8629be2d24ac444849d0097f195ee32",
+      "content_sha256": "d00d88f000c4631dc2cf516bf1012bf86105240b6552abc6f03b034f818731e6",
+      "title": "把30只股票的最后一行拼起来，为什么不一定是同一天的收盘价？"
+    },
+    {
+      "article_id": "2026-12-17_1500_D_csdn",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:30344146d19b199666c956ff3b21a8ba272383c75f491a0be1a49d9773ae8870",
+      "content_sha256": "00f9bc168c71d36c1cbfb4181c42b79c5051c596d411867c068ab87f1b10b2f4",
+      "title": "日线接口没报错也要验收：目标日、重复键与历史内容指纹"
+    },
+    {
+      "article_id": "2026-12-17_1500_D_tencent-cloud",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:716f3b5c131eb5ef07b4ebcd036d348c58f60e007252213ca51afc43ef17e7d0",
+      "content_sha256": "56abef237670fd5d9b5b0743920d8d9ddde0228b935b84899b16c9063f947a44",
+      "title": "涨停后的价格表现如何研究：历史规则、T+1与有限资金账本"
+    }
+  ],
+  "article_count": 22,
+  "source_records": 16,
+  "unique_source_titles": 16,
+  "article_modes": {
+    "title-abstract": 14,
+    "full-text": 8
+  },
+  "platform_counts": {
+    "csdn": 8,
+    "tencent-cloud": 8,
+    "zhihu": 6
+  },
+  "body_chars_min": 3642,
+  "body_chars_max": 16433,
+  "body_chars_total": 158088,
+  "full_source_min_length_ratio": 1.1634455618714472,
+  "explicit_faq_groups": 42,
+  "python_blocks_syntax_checked": 102,
+  "bash_blocks_syntax_checked": 4,
+  "tests_passed": 127,
+  "render": {
+    "status": "rendered",
+    "articles": 22,
+    "file": "/workspace/quantdash-cloud-publisher/output/2026-12-17/articles.md"
+  },
+  "protected_files_verified_unchanged": 192,
+  "original_workbook_sha256": "537c55da8670993a19bc64565f94c903f56d8f91425978f349da75746e56444f",
+  "remaining_source_records": {
+    "腾讯云": 109,
+    "Sheet2": 93
+  },
+  "remaining_unique_source_titles": 110,
+  "platform_drafts_created": 0,
+  "platform_preflights": 0,
+  "final_submissions": 0,
+  "ssh_calls": 0,
+  "production_enabled": false,
+  "paused_zhihu_a_archived_not_submitted": 2,
+  "live_article_code_executed": false,
+  "known_documentation_limit": "pricing/OpenAPI/quickstart正常请求被CONNECT403阻断，未绕过；改用已保存官方0.1.0发布包与固定适配器实际只读核验，不宣称匿名免费能力、当前收费、SLA或新行情/回测实测。",
+  "execution_history_note": "05:06检查点为7篇，此后无新增稿件；11:45用户询问后恢复写作，现补齐余15篇并完成全批静态验收。中断原因未获独立诊断，不声称期间持续后台执行。"
+}

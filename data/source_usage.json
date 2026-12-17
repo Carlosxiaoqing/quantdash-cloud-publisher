@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:45:07.856563+00:00",
+  "updated_at": "2026-12-17T04:11:42.774735+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -2693,11 +2693,21 @@
       "title": "每天收盘后 5 分钟，用 Python 扫出A股全市场量价异动",
       "source_key": "腾讯云:a7ac9ecd2a168b1a6db1bbf1fe057367c3fafbb12bb044ece2b090d1d7f3a0a1",
       "source_body_sha256": "c83f4f560aba1c28b8cab083f7cef2cfaeca61c1d0d289c64152d810571d292f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2705,11 +2715,21 @@
       "title": "量化数据的 batch 接口有多好用？从 1 只到 500 只，批量拉数据的正确姿势",
       "source_key": "腾讯云:b12dd5e39ee35ad913043bb15ef15de0f27732e3236ddebd178dbebe4bc97423",
       "source_body_sha256": "b079519a5b51ee2a3f6d994ce9d487434f0d4712ea24d826d7829b57de23f708",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2717,11 +2737,21 @@
       "title": "你的策略回测很赚钱，实盘为什么亏？7 个陷阱逐个拆解",
       "source_key": "腾讯云:b90201a8c92aaf7dc1cf08cfc9cef4b18639e104d92b3d4be4b8318a327ccd3f",
       "source_body_sha256": "43ddcfff4dfc60eab013bb2d7c9f562d444b800c4777a2c4ceeae6c8520e79de",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2729,11 +2759,21 @@
       "title": "2026 年用 Python 获取 A 股实时行情数据，最稳的方案是什么？",
       "source_key": "腾讯云:0a3d201b2ddf6f7d883f6da347c4600df02028a1f8f69991f6a4a163a3d830df",
       "source_body_sha256": "7ef73b8e3aafc347fe99d40507cd2353755e09920f392ebfc352466ac5a5012b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2741,11 +2781,21 @@
       "title": "A 股、美股、港股到底谁影响谁？用 Python 做一次跨市场相关性分析",
       "source_key": "腾讯云:ac65078ec52a8d75ee36263475463279f8253809974ef6cfbe572a4969a777ab",
       "source_body_sha256": "49fe4cefb30733b86d2cca54542c4a758c70874bf5ac9b28c39d592075984ba9",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2753,11 +2803,21 @@
       "title": "大盘到底强不强？用 Python 做一个市场温度计",
       "source_key": "腾讯云:5c7d88cb45bda6bc7e26a4edb23a80d7aa48d82fdf34d4fd37efdef3a9166894",
       "source_body_sha256": "cdd08825030b4a0ce662d483478f2c5f0328fdc98288af92ec42360a9afa8ca6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2765,11 +2825,21 @@
       "title": "散户为什么总是亏钱？我用 Python 模拟了 5 种典型操作，答案很残酷",
       "source_key": "腾讯云:335b82917248af67355c43e10beab150a91f3d8fa19ba8a09dcf5293358e7948",
       "source_body_sha256": "dc393227d513eeab2de0eb206071228f99c7fc3e2ef27077b96649f76153c991",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2777,11 +2847,21 @@
       "title": "回测了 A 股 10 年的\"追涨停\"策略，结果可能和你想的不一样",
       "source_key": "腾讯云:716f3b5c131eb5ef07b4ebcd036d348c58f60e007252213ca51afc43ef17e7d0",
       "source_body_sha256": "f428f2d1793c633a04e6caa3e34647ba60f10433f8c5ec7d81dcc56598faac0b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2992,11 +3072,13 @@
       "row": 171,
       "title": "免费股票 API 能支撑哪些自用任务？把 A 股接口权限逐项验一遍",
       "source_key": "腾讯云:writing-idea:44b9984623f91369100d8de13fd5a437db93ae0b798cbda4c55bdc42d9aacdd0",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "344fd38165dab9206ba8f334553fb44207d8d0aa73b53ed3a55177be256ad212",
@@ -3010,11 +3092,13 @@
       "row": 172,
       "title": "行情接口返回 200 但少了一只股票：怎样让自选股列表不悄悄漏票？",
       "source_key": "腾讯云:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b78542e81dbd6ceeaa7c9dc47339cd2c73591890b8152c848f6955194dc94886",
@@ -3028,11 +3112,13 @@
       "row": 173,
       "title": "盘中轮询股票 API，怎么区分请求快和这条报价真的新？",
       "source_key": "腾讯云:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "49b890e80a846745f0c2861337aaf70c825c0174ed65db0ac96cd74f5dc88eb7",
@@ -3046,11 +3132,13 @@
       "row": 174,
       "title": "零成交和缺字段不是一回事：给 A 股行情表加一列数据可信度",
       "source_key": "腾讯云:writing-idea:9f8781a8fc52e6ebe6a96dfbc8d0b36b002293669eadc5a990f3d180dc26e14c",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2fcaf201688cea3176fc643f83ae254dee150aa0160c71f7beb192eddd09a791",
@@ -3064,11 +3152,13 @@
       "row": 175,
       "title": "AKShare 日线采集中途切源，怎么给两条数据留可回滚的边界？",
       "source_key": "腾讯云:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f0ad0a2dc8a7be266435940b89d6864ad6f9607b5160c72ad9e74b797e06ed84",
@@ -3082,11 +3172,13 @@
       "row": 176,
       "title": "换掉 Tushare 日线后，怎么保住原来的财务因子和行业筛选？",
       "source_key": "腾讯云:writing-idea:fb0749c6114ab7123877fe400b1b9d2edb25eeebd12519730bb6dd34d3c83faf",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9f8e8b08dc9b51b37404a419cbe6511f01bbcfecb573c9ce003935ecb5ab38b2",
@@ -3100,11 +3192,13 @@
       "row": 177,
       "title": "从 Tushare 的按日期取截面迁移：怎样还原同一天的 30 只 A 股收盘价？",
       "source_key": "腾讯云:writing-idea:ac89d791d0f3049f02ca06a066e7a582c8629be2d24ac444849d0097f195ee32",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "83f0114125adbbade06cec032437a5d2e38ac7e9035c33a9dc7308f1cfc07a6a",
@@ -3118,11 +3212,13 @@
       "row": 178,
       "title": "AKShare 接口能返回却多了一行旧数据：迁移时怎样验出陈旧回填？",
       "source_key": "腾讯云:writing-idea:30344146d19b199666c956ff3b21a8ba272383c75f491a0be1a49d9773ae8870",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "bd3e13b7a57a68633d8d377dbcd96e5b43ec2657d2bde72bdc2953968504c28c",
@@ -8451,11 +8547,28 @@
       "row": 192,
       "title": "免费股票 API 能支撑哪些自用任务？把 A 股接口权限逐项验一遍",
       "source_key": "Sheet2:writing-idea:44b9984623f91369100d8de13fd5a437db93ae0b798cbda4c55bdc42d9aacdd0",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-17_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "344fd38165dab9206ba8f334553fb44207d8d0aa73b53ed3a55177be256ad212",
@@ -8469,11 +8582,28 @@
       "row": 193,
       "title": "行情接口返回 200 但少了一只股票：怎样让自选股列表不悄悄漏票？",
       "source_key": "Sheet2:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-17_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b78542e81dbd6ceeaa7c9dc47339cd2c73591890b8152c848f6955194dc94886",
@@ -8487,11 +8617,28 @@
       "row": 194,
       "title": "盘中轮询股票 API，怎么区分请求快和这条报价真的新？",
       "source_key": "Sheet2:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-17_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "49b890e80a846745f0c2861337aaf70c825c0174ed65db0ac96cd74f5dc88eb7",
@@ -8505,11 +8652,21 @@
       "row": 195,
       "title": "零成交和缺字段不是一回事：给 A 股行情表加一列数据可信度",
       "source_key": "Sheet2:writing-idea:9f8781a8fc52e6ebe6a96dfbc8d0b36b002293669eadc5a990f3d180dc26e14c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2fcaf201688cea3176fc643f83ae254dee150aa0160c71f7beb192eddd09a791",
@@ -8523,11 +8680,28 @@
       "row": 196,
       "title": "AKShare 日线采集中途切源，怎么给两条数据留可回滚的边界？",
       "source_key": "Sheet2:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-17_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f0ad0a2dc8a7be266435940b89d6864ad6f9607b5160c72ad9e74b797e06ed84",
@@ -8541,11 +8715,28 @@
       "row": 197,
       "title": "换掉 Tushare 日线后，怎么保住原来的财务因子和行业筛选？",
       "source_key": "Sheet2:writing-idea:fb0749c6114ab7123877fe400b1b9d2edb25eeebd12519730bb6dd34d3c83faf",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-17_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9f8e8b08dc9b51b37404a419cbe6511f01bbcfecb573c9ce003935ecb5ab38b2",
@@ -8559,11 +8750,28 @@
       "row": 198,
       "title": "从 Tushare 的按日期取截面迁移：怎样还原同一天的 30 只 A 股收盘价？",
       "source_key": "Sheet2:writing-idea:ac89d791d0f3049f02ca06a066e7a582c8629be2d24ac444849d0097f195ee32",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-17_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "83f0114125adbbade06cec032437a5d2e38ac7e9035c33a9dc7308f1cfc07a6a",
@@ -8577,11 +8785,21 @@
       "row": 199,
       "title": "AKShare 接口能返回却多了一行旧数据：迁移时怎样验出陈旧回填？",
       "source_key": "Sheet2:writing-idea:30344146d19b199666c956ff3b21a8ba272383c75f491a0be1a49d9773ae8870",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-17_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-17",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "bd3e13b7a57a68633d8d377dbcd96e5b43ec2657d2bde72bdc2953968504c28c",

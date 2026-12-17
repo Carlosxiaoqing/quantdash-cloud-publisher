@@ -1,0 +1,18 @@
+{
+  "resolved": true,
+  "errors": [
+    {
+      "error": "2026-12-17_1300_A_csdn: title-abstract format/FAQ coverage failed",
+      "resolution": "思路稿FAQ标题使用既有FAQ字段，保留全部3组显式Q/A。"
+    },
+    {
+      "error": "2026-12-17_1300_A_tencent-cloud: incomplete structure or FAQ coverage",
+      "resolution": "全文来源无独立FAQ，不强加显式Q/A；有用问题保留为补充排查，全部源码核心流程仍覆盖。"
+    },
+    {
+      "error": "2026-12-17_1300_B_csdn: title-abstract article needs a visible scope boundary",
+      "resolution": "保留并明确具体样本、合同与未验证范围；重新绑定内容哈希。"
+    }
+  ],
+  "final_render_status": "rendered"
+}

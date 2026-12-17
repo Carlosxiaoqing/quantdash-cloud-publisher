@@ -1,5 +1,9 @@
 # QuantDash 云端文章改写与发布
 
+今日22/22篇及16个不同来源已完成，详见output/2026-12-17/STATUS.md、GENERATION-RESULT.md与articles.md；14篇新思路（Sheet2 192–199）＋8篇腾讯云全文（146–153），两轮各3/3/3/2。102段Python、4段Shell静态检查、127项测试及render通过，原文档/源码证据与逐篇修正已保存。仅生成归档，无平台草稿/预检/提交/SSH；知乎A持续暂停，production_enabled=false，原日程和账号范围不变，后续发布先核持久收据，不因生成完成重复提交。昨日两篇CSDN未知仍只查不重投，不属于今日新生成授权。
+
+早晨05:06保存7篇后未继续，11:45用户询问后恢复完成余15；不是素材不足，也不假称期间后台持续写稿。当前可选记录腾讯云109、Sheet2 93，跨表唯一110题；已用台账更新，历史稿件/最终收据/原Excel与配置未改。下文12月16日库存和发布记录是先前时点。
+
 最新素材：已核对追加的100个唯一标题及完整文章思路（两张原表各100行）。[下载已用标记Excel](output/2026-12-16/source-table-check/source-table-review.xlsx) · [阅读完整100题思路](output/2026-12-16/source-table-check/NEW-TOPICS.md) · [核对报告](output/2026-12-16/source-table-check/REPORT.md)。可选记录腾讯云125、Sheet2 101，跨表唯一126题；此前“还缺7条”已被本次更新覆盖。
 
 2026-12-16两批临时发布已执行并独立回查：{"published": 18, "account_paused": 2, "unknown": 2}，原生最终按钮标记20篇。逐篇ID、账号、状态与链接见[当天真实结果](output/2026-12-16/PUBLICATION-RESULT.md)。未知只查不重投，知乎A两篇继续暂停；原每日任务不变，production_enabled=false。下文生成时“尚未发布”为当时快照。

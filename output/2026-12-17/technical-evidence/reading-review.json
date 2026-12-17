@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-17T12:15:31.365613+08:00",
+  "sdk_version": "0.1.0",
+  "sdk_distribution": "official PyPI wheel, saved 2026-12-16 and re-read for current manuscripts",
+  "adapter_commit": "2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3",
+  "actual_sections_read": [
+    "client.py构造及Key规则",
+    "_base_client.py认证、基址与重试分类",
+    "models.py Quote/QuoteExt/CompactKlineData/MarketDepth",
+    "resources/quotes.py get与DataFrame转换",
+    "resources/klines.py get/_fetch_batch_chunk/_run_batch/batch/ex_factors",
+    "resources/depth.py get/batch返回字典",
+    "resources/instruments.py batch列表合同",
+    "adapter daily.py参数/日期与OHLC合同",
+    "adapter docs/compatibility.md首版范围"
+  ],
+  "not_verified": [
+    "当前匿名或免费服务范围、价格与额度",
+    "当前账号所有市场/整池/分钟/盘口权限",
+    "新的真实行情、RTT或历史回测结果",
+    "可靠逐日历史限价/可成交状态/会话时刻的实际数据集"
+  ],
+  "scope": "客户端实际签名与实现可核实；没有凭源码推断当前服务权限或SLA。历史限制与会话文件作为明确的用户运行输入，不冒充SDK现成能力。",
+  "article_code_executed": false
+}

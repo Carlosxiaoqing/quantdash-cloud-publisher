@@ -1,0 +1,3 @@
+# 本批技术核查
+
+实际只读核对官方SDK 0.1.0发布包及固定适配器2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3。逐篇能力证据和范围说明在editorial-input.json/quality-review.json。documentation-access.json保留官方站CONNECT403，reading-review.json列实际读取位置及未验证项。api-review.json是此前发布包获取与哈希记录，时间属于12月16日；本批复用固定发布包重新阅读，未冒充12月17日新发布或新联网行情测试。源代码仅作技术审查证据，未执行SDK请求；文章中用户自建验收、日历与交易约束逻辑不冒充SDK内建服务。
