@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-18T05:28:03.866440+08:00",
+  "sdk_version": "0.1.0",
+  "wheel_sha256": "31f3e5a03e09056adc79c0d7f59832f3570d59efe3fd8904672d566b70d2c0a5",
+  "package_origin": "官方发布包2026-12-16保存，本批重新阅读，不冒充今日新版本或联网取数",
+  "actual_sections_read": [
+    "client.py Key/context/周期入口",
+    "resources/klines.py get/batch/_fetch_batch_chunk/_run_batch/_klines_to_dataframe/intraday/intraday_batch/ex_factors",
+    "resources/quotes.py get/_quotes_to_dataframe",
+    "resources/depth.py get/batch",
+    "resources/instruments.py get/batch",
+    "models.py CompactKlineData/ExFactorEntry/MarketDepth/Quote/InstrumentExt/Period"
+  ],
+  "not_executed": [
+    "文章Python和Shell",
+    "人工样例断言",
+    "SDK联网行情",
+    "backtrader策略或pandas回测",
+    "消息通知、cron和schedule样例"
+  ],
+  "not_verified": [
+    "当前价格/套餐/免费额度/账户权限",
+    "真实分钟覆盖及服务端时间端点语义",
+    "快照延迟SLA和市场完整覆盖",
+    "各端点所有市场量额单位",
+    "真实成交或策略表现"
+  ],
+  "article_code_executed": false
+}

@@ -1,0 +1,20 @@
+{
+  "resolved": true,
+  "events": [
+    {
+      "error": "title-abstract: missing technical coverage and boundary review",
+      "cause": "两份步长稿coverage.problem少于8字符",
+      "resolution": "扩充具体覆盖描述，未改门槛"
+    },
+    {
+      "error": "2026-12-18_1300_A_csdn: title-abstract article needs a visible scope boundary",
+      "resolution": "明确摘要不代表正确性/完整性/分发许可，逐篇核对适用边界"
+    },
+    {
+      "error": "2026-12-18_1500_A_tencent-cloud: editorial or obsolete product text remains",
+      "resolution": "将盘口代码注释中的采集改为采样，保留采样逻辑"
+    }
+  ],
+  "final_content_gate": "passed",
+  "gate_code_changed": false
+}

@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-18",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70",
+        "tencent-cloud": "腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b",
+        "tencent-cloud": "腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa",
+        "tencent-cloud": "腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d",
+        "tencent-cloud": "腾讯云:7f7d1ecbe02672d3e4947892bedc59bac0cc8e3a787b426800e4b7de92134ed6"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
+        "tencent-cloud": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
+        "tencent-cloud": "腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
+        "tencent-cloud": "腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355",
+        "tencent-cloud": "腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-18_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70",
+      "source_row": 200,
+      "source_sheet": "Sheet2",
+      "source_title": "同一批日线下周重跑结果变了：怎样为 Python 研究冻结样本？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-200",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 200
+    },
+    {
+      "article_id": "2026-12-18_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db",
+      "source_row": 154,
+      "source_sheet": "腾讯云",
+      "source_title": "我用 Python 自动生成每日复盘报告，每天收盘后 3 分钟出结果"
+    },
+    {
+      "article_id": "2026-12-18_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70",
+      "source_row": 200,
+      "source_sheet": "Sheet2",
+      "source_title": "同一批日线下周重跑结果变了：怎样为 Python 研究冻结样本？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-200",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 200
+    },
+    {
+      "article_id": "2026-12-18_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b",
+      "source_row": 201,
+      "source_sheet": "Sheet2",
+      "source_title": "DataFrame 看起来能用，为什么 pandas 合并时行情变成两倍行数？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-201",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 201
+    },
+    {
+      "article_id": "2026-12-18_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730",
+      "source_row": 155,
+      "source_sheet": "腾讯云",
+      "source_title": "用 Python 做多因子选股：从单一指标到因子打分体系"
+    },
+    {
+      "article_id": "2026-12-18_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b",
+      "source_row": 201,
+      "source_sheet": "Sheet2",
+      "source_title": "DataFrame 看起来能用，为什么 pandas 合并时行情变成两倍行数？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-201",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 201
+    },
+    {
+      "article_id": "2026-12-18_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa",
+      "source_row": 202,
+      "source_sheet": "Sheet2",
+      "source_title": "股票拆分前后成交量怎么比较？先把价格口径与数量口径分开",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-202",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 202
+    },
+    {
+      "article_id": "2026-12-18_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417",
+      "source_row": 156,
+      "source_sheet": "腾讯云",
+      "source_title": "用 Python + backtrader 做专业级策略回测"
+    },
+    {
+      "article_id": "2026-12-18_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa",
+      "source_row": 202,
+      "source_sheet": "Sheet2",
+      "source_title": "股票拆分前后成交量怎么比较？先把价格口径与数量口径分开",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-202",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 202
+    },
+    {
+      "article_id": "2026-12-18_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d",
+      "source_row": 203,
+      "source_sheet": "Sheet2",
+      "source_title": "没有逐笔成交，怎样用 5 分钟 OHLC 给止盈止损回测画出上下界？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-203",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 203
+    },
+    {
+      "article_id": "2026-12-18_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:7f7d1ecbe02672d3e4947892bedc59bac0cc8e3a787b426800e4b7de92134ed6",
+      "source_row": 157,
+      "source_sheet": "腾讯云",
+      "source_title": "用 Python 做日内分时分析：VWAP、量价分布与盘中节奏"
+    },
+    {
+      "article_id": "2026-12-18_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
+      "source_row": 204,
+      "source_sheet": "Sheet2",
+      "source_title": "下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-204",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 204
+    },
+    {
+      "article_id": "2026-12-18_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825",
+      "source_row": 158,
+      "source_sheet": "腾讯云",
+      "source_title": "使用 Python 获取A股五档盘口数据分析流动性与主力行为"
+    },
+    {
+      "article_id": "2026-12-18_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
+      "source_row": 204,
+      "source_sheet": "Sheet2",
+      "source_title": "下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-204",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 204
+    },
+    {
+      "article_id": "2026-12-18_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
+      "source_row": 205,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-205",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 205
+    },
+    {
+      "article_id": "2026-12-18_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d",
+      "source_row": 159,
+      "source_sheet": "腾讯云",
+      "source_title": "一套代码跑遍 A 股、美股、港股：Python 跨市场量化实战"
+    },
+    {
+      "article_id": "2026-12-18_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
+      "source_row": 205,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-205",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 205
+    },
+    {
+      "article_id": "2026-12-18_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
+      "source_row": 206,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-206",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 206
+    },
+    {
+      "article_id": "2026-12-18_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3",
+      "source_row": 160,
+      "source_sheet": "腾讯云",
+      "source_title": "用 Python 做 A 股全市场扫描选股：从 5000+ 只股票中筛出值得关注的标的"
+    },
+    {
+      "article_id": "2026-12-18_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
+      "source_row": 206,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-206",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 206
+    },
+    {
+      "article_id": "2026-12-18_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355",
+      "source_row": 207,
+      "source_sheet": "Sheet2",
+      "source_title": "全市场行情 API 返回的行情不是同一时刻，怎样验收一次盘中横截面？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-207",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 207
+    },
+    {
+      "article_id": "2026-12-18_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e",
+      "source_row": 161,
+      "source_sheet": "腾讯云",
+      "source_title": "ETF 轮动策略：普通人也能理解的多资产量化入门"
+    }
+  ]
+}

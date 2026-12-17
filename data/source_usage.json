@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:25:18.264501+00:00",
+  "updated_at": "2026-12-17T21:28:03.096411+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -2869,11 +2869,21 @@
       "title": "我用 Python 自动生成每日复盘报告，每天收盘后 3 分钟出结果",
       "source_key": "腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db",
       "source_body_sha256": "0b7a11eab1f04f70d0b9a45a1724bd9ffd5702ed406aa48d1f1c1b55856a99ec",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2881,11 +2891,21 @@
       "title": "用 Python 做多因子选股：从单一指标到因子打分体系",
       "source_key": "腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730",
       "source_body_sha256": "896b7d3de6bbca7a83a5c76a06ce2f74da1898567c89fe05ddfb4e529251ce04",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2893,11 +2913,21 @@
       "title": "用 Python + backtrader 做专业级策略回测",
       "source_key": "腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417",
       "source_body_sha256": "bf47b1e5b47fe4625af26f1fe04ed48f0744b773747f8808b38c303e9b968ee6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2905,11 +2935,21 @@
       "title": "用 Python 做日内分时分析：VWAP、量价分布与盘中节奏",
       "source_key": "腾讯云:7f7d1ecbe02672d3e4947892bedc59bac0cc8e3a787b426800e4b7de92134ed6",
       "source_body_sha256": "7ccc73f5579165b3b2519e01f75dc51bc1ab8e4e696cb8392c56cd187228eb25",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2917,11 +2957,21 @@
       "title": "使用 Python 获取A股五档盘口数据分析流动性与主力行为",
       "source_key": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825",
       "source_body_sha256": "698f2ec6ffdc5965bb42abf71c197dd572ebea2eff3235ef133e2ba018163a3e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2929,11 +2979,21 @@
       "title": "一套代码跑遍 A 股、美股、港股：Python 跨市场量化实战",
       "source_key": "腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d",
       "source_body_sha256": "2826cad55dbbc568e5de0c69af223524f21406af0570347224cbef64a5e5f83c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2941,11 +3001,21 @@
       "title": "用 Python 做 A 股全市场扫描选股：从 5000+ 只股票中筛出值得关注的标的",
       "source_key": "腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3",
       "source_body_sha256": "f723a501c722e05aedef5cd6ffa245b9aacdc593cb1fb7a9ba9130e17b23a30a",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -2953,11 +3023,21 @@
       "title": "ETF 轮动策略：普通人也能理解的多资产量化入门",
       "source_key": "腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e",
       "source_body_sha256": "3ee9285cc98ccc16c5f4315a66ba6e5e94e9ac5966af55f390999cbc987b4b6e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3232,11 +3312,13 @@
       "row": 179,
       "title": "同一批日线下周重跑结果变了：怎样为 Python 研究冻结样本？",
       "source_key": "腾讯云:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7d0f408b2f35b93bcaf1498d89c5a09f7aabb9905618d59f017d06822323c60e",
@@ -3250,11 +3332,13 @@
       "row": 180,
       "title": "DataFrame 看起来能用，为什么 pandas 合并时行情变成两倍行数？",
       "source_key": "腾讯云:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "1661edb22569a50ad46e079022be01f5c6c1f270332e995235d32d382c3a6a74",
@@ -3268,11 +3352,13 @@
       "row": 181,
       "title": "股票拆分前后成交量怎么比较？先把价格口径与数量口径分开",
       "source_key": "腾讯云:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "aaee2f53d51850a140278d79ff5b0cc41d33a87375db4ba639d18cfef7874fcc",
@@ -3286,11 +3372,13 @@
       "row": 182,
       "title": "没有逐笔成交，怎样用 5 分钟 OHLC 给止盈止损回测画出上下界？",
       "source_key": "腾讯云:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "58229e6785876c882b01c7e53aac0d22946eefa759e451d191651523bc192702",
@@ -3304,11 +3392,13 @@
       "row": 183,
       "title": "下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？",
       "source_key": "腾讯云:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "27990ac8144625a5a89183e30336860006ff80b7f7364ddc7397e7866c6cee1e",
@@ -3322,11 +3412,13 @@
       "row": 184,
       "title": "五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？",
       "source_key": "腾讯云:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "8c0ebee38da0b3db904d4209e00825b09744d583e01bc03c6da909bfd5fd9817",
@@ -3340,11 +3432,13 @@
       "row": 185,
       "title": "五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距",
       "source_key": "腾讯云:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "19464068789da72d68f45d8ac192ff3c845ecfbf3b9ed43ff23e372cb1f02a56",
@@ -3358,11 +3452,13 @@
       "row": 186,
       "title": "全市场行情 API 返回的行情不是同一时刻，怎样验收一次盘中横截面？",
       "source_key": "腾讯云:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2b5f98dce7e08289fad49da28d4182b37cf02f1c9e1983fe8f4f22e4f1356ba8",
@@ -8813,11 +8909,28 @@
       "row": 200,
       "title": "同一批日线下周重跑结果变了：怎样为 Python 研究冻结样本？",
       "source_key": "Sheet2:writing-idea:84f9453cfa1df456f6ba52c237b0a97e323421ab6354ba55c6fa1e2aca15cc70",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-18_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7d0f408b2f35b93bcaf1498d89c5a09f7aabb9905618d59f017d06822323c60e",
@@ -8831,11 +8944,28 @@
       "row": 201,
       "title": "DataFrame 看起来能用，为什么 pandas 合并时行情变成两倍行数？",
       "source_key": "Sheet2:writing-idea:a4f71a6c1e6108c75f1262ca282c92780bbd13c1601bf5069104baa595d4f47b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-18_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "1661edb22569a50ad46e079022be01f5c6c1f270332e995235d32d382c3a6a74",
@@ -8849,11 +8979,28 @@
       "row": 202,
       "title": "股票拆分前后成交量怎么比较？先把价格口径与数量口径分开",
       "source_key": "Sheet2:writing-idea:892fb9695dc350373973b29b1d460ab1109868bc06f0f2b8154b434228d294fa",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-18_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "aaee2f53d51850a140278d79ff5b0cc41d33a87375db4ba639d18cfef7874fcc",
@@ -8867,11 +9014,21 @@
       "row": 203,
       "title": "没有逐笔成交，怎样用 5 分钟 OHLC 给止盈止损回测画出上下界？",
       "source_key": "Sheet2:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "58229e6785876c882b01c7e53aac0d22946eefa759e451d191651523bc192702",
@@ -8885,11 +9042,28 @@
       "row": 204,
       "title": "下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？",
       "source_key": "Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-18_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "27990ac8144625a5a89183e30336860006ff80b7f7364ddc7397e7866c6cee1e",
@@ -8903,11 +9077,28 @@
       "row": 205,
       "title": "五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？",
       "source_key": "Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-18_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "8c0ebee38da0b3db904d4209e00825b09744d583e01bc03c6da909bfd5fd9817",
@@ -8921,11 +9112,28 @@
       "row": 206,
       "title": "五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距",
       "source_key": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-18_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "19464068789da72d68f45d8ac192ff3c845ecfbf3b9ed43ff23e372cb1f02a56",
@@ -8939,11 +9147,21 @@
       "row": 207,
       "title": "全市场行情 API 返回的行情不是同一时刻，怎样验收一次盘中横截面？",
       "source_key": "Sheet2:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-18_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-18",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2b5f98dce7e08289fad49da28d4182b37cf02f1c9e1983fe8f4f22e4f1356ba8",
