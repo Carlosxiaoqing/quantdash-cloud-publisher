@@ -1,11 +1,9 @@
-# 2026-12-17当前状态：13:00已执行并回查
+# 2026-12-17当前状态：两轮发布均已回查
 
-午间真实状态：{"published": 7, "account_paused": 1, "unknown": 3}；预检通过10，原生最终按钮标记10。逐篇ID/平台/账号/哈希/状态/链接/真实错误看PUBLICATION-RESULT-1300.md、publication-result-1300.json和final-receipts。原生/本地预检提交收据与只读查询另存，stored_receipt没有当作公开证据。已处理、失败、未知只查询不重投；审核驳回不重投。
+2026-12-17两轮已处理并独立回查。下午真实状态{"unknown": 4, "published": 6, "account_paused": 1}，最终按钮标记10篇；全天{"published": 13, "account_paused": 2, "unknown": 7}，最终按钮标记20篇。逐篇文章ID/平台/账号/哈希/实际状态/链接/真实错误见PUBLICATION-RESULT.md、分轮报告、publication-result.json及final-receipts。午间报告与原收据逐字节保留；下文“15:00尚未处理/仅生成”是历史时点，不能覆盖当前结果。
 
-15:00尚未处理：使用当天另一组独立11篇，知乎A继续暂停，实际最多10账号。不能补发本轮未决稿或借暂停恢复凑数。全部掘金/知乎D禁用，production_enabled=false与原日程及精确授权未改。
+已处理、creating_draft/committing、失败和未知只允许查询，不重复创建或点发布，审核驳回不重投。知乎A两篇持续暂停，无平台草稿/预检/提交，须用户确认恢复；掘金全部及知乎D禁用，不凑数转投。
 
-22篇完整稿、来源/内容/质量验收哈希不变；生成时平台动作0是12:15归档时点，不能覆盖当前发布结果。102段Python/4段Shell静态检查与127项测试属于生成检查，文章代码未联网或回测实测。原Excel、历史最终收据和配置在本轮前后字节不变。
+完整22篇、16来源、内容验收哈希、原Excel及历史最终收据和配置不变。严格Tailscale CONNECT proxy:8088、公钥/HostKeyAlias校验，密钥隐藏；腾讯云沿用已部署新版Markdown适配器，模块前后哈希一致，本轮没有修改或部署服务器代码。production_enabled=false，原每日日程与精确授权不变，无DOT、旧生成器、嵌套模型CLI或付费模型API。
 
-严格公钥/HostKeyAlias的Tailscale CONNECT验收成功，平台锁空闲后依次操作；腾讯云已部署新版Markdown模块前后哈希相同，本次未修改或部署适配器。密钥隐藏，无DOT、旧生成器、付费模型API或新日程。
-
-台账继续更新已用状态，当前可选记录腾讯云109、Sheet2 93，跨表唯一110题；已生成/失败/未知仍已用。生成详情GENERATION-RESULT.md；下午任务先恢复本文件、真实收据及原22篇，不能用旧生成阶段0提交说明覆盖实际进度。
+102段Python/4段Shell静态检查、127项测试属于生成验收，正文代码未联网或回测实测。素材台账继续更新，已占用/已生成/失败/未知均已用；可选记录腾讯云109、Sheet2 93，跨表唯一110题。生成详情见GENERATION-RESULT.md。

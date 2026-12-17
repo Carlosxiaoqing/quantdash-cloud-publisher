@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-17_1500_B_tencent-cloud",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "市场温度计怎么计算：广度、成交额与有效样本的完整报告",
+  "source_key": "腾讯云:5c7d88cb45bda6bc7e26a4edb23a80d7aa48d82fdf34d4fd37efdef3a9166894",
+  "source_row": 151,
+  "source_sheet": "腾讯云",
+  "content_sha256": "eaf8cf57090d26b245c2ce16b9af40fe37571c448650b04bce2414ce96eca9fc",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2813802",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364924",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-17T07:22:41.723676+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261217070826-71554a77.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "364924",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364924",
+      "public_url": "https://cloud.tencent.com/developer/article/2813802",
+      "final_button_clicked": true,
+      "sha256": "c089ff5567b3faef324c77b7cb1cd733b344d0df665e5aad82bee001dccb38df",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_b/artifacts/pending/tencent-cloud-20261217070826-71554a77.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1500_B_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2813802",
+      "public_url": "https://cloud.tencent.com/developer/article/2813802",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261217070826-71554a77.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write-new; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261217T071619Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_b",
+    "revision_id": null,
+    "checked_at": "2026-12-17T07:16:29.089311+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1500_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-17T07:22:41.723676+00:00",
+    "remote_id": "364924",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364924",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2813802",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "364924",
+      "public_url": "https://cloud.tencent.com/developer/article/2813802",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261217070826-71554a77.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2813802",
+      "remote_id": "2813802",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

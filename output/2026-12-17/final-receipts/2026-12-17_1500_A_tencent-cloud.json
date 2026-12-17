@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-17_1500_A_tencent-cloud",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "跨市场相关性怎么对齐：收益、交易日、隔夜可得时刻与完整报告",
+  "source_key": "腾讯云:ac65078ec52a8d75ee36263475463279f8253809974ef6cfbe572a4969a777ab",
+  "source_row": 150,
+  "source_sheet": "腾讯云",
+  "content_sha256": "925bc76c942172c68e54757199c8fdb4228d9c4f730fbc0dd75b330ddc7624a7",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2813798",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364923",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-17T07:21:55.372903+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261217070717-bbff8ccd.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "364923",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364923",
+      "public_url": "https://cloud.tencent.com/developer/article/2813798",
+      "final_button_clicked": true,
+      "sha256": "2834f35f7d09a98588777c935171409344056c7438522527a2b4749ff9497081",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a/artifacts/pending/tencent-cloud-20261217070717-bbff8ccd.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1500_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2813798",
+      "public_url": "https://cloud.tencent.com/developer/article/2813798",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261217070717-bbff8ccd.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-17T07:14:34.025634+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1500_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-17T07:21:55.372903+00:00",
+    "remote_id": "364923",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364923",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2813798",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "364923",
+      "public_url": "https://cloud.tencent.com/developer/article/2813798",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261217070717-bbff8ccd.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2813798",
+      "remote_id": "2813798",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

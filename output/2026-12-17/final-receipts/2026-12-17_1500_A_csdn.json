@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-17_1500_A_csdn",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "日线任务中途切源：先验拼接边界，再提交带来源戳的新版本",
+  "source_key": "Sheet2:writing-idea:6859a4bb1a446a754bd61d55ab95037929ca466b02cbf48a4e066cf87175cbf5",
+  "source_row": 196,
+  "source_sheet": "Sheet2",
+  "content_sha256": "b06f128e5e8a6f386962497ed4c91723dcdd3b8921e1ee3199d443247f39c884",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+  "edit_url": "https://editor.csdn.net/md?articleId=172625249",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-17T07:21:18.352886+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/csdn_a/artifacts/remote-drafts/csdn-20261217070629-16be3040.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172625249",
+      "edit_url": "https://editor.csdn.net/md?articleId=172625249",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+      "final_button_clicked": true,
+      "sha256": "2c8d57213648ec8239b0dc68afbbe4a44dcae4c404e2141b7fe31fc964b7504f",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/csdn_a/artifacts/pending/csdn-20261217070629-16be3040.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1500_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172625249",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/csdn_a/artifacts/remote-drafts/csdn-20261217070629-16be3040.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-17T07:14:02.248597+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-17T07:21:18.352886+00:00",
+    "remote_id": "172625249",
+    "edit_url": "https://editor.csdn.net/md?articleId=172625249",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172625249",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/csdn_a/artifacts/remote-drafts/csdn-20261217070629-16be3040.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-17_1500_A_csdn",
+      "account_id": "csdn_a",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+      "checked_at": "2026-12-17T07:25:09.476652+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/weixin_45515140/article/details/172625249",
+      "expected_title": "日线任务中途切源：先验拼接边界，再提交带来源戳的新版本",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "3f83bfaceaddc5e37c59420f63cd074ad808c781a88ff4ed0e9849bc8e80a170",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"bt(202)\", 200); function bt(XB) {var qo, mo=\"\", no=\"\", oo = [0x9d,0x2d,0x0a,0x96,0x9d,0x49,0x56,0x61,0x2f,0x76,0xe7,0xa1,0x2e,0xbb,0x45,0x67,0xf1,0xff,0x0b,0x04,0x89,0x05,0x53,0x9a,0xe1,0x48,0x90,0x15,0xa6,0xb0,0xc3,0x0f,0x9b,0xe8,0xf3,0xa4,0xb0,0x75,0x81,0x4f,0x64,0xf0,0xfb,0xf4,0xa9,0xce,0x47,0x3e,0x35,0xc1,0x10,0x9c,0x92,0x89,0x41,0x34,0x3f,0xcb,0xd7,0xe3,0x48,0xff,0x36,0x30,0x27,0x9c,0x65,0x60,0xd8,0x4d,0x22,0xae,0x66,0x9e,0x9b,0x71,0xe9,0xe1,0xad,0xb9,0x12,0x0f,0x46,0x40,0x38,0x30,0x67,0x64,0x5a,0x27,0xed,0xf9,0x72,0x6f,0x28,0x09,0x81,0x4d,0x88,0x54,0xc3,0x7b,0xc6,0x3e,0x89,0xf0,0xa5,0xdf,0x57,0x54,0x51,0x49,0xc4,0xba,0x32,0x16,0x4d,0x47,0x3d,0x38,0xdb,0x14,0x0a,0x84,0xc0,0x8e,0x99,0xe3,0x2c,0x36,0x88,0x4d,0x5c,0xe4,0xd9,0xe6,0x36,0x84,0x8b,0xc8,0xed,0x2a,0x22,0x99,0x96,0x40,0x93,0x9e,0x2b,0x28,0x61,0x1a,0xd1,0x0e,0x46,0x4f,0x45,0xff,0xb8,0xaf,0xeb,0xa2,0xda,0xd4,0x0d,0x07,0x9a,0xaf,0xfe,0x75,0x5a,0x96,0xe1,0x6f,0x7c,0xd8,0xe4,0xee,0xbc,0xb1,0xe5,0xa3,0x"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}
