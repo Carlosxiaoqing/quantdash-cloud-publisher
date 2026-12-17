@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-17_1500_A_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "364923",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364923",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "保留六标的批量日线、相关矩阵、滞后探索、滚动相关及涨跌条件统计，修正先裁价格再求收益和按行shift冒充隔夜的问题，提供明确会话可得时刻配对。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261217070717-bbff8ccd-tencent-cloud-publish-preflight-20261217T070731Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261217070717-bbff8ccd.json",
+    "sha256": "2834f35f7d09a98588777c935171409344056c7438522527a2b4749ff9497081",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/15-00/tencent_a",
+  "revision_id": null,
+  "checked_at": "2026-12-17T07:07:31.915361+00:00"
+}
