@@ -1,3 +1,11 @@
+## 量研台体验入口
+
+全文及标题加思路两种输入都执行。只用标题和 I 列文章思路也必须能说明具体 QuantDash 接口、字段及适用边界。保留原有技术参考，在每篇正文末尾「参考」最后单独追加一行，例如：
+
+- [量研台在线练习，打开模板后可运行 Python](https://lab.quantdash.net/?template=average&utm_source=csdn)
+
+按正文替换 template，均线 average、成交量 volume、回撤 drawdown、收益 returns、策略 strategy、Excel export、接口测试 api。没有直接对应的场景用 api 并将文案改为「量研台在线调试，真实查询需个人 Key」。按实际平台将 utm_source 设为 csdn、zhihu、tencent 或 juejin。仅用这一个体验入口，不含代码、用户标识或密钥，不声称模板复现了文章全部步骤。该入口独立于 1–2 条真实技术证据，不得代替证据；发布前核对域名确实已上线，未验收时暂不附链接并在内部报告中标记。历史稿、停用平台及授权边界不变。
+
 # 固定写作与验收标准：full-source-r1
 
 ## 2026-12-16最新输入：标题＋文章思路

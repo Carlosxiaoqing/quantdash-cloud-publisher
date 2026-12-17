@@ -268,81 +268,81 @@
 腾讯云,268,让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？,未使用,是,,,,,,腾讯云:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77
 腾讯云,269,股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？,未使用,是,,,,,,腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e
 腾讯云,270,你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？,未使用,是,,,,,,腾讯云:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e
-腾讯云,271,日线同步中途崩溃，怎样从最后一个成功批次继续？,未使用,是,,,,,,腾讯云:writing-idea:437cf35048b8ee1ba00875e4d06a3437eaaf4e184d8909bdde3bde2dd6a3ca27
-腾讯云,272,云函数跑行情下载，何时需要拆成队列任务？,未使用,是,,,,,,腾讯云:writing-idea:64cc2f1fda2478c773f25b8e250b5b8eeefe0475dda5e9709b9e2a692077a6f7
-腾讯云,273,本地股票 MCP 为什么不需要公网服务器？用一个只读快照工具讲明白,未使用,是,,,,,,腾讯云:writing-idea:7c4e58abd6f57786435f5e63cda997740a15f98f2445e84e0eeb1306643a5e9e
-腾讯云,274,同一条价格提醒要发到飞书和企业微信，怎样只重试失败的渠道？,未使用,是,,,,,,腾讯云:writing-idea:ab9100eae5fed4b5f26b5311b7a106fed118625106f7f3fb166cffad4572c706
-腾讯云,275,Cloudflare Pages 上的量化实验室，Python 到底运行在哪里？,未使用,是,,,,,,腾讯云:writing-idea:3a9360e858dbe60a096aff1b3c842bdc3536cc76ed937b8a1a40a055123c08cc
-腾讯云,276,行情 API 响应是 200，业务层为什么仍应单独判定成功？,未使用,是,,,,,,腾讯云:writing-idea:4b972b233f432412518deeb78b14ca33811dda7062973d7cc9b52fb5d238e7c4
-腾讯云,277,同一股票代码被多个研究项目引用，如何做可追溯的标的维表？,未使用,是,,,,,,腾讯云:writing-idea:465aef7aa6b15e3a82e34fdd8fc29a9387b1401b7929978d1ab33fa15af28264
-腾讯云,278,估算行情接口成本，为什么不能只数 Python 函数调用次数？,未使用,是,,,,,,腾讯云:writing-idea:58fb85dd626a956e3ec986c7acf69c57f66f1ed7a4a5403c1b459a2e2f8f72e1
-腾讯云,279,行情定时任务遇到两台机器同时抢跑，怎样避免重复写入？,未使用,是,,,,,,腾讯云:writing-idea:723e56e6a841577fe0608651772661005fc9f88c377c861368169f00a2b334b3
-腾讯云,280,MCP 工具在终端正常，接入客户端后为什么第一条消息就解析失败？,未使用,是,,,,,,腾讯云:writing-idea:5fcec25239214284e90079c0975eb3d697aec6c54b5f36a9849b4de3095ce938
-腾讯云,281,如何把盘中报警风暴合并成一条可核查的摘要？,未使用,是,,,,,,腾讯云:writing-idea:03063871834ade3857923065fd0f611ac14c760a504b7ad2f965f2568c821a56
-腾讯云,282,网页行情每秒刷新一次，如何证明慢请求没有越积越多？,未使用,是,,,,,,腾讯云:writing-idea:23f18bb83d30eaca191ffd6672854b6219f6453ae08cd7ec69871834c914f52c
-腾讯云,283,同一秒有二十个页面查同一只股票，如何只发起一次上游读取？,未使用,是,,,,,,腾讯云:writing-idea:519c80bafdef9e872640d723c25d301b8fddbe51dc2ccc9f9af2873ec11c0038
-腾讯云,284,历史日线有两份不同结果，怎么同时保留当时所见和最新修订？,未使用,是,,,,,,腾讯云:writing-idea:c12b68addf17b3ee8b9185828155cb02adbb7b06dab068d5e8c9f7feb61dbf59
-腾讯云,285,行情 API 的平均延迟与 P95 差多少才会影响盘中任务？,未使用,是,,,,,,腾讯云:writing-idea:7bfc6c2e501ec858b4bb4716083ba6506a67baa870f4bee3788eea7e6847f303
-腾讯云,286,多个行情任务同时启动，怎样把配额分给交互查询与后台补数？,未使用,是,,,,,,腾讯云:writing-idea:cca52081b962e10455a377015cfcd186e8714f58eea72bb2f13e110516334f64
-腾讯云,287,股票 MCP 应该拆成几个工具？从查报价和查历史的参数冲突谈起,未使用,是,,,,,,腾讯云:writing-idea:ff632cbc80322e26f962c8245dccc1d149fbcb092a080abcb0746bda2e317278
-腾讯云,288,行情监控重启后如何恢复冷却时间？给开源提醒工具设计一个本地状态表,未使用,是,,,,,,腾讯云:writing-idea:ffd701b961e728213d41227dfc785c68cb41df99f0929c2353b38f3b9cd3b16d
-腾讯云,289,量化教学网页如何让旧图表请求不会覆盖刚切换的新股票？,未使用,是,,,,,,腾讯云:writing-idea:71c351b2aa3a67d3e9b5c791bd28340e3db558560392108325a0f84610adbe7a
-腾讯云,290,如何让行情接口在上游故障时明确显示最后一次成功数据？,未使用,是,,,,,,腾讯云:writing-idea:38e59611d85fcec33b083b736a90abfdea336a7df105313514013411d84e8de6
-腾讯云,291,如何给每天生成的股票研究报告附上机器可读的数据清单？,未使用,是,,,,,,腾讯云:writing-idea:25bb2c621ebe0266a1ff36100188c07890984cba4271c31fca7c953aa6b1b6dc
-腾讯云,292,HTTP 长连接对股票轮询是否有帮助？设计一组可重复的对照测试,未使用,是,,,,,,腾讯云:writing-idea:ad5244e787b99c6174d1d50382fe2fc6ea85671ea1e3445efda1d5fc4a5baa50
-腾讯云,293,怎样让一批行情迟到的分区不拖住所有研究任务？,未使用,是,,,,,,腾讯云:writing-idea:ed1bf3cef3a79ec7209eb18ae95a522de17f13e8e3440fccb73849f09dda9d71
-腾讯云,294,为何开发机能查行情，放进容器就提示证书错误？,未使用,是,,,,,,腾讯云:writing-idea:42d34a7586c4d81d09bd87227d2d9854960bb1d4f337ec03cd4ec5d0363bf2f2
-腾讯云,295,监控程序一直显示在线，怎样发现它其实没完成过一轮扫描？,未使用,是,,,,,,腾讯云:writing-idea:becd9c1f820c2944c678700e393744e9191d4f8a865d5023324c76023f45bc49
-腾讯云,296,如何给浏览器版 pandas 配置缓存，让更新后不混用新旧运行包？,未使用,是,,,,,,腾讯云:writing-idea:eeb68d96fd31edec8968ff4bd40b57da1506009e73ebf9d55c6ffe1ef0a31aea
-腾讯云,297,股票 API 里价格到底要用 Decimal 还是 float？,未使用,是,,,,,,腾讯云:writing-idea:5a18e2b3ecef0896dc56453b7ec0dc0e804545c35d686be58b970167ef180d9b
-腾讯云,298,团队共用行情数据目录，怎样清理过期文件又不删掉回测依赖？,未使用,是,,,,,,腾讯云:writing-idea:a176344bbcb90d83a5125b4fadd610b35843830b7cd4202ba50f982ffb3c82d3
-腾讯云,299,按股票分批还是按日期分段？用失败重做成本选择日线下载粒度,未使用,是,,,,,,腾讯云:writing-idea:11ad1016265a7f1aea6a039dca5fc2d639b26b593be5cac73f23f127671fa882
-腾讯云,300,把股票日线放进对象存储，小文件太多怎么合并才不影响读者？,未使用,是,,,,,,腾讯云:writing-idea:2823de57a75cca1262af2fdbaabab44655f399928887f352ca072008059d28d7
-腾讯云,301,生产环境更换行情 API Key，如何验证所有定时任务已经切换？,未使用,是,,,,,,腾讯云:writing-idea:a87848e492bff4764441162376fa316ca344673ead65e78ce0db21749edc916b
-腾讯云,302,AI 一次要求下载上千只股票，MCP 怎样在发请求前提示成本？,未使用,是,,,,,,腾讯云:writing-idea:01eebdf7764e80c41f7cabd06920fd2f75ab1880421acf73b7e14b0bf43bbecc
-腾讯云,303,在线 Python 编辑器允许用户粘贴代码，行情密钥应该默认传进去吗？,未使用,是,,,,,,腾讯云:writing-idea:c0f7b5f08f8bbfd1684ca2c470168e15ed70317b8a6bca4723f00933c93fc0b6
-腾讯云,304,为多市场行情写 TypeScript 客户端，如何避免把秒时间戳传给毫秒参数？,未使用,是,,,,,,腾讯云:writing-idea:c4034242f4983c6a2d8aeb60631166cca9a9be2fcd6331d40943a9e1a711460e
-腾讯云,305,一批股票的数据质量检查失败，应该隔离行、标的还是整批？,未使用,是,,,,,,腾讯云:writing-idea:214f01f7256c402c02bb82a112400eaddcd9864adfda030d8d5113d59ed57c5a
-腾讯云,306,自建行情服务要不要引入 Redis？从两个并发读者开始测,未使用,是,,,,,,腾讯云:writing-idea:0fe408dee04b2b7e15912378e0e33bf372a747912398ed26536c0e2a748e4821
-腾讯云,307,行情批处理跑得越来越占内存，怎么定位是下载、拼表还是导出？,未使用,是,,,,,,腾讯云:writing-idea:b69c19719c72f0e3b3eb58b7e630a369e6145d922533e66dd65c8be8f5eadb5d
-腾讯云,308,如何用最小成本判断行情接口、出口网络还是应用本身出了问题？,未使用,是,,,,,,腾讯云:writing-idea:edb11027566252acfa2e0ef51714554b177d5e2f183e9be64c150b98c5db5117
-腾讯云,309,股票工具调用被用户中止，后台批量任务还在继续怎么办？,未使用,是,,,,,,腾讯云:writing-idea:765ba1023011a061f6039918806234257c50b4898242e0328d60f961ce475138
-腾讯云,310,行情服务做 Prometheus 指标，为什么不宜把每只股票都当标签？,未使用,是,,,,,,腾讯云:writing-idea:8e15aa6d82a35812f17b020f197249df814be4676206208ec6b8099a1ae4ed34
-腾讯云,311,怎样用 OpenAPI 差异检查提前发现行情接口兼容风险？,未使用,是,,,,,,腾讯云:writing-idea:c2d23c9efbff739b533bea8c7caf31dfb3b56032aadafb75010e83d2a128c6e2
-腾讯云,312,怎样为研究用行情表设计最小回归样本库？,未使用,是,,,,,,腾讯云:writing-idea:88a8bf88270adf6fc7e1195e1a0dc4e9880b6e9a631c7037761d90676e41ddeb
-腾讯云,313,行情查询返回很快，前端图表仍卡顿，如何拆开性能账单？,未使用,是,,,,,,腾讯云:writing-idea:f9fb0cbf536261cffffc416b7d1c69f5664f6d3d7ec58667408065981e19a1c7
-腾讯云,314,批量行情任务偶发慢一只，如何避免整批无限等待？,未使用,是,,,,,,腾讯云:writing-idea:f98729ac1aaca3413763fc6db33bbb9988729197f00cf3c0402d48b01fe1be8b
-腾讯云,315,把 Python 行情脚本从电脑搬到 Linux，为什么定时执行找不到文件？,未使用,是,,,,,,腾讯云:writing-idea:0bead20e2318ecb7324f0ebcb68241915e9acc37681b2b5e8b610daad7af5197
-腾讯云,316,用 JSON Schema 固定行情工具输出，怎样防止 NaN 让客户端解析失败？,未使用,是,,,,,,腾讯云:writing-idea:d768596142d9275910eee3c2ccb989d394b1e319c7160ba8b482f0d649e5befd
-腾讯云,317,如何量化一次行情提醒从取数到通知的各段延迟？,未使用,是,,,,,,腾讯云:writing-idea:534f14ecec7a643d37512bcd6956147aae8e50cbe372017b8ee18f37908f17cc
-腾讯云,318,如何在不上传 Python 代码的情况下排查浏览器量化实验失败？,未使用,是,,,,,,腾讯云:writing-idea:bcae84ee71c5a650a6cbc87106c9d513bed05d66c11a19181be856bde84a2998
-腾讯云,319,多人维护的研究数据库如何区分行情原值和本地推导字段？,未使用,是,,,,,,腾讯云:writing-idea:f1a2dd7c3f091a4a9f0d6bea8fa19dda8f268ef63397fa5eb9d9317052429405
-腾讯云,320,分钟线存储成本怎么预估？把交易时段、列类型和压缩率分开算,未使用,是,,,,,,腾讯云:writing-idea:55c835f84e3038ac7af97a5f12d204d6e16e95ec1f1206c32d0b49a7e6fc3c15
-腾讯云,321,收盘后写日线，怎样让正在查询的同事看不到半张新表？,未使用,是,,,,,,腾讯云:writing-idea:790b9507f725472035c5cd18c068c06f796e461f8927c75ab7992d0e4cf8aaa6
-腾讯云,322,跨云部署行情任务时，怎样避免备用节点平时也消耗双份额度？,未使用,是,,,,,,腾讯云:writing-idea:1bf81439d028b5b8b7df1dfc333d105daf083ea41d3187445cf6b22104cf8d3d
-腾讯云,323,怎样给 MCP 行情工具做版本升级而不让旧提示词失效？,未使用,是,,,,,,腾讯云:writing-idea:000fb2d9dff32034c54665a54b49a7ac96618c137752c508b44b82dc750f9774
-腾讯云,324,一次网络中断恢复后，积压的价格提醒还要不要补发？,未使用,是,,,,,,腾讯云:writing-idea:dae6c2cfd8801475b60de35977f55fe9bed612abeb1fe7f73dda3e885d361694
-腾讯云,325,手机浏览器上导出一万行行情，怎么判断内存花在了哪里？,未使用,是,,,,,,腾讯云:writing-idea:60bdcd036f304646fa95b84b2bc352c05b53a46d08b5618c2d1778422e4fe772
-腾讯云,326,行情下载接口如何支持前端查看进度，又不把一条连接挂到结束？,未使用,是,,,,,,腾讯云:writing-idea:7da3b91e574c8aab604f26c41eab73b39d98850ab532ba8b02bccea628d0dc5b
-腾讯云,327,做分钟线回放服务时，如何用背压避免慢客户端拖垮内存？,未使用,是,,,,,,腾讯云:writing-idea:480957898e00f1d1beb40e4764748ea7d448a3cbcb44bb4198c39c8b95a548f4
-腾讯云,328,历史行情被修订后，如何只重算受影响的滚动指标？,未使用,是,,,,,,腾讯云:writing-idea:aa2fe4f2b40b4bce60adcbd02958643d818358ec2041f851d8c9628d8a4101f9
-腾讯云,329,长期运行的行情脚本如何优雅停机，不丢最后一批结果？,未使用,是,,,,,,腾讯云:writing-idea:e66c40e6fb977384c6fc355e469a467f3f7bdbaf0a17430d3d257bec5012e96f
-腾讯云,330,本地行情 MCP 与远程 HTTP 服务如何选？先算授权和运维成本,未使用,是,,,,,,腾讯云:writing-idea:e600c2990195ef743066ff095bde4e1d8f55e4372ea9aa7da532e678aa88bf92
-腾讯云,331,如何给股票提醒系统做周末演练而不打扰真实用户？,未使用,是,,,,,,腾讯云:writing-idea:b635e92b149d55cd2803fb6da752c48fdd7bac79309a8c90589adbee5b9d2dac
-腾讯云,332,量化网站发布前如何自动检查行情 API 没有被静态页面路由接管？,未使用,是,,,,,,腾讯云:writing-idea:5186e32e55c26a527a457b60a7744b0a2345951d1cd75f73f60a35c37851b9bb
-腾讯云,333,行情服务需要把 SDK 的异常原样返回给网页吗？,未使用,是,,,,,,腾讯云:writing-idea:a98371066c9d9b681d4d05a890819426dbc6e6b5864a025cc93af90d8a387c4c
-腾讯云,334,从 SQLite 迁到 DuckDB，怎样验收行情查询语义没有漂移？,未使用,是,,,,,,腾讯云:writing-idea:784d1f344c19631f0dbc1ada9213fbaaef7ef999fba9a408704f6d563dd21f5d
-腾讯云,335,如何验证代理没有吞掉行情请求的查询参数？,未使用,是,,,,,,腾讯云:writing-idea:a4edb613e1abb32fca66c35a2c549cd6dee077cdef845d42b87aad8b8e6e4a08
-腾讯云,336,从日线生成月线，如何让月末未完结记录不混入正式报表？,未使用,是,,,,,,腾讯云:writing-idea:8a353717ba564e8a4ff4e4cd0fd35767977d2e8b3ccf132a431db5dc945de51f
-腾讯云,337,给行情 SDK 升级做一次影子验证，如何避免真实请求翻倍？,未使用,是,,,,,,腾讯云:writing-idea:a0b62460c02ac150c2c0aad2966c98e051ab71a9b44b71c29d21267da0a21713
-腾讯云,338,行情采集日志突然占满磁盘，如何决定保留哪些信息？,未使用,是,,,,,,腾讯云:writing-idea:23479b76076092d936336925945eabec4c7eebce0892de9186a80f76e7a25929
-腾讯云,339,给盘后报告加一条发布门槛，怎样避免全空数据也生成漂亮图表？,未使用,是,,,,,,腾讯云:writing-idea:42beaf1fa8cca1340edb6d29553ca01d68c3db5a823959a17ae0ac26e03aa3ba
-腾讯云,340,用 n8n 做行情研究简报，如何把行情查询与文字生成解耦？,未使用,是,,,,,,腾讯云:writing-idea:fdfe1873fd48f9706df8df1afe8b546f1f0ca299b1c21fe1bb0ca5790e81aaf2
-腾讯云,341,给股票行情 REST 客户端写测试，如何验证 429 后没有无限重试？,未使用,是,,,,,,腾讯云:writing-idea:d97c38104e4adc47b5762684ed9f5d475a2e96196e23a28a2957d0d358dfddc1
-腾讯云,342,交易日字段建立索引后查询仍然很慢，如何看懂日线库执行计划？,未使用,是,,,,,,腾讯云:writing-idea:d56cae62a1cdb7fce66d766d093892760ea39c245756fcd32a18ad7862f919fd
-腾讯云,343,如何给行情事件生成可追溯编号，避免把重复投递当成新报价？,未使用,是,,,,,,腾讯云:writing-idea:0a459b0786f3b1b3acd30e17db8a2af570fcaeb4cf0305ddce67785c51e46aa3
-腾讯云,344,研发和生产共用行情预算，怎样从调用日志算出谁消耗了容量？,未使用,是,,,,,,腾讯云:writing-idea:70c8d68fd81e07ab4fb83c9f0d15ef15772c4117121f4bb8dbdeaf83b8c400c1
-腾讯云,345,股票研究 API 上线前，如何把展示授权和下载授权分开验收？,未使用,是,,,,,,腾讯云:writing-idea:a5793c9dee5489808b74d7f4790f461869b0e017c4d0d585bee26eea62bb704a
+腾讯云,271,日线同步中途崩溃，怎样从最后一个成功批次继续？,未使用,是,,,,,,腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143
+腾讯云,272,云函数跑行情下载，何时需要拆成队列任务？,未使用,是,,,,,,腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af
+腾讯云,273,本地股票 MCP 为什么不需要公网服务器？用一个只读快照工具讲明白,未使用,是,,,,,,腾讯云:writing-idea:6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a
+腾讯云,274,同一条价格提醒要发到飞书和企业微信，怎样只重试失败的渠道？,未使用,是,,,,,,腾讯云:writing-idea:e8e86b79c95fcadeb48dd0ac9ca912865940c7f1b203e60972c9fef665a7799f
+腾讯云,275,Cloudflare Pages 上的量化实验室，Python 到底运行在哪里？,未使用,是,,,,,,腾讯云:writing-idea:f718e978b16cee79df3701973907de9396154b5a2a639087e2c8bbdc97fa3c5d
+腾讯云,276,行情 API 响应是 200，业务层为什么仍应单独判定成功？,未使用,是,,,,,,腾讯云:writing-idea:e475ca312a9b75efbc87884aeb5fbe44418e875a0a4416d36840569d11ed986d
+腾讯云,277,同一股票代码被多个研究项目引用，如何做可追溯的标的维表？,未使用,是,,,,,,腾讯云:writing-idea:dcfcbffa20a07ea2c78cf87f4118b02cb315695db0fb8726382436668a3e8664
+腾讯云,278,估算行情接口成本，为什么不能只数 Python 函数调用次数？,未使用,是,,,,,,腾讯云:writing-idea:6b8b1fdd526a098887067aac85e901421f5ac81af8b1efef31247d3f4b88464d
+腾讯云,279,行情定时任务遇到两台机器同时抢跑，怎样避免重复写入？,未使用,是,,,,,,腾讯云:writing-idea:b7462c4850b4419c6a6115f95e221bac8a71371e48989803b7204bf484baf61d
+腾讯云,280,MCP 工具在终端正常，接入客户端后为什么第一条消息就解析失败？,未使用,是,,,,,,腾讯云:writing-idea:3aa5fe6341df6d9cdb0411ad00f8e7d1f1356e9d9f505465eca9a2a17f5b8531
+腾讯云,281,如何把盘中报警风暴合并成一条可核查的摘要？,未使用,是,,,,,,腾讯云:writing-idea:d2d7ad4629dec65f2cbcf43ee41ddcdeeed2b63451ea2758744585b15f5c67a3
+腾讯云,282,网页行情每秒刷新一次，如何证明慢请求没有越积越多？,未使用,是,,,,,,腾讯云:writing-idea:c35fa4d49d9a19de5511479adf3b9fec3956eeed4d6563a52b4f0f24dfd8a5b1
+腾讯云,283,同一秒有二十个页面查同一只股票，如何只发起一次上游读取？,未使用,是,,,,,,腾讯云:writing-idea:ad427bcb338c08a7a9da6fe5da54aeece2451e5175ff84a03423ed02de98aa03
+腾讯云,284,历史日线有两份不同结果，怎么同时保留当时所见和最新修订？,未使用,是,,,,,,腾讯云:writing-idea:9d5879396ec52b9d3c13dd53115a7e19398db074eb04ec0ce90ad52f21b394f2
+腾讯云,285,行情 API 的平均延迟与 P95 差多少才会影响盘中任务？,未使用,是,,,,,,腾讯云:writing-idea:e384a1c8c2cff665214d34208862f58f624c13a494e2333a48e6198ec70beb7f
+腾讯云,286,多个行情任务同时启动，怎样把配额分给交互查询与后台补数？,未使用,是,,,,,,腾讯云:writing-idea:67e7cb6bd3bf974f536bc63676437c836d536e3030ab1ab909a45d192ee7ab51
+腾讯云,287,股票 MCP 应该拆成几个工具？从查报价和查历史的参数冲突谈起,未使用,是,,,,,,腾讯云:writing-idea:4119640a3304a9c80559ca9d700021bdd947c2bd559a92bf18a2c0f02d2ed5c1
+腾讯云,288,行情监控重启后如何恢复冷却时间？给开源提醒工具设计一个本地状态表,未使用,是,,,,,,腾讯云:writing-idea:a3a26efaf215818cd3a02434d0d72d4f5d3d241f6a01be64fe0552435a724f02
+腾讯云,289,量化教学网页如何让旧图表请求不会覆盖刚切换的新股票？,未使用,是,,,,,,腾讯云:writing-idea:1c821b71cf0671f5882b006683a9875f5d0a880290b4c5b44cd38879f5e0b22f
+腾讯云,290,如何让行情接口在上游故障时明确显示最后一次成功数据？,未使用,是,,,,,,腾讯云:writing-idea:0bdc40a2194ff5e7b2dbeaada789e4ce7929d23046bb71555cb04940b450f5ba
+腾讯云,291,如何给每天生成的股票研究报告附上机器可读的数据清单？,未使用,是,,,,,,腾讯云:writing-idea:f629cffe777e6f66a1be1889c0e2f22fe5b2f9de031a4a09ecc04f4e5d564da5
+腾讯云,292,HTTP 长连接对股票轮询是否有帮助？设计一组可重复的对照测试,未使用,是,,,,,,腾讯云:writing-idea:42d73b2ee42582795c9b58fd87332154d9e7dbf95ae686774cd8a6648541e767
+腾讯云,293,怎样让一批行情迟到的分区不拖住所有研究任务？,未使用,是,,,,,,腾讯云:writing-idea:81a7a87d866acf3efbf0c0a8595f49b186439827bd54d4630c4a15ae1eb93241
+腾讯云,294,为何开发机能查行情，放进容器就提示证书错误？,未使用,是,,,,,,腾讯云:writing-idea:83365addcc7bc5eaebbc5a977f360cf6593170aeb597a098d303a252f608f3ec
+腾讯云,295,监控程序一直显示在线，怎样发现它其实没完成过一轮扫描？,未使用,是,,,,,,腾讯云:writing-idea:7c9abac97e9b215843c7cef859699be28319a4c436c4dd9023e2ed5262405845
+腾讯云,296,如何给浏览器版 pandas 配置缓存，让更新后不混用新旧运行包？,未使用,是,,,,,,腾讯云:writing-idea:ab70b67e77b48ef12c68b858896a6ced60d3968d2830affe59f7b09e6802a16f
+腾讯云,297,股票 API 里价格到底要用 Decimal 还是 float？,未使用,是,,,,,,腾讯云:writing-idea:ed793e52a9dfa7d652776530b654327c6e3c100dea72962a6eeaf6d1421583ec
+腾讯云,298,团队共用行情数据目录，怎样清理过期文件又不删掉回测依赖？,未使用,是,,,,,,腾讯云:writing-idea:dfc3881783ae1235e02cd90012c63da0d0359513fe06b3f800c317161b341251
+腾讯云,299,按股票分批还是按日期分段？用失败重做成本选择日线下载粒度,未使用,是,,,,,,腾讯云:writing-idea:de1330cd37ae44e563b3735ee132fc7f5790be8cf31b217a60cd45e60dafcb34
+腾讯云,300,把股票日线放进对象存储，小文件太多怎么合并才不影响读者？,未使用,是,,,,,,腾讯云:writing-idea:688208d19577d96cbc0183957f9fcbb2bf2b1ccb393f60d6f1db2a12504313e7
+腾讯云,301,生产环境更换行情 API Key，如何验证所有定时任务已经切换？,未使用,是,,,,,,腾讯云:writing-idea:cf1444e51a0f2dcf38aaf53ab1d2e34a03dc34fc50917bf4dbf325bee9d9260a
+腾讯云,302,AI 一次要求下载上千只股票，MCP 怎样在发请求前提示成本？,未使用,是,,,,,,腾讯云:writing-idea:5b2c23c7d930db96b36db4b78b20f6a0f68ec71b782b2dd12d52939d2a8d870e
+腾讯云,303,在线 Python 编辑器允许用户粘贴代码，行情密钥应该默认传进去吗？,未使用,是,,,,,,腾讯云:writing-idea:c79c3175456c4fdd5bc849ee331b517b76bd020c4e8a02faa832ff168a54d58f
+腾讯云,304,为多市场行情写 TypeScript 客户端，如何避免把秒时间戳传给毫秒参数？,未使用,是,,,,,,腾讯云:writing-idea:ecc8fb98f5768872eefd43e283e3aacf6ea9c077611e7c3259a632cf46912ac7
+腾讯云,305,一批股票的数据质量检查失败，应该隔离行、标的还是整批？,未使用,是,,,,,,腾讯云:writing-idea:224f81a9b3323b1f514ed1335b1fd35a875786d053c8c79544d8a1e4cf55e183
+腾讯云,306,自建行情服务要不要引入 Redis？从两个并发读者开始测,未使用,是,,,,,,腾讯云:writing-idea:c50759fe924f9e8478ee591459314c4cd0e9df756dc33cf0240ab324c1ea5d83
+腾讯云,307,行情批处理跑得越来越占内存，怎么定位是下载、拼表还是导出？,未使用,是,,,,,,腾讯云:writing-idea:0b23d265586907fa6711130f2ab42fe0d613ed20018bff761a1bd37396cfeb15
+腾讯云,308,如何用最小成本判断行情接口、出口网络还是应用本身出了问题？,未使用,是,,,,,,腾讯云:writing-idea:6ec57a9218fd172c2b7fd34d488639d7a60960961f237424b292658c9a74ad16
+腾讯云,309,股票工具调用被用户中止，后台批量任务还在继续怎么办？,未使用,是,,,,,,腾讯云:writing-idea:d61f69a3fff965c850e61b7cb6e61454a0c46852ddeadbb4ee5d0caa81107a8b
+腾讯云,310,行情服务做 Prometheus 指标，为什么不宜把每只股票都当标签？,未使用,是,,,,,,腾讯云:writing-idea:35e7d387b43e0e63672960cef34316ec53d8a44914f7ff49f9d4bdc21bb86ac0
+腾讯云,311,怎样用 OpenAPI 差异检查提前发现行情接口兼容风险？,未使用,是,,,,,,腾讯云:writing-idea:e019ce2cfe42aa52c723104e0142af356a5b90a019cee7c75bc600d3e9b7c67d
+腾讯云,312,怎样为研究用行情表设计最小回归样本库？,未使用,是,,,,,,腾讯云:writing-idea:1b57649a068f9618ee678050fb230df3d79beb1542df2f5844540f9f57463759
+腾讯云,313,行情查询返回很快，前端图表仍卡顿，如何拆开性能账单？,未使用,是,,,,,,腾讯云:writing-idea:30290c795cc13f02d80a958dbcfffc94ecdd46e8c56257e12416ba6fb1ea9c90
+腾讯云,314,批量行情任务偶发慢一只，如何避免整批无限等待？,未使用,是,,,,,,腾讯云:writing-idea:6515b991f3ea8003afa8b94440ee444fed3ba9c9012b6cae8c49dd710e67e12b
+腾讯云,315,把 Python 行情脚本从电脑搬到 Linux，为什么定时执行找不到文件？,未使用,是,,,,,,腾讯云:writing-idea:bb82b09c7ca2032c3c3f6693945301db65d0d8cacf317aa3417614117a546158
+腾讯云,316,用 JSON Schema 固定行情工具输出，怎样防止 NaN 让客户端解析失败？,未使用,是,,,,,,腾讯云:writing-idea:7f916853b860989d460b4bad5ad811ca8b64b3a9e9e82b38031bbf1b2234216d
+腾讯云,317,如何量化一次行情提醒从取数到通知的各段延迟？,未使用,是,,,,,,腾讯云:writing-idea:df1e9ab9f39d43a0a1559437bef948e0ac4aedb4c07782dd351fd5dcbe26eaa5
+腾讯云,318,如何在不上传 Python 代码的情况下排查浏览器量化实验失败？,未使用,是,,,,,,腾讯云:writing-idea:813caa8fcd56ec5ad15a14614cd57e93f064d398d9121023be00b2e0ffc42814
+腾讯云,319,多人维护的研究数据库如何区分行情原值和本地推导字段？,未使用,是,,,,,,腾讯云:writing-idea:4916cd68f25b8066e1943fe6d2dc76517a31f7e6e7840973cdf6b67a0f2db560
+腾讯云,320,分钟线存储成本怎么预估？把交易时段、列类型和压缩率分开算,未使用,是,,,,,,腾讯云:writing-idea:724071740e7eae36c08eb6bf6797bb6826674f3814d27ceff21a980a9f7ee9fc
+腾讯云,321,收盘后写日线，怎样让正在查询的同事看不到半张新表？,未使用,是,,,,,,腾讯云:writing-idea:7a8ac8f958357eeeb2aa414911326f2b0f03761ec76a625e5698af0bf54faed8
+腾讯云,322,跨云部署行情任务时，怎样避免备用节点平时也消耗双份额度？,未使用,是,,,,,,腾讯云:writing-idea:b4799f8ac5babab2c3cfc6f837a73bf8208bcbce8556edeca4e8d26bd84fceea
+腾讯云,323,怎样给 MCP 行情工具做版本升级而不让旧提示词失效？,未使用,是,,,,,,腾讯云:writing-idea:66a45dd163f92b09ee6ba4422776c2d6a0958cd89f302a5be67bac180ef8f50a
+腾讯云,324,一次网络中断恢复后，积压的价格提醒还要不要补发？,未使用,是,,,,,,腾讯云:writing-idea:dbd92edbb151400fa1122cc325eaff0f3650e2217fb5244fa55c9ee4d7e4a170
+腾讯云,325,手机浏览器上导出一万行行情，怎么判断内存花在了哪里？,未使用,是,,,,,,腾讯云:writing-idea:ccee1b9b2a270608b3017179a9f00744c5417511841fe37a823b200d365f1d78
+腾讯云,326,行情下载接口如何支持前端查看进度，又不把一条连接挂到结束？,未使用,是,,,,,,腾讯云:writing-idea:b8b5c9b057411e68f5c9e481d68340898dc1aa945ef7c893eae2e9932877f670
+腾讯云,327,做分钟线回放服务时，如何用背压避免慢客户端拖垮内存？,未使用,是,,,,,,腾讯云:writing-idea:61e797b202d9830cc3dab99dee0ff959924b770a17877d00e019ec3df21ca59c
+腾讯云,328,历史行情被修订后，如何只重算受影响的滚动指标？,未使用,是,,,,,,腾讯云:writing-idea:27dc7b588fce140dbf7bb3ec3cc346c0cfd6e26d5dcbebdb01f67557b34ac2f3
+腾讯云,329,长期运行的行情脚本如何优雅停机，不丢最后一批结果？,未使用,是,,,,,,腾讯云:writing-idea:283f9a33142b087a91cf8f4d62c6ac3c8ed1b959331bb339b6a9780f6fd9dc93
+腾讯云,330,本地行情 MCP 与远程 HTTP 服务如何选？先算授权和运维成本,未使用,是,,,,,,腾讯云:writing-idea:886848e910d5bb5386740c3fc79799dcff52165995e7ec7a16219abcd28179c1
+腾讯云,331,如何给股票提醒系统做周末演练而不打扰真实用户？,未使用,是,,,,,,腾讯云:writing-idea:1c1df8e58c9505a7c3a45b039253311487cbf49aadf454d4ee88cb951a604f00
+腾讯云,332,量化网站发布前如何自动检查行情 API 没有被静态页面路由接管？,未使用,是,,,,,,腾讯云:writing-idea:9ca6001be78ba96aee1d0a021057eeb7c1db0f5092a4b187ae92c7014c74c484
+腾讯云,333,行情服务需要把 SDK 的异常原样返回给网页吗？,未使用,是,,,,,,腾讯云:writing-idea:afb79b39d17c3df0acd9de4905ef8daec7e701e1cbcbee51205dce33873e0f24
+腾讯云,334,从 SQLite 迁到 DuckDB，怎样验收行情查询语义没有漂移？,未使用,是,,,,,,腾讯云:writing-idea:24d6784a5d762763c19c45162f3c2a88c2c88e63ec08aaedb46efc30027bc5fa
+腾讯云,335,如何验证代理没有吞掉行情请求的查询参数？,未使用,是,,,,,,腾讯云:writing-idea:d470f1f62fe8f4f105b0aa0444d76ed705cd7d29414a40c740de9cef12058aeb
+腾讯云,336,从日线生成月线，如何让月末未完结记录不混入正式报表？,未使用,是,,,,,,腾讯云:writing-idea:46a02705459827a989ef3edbc7aff34046f84e1bbead02305215793525c780f9
+腾讯云,337,给行情 SDK 升级做一次影子验证，如何避免真实请求翻倍？,未使用,是,,,,,,腾讯云:writing-idea:937bd83bfca5093d51fc4108b8962e5af745c0775b9e4899ca715604b78bde45
+腾讯云,338,行情采集日志突然占满磁盘，如何决定保留哪些信息？,未使用,是,,,,,,腾讯云:writing-idea:6dea0ba2452ced8babd841fb06abc3acfcf57750ec1f0bbdbbad016af1edab6c
+腾讯云,339,给盘后报告加一条发布门槛，怎样避免全空数据也生成漂亮图表？,未使用,是,,,,,,腾讯云:writing-idea:436d0d911c58656240db9d86b8f74b0d9f2127cab67581e2eb9581e3b729197e
+腾讯云,340,用 n8n 做行情研究简报，如何把行情查询与文字生成解耦？,未使用,是,,,,,,腾讯云:writing-idea:aa9d05c783ffeffad76d48f76c4b04f056eced0a74d0567f96d48dfc8ed998ec
+腾讯云,341,给股票行情 REST 客户端写测试，如何验证 429 后没有无限重试？,未使用,是,,,,,,腾讯云:writing-idea:f27d7ac43019cddb283dd77ee3074c69a135094e1963e8122315ad3e29a937ef
+腾讯云,342,交易日字段建立索引后查询仍然很慢，如何看懂日线库执行计划？,未使用,是,,,,,,腾讯云:writing-idea:b53064b0dc79179a03bebfb787f6c0b25e143af5f5e4d0e6972d45608351f49f
+腾讯云,343,如何给行情事件生成可追溯编号，避免把重复投递当成新报价？,未使用,是,,,,,,腾讯云:writing-idea:469c9a53b8f622750d4538a3a7ad0e35f5933b99f6ba7dd3be56d65d3fee7b86
+腾讯云,344,研发和生产共用行情预算，怎样从调用日志算出谁消耗了容量？,未使用,是,,,,,,腾讯云:writing-idea:8cf04c4996da91f3bc1417b1a0701628409125c6e2155d5308b7734491bade53
+腾讯云,345,股票研究 API 上线前，如何把展示授权和下载授权分开验收？,未使用,是,,,,,,腾讯云:writing-idea:38efc0a7e3c2eea637fc5b3ee6d573b57037e0d30be9326a0a0c21b4824e8eae
 Sheet2,2,如何用 Python 计算涡旋指标（Vortex Indicator）判断趋势方向？,已使用,否,original_used_mark,,,,,Sheet2:802fae509020157b95f5976db5ee781dadb1cfac6fc8e0c54a698ae90c1062c4
 Sheet2,3,AlphaFeed 的时间戳是什么时区？（毫秒 UTC 换算 + 交易时段）,已使用,否,original_used_mark,,,,,Sheet2:b7b7c85199f43b0d394a2f9e8301f2e0decfe5bf375124a4d3102454f38ebeb0
 Sheet2,4,用 Docker 部署自建行情数据服务（AlphaFeed + FastAPI）,已使用,否,original_used_mark,,,,,Sheet2:bb2aa0857c02b451c3dd0fb73ac72bf3ad1d86b53884fe68dcb7cedd63dfa9a1
@@ -628,79 +628,79 @@ Sheet2,288,股票工具返回了新行情后，怎样把旧对话里的‘最后
 Sheet2,289,让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？,未使用,是,,,,,,Sheet2:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77
 Sheet2,290,股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？,未使用,是,,,,,,Sheet2:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e
 Sheet2,291,你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？,未使用,是,,,,,,Sheet2:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e
-Sheet2,292,换股票数据源前，怎样找出脚本真正依赖的那几列？,未使用,是,,,,,,Sheet2:writing-idea:4377c68b75c372583ac79b09e2fa5802340f5e675174e04c89c896b654fb8e8b
-Sheet2,293,不安装 Python，如何在量研台把一段行情变成自己的第一张统计表？,未使用,是,,,,,,Sheet2:writing-idea:455816a24fce5c786e4b22a73a0f812a8a78c0a62253dc08b284a84063f3896a
-Sheet2,294,自选股价格一直在观察线附近，怎样避免手机连续响？,未使用,是,,,,,,Sheet2:writing-idea:94d18ea413d2c2b1bc19fd48b9dda4232f1a1087e0ab4f69608ade3417a8afe3
-Sheet2,295,下载了股票 Skill，为什么聊天窗口仍然不能取行情？,未使用,是,,,,,,Sheet2:writing-idea:9e6e1386b4e0d3e537296cdb07b3dcb502ca4be99f7d0ea1d6412198763d8d20
-Sheet2,296,不用真实行情，怎样先确认盘前筛选工具真的按我的条件工作？,未使用,是,,,,,,Sheet2:writing-idea:280c295b028c009868eff2c9bb3f3a2fe6e4355510358d21905bbb09bc167b4b
-Sheet2,297,只看几只股票要不要买行情 API？用一周任务清单算一遍,未使用,是,,,,,,Sheet2:writing-idea:32762d0e2fa9e4eb6ba9f0dd7db4e25d971588e7524a00c3d001c366515018da
-Sheet2,298,两只 ETF 的涨幅差不多，如何比较水下时间？,未使用,是,,,,,,Sheet2:writing-idea:0a52b7ea9e7d3e2d8f77fe566ec832b0d2262b6fcadee001d6de39811341df43
-Sheet2,299,怎样给不会用终端的同事交付一个双击运行的行情小工具？,未使用,是,,,,,,Sheet2:writing-idea:548ba52c2faedd2e90e1a93f3f8b2e8dc72aa58640df10b3dd63a93e22408801
-Sheet2,300,量研台导出的 Excel 过了一周还能看懂吗？,未使用,是,,,,,,Sheet2:writing-idea:6a717790127a0a6b3a56621d212361650face5d0d94f6e93f80dd11b22348731
-Sheet2,301,电脑合盖再打开，盘中异动提醒还可信吗？,未使用,是,,,,,,Sheet2:writing-idea:bff20c5d21c3f53de106b35a47e14519c271bc0ae4ef3d95f403816971eff565
-Sheet2,302,该给 AI 一个 Markdown 文件、安装 Skill，还是配置 MCP？,未使用,是,,,,,,Sheet2:writing-idea:7a220652449c0a312c2efdc02f0295cfc12265db31cfa3f5687d2d8b68f11403
-Sheet2,303,盘前候选池只看前 300 只历史，会漏掉哪些股票？,未使用,是,,,,,,Sheet2:writing-idea:ce08e2e713639eabee29a0716e2c7b37684847fecaa4ac14f09de03bfd3a6f9a
-Sheet2,304,为什么单只日线能查，换成全市场行情就不行？,未使用,是,,,,,,Sheet2:writing-idea:64ae962da659e24cb4990627ac5e0041e8c12bfc4f7bf03261fadd6d6a47acd0
-Sheet2,305,一只股票全天涨幅很小，如何拆开隔夜跳空与日内变化？,未使用,是,,,,,,Sheet2:writing-idea:ff0b00085ed8177828722874567409f5f5f6fbd7a6d6172bd05d0d4521df18c7
-Sheet2,306,在 VS Code 能取行情，Jupyter 却报没有安装 quantdash 怎么办？,未使用,是,,,,,,Sheet2:writing-idea:7b07786a8ccb6e10138445f3f939ab88322a9c6b2dfb8e7a81ef201f78f169cd
-Sheet2,307,把两年 A 股日线交给只接受 366 天的适配器怎么办？,未使用,是,,,,,,Sheet2:writing-idea:8fb30106847290722bb6fd18a1ed919f8d6534d355c777bff5e7ec2f52a1111a
-Sheet2,308,到价提醒已经发了，为什么券商里看不到成交？,未使用,是,,,,,,Sheet2:writing-idea:882a4e2f428866166ef281cfb645e1ac48b5332a1b6aacf946b19110148ae8b1
-Sheet2,309,让 AI 帮我查“平安”，怎样防止选错股票？,未使用,是,,,,,,Sheet2:writing-idea:d68dbf10f9baef59579463c1177ffce54cdafa09fc9e0127aead02c5f82398f0
-Sheet2,310,同一只股票因子没变，为什么盘前综合分数变了？,未使用,是,,,,,,Sheet2:writing-idea:bf2f0448b73ecc2fe72ec7194290f702218eef03bc5fe8e69941f548398191ca
-Sheet2,311,买分钟数据前，如何证明你要的是历史分钟线还是今天的分时？,未使用,是,,,,,,Sheet2:writing-idea:a0e420c8266d39b261197afcb8c9aea8e3bf134d6a37336b83eec312312af0af
-Sheet2,312,自选股一天上涨，究竟是多数标的上涨还是少数大涨拉动？,未使用,是,,,,,,Sheet2:writing-idea:9b5d970ca4157c45360380e3c24410d650d907b5e086f2837f859d942211a45e
-Sheet2,313,自选股拖进 CSV 后 000001 成了 1，哪些代码可以安全修复？,未使用,是,,,,,,Sheet2:writing-idea:c529b29512f264afd940be18045ba408cbd0f37b4f5a016b7c60cd11ce144154
-Sheet2,314,AKShare 迁移前，如何在同一个 notebook 里保留两个入口？,未使用,是,,,,,,Sheet2:writing-idea:956559aac694da6dc0115c41f0b49ba50a9b2fc55abb9a06a09b4077d5805ed8
-Sheet2,315,同一张图上跑策略和直接查 SDK，为什么拿到的行数不同？,未使用,是,,,,,,Sheet2:writing-idea:3a8ca399d92fe9d96c2030e9627c9fcbe63083a3fc745bddccd948683d6f8d1c
-Sheet2,316,把一张自选股截图交给 AI，如何检查它读错了哪些代码？,未使用,是,,,,,,Sheet2:writing-idea:9301dcb34b5e401e351775925ecbb8cc660b9097c2c79ceaaa077b5daeff454a
-Sheet2,317,盘前筛选脚本今天输出为空，怎样避免误打开昨天的 CSV？,未使用,是,,,,,,Sheet2:writing-idea:3ab1abe48be4d1dcd76d22e50d47e43cd89d1fb4e0cb3d9c3ffa88486b3207a8
-Sheet2,318,已有券商行情，还需要单独买 Python 数据接口吗？,未使用,是,,,,,,Sheet2:writing-idea:af929e70974adaa389fcd0b98f18dfa81e7eed1eb24f6326cc5483c4bec13dc9
-Sheet2,319,两个股票池今天有多少重叠？用交并比识别重复研究,未使用,是,,,,,,Sheet2:writing-idea:7b8a15df189b2ac0afd161d4b89e5c59ecc9d0ba0c8c2f8a75afbb516f55bb81
-Sheet2,320,不用每天覆盖整本 Excel，怎样只更新行情页并保留手写研究笔记？,未使用,是,,,,,,Sheet2:writing-idea:4833ff3f433aa3a5efb0bc79e3457df87e8d96cd46b2258bfa1d7405e4de7d0a
-Sheet2,321,三只股票对照一致，换到我的股票池还需要测什么？,未使用,是,,,,,,Sheet2:writing-idea:121513168a3d2235ad0d90b65c8a55da4377d0e30bfd4a7b401027411a84d31b
-Sheet2,322,浏览器里 Python 第一次运行很慢，怎么判断卡在下载还是查行情？,未使用,是,,,,,,Sheet2:writing-idea:f9318cdeca2f7cbd6152d51f829cc8608a347ec746895f5b4cefc59961317234
-Sheet2,323,用两份自选清单做提醒，如何判断重复消息来自哪里？,未使用,是,,,,,,Sheet2:writing-idea:970ebccf2f44a0f573eacee72089e50eb730509170a70ee19c006de14c5c1c25
-Sheet2,324,9 点 26 分打开盘前报告，怎么判断它用的是今天的快照？,未使用,是,,,,,,Sheet2:writing-idea:9478f6c09e343f3fd5ce5ad1c83ac623c55d8997a9a39611e28e81ef8c983983
-Sheet2,325,按月订阅还是年付划算？给阶段性量化项目做预算,未使用,是,,,,,,Sheet2:writing-idea:16faa07a1af87d4f446352a6f2b8d25df15ac897211ba2d6a0a5b1e012ddfe42
-Sheet2,326,历史行情里哪一天最影响当月收益？试试逐日剔除法,未使用,是,,,,,,Sheet2:writing-idea:20bf550abcb23605b3aad9360d532f37f1eb1f4ab861313665cf5aa4b9f6e115
-Sheet2,327,如何把本地下载的行情交给第二台电脑并确认文件没有缺失？,未使用,是,,,,,,Sheet2:writing-idea:41787092a41462dfb2dd061962c007938ead1bdce69915d8dfb442925c1d6a8b
-Sheet2,328,从 AKShare 切到另一套日线后，蜡烛图为什么全变成了阴线？,未使用,是,,,,,,Sheet2:writing-idea:0767e8a449c06d716abed84032ce4e414bcba3472d87885a25c81cde711ca105
-Sheet2,329,让 AI 写量研台策略前，如何给它一份能跑的输入约定？,未使用,是,,,,,,Sheet2:writing-idea:58503e751b3d4e6ab941d9a3a5f6d53aeb847497b4b93c86b434a8e3da422a29
-Sheet2,330,盘中异动窗口选 1 分钟还是 5 分钟？先用同一条价格路径试一次,未使用,是,,,,,,Sheet2:writing-idea:52544adef41b01142c4e7bbe8d49346b126016ee2fd21e7449f488ed69ac840b
-Sheet2,331,AI 说某只股票涨了 3%，如何让它交出可复算的算式？,未使用,是,,,,,,Sheet2:writing-idea:38b5a47c52c4d72e0c764834dcac03771e4ff27ecb49fe0bc64604e531132218
-Sheet2,332,买美股数据前，先拿自己的十个代码做一次覆盖验收,未使用,是,,,,,,Sheet2:writing-idea:888cda4b18fc14412894f23d694277a913a35e32e0c84a9ad6984ff96c09f3a0
-Sheet2,333,只看收盘价会错过多少日内波动？用日线做一张区间对照表,未使用,是,,,,,,Sheet2:writing-idea:fd17243ad394f62bad36b41f857fcfb905d940d0a6230b862397354c18332515
-Sheet2,334,如何在没有网络的高铁上继续调试股票研究脚本？,未使用,是,,,,,,Sheet2:writing-idea:84d834aa205f816c9f3c6726606bf01215b45a6d18a329914af10be6e663abf9
-Sheet2,335,同一套日线换源后，为什么 pandas 的筛选结果变成空表？,未使用,是,,,,,,Sheet2:writing-idea:46b0fb9722e1ee2971d4210cd4a482df7aec5e09f8c11a2645cbd68eacc60771
-Sheet2,336,网页里试好的行情分析如何搬回本地 Jupyter？,未使用,是,,,,,,Sheet2:writing-idea:d8d5df4fc6064ae599298d8260ae048b1522cda68f731b842389cdf0c3fd3880
-Sheet2,337,手动维护的持仓提醒，卖掉一半后为什么数字还不对？,未使用,是,,,,,,Sheet2:writing-idea:66a4f87dd240f601630f81786e8f145d5ba17f52dfc2c24df24e6817acbd3464
-Sheet2,338,让 AI 每天复盘同一个股票池，怎样看出它偷偷换了样本？,未使用,是,,,,,,Sheet2:writing-idea:4468b0b2c2792b470b422aaef906b5fc5eee4a4ff3deee78c6765b4ea3a8d085
-Sheet2,339,盘前候选的 20 日波动率，为什么默认需要 21 个收盘价？,未使用,是,,,,,,Sheet2:writing-idea:11998f1f2345f7c405296b9adc437abb37fdcda41723aa105868c20692b7a447
-Sheet2,340,如何用分钟线画出自己关注股票的典型成交节奏？,未使用,是,,,,,,Sheet2:writing-idea:cf126d81ecdc492e786d1ab6f1db1c425a1874fd2697320103361bdba9fbc031
-Sheet2,341,如何给家用电脑上的收盘任务加一个看得懂的运行回执？,未使用,是,,,,,,Sheet2:writing-idea:574a335270a30cb5c503efd4e679386b9a68b41d39d29ac73be203f1ead3587e
-Sheet2,342,旧项目锁死了 pandas 版本，怎么先试新行情源？,未使用,是,,,,,,Sheet2:writing-idea:b48986499199a7ff27667f71f6731d74c336783372abe0f9b204ac49c2a3d848
-Sheet2,343,浏览器跑量化代码报错，怎样给开发者一份能复现的反馈？,未使用,是,,,,,,Sheet2:writing-idea:dfe2cf777f75ed8aac9329bce0f618fa361797793295174d3c8aa008aa2c23fe
-Sheet2,344,怎么确认微信没有收到提醒究竟是行情没变还是通知没到？,未使用,是,,,,,,Sheet2:writing-idea:96a72f2054431f722ec742bc2aa657ca3da9d378bfb39ccc4be35c7fbeef89e2
-Sheet2,345,用 AI 读两份券商自选表，怎样避免合并时丢掉自己的备注？,未使用,是,,,,,,Sheet2:writing-idea:22f458a2398eb9bbad0090193afefee0d7602995008e6fff2ccb44661f01f9fa
-Sheet2,346,盘前候选池和自己的关注列表重合多少？用一张变动表解释,未使用,是,,,,,,Sheet2:writing-idea:a558c6aab6ade5b8b37305e285d69715c521a3d6e9d7b12fc0b6b3bc0590b1a2
-Sheet2,347,Python 免费取数已经够用，什么时候值得维护第二个数据源？,未使用,是,,,,,,Sheet2:writing-idea:ac7c1c3f5ee8c72d18ce6b5e39363ef648461a78d5dc459749d179409bfd9903
-Sheet2,348,股票脚本从命令行改成 Streamlit，为什么拖一下滑块就又查一次行情？,未使用,是,,,,,,Sheet2:writing-idea:982375b287cff816b0d15776a7e6ac103755a00786556ca0eddebdd3dc3ad10a
-Sheet2,349,适配器拒绝前复权请求时，能不能把 adjust 清空继续跑？,未使用,是,,,,,,Sheet2:writing-idea:3077796fcc9dca8a38e745306346f1e949ae3fe5f44cb6097f08a6ef4b0e3366
-Sheet2,350,量研台里修改参数后回测结果没变，先看信号还是看图？,未使用,是,,,,,,Sheet2:writing-idea:e65e444f893b6aaaa0103edcb26f63b75714144829ebae44389653cd57ab22d6
-Sheet2,351,从五只自选扩展到全市场提醒前，如何估算一天会收到多少条？,未使用,是,,,,,,Sheet2:writing-idea:1b457ef2a0d219e24bd4ffb7232b3e1fe5eb2ec1a7c42279cb9b901aba7cdec2
-Sheet2,352,AI 生成的行情脚本能直接运行吗？先要求它列出准备发出的请求,未使用,是,,,,,,Sheet2:writing-idea:62ff733d53446ce6630e6bdfe13145d899d6f28ae78d1ce4293c5ca18e7cb490
-Sheet2,353,只想让 AI 解释盘前结果，怎样避免它替我改筛选门槛？,未使用,是,,,,,,Sheet2:writing-idea:c288cc81d3593b1d2b3bdf741edd2010752f377d1358154c6003ed825af05853
-Sheet2,354,想把行情接进收费小程序，购买个人 API 套餐前应确认什么？,未使用,是,,,,,,Sheet2:writing-idea:3d4bd9ea6ca8aae062532d3d6b83895ad2889643b37c964606c584fad5ec760f
-Sheet2,355,同一套自选股规则每周换掉多少股票？给研究名单做留存表,未使用,是,,,,,,Sheet2:writing-idea:670768a6c328289f4b7f6d493d29df53f3db86485933d1d5e9a4117b3bc1569a
-Sheet2,356,股票查询前端允许粘贴几千行代码，后端怎样给出逐行纠错结果？,未使用,是,,,,,,Sheet2:writing-idea:5c5bd2a8ea6ae63e6c0a9e7dfc9f39941ae39543e9e42cd412ac4d8c1e4f6758
-Sheet2,357,想让家人看懂股票日报，怎样用一句话标出每个数字的比较基准？,未使用,是,,,,,,Sheet2:writing-idea:7f350d6f3e3476039e331c8d2058acc58934c5cdaed55a137fc83e89ffbf636a
-Sheet2,358,每月固定一天观察 ETF，碰到休市怎么选参考价格？,未使用,是,,,,,,Sheet2:writing-idea:c6c88f0a2114f37845168fb215c81c78ab4d85d67cfd4cf77a4331854a47864d
-Sheet2,359,买了行情接口后，怎样用三个晚上判断它是否适合自己的回测？,未使用,是,,,,,,Sheet2:writing-idea:24e3e71e629606aae7ed87478553e786a3782c1f142d689d0177cecb26ee7eb6
-Sheet2,360,一只股票创新高后多久再创新高？用日线记录等待时间,未使用,是,,,,,,Sheet2:writing-idea:94810073b02c61b1c6c146cc8bdce4df55b9e88cc34283f12cec5c0f3fe5e3da
-Sheet2,361,用分钟行情复盘一条到价提醒，能精确到哪一秒？,未使用,是,,,,,,Sheet2:writing-idea:29825c0e805368bd73a8b37e6aa4fc4b408b44cd7b41315204b0fea95b18ea2b
-Sheet2,362,五档报价看起来很充足，怎样估算一笔假设订单能覆盖多少数量？,未使用,是,,,,,,Sheet2:writing-idea:67ce2eb2b01cf48faf5e4f263cc949c7faac2361d5cfd3315beea5d36ceea86b
-Sheet2,363,自选股周报怎样区分价格变化和自己增删股票造成的变化？,未使用,是,,,,,,Sheet2:writing-idea:5329828c75f35d37f15ce478413302a67878c777dfd42a86db0df0f3657daaa7
-Sheet2,364,同一只股票查了三次，怎样判断 AI 是在重复取数还是换了条件？,未使用,是,,,,,,Sheet2:writing-idea:691ee304550c1a9e76a773d50cb908dc5c109432149eee340affa190833e44a4
+Sheet2,292,换股票数据源前，怎样找出脚本真正依赖的那几列？,未使用,是,,,,,,Sheet2:writing-idea:efdcfd08a79d15a42beb70bff8305f60855efe051f93c21ee598913fdab8fc4b
+Sheet2,293,不安装 Python，如何在量研台把一段行情变成自己的第一张统计表？,未使用,是,,,,,,Sheet2:writing-idea:a895ecadec547c3d49e3f2069a51e3acf5f5b3c4e52159b60a35955296abad24
+Sheet2,294,自选股价格一直在观察线附近，怎样避免手机连续响？,未使用,是,,,,,,Sheet2:writing-idea:2b84be8d720927a0203765fab7b6476a3b0d18dea9deeb8cf3cc1503fe06bc3f
+Sheet2,295,下载了股票 Skill，为什么聊天窗口仍然不能取行情？,未使用,是,,,,,,Sheet2:writing-idea:5cde178fc93845fa2088a19a6f6f9aec10f2ef4c3453b15d9f02dc2a8fec9757
+Sheet2,296,不用真实行情，怎样先确认盘前筛选工具真的按我的条件工作？,未使用,是,,,,,,Sheet2:writing-idea:509080c56214be640a241a59c201c8ba22a1411cb8d9feaed4796400283c065f
+Sheet2,297,只看几只股票要不要买行情 API？用一周任务清单算一遍,未使用,是,,,,,,Sheet2:writing-idea:bdc66436176977a4875dccbb940f198b74963f17e4082bb1e95208664b28405f
+Sheet2,298,两只 ETF 的涨幅差不多，如何比较水下时间？,未使用,是,,,,,,Sheet2:writing-idea:6f11f1ece44779feda4b40f7dfdaa892f6bacef57818a6bd6691731d5984949d
+Sheet2,299,怎样给不会用终端的同事交付一个双击运行的行情小工具？,未使用,是,,,,,,Sheet2:writing-idea:dd1e2be8ef5ad8b28b2d9a22dcf64f85bc3fbe1e72e96427a49ffb4500fda0e5
+Sheet2,300,量研台导出的 Excel 过了一周还能看懂吗？,未使用,是,,,,,,Sheet2:writing-idea:bdfe22cda6d4099e9d4b5ddcfed3c6c435950804070e068297481b5f3a228cbb
+Sheet2,301,电脑合盖再打开，盘中异动提醒还可信吗？,未使用,是,,,,,,Sheet2:writing-idea:c1907a7b785f78be99cb38335b5ef650ea634604ed288a8e43a5660f6f2fe46d
+Sheet2,302,该给 AI 一个 Markdown 文件、安装 Skill，还是配置 MCP？,未使用,是,,,,,,Sheet2:writing-idea:2e74ab5bf16c0b6eed597d4cdb94c42bb97938e243d3dedd6b9a1a4e63833ba6
+Sheet2,303,盘前候选池只看前 300 只历史，会漏掉哪些股票？,未使用,是,,,,,,Sheet2:writing-idea:8aad07948a0699bbdb0faeb6995410892b4d88919ca5711f734c771cf1e04bcd
+Sheet2,304,为什么单只日线能查，换成全市场行情就不行？,未使用,是,,,,,,Sheet2:writing-idea:cc39e40b296136efe208a2dd80eef924cd6ffd39609fb13e192a8f943a5dbba8
+Sheet2,305,一只股票全天涨幅很小，如何拆开隔夜跳空与日内变化？,未使用,是,,,,,,Sheet2:writing-idea:09974dabd9a7b08d38a5c0da55070891f074d01d16e07a61842a5bdbda19ffe6
+Sheet2,306,在 VS Code 能取行情，Jupyter 却报没有安装 quantdash 怎么办？,未使用,是,,,,,,Sheet2:writing-idea:5faa1207adbe0e91071b598f0bf23c0648640384b9e06e8acd1f21e61928d8d2
+Sheet2,307,把两年 A 股日线交给只接受 366 天的适配器怎么办？,未使用,是,,,,,,Sheet2:writing-idea:6b5fd0cdc4aefe0de272e56392ac22e15cb872f136684b869c72eca1de8b107b
+Sheet2,308,到价提醒已经发了，为什么券商里看不到成交？,未使用,是,,,,,,Sheet2:writing-idea:f83f7c0e48d4dd814136f6a8f0e1f93178482bd777adf924ea2837b4bc31018d
+Sheet2,309,让 AI 帮我查“平安”，怎样防止选错股票？,未使用,是,,,,,,Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec
+Sheet2,310,同一只股票因子没变，为什么盘前综合分数变了？,未使用,是,,,,,,Sheet2:writing-idea:349b688dff1b846d926181616dfd624e96c51b069f23636c4a1091baa64de2eb
+Sheet2,311,买分钟数据前，如何证明你要的是历史分钟线还是今天的分时？,未使用,是,,,,,,Sheet2:writing-idea:7589ac47156ae9545457c315dd954f6a8619ad8f2a9ccbe47113222463ff9f16
+Sheet2,312,自选股一天上涨，究竟是多数标的上涨还是少数大涨拉动？,未使用,是,,,,,,Sheet2:writing-idea:674af268433a95bc281a594cde72cc084a5754db41e4d94d3d74530e7913cefe
+Sheet2,313,自选股拖进 CSV 后 000001 成了 1，哪些代码可以安全修复？,未使用,是,,,,,,Sheet2:writing-idea:234b0498f8fac4ec358ca8694738d7c689c6a44c5b3d487f42fd7a4b8baf0914
+Sheet2,314,AKShare 迁移前，如何在同一个 notebook 里保留两个入口？,未使用,是,,,,,,Sheet2:writing-idea:808680dbf427eebc802483ccdecf1119ada53ac0b8461131e09237fd8caef47d
+Sheet2,315,同一张图上跑策略和直接查 SDK，为什么拿到的行数不同？,未使用,是,,,,,,Sheet2:writing-idea:e5d10c1e1cfa24a74788b2a6568e9787a57401ffe66cfc8a90e19133caa0b85d
+Sheet2,316,把一张自选股截图交给 AI，如何检查它读错了哪些代码？,未使用,是,,,,,,Sheet2:writing-idea:51c4d17911e35845125ae0ab88837fd530b8ab202fc188836f0c9f246e03c51e
+Sheet2,317,盘前筛选脚本今天输出为空，怎样避免误打开昨天的 CSV？,未使用,是,,,,,,Sheet2:writing-idea:3b24642aab82504adb8eed7d3c4ebb65c612471edd80a6dcca65d93ff22bed98
+Sheet2,318,已有券商行情，还需要单独买 Python 数据接口吗？,未使用,是,,,,,,Sheet2:writing-idea:c3b8795dbc708735603cb31f1836cbe3e80093df8228ca9d4a800342bb31566a
+Sheet2,319,两个股票池今天有多少重叠？用交并比识别重复研究,未使用,是,,,,,,Sheet2:writing-idea:98c11a0d2720f8bee4b6cedc392d11fc2e2af0002c10b3358925f355ddb534c1
+Sheet2,320,不用每天覆盖整本 Excel，怎样只更新行情页并保留手写研究笔记？,未使用,是,,,,,,Sheet2:writing-idea:d2ee363b253ef9ac33bddc68234ed6d7a679e8783abdd14166376240fcc094e9
+Sheet2,321,三只股票对照一致，换到我的股票池还需要测什么？,未使用,是,,,,,,Sheet2:writing-idea:37154666300b62360cd797a415161510903e3610cf6ed6b6c45c18849669171b
+Sheet2,322,浏览器里 Python 第一次运行很慢，怎么判断卡在下载还是查行情？,未使用,是,,,,,,Sheet2:writing-idea:d0b726808fe24ec95f4194f19fe30a97c4003bef8b4f2ffda492c0e590a2872f
+Sheet2,323,用两份自选清单做提醒，如何判断重复消息来自哪里？,未使用,是,,,,,,Sheet2:writing-idea:79d07abcbdc9b40de90df98dbb8a8071a4bfeaa31b3815528f210b0ac7a33b53
+Sheet2,324,9 点 26 分打开盘前报告，怎么判断它用的是今天的快照？,未使用,是,,,,,,Sheet2:writing-idea:7e8742a5eedbdce9025011a6cb999812d284ae8a7e2ac4b546bd372a40f30698
+Sheet2,325,按月订阅还是年付划算？给阶段性量化项目做预算,未使用,是,,,,,,Sheet2:writing-idea:ecac907a14e3a02610f1668dd0288e7dd92796582a604f171e557a051825e853
+Sheet2,326,历史行情里哪一天最影响当月收益？试试逐日剔除法,未使用,是,,,,,,Sheet2:writing-idea:44b903f30134f60131c197de0389d17714a158b96cd16c2eafb48e148b947598
+Sheet2,327,如何把本地下载的行情交给第二台电脑并确认文件没有缺失？,未使用,是,,,,,,Sheet2:writing-idea:4e80b113575b1ecadc5602b3af44052971fc68042ffea9e4cc8f7ccf2c61fe19
+Sheet2,328,从 AKShare 切到另一套日线后，蜡烛图为什么全变成了阴线？,未使用,是,,,,,,Sheet2:writing-idea:6eeab98cccae49aa907561edb30b558a27c03b986c638a069cc0970f8c0ad36d
+Sheet2,329,让 AI 写量研台策略前，如何给它一份能跑的输入约定？,未使用,是,,,,,,Sheet2:writing-idea:5b2a0417b446dca31065bd034bd961e5b70ff4e14937492f0beedef37aa1fa23
+Sheet2,330,盘中异动窗口选 1 分钟还是 5 分钟？先用同一条价格路径试一次,未使用,是,,,,,,Sheet2:writing-idea:5841b87a607f6b3171c415cbdf9559d5965f56bd7805bd3b71bf140b6c7ea929
+Sheet2,331,AI 说某只股票涨了 3%，如何让它交出可复算的算式？,未使用,是,,,,,,Sheet2:writing-idea:11b7f815846c19f62037104bc29b7f8460b027f599ea390d83f2e68251d249e9
+Sheet2,332,买美股数据前，先拿自己的十个代码做一次覆盖验收,未使用,是,,,,,,Sheet2:writing-idea:6752f8910168b40bd78857d2a0049774e6a1e7182b744ca185efa21674d2877c
+Sheet2,333,只看收盘价会错过多少日内波动？用日线做一张区间对照表,未使用,是,,,,,,Sheet2:writing-idea:1a46acd71b69e07140aeddbcd05a0dd2e90bbb1c0f06b4a432fa53116c23444e
+Sheet2,334,如何在没有网络的高铁上继续调试股票研究脚本？,未使用,是,,,,,,Sheet2:writing-idea:89dadb6415708b496396a593a3bfc9cbefb60c8857d580a6d2809a8388657a6f
+Sheet2,335,同一套日线换源后，为什么 pandas 的筛选结果变成空表？,未使用,是,,,,,,Sheet2:writing-idea:fad65a981750ddc14ded6b74177455d414f3e113d8b091421a871e0c75c9faa2
+Sheet2,336,网页里试好的行情分析如何搬回本地 Jupyter？,未使用,是,,,,,,Sheet2:writing-idea:98e9db9f77ac099a9bcd1e878ef678fa309b176fa341aaabd09f2b18c16cfc30
+Sheet2,337,手动维护的持仓提醒，卖掉一半后为什么数字还不对？,未使用,是,,,,,,Sheet2:writing-idea:783f2a13079c30e69014aacb0bf0a02a202c1426f39f41b6d3f1eb7466bd689d
+Sheet2,338,让 AI 每天复盘同一个股票池，怎样看出它偷偷换了样本？,未使用,是,,,,,,Sheet2:writing-idea:aba469dce68e3f7943d74771625cef50a439d6c3e9266312ba89b90cc5142442
+Sheet2,339,盘前候选的 20 日波动率，为什么默认需要 21 个收盘价？,未使用,是,,,,,,Sheet2:writing-idea:6cefbd10b35d82ad0e07ec595c9f480043925bfa3c671e4f80d6a081336763a7
+Sheet2,340,如何用分钟线画出自己关注股票的典型成交节奏？,未使用,是,,,,,,Sheet2:writing-idea:1dd088ae3e5a472ad1d2499c7af1f2340c5a3e5fa6a6691bd626366aea93ee70
+Sheet2,341,如何给家用电脑上的收盘任务加一个看得懂的运行回执？,未使用,是,,,,,,Sheet2:writing-idea:7ea0dfcb02c80abf391e4cbd82677988ea105bf1fc93564389069a1227dc0d8a
+Sheet2,342,旧项目锁死了 pandas 版本，怎么先试新行情源？,未使用,是,,,,,,Sheet2:writing-idea:1edeca7f05e09d25f82599c60a1f47392963e0620b402af32bfa48b9d2c032ad
+Sheet2,343,浏览器跑量化代码报错，怎样给开发者一份能复现的反馈？,未使用,是,,,,,,Sheet2:writing-idea:210517b978ba8d65025a7af20e609bba99ec163f389c43841e60058f89f09ad8
+Sheet2,344,怎么确认微信没有收到提醒究竟是行情没变还是通知没到？,未使用,是,,,,,,Sheet2:writing-idea:9501861d602b967b19fecd287b673b0dbdf7c92f0118eeca62aa31304a369115
+Sheet2,345,用 AI 读两份券商自选表，怎样避免合并时丢掉自己的备注？,未使用,是,,,,,,Sheet2:writing-idea:e9bdbdfd79688f07f2f9efb8ebce4a77d57807573dfbc16cf57f7d34f369446f
+Sheet2,346,盘前候选池和自己的关注列表重合多少？用一张变动表解释,未使用,是,,,,,,Sheet2:writing-idea:c7a9cf93cd7e902e42f9ae7008a2f67f1533e8fa44da01c54df151664aee8d2f
+Sheet2,347,Python 免费取数已经够用，什么时候值得维护第二个数据源？,未使用,是,,,,,,Sheet2:writing-idea:253768769eb8f189d30e45c089bafd139c53c93bc40d58253490a56a1f2213c6
+Sheet2,348,股票脚本从命令行改成 Streamlit，为什么拖一下滑块就又查一次行情？,未使用,是,,,,,,Sheet2:writing-idea:07b39b89ebb90e43f6e760686d849c77e9ff894fa712f7be1e77f940b5fb7460
+Sheet2,349,适配器拒绝前复权请求时，能不能把 adjust 清空继续跑？,未使用,是,,,,,,Sheet2:writing-idea:fd5f5a9df08d3297ae493c223bc669b7ebba22734f80fc75ad7e9fc7df19513c
+Sheet2,350,量研台里修改参数后回测结果没变，先看信号还是看图？,未使用,是,,,,,,Sheet2:writing-idea:7effb31a13314c28fc571e8a6a2eb8999e10f83dcb6a8ac28d3801997964946f
+Sheet2,351,从五只自选扩展到全市场提醒前，如何估算一天会收到多少条？,未使用,是,,,,,,Sheet2:writing-idea:c076ff5c2fcf71bffc4c7b4cffa4c968cfdb9fbc066b3debfc5cbb79666d88a8
+Sheet2,352,AI 生成的行情脚本能直接运行吗？先要求它列出准备发出的请求,未使用,是,,,,,,Sheet2:writing-idea:6f92697bbeb2f0dd9d6cb732baf88f1d76b1cfad88675dc38fca44a60d791cdc
+Sheet2,353,只想让 AI 解释盘前结果，怎样避免它替我改筛选门槛？,未使用,是,,,,,,Sheet2:writing-idea:22ed1864e2257e9a9db6fe3ae613a935078b827284352c19ff97e8b661639d71
+Sheet2,354,想把行情接进收费小程序，购买个人 API 套餐前应确认什么？,未使用,是,,,,,,Sheet2:writing-idea:9c0fa63906d5da23fe3634922e17a6d589777f3069b8dfc9b46ea050eb4b9704
+Sheet2,355,同一套自选股规则每周换掉多少股票？给研究名单做留存表,未使用,是,,,,,,Sheet2:writing-idea:ca1544eb7a41464c41664c970ec29289b8cfdae444f0e00c834f64ef2731e80f
+Sheet2,356,股票查询前端允许粘贴几千行代码，后端怎样给出逐行纠错结果？,未使用,是,,,,,,Sheet2:writing-idea:ca709f6f382ea482c6ba929fcbcf5d8f952937a25eafc0b8dc4b47e8a99c4048
+Sheet2,357,想让家人看懂股票日报，怎样用一句话标出每个数字的比较基准？,未使用,是,,,,,,Sheet2:writing-idea:d14770936b27bd2519551f131ec628d3563828f9d0783ca70b37b578c5b05088
+Sheet2,358,每月固定一天观察 ETF，碰到休市怎么选参考价格？,未使用,是,,,,,,Sheet2:writing-idea:8b14460a96dc65d4e8235a91ff1744f0ad14f5da219a11a0a528ea87b54351d4
+Sheet2,359,买了行情接口后，怎样用三个晚上判断它是否适合自己的回测？,未使用,是,,,,,,Sheet2:writing-idea:4a4cbe2e1b82378e065b52a721510edbda4e5b694bfc5f98900f81c33604b5b3
+Sheet2,360,一只股票创新高后多久再创新高？用日线记录等待时间,未使用,是,,,,,,Sheet2:writing-idea:871b12c5941ac2ae59734543eccdbfe0ef0c89c11fc6841175dfef4c9ae93442
+Sheet2,361,用分钟行情复盘一条到价提醒，能精确到哪一秒？,未使用,是,,,,,,Sheet2:writing-idea:a90684aaa4f482e5b353a86a90c4f39cfc199f5b1ed5dc68e735f3e42fb8a610
+Sheet2,362,五档报价看起来很充足，怎样估算一笔假设订单能覆盖多少数量？,未使用,是,,,,,,Sheet2:writing-idea:b3c6e8e4f17f18cb172e236ecd077bc7c2bb3311a32d74a1544c0a8553601624
+Sheet2,363,自选股周报怎样区分价格变化和自己增删股票造成的变化？,未使用,是,,,,,,Sheet2:writing-idea:6ce0f828ffc9ee8deec46dc8dd1bf512a1d1f004d0db51e98ffa033b802b0f4c
+Sheet2,364,同一只股票查了三次，怎样判断 AI 是在重复取数还是换了条件？,未使用,是,,,,,,Sheet2:writing-idea:b03d3d4a13955fdb8e071f1ed533e4f74fe9eb447b2a576f6f2e0b90bdd7bf2b
 Sheet2,补充:A01,AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_A_csdn;2026-12-16_1300_A_zhihu,csdn_a;zhihu_a,published;account_paused,Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292
 Sheet2,补充:A03,已有的 Python 选股脚本，换行情接口到底要改多少代码？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_B_csdn;2026-12-16_1300_B_zhihu,csdn_b;zhihu_b,published;published,Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66
 Sheet2,补充:A04,换了股票数据源，如何验证原来的 20 日均线还能用？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_C_csdn;2026-12-16_1300_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb

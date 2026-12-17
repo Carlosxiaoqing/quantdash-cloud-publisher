@@ -181,6 +181,9 @@ def abstract_review_evidence(source, meta):
     return reviewed
 
 
+LAB_URL = re.compile(r'https://lab\.quantdash\.net/\?template=(?:average|volume|returns|drawdown|strategy|export|api)&utm_source=(?:csdn|zhihu|juejin|tencent)')
+
+
 def verify_abstract_body(aid, body, source, headings, questions):
     """New originals keep the house format, without borrowing fiction as a source."""
     paragraphs = re.sub(r'^\x60\x60\x60[^\n]*\n.*?^\x60\x60\x60\s*$', '', body, flags=re.M | re.S)
@@ -195,7 +198,11 @@ def verify_abstract_body(aid, body, source, headings, questions):
             or [int(n) for n in questions] != list(range(1, len(questions) + 1))
             or len(re.findall(r'^\*\*A：\*\*', body, re.M)) != len(questions)):
         raise ValueError(f'{aid}: title-abstract format/FAQ coverage failed')
-    if not 1 <= len(urls) <= 2 or urls != ref_urls or len(set(urls)) != len(urls) or set(urls) - set(source['references']):
+    labs = [u for u in urls if LAB_URL.fullmatch(u)]
+    technical = [u for u in urls if u not in labs]
+    if (not 1 <= len(technical) <= 2 or urls != ref_urls or len(set(urls)) != len(urls)
+            or set(technical) - set(source['references']) or len(labs) > 1
+            or (labs and (urls[-1] != labs[0] or labs[0] not in paragraphs.strip().splitlines()[-1]))):
         raise ValueError(f'{aid}: title-abstract references must be in the verified list and final section')
     if not re.search(r'^\x60\x60\x60(?:python|bash)\n', body, re.M):
         raise ValueError(f'{aid}: title-abstract article needs a runnable technical example')
