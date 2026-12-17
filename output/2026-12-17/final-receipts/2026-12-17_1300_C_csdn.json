@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-17_1300_C_csdn",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "报价价格没变，数据也没变吗：分开记录RTT、行情龄与时间戳推进",
+  "source_key": "Sheet2:writing-idea:08278b6a89606445cedf3f10ee9ec50a5721da2837ad5cbb71da96a42114339d",
+  "source_row": 194,
+  "source_sheet": "Sheet2",
+  "content_sha256": "f41e00fdb5cd274e6fdfbca135ddfdca7dc98de6ed60808a95e2d8732dec241b",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+  "edit_url": "https://editor.csdn.net/md?articleId=172622859",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-17T05:17:38.931566+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_c/artifacts/remote-drafts/csdn-20261217050540-ccb05524.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172622859",
+      "edit_url": "https://editor.csdn.net/md?articleId=172622859",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+      "final_button_clicked": true,
+      "sha256": "dfaeda9096a2ed7cf87b5c610389f3c931be716a7eb0bdfeb3edfc2b255886e0",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_c/artifacts/pending/csdn-20261217050540-ccb05524.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1300_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172622859",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_c/artifacts/remote-drafts/csdn-20261217050540-ccb05524.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-17T05:13:23.814636+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1300_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-17T05:17:38.931566+00:00",
+    "remote_id": "172622859",
+    "edit_url": "https://editor.csdn.net/md?articleId=172622859",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172622859",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_c/artifacts/remote-drafts/csdn-20261217050540-ccb05524.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-17_1300_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+      "checked_at": "2026-12-17T05:19:46.806144+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172622859",
+      "expected_title": "报价价格没变，数据也没变吗：分开记录RTT、行情龄与时间戳推进",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "7102d70247d78f56e5d40283c82d5a63e968f61096763edd7e32ee507f3e98fc",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"dx(73)\", 200); function dx(YG) {var qo, mo=\"\", no=\"\", oo = [0x15,0x1f,0x86,0x9a,0x8a,0xaa,0x64,0x74,0x9e,0x8c,0x26,0x3a,0x2b,0x47,0x63,0x87,0xaf,0xbf,0xef,0x6f,0xfa,0x11,0x0f,0xfc,0x42,0x38,0x2c,0x68,0x70,0x7e,0x5e,0x62,0x90,0xa0,0xa8,0x9a,0xb6,0xce,0xe8,0xfc,0x0d,0x8c,0x93,0xa3,0xb7,0xc7,0xd5,0x5b,0x32,0x46,0x5a,0xcf,0x37,0xa8,0x14,0x8f,0x97,0xa1,0x13,0x23,0x5e,0xd3,0x4f,0x5f,0xd6,0x46,0x8c,0xf5,0x04,0x12,0x2a,0xc9,0xf0,0xfa,0x05,0x72,0x84,0x24,0x45,0xb2,0xcc,0xde,0x4e,0xed,0x7e,0x90,0xff,0x0e,0x16,0xb5,0x2a,0x95,0x05,0x76,0xe7,0x5d,0x23,0x96,0xa4,0xb8,0x2a,0x97,0x0a,0x12,0x2c,0xcb,0x33,0xae,0xd4,0x5c,0xc7,0x35,0xbc,0x24,0x34,0xbb,0x31,0xaa,0x2e,0xb3,0x31,0x41,0x47,0x3d,0x55,0x47,0x17,0x27,0x1b,0x9a,0xc8,0xee,0x51,0x41,0xee,0x74,0xeb,0x57,0x18,0xb7,0x06,0x16,0x2a,0xc9,0x77,0xe8,0x52,0xe7,0x5d,0xc8,0xef,0x61,0xd8,0x60,0xd1,0x4f,0xcb,0x35,0xca,0x17,0x77,0xa5,0xf4,0x78,0x0e,0x1c,0x38,0x58,0xb2,0xca,0xe2,0x0d,0x8c,0x26,0xdd,0xe1,0xd5,0xe3,0x0e,0xa7,0x69,0x83,0x9"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

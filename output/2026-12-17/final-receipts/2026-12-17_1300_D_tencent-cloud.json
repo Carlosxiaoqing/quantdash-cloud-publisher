@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-17_1300_D_tencent-cloud",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_d",
+  "title": "Python实时行情入口怎么选：四条路径与可复核的轮询验收",
+  "source_key": "腾讯云:0a3d201b2ddf6f7d883f6da347c4600df02028a1f8f69991f6a4a163a3d830df",
+  "source_row": 149,
+  "source_sheet": "腾讯云",
+  "content_sha256": "663ac5fde70fe92872a4b94823c5e99bae8ee4f5eb57fac8ba64f4fbd9e772c7",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2813638",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364834",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-17T05:19:21.124539+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261217050815-b20e5dc2.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "364834",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364834",
+      "public_url": "https://cloud.tencent.com/developer/article/2813638",
+      "final_button_clicked": true,
+      "sha256": "769373e9a79c0f13ee77cde8b17a97ad14287cd3c283caaa79ab7dc3adbf129e",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_d/artifacts/pending/tencent-cloud-20261217050815-b20e5dc2.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1300_D_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2813638",
+      "public_url": "https://cloud.tencent.com/developer/article/2813638",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261217050815-b20e5dc2.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_d",
+    "revision_id": null,
+    "checked_at": "2026-12-17T05:15:54.886933+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1300_D_tencent-cloud",
+    "account_id": "tencent_d",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-17T05:19:21.124539+00:00",
+    "remote_id": "364834",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364834",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2813638",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "364834",
+      "public_url": "https://cloud.tencent.com/developer/article/2813638",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261217050815-b20e5dc2.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2813638",
+      "remote_id": "2813638",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

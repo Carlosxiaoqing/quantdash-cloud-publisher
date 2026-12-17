@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-17_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "行情批量请求返回200后：用逐标的对账找出缺失、重复与错位",
+  "source_key": "Sheet2:writing-idea:2fbeaf68ee5e3879f3758d84e76548692473465193f9a0ce046d306a02c37ad9",
+  "source_row": 193,
+  "source_sheet": "Sheet2",
+  "content_sha256": "93ffae8e097c036baf952972d1d82d2724a070af961c5ec9d278c07a79024955",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+  "edit_url": "https://editor.csdn.net/md?articleId=172622826",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-17T05:16:30.447140+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_b/artifacts/remote-drafts/csdn-20261217050350-9d33b660.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172622826",
+      "edit_url": "https://editor.csdn.net/md?articleId=172622826",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+      "final_button_clicked": true,
+      "sha256": "797bcd42ee32dca541be1b9f3738852a1471d804c13e736d79608de06f4d1003",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_b/artifacts/pending/csdn-20261217050350-9d33b660.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172622826",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_b/artifacts/remote-drafts/csdn-20261217050350-9d33b660.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-17T05:11:24.963114+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-17T05:16:30.447140+00:00",
+    "remote_id": "172622826",
+    "edit_url": "https://editor.csdn.net/md?articleId=172622826",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172622826",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_b/artifacts/remote-drafts/csdn-20261217050350-9d33b660.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-17_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+      "checked_at": "2026-12-17T05:19:46.716002+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172622826",
+      "expected_title": "行情批量请求返回200后：用逐标的对账找出缺失、重复与错位",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "3ca3dd47bd2949f3c1a0e29e59ba52eadd07ea2a89517fdba229edd3f20e00d8",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"hr(118)\", 200); function hr(YE) {var qo, mo=\"\", no=\"\", oo = [0x8b,0x8a,0x69,0xc3,0x70,0xc4,0x57,0xf3,0x4b,0xf8,0x10,0xaa,0x2b,0x81,0x18,0xaa,0x3b,0x97,0x1f,0x43,0xa1,0x33,0xa0,0x0e,0x7d,0xe6,0x51,0xd7,0x78,0xd5,0x5c,0xf6,0x4c,0xe8,0x41,0xec,0x71,0xc9,0x61,0xfb,0x58,0xbc,0xe4,0x10,0x70,0x99,0x37,0x58,0x1b,0x43,0xe2,0x0c,0xa9,0xd4,0xf1,0x4f,0xeb,0x19,0xb4,0xdf,0xd0,0x6e,0x8f,0x2a,0x53,0xbc,0x1f,0x4d,0xe9,0x0a,0xa2,0xf6,0x3d,0x6c,0x97,0x32,0x8e,0xe2,0xf3,0x21,0x4c,0xeb,0x15,0x69,0xe4,0x80,0xaf,0x08,0x69,0xbd,0x1b,0x45,0xb2,0x0f,0x79,0xa7,0xda,0x08,0x69,0x98,0xc3,0x63,0x72,0xcf,0x30,0x44,0xac,0xda,0x05,0x65,0x93,0x00,0x21,0x49,0x88,0xe8,0x0a,0x79,0x9b,0xf4,0x80,0xdc,0x7e,0xe7,0x78,0xe3,0x14,0xb0,0x1b,0x7f,0xcc,0x5e,0x69,0xd5,0x2b,0x44,0xac,0xda,0x3b,0x4f,0xcc,0x69,0xc3,0x18,0xd5,0x01,0x70,0x89,0xf2,0x21,0x8f,0xf2,0x1b,0x7b,0x9e,0xcb,0x1d,0x4c,0xa5,0x24,0x98,0x26,0xf6,0x19,0x72,0xcf,0x66,0xfa,0xa7,0x40,0x90,0x28,0x4c,0xa3,0x35,0x8f,0x3a,0x97,0x2f,0x46,0xae,0x06,0x"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

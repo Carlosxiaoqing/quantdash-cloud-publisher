@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-17_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "零成交、缺字段和旧快照：给行情输入加一份可解释的质量报告",
+  "source_key": "Sheet2:writing-idea:9f8781a8fc52e6ebe6a96dfbc8d0b36b002293669eadc5a990f3d180dc26e14c",
+  "source_row": 195,
+  "source_sheet": "Sheet2",
+  "content_sha256": "356ca26c106bb029f13f1aa0da1b704f13c5c01efb41778ded989b83bb3cc69a",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+  "edit_url": "https://editor.csdn.net/md?articleId=172622884",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-17T05:18:43.295667+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d/artifacts/remote-drafts/csdn-20261217050727-7afdcb2e.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172622884",
+      "edit_url": "https://editor.csdn.net/md?articleId=172622884",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+      "final_button_clicked": true,
+      "sha256": "f67e2237debbf4e6aaf7b153ac3444fc137a9db0c7bc560f2c95f3e4bbe97594",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d/artifacts/pending/csdn-20261217050727-7afdcb2e.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-17_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172622884",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d/artifacts/remote-drafts/csdn-20261217050727-7afdcb2e.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-17T05:15:24.591001+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-17_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-17T05:18:43.295667+00:00",
+    "remote_id": "172622884",
+    "edit_url": "https://editor.csdn.net/md?articleId=172622884",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172622884",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d/artifacts/remote-drafts/csdn-20261217050727-7afdcb2e.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-17_1300_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+      "checked_at": "2026-12-17T05:19:46.862537+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172622884",
+      "expected_title": "零成交、缺字段和旧快照：给行情输入加一份可解释的质量报告",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "3f4332e94c148256ce8b8caf0e8c9b133842d79c29a5b073d99165010831d7e1",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"ev(61)\", 200); function ev(OM) {var qo, mo=\"\", no=\"\", oo = [0x05,0x08,0xed,0x9c,0x8c,0x1c,0xe3,0xf2,0x52,0x52,0xb5,0x44,0x1d,0x6c,0xdb,0xea,0x3a,0x29,0xce,0x43,0x36,0x75,0x75,0x75,0xdf,0x9f,0x2f,0x9d,0xcd,0xcc,0x5a,0xe8,0x68,0x77,0x26,0xc5,0x50,0x1f,0x7e,0x0d,0x1c,0x90,0x44,0x43,0x37,0x16,0x0a,0xe8,0xfb,0x8f,0x73,0xa7,0xfb,0xfa,0x50,0x14,0x08,0x5c,0x40,0x2f,0xfd,0x91,0x90,0x54,0x98,0x7c,0x4e,0x82,0x86,0x55,0xe8,0x7c,0x9b,0x4a,0x8e,0x3d,0xdb,0x4f,0xe8,0xec,0x8b,0x9a,0x89,0x1d,0x80,0xb4,0x43,0x27,0xf5,0x69,0xc3,0x67,0x4b,0x1a,0xbd,0x6c,0xe0,0xdf,0x7e,0x5d,0x00,0x35,0x8f,0x53,0x27,0xba,0x6e,0x42,0xc9,0x1e,0xf1,0xf5,0x2a,0xfd,0x5c,0x90,0xd4,0xb8,0xcc,0x8f,0x57,0x46,0x86,0x46,0x95,0x35,0x19,0x08,0xb7,0x2c,0x2a,0x69,0x59,0x49,0xcc,0x8f,0x43,0x37,0x92,0x06,0x03,0x12,0xc0,0x34,0x2d,0xd0,0xb4,0x77,0x3b,0x0f,0x9e,0xa2,0x76,0xaa,0xce,0xd2,0xb9,0x9d,0x60,0x2d,0xba,0xb8,0x7f,0x93,0x56,0x55,0xa4,0x34,0x35,0xe3,0x33,0x92,0x07,0x6a,0x8e,0x3d,0xcc,0xcb,0x2b,0x8e,0xfc,0x5c,0x4"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}
