@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-17_1300_A_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "364830",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=364830",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "用快照与批量日线建立五类量价候选，修正历史均量含当日、5天窗口与字符串排序等问题，完整保留分步代码和组合脚本，明确数据覆盖与耗时边界。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261217050328-5a99ea0a-tencent-cloud-publish-preflight-20261217T050342Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261217050328-5a99ea0a.json",
+    "sha256": "2c6adbe905dbc98de015036d12376349393b1f6b0df69f2d1ef2296d959228aa",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/tencent_a",
+  "revision_id": null,
+  "checked_at": "2026-12-17T05:03:42.619046+00:00"
+}

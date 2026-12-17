@@ -1,3 +1,9 @@
+# 2026-12-17当前状态：13:00批次预检中
+
+22篇内容验收与render通过，本轮10个可用账号本地及服务器均无既有记录，知乎A无服务器目录。严格公钥/HostKeyAlias的Tailscale CONNECT验收成功，平台锁空闲，正逐篇创建草稿和预检。实际进度看publication-evidence/1300-run.json与receipts/，不能把创建或预检成功当作已公开。原ID、来源、稿件和验收哈希保持不变。
+
+下面是生成完成时的历史观察；生成时平台动作0不代表本轮发布阶段仍为0。
+
 # 2026-12-17当前状态：完整22篇已生成归档
 
 完成时间（北京时间）：2026-12-17T12:15:31.365613+08:00。22/22篇、16个不同来源、来源/内容指纹与quality-review均通过；单文件合稿articles.md，详细报告GENERATION-RESULT.md，逐篇正文manuscripts/，静态检查及源覆盖见generation-delivery-validation.json、source-coverage-review.json。

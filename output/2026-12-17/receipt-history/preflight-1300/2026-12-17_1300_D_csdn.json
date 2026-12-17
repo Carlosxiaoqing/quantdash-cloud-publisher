@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-17_1300_D_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "172622884",
+    "edit_url": "https://editor.csdn.net/md/?articleId=172622884",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "保留原始字段，用明确状态区分缺失、空值、非法数、零值和时间过旧；对快照核心字段与可选扩展字段分别验收，不用统一补零掩盖问题。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d/artifacts/browser/csdn-20261217050727-7afdcb2e-publish-preflight-20261217T050806Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d/artifacts/remote-drafts/csdn-20261217050727-7afdcb2e.json",
+    "sha256": "f67e2237debbf4e6aaf7b153ac3444fc137a9db0c7bc560f2c95f3e4bbe97594",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-17/13-00/csdn_d",
+  "revision_id": null,
+  "checked_at": "2026-12-17T05:08:07.051968+00:00"
+}
