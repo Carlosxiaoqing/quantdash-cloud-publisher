@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "slot": "15:00",
   "automation_id": "Automation_cead9371db888191a298b04a99ae89f3",
-  "status": "preflight_completed",
+  "status": "querying",
   "started_at": "2026-12-17T07:06:03.577083+00:00",
   "baseline_sha256": {
     "/workspace/quantdash-cloud-publisher/output/2026-12-17/plan.json": "8bfc0d358f7ccd27bf782eba94911099788640f1a51162312dbff049205f9d2e",
@@ -295,5 +295,46 @@
     "2026-12-17_1500_D_csdn": "ready_to_publish",
     "2026-12-17_1500_D_tencent-cloud": "ready_to_publish"
   },
-  "preflight_completed_at": "2026-12-17T07:12:29.873795+00:00"
+  "preflight_completed_at": "2026-12-17T07:12:29.873795+00:00",
+  "preflight_passed": 10,
+  "commit_article_ids": [
+    "2026-12-17_1500_A_csdn",
+    "2026-12-17_1500_A_tencent-cloud",
+    "2026-12-17_1500_B_csdn",
+    "2026-12-17_1500_B_tencent-cloud",
+    "2026-12-17_1500_B_zhihu",
+    "2026-12-17_1500_C_csdn",
+    "2026-12-17_1500_C_tencent-cloud",
+    "2026-12-17_1500_C_zhihu",
+    "2026-12-17_1500_D_csdn",
+    "2026-12-17_1500_D_tencent-cloud"
+  ],
+  "commit_started_article_ids": [
+    "2026-12-17_1500_A_csdn",
+    "2026-12-17_1500_A_tencent-cloud",
+    "2026-12-17_1500_B_csdn",
+    "2026-12-17_1500_B_tencent-cloud",
+    "2026-12-17_1500_B_zhihu",
+    "2026-12-17_1500_C_csdn",
+    "2026-12-17_1500_C_tencent-cloud",
+    "2026-12-17_1500_C_zhihu",
+    "2026-12-17_1500_D_csdn",
+    "2026-12-17_1500_D_tencent-cloud"
+  ],
+  "excluded_query_only_article_ids": [],
+  "exclusion_reasons": [],
+  "commit_started_at": "2026-12-17T07:13:11.767298+00:00",
+  "commit_statuses": {
+    "2026-12-17_1500_A_csdn": "published",
+    "2026-12-17_1500_A_tencent-cloud": "published",
+    "2026-12-17_1500_B_csdn": "published",
+    "2026-12-17_1500_B_tencent-cloud": "published",
+    "2026-12-17_1500_B_zhihu": "published",
+    "2026-12-17_1500_C_csdn": "published",
+    "2026-12-17_1500_C_tencent-cloud": "published",
+    "2026-12-17_1500_C_zhihu": "published",
+    "2026-12-17_1500_D_csdn": "published",
+    "2026-12-17_1500_D_tencent-cloud": "published"
+  },
+  "commit_finished_at": "2026-12-17T07:20:59.519376+00:00"
 }
