@@ -343,6 +343,8 @@
 腾讯云,343,如何给行情事件生成可追溯编号，避免把重复投递当成新报价？,未使用,是,,,,,,腾讯云:writing-idea:469c9a53b8f622750d4538a3a7ad0e35f5933b99f6ba7dd3be56d65d3fee7b86
 腾讯云,344,研发和生产共用行情预算，怎样从调用日志算出谁消耗了容量？,未使用,是,,,,,,腾讯云:writing-idea:8cf04c4996da91f3bc1417b1a0701628409125c6e2155d5308b7734491bade53
 腾讯云,345,股票研究 API 上线前，如何把展示授权和下载授权分开验收？,未使用,是,,,,,,腾讯云:writing-idea:38efc0a7e3c2eea637fc5b3ee6d573b57037e0d30be9326a0a0c21b4824e8eae
+腾讯云,346,A 股日线落库后为什么偏了一天？从毫秒时间戳核对交易日,未使用,是,,,,,,腾讯云:writing-idea:2ae0047a5fbbd0e7f4c12a6f5c36096c5db8eac64a23241f5939e2549f715566
+腾讯云,347,迁移 A 股日线数据源，怎样验收成交量的百倍差异和前复权价差？,未使用,是,,,,,,腾讯云:writing-idea:d9b23e3237d604505ddbce08f315abc1640507bf15e733172955c9aca5082344
 Sheet2,2,如何用 Python 计算涡旋指标（Vortex Indicator）判断趋势方向？,已使用,否,original_used_mark,,,,,Sheet2:802fae509020157b95f5976db5ee781dadb1cfac6fc8e0c54a698ae90c1062c4
 Sheet2,3,AlphaFeed 的时间戳是什么时区？（毫秒 UTC 换算 + 交易时段）,已使用,否,original_used_mark,,,,,Sheet2:b7b7c85199f43b0d394a2f9e8301f2e0decfe5bf375124a4d3102454f38ebeb0
 Sheet2,4,用 Docker 部署自建行情数据服务（AlphaFeed + FastAPI）,已使用,否,original_used_mark,,,,,Sheet2:bb2aa0857c02b451c3dd0fb73ac72bf3ad1d86b53884fe68dcb7cedd63dfa9a1
@@ -701,6 +703,8 @@ Sheet2,361,用分钟行情复盘一条到价提醒，能精确到哪一秒？,�
 Sheet2,362,五档报价看起来很充足，怎样估算一笔假设订单能覆盖多少数量？,未使用,是,,,,,,Sheet2:writing-idea:b3c6e8e4f17f18cb172e236ecd077bc7c2bb3311a32d74a1544c0a8553601624
 Sheet2,363,自选股周报怎样区分价格变化和自己增删股票造成的变化？,未使用,是,,,,,,Sheet2:writing-idea:6ce0f828ffc9ee8deec46dc8dd1bf512a1d1f004d0db51e98ffa033b802b0f4c
 Sheet2,364,同一只股票查了三次，怎样判断 AI 是在重复取数还是换了条件？,未使用,是,,,,,,Sheet2:writing-idea:b03d3d4a13955fdb8e071f1ed533e4f74fe9eb447b2a576f6f2e0b90bdd7bf2b
+Sheet2,365,同一只股票成交量差 100 倍，前复权收盘也不同，策略还能直接迁移吗？,未使用,是,,,,,,Sheet2:writing-idea:804dae1de1f16af7ddba74926f84f1efee4a1bb6954fe09b2f15b7605038b658
+Sheet2,366,Python 读取 A 股日线为什么早一天？用 pandas 修正毫秒时间戳,未使用,是,,,,,,Sheet2:writing-idea:01bf7f56c1d43ed419ddc6ab3fa1e0988fffb388f01133017235bf92291fcf43
 Sheet2,补充:A01,AKShare 报错找不到 stock_zh_a_hist，先查版本还是换数据源？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_A_csdn;2026-12-16_1300_A_zhihu,csdn_a;zhihu_a,published;account_paused,Sheet2:title-abstract:60bc6e021d38bd1b17b317dde1ec78e014495d0efd3c76a2a1911d2ff08b4292
 Sheet2,补充:A03,已有的 Python 选股脚本，换行情接口到底要改多少代码？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_B_csdn;2026-12-16_1300_B_zhihu,csdn_b;zhihu_b,published;published,Sheet2:title-abstract:d3d9b19bdee99c7b2d2325ff0ec8604994204c3d36363d8df1c32d8a8092fd66
 Sheet2,补充:A04,换了股票数据源，如何验证原来的 20 日均线还能用？,已使用,否,planned_or_generated,output/2026-12-16,2026-12-16_1300_C_csdn;2026-12-16_1300_C_zhihu,csdn_c;zhihu_c,unknown;published,Sheet2:title-abstract:57c1f0c01ac98bf201e0adbe991b15d68508f4af5a0a475b0796b2701ddf96eb
