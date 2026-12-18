@@ -1,5 +1,9 @@
 # QuantDash 云端文章改写与发布
 
+从 2026-12-19 起，全文改写和标题加思路稿件均在文末「参考」中保留以下一行，计入 1–2 条技术参考。用它替换 QuantDash 的 PyPI 发布包链接，已有该文档时只保留一次。版本发布包和源码可用于内部核验，包地址只写入内部核查记录。具体参数、版本差异仍需按实际证据核实。量研台体验链接继续单列在最后。
+
+- [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+
 2026-12-18两轮真实发布结果：{"published": 19, "account_paused": 2, "unknown": 1}，最终按钮标记20篇。[全天逐篇结果](output/2026-12-18/PUBLICATION-RESULT.md)。知乎A持续暂停，未知/失败只查不重投；原日程、授权与production_enabled=false不变。下文未执行/仅生成是历史时点。
 
 2026-12-18午间已执行并真实回查：{"published": 9, "account_paused": 1, "unknown": 1}，原生最终按钮标记10篇。[逐篇结果](output/2026-12-18/PUBLICATION-RESULT-1300.md)。15:00尚未处理，知乎A持续暂停，未知/失败只查不重投；原每日日程与production_enabled=false不变。下文生成阶段平台动作0是当时记录。

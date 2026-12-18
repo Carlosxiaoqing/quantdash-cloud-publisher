@@ -23,3 +23,15 @@ class Lab(unittest.TestCase):
             for wrong in ['',link+'\n'+link,link.replace('='+source+')','=github)'),link+'\nother']:
                 with self.assertRaises(ValueError):
                     p.verify_lab_entry('test', base+'\n'+wrong, platform, {})
+
+    def test_public_sdk_reference(self):
+        doc = f'- [QuantDash Python SDK 快速入门]({p.SDK_QUICKSTART})'
+        package = '- [SDK](https://pypi.org/project/quantdash/0.1.0/)'
+        heading = '## 4. 参考\n'
+        p.verify_sdk_reference('test', heading + doc)
+        for bad in [package, doc+'\n'+package, doc+'\n'+doc,
+                    doc.replace('start)', 'start?x=1)'), '```md\n'+doc+'\n```']:
+            with self.assertRaises(ValueError):
+                p.verify_sdk_reference('test', heading + bad)
+        with self.assertRaises(ValueError):
+            p.verify_sdk_reference('test', doc+'\n'+heading)

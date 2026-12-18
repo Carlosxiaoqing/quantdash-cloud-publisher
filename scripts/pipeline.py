@@ -59,8 +59,9 @@ def source_faq_questions(body):
 
 
 TITLE_ABSTRACT_MODE = 'title-abstract'
+SDK_QUICKSTART = 'https://docs.quantdash.net/zh-Hans/sdk/python-quickstart'
 DEFAULT_TECHNICAL_REFERENCES = [
-    'https://docs.quantdash.net/zh-Hans/sdk/python-quickstart',
+    SDK_QUICKSTART,
     'https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md',
     'https://github.com/akfamily/akshare',
 ]
@@ -182,6 +183,15 @@ def abstract_review_evidence(source, meta):
 
 
 LAB_URL = re.compile(r'https://quantdash-marketlab\.pages\.dev/\?template=(?:average|volume|returns|drawdown|strategy|export|api)&utm_source=(?:csdn|zhihu|juejin|tencent)')
+
+
+def verify_sdk_reference(aid, body):
+    text = re.sub(r'^`{3}[^\n]*\n.*?^`{3}\s*$', '', body, flags=re.M | re.S)
+    footer = re.split(r'^## \d+\. 参考[ \t]*$', text, flags=re.M)
+    if (len(footer) != 2 or text.count(SDK_QUICKSTART) != 1
+            or not re.search(r'^- \[[^\]\n]+\]\(' + re.escape(SDK_QUICKSTART) + r'\)[ \t]*$', footer[1], re.M)
+            or re.search(r'pypi\.org/project/quantdash(?:/|\b)', text, re.I)):
+        raise ValueError(f'{aid}: cite {SDK_QUICKSTART} once in 参考; keep QuantDash PyPI links internal')
 
 
 def verify_lab_entry(aid, body, platform, review):
@@ -568,6 +578,7 @@ def verify_content_review(root, day, date, articles):
         body = article['body_markdown']
         source_mode = source.get('source_mode')
         if date >= '2026-12-19':
+            verify_sdk_reference(aid, body)
             verify_lab_entry(aid, body, article['platform'], review)
         questions = re.findall(r'^\*\*Q：(\d+)\. .+?\*\*\n\n\*\*A：\*\* .+', body, re.M)
         headings = re.findall(r'^## (\d+)\. (.+)$', body, re.M)
@@ -594,7 +605,10 @@ def verify_content_review(root, day, date, articles):
             if (any(review.get(k) != v for k, v in evidence.items())
                     or MISSING_FULL_TEXT_FIELDS.intersection(review)):
                 raise ValueError(f'{aid}: title-abstract review digest missing or stale')
-            verify_abstract_body(aid, body, source, headings, questions)
+            public_source = source
+            if date >= '2026-12-19' and SDK_QUICKSTART not in source['references']:
+                public_source = {**source, 'references': [*source['references'], SDK_QUICKSTART]}
+            verify_abstract_body(aid, body, public_source, headings, questions)
         else:
             if (source_mode not in (None, 'full-text') or article.get('source_mode') == TITLE_ABSTRACT_MODE
                     or (review.get('source_body_sha256') != digest(source['body_markdown']))):
