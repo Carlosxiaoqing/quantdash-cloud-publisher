@@ -1,0 +1,194 @@
+{
+  "status": "passed",
+  "generation_commit": "ee802a4",
+  "signed_files": [
+    {
+      "file": "plan.json",
+      "sha256": "6993f1971ebe1f79f0db0523cdc1d97089840df9a5fdb494f419a4e34cc00ee4"
+    },
+    {
+      "file": "inputs.json",
+      "sha256": "6a964996908ec26784e709fc9b28107a6425f4ca78a69317b1c8118ca63e1732"
+    },
+    {
+      "file": "articles.json",
+      "sha256": "d99960e66e1388914daa7efaf24c790ffff9f22831b4c568215978ef0fc81bcb"
+    },
+    {
+      "file": "articles.md",
+      "sha256": "8bf114702d1cb51be7b4a7a35812235a542deca1f67fd40a4b9f39ad8ea0a89a"
+    },
+    {
+      "file": "quality-review.json",
+      "sha256": "a66f5cbe45d72f3cf7f7c2d0b1c4b5fdcb71c76202ecc9b9fe6593900d11bf82"
+    },
+    {
+      "file": "editorial-input.json",
+      "sha256": "0e78290b91b6cb4945f903755b769bdeebf95950c15b7478ca1ee1f38f3311be"
+    },
+    {
+      "file": "validated.json",
+      "sha256": "957a57af3368217fd1e4b5251d9e7c46f397f7b27eceee34f303cbac099159f8"
+    }
+  ],
+  "all16_original_source_cells_match": true,
+  "slot": "15:00",
+  "group_counts": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "records": [
+    {
+      "article_id": "2026-12-18_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
+      "source_row": 204,
+      "source_sheet": "Sheet2",
+      "source_title": "下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-204",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 204
+    },
+    {
+      "article_id": "2026-12-18_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825",
+      "source_row": 158,
+      "source_sheet": "腾讯云",
+      "source_title": "使用 Python 获取A股五档盘口数据分析流动性与主力行为"
+    },
+    {
+      "article_id": "2026-12-18_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:23c28db102b110a02334cd72e9bbc16b685281c74fc27850e1e0565cd8711bcb",
+      "source_row": 204,
+      "source_sheet": "Sheet2",
+      "source_title": "下载 A 股历史分钟线碰到一万根上限，怎样分片还不重复？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-204",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 204
+    },
+    {
+      "article_id": "2026-12-18_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
+      "source_row": 205,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-205",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 205
+    },
+    {
+      "article_id": "2026-12-18_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:2acfc7081537c734bc4d0b641644a4fe8220ef725747e59d042d130572357d3d",
+      "source_row": 159,
+      "source_sheet": "腾讯云",
+      "source_title": "一套代码跑遍 A 股、美股、港股：Python 跨市场量化实战"
+    },
+    {
+      "article_id": "2026-12-18_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:b7f4f8dd47a5522545bd1cd17c52c19ec0def723972b6756e8a7789e16324d48",
+      "source_row": 205,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口 API 的时间戳和行情快照不一致，多久才不能拼表？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-205",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 205
+    },
+    {
+      "article_id": "2026-12-18_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
+      "source_row": 206,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-206",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 206
+    },
+    {
+      "article_id": "2026-12-18_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:40ebdd30f3607f2d1cf3ef84ec5eee27f14e3bba4f8e8035a6d6ef11b53e65c3",
+      "source_row": 160,
+      "source_sheet": "腾讯云",
+      "source_title": "用 Python 做 A 股全市场扫描选股：从 5000+ 只股票中筛出值得关注的标的"
+    },
+    {
+      "article_id": "2026-12-18_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
+      "source_row": 206,
+      "source_sheet": "Sheet2",
+      "source_title": "五档盘口少了一个价位是缺包吗？用 tick_size 验证报价档距",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-206",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 206
+    },
+    {
+      "article_id": "2026-12-18_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:d7998835a08bac8ce3858c538d4294387f0efbb8efa20dfab63a304762753355",
+      "source_row": 207,
+      "source_sheet": "Sheet2",
+      "source_title": "全市场行情 API 返回的行情不是同一时刻，怎样验收一次盘中横截面？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-207",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 207
+    },
+    {
+      "article_id": "2026-12-18_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:fcde0fb2b3b7c94536cf37918d82e02ac0625d23a1fae509aae16264c2351e4e",
+      "source_row": 161,
+      "source_sheet": "腾讯云",
+      "source_title": "ETF 轮动策略：普通人也能理解的多资产量化入门"
+    }
+  ],
+  "new_19_december_rule_rewrites_signed_18_december_content": false
+}
