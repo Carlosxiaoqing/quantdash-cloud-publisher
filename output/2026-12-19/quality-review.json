@@ -1,7 +1,7 @@
 {
   "standard": "full-source-r1",
   "status": "passed",
-  "reviewed_at": "2026-12-18T21:34:10.683111+00:00",
+  "reviewed_at": "2026-12-18T22:56:38.867490+00:00",
   "articles": 22,
   "expected_articles": 22,
   "source_records": 16,
@@ -13,10 +13,10 @@
   "reviews": [
     {
       "article_id": "2026-12-19_1300_A_csdn",
-      "content_sha256": "f9c5daf1a1433f99f48ab298c09d3d618af40bb78f943d4eb2877224966cdc2c",
+      "content_sha256": "1f093cbb07e73ab30e22402119a87ffacf2ca1d3bb9d4285564ed8051d1f1275",
       "source_sheet": "Sheet2",
       "source_row": 208,
-      "article_chars": 4285,
+      "article_chars": 4378,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -27,7 +27,6 @@
         "官方SDK入口与内部实现交叉核对"
       ],
       "technical_notes": "实际读取Instruments.batch列表合同、Klines.batch字典及none参数；没有验证示例A/H发行人映射或实际汇率，正文明确外部核查。十进制与方向检查均本地设计。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7ed857b4974a73aec3e738657991a126758a2480f305e2a8bc8d2e1d7b22df7c",
@@ -55,10 +54,10 @@
     },
     {
       "article_id": "2026-12-19_1300_A_tencent-cloud",
-      "content_sha256": "ab75820b127f6ed9bda0a50c7804a112a0846f8ac2391e79587f84fde3f01b0c",
+      "content_sha256": "e174432c6c186f275cfaa3bb4d5cb271f466f3f7cac9f475d5a6424247d28cea",
       "source_sheet": "腾讯云",
       "source_row": 162,
-      "article_chars": 11059,
+      "article_chars": 11164,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -69,17 +68,16 @@
         "三项Codex任务长期项目说明升级表和研究闭环"
       ],
       "technical_notes": "修正相对count永久缓存、初始净值与回撤基准、预热计入年化及收盘信号区间错配；采用下一开盘到下一开盘教学执行，新增冻结截止与不可覆盖实验ID；Codex文本仅供人工参考未调用。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "780ac6ab538fb0e02308776cc7f09bb863d7c7fc9f880a5d4e77227b664ecde1",
       "source_chars": 7292,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1300_A_zhihu",
-      "content_sha256": "10fa3ac9ba512f922df7aba1c918b17ddceaa1c41f0f3df1eaa59d1eca90d944",
+      "content_sha256": "1fb4efceef01d82906a1bb67e4d594cc17443c2bda2c5925d3f9a90c0bb0ac5c",
       "source_sheet": "Sheet2",
       "source_row": 208,
-      "article_chars": 4112,
+      "article_chars": 4206,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -90,7 +88,6 @@
         "官方SDK入口与内部实现交叉核对"
       ],
       "technical_notes": "实际读取Instruments.batch列表合同、Klines.batch字典及none参数；没有验证示例A/H发行人映射或实际汇率，正文明确外部核查。十进制与方向检查均本地设计。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7ed857b4974a73aec3e738657991a126758a2480f305e2a8bc8d2e1d7b22df7c",
@@ -118,10 +115,10 @@
     },
     {
       "article_id": "2026-12-19_1300_B_csdn",
-      "content_sha256": "1698951c6b87ca8aebee0f3e1731e2c490c2900c8d5e74635250b0664f7f75cd",
+      "content_sha256": "5abf035e2f91a543fbfded9309dc11ae3e74707204238fd7e4a7fea31103f27d",
       "source_sheet": "Sheet2",
       "source_row": 209,
-      "article_chars": 4219,
+      "article_chars": 4312,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -132,7 +129,6 @@
         "官方SDK入口及内部毫秒日期实现"
       ],
       "technical_notes": "已核对Klines.get start_time/end_time/1d/none；事件与会话表为独立输入，人工假日明确非真实日历，开盘相等时用保守边界；未虚构公告或收益。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "6848e3ae749d522d49063c3e9eca1371c3d462e5f48e4f9a62c70c059d372e46",
@@ -160,10 +156,10 @@
     },
     {
       "article_id": "2026-12-19_1300_B_tencent-cloud",
-      "content_sha256": "ae2c2149cfaaff10c9ef2df6857f5776c69c27c61532804007de1802f8f7f8e5",
+      "content_sha256": "62e34dfc50c6b9b8b436c3a33c01583dd7068e81b781b13008da4e25195590ed",
       "source_sheet": "腾讯云",
       "source_row": 163,
-      "article_chars": 9226,
+      "article_chars": 9329,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -174,17 +170,16 @@
         "五档数组与扩展表快照30分钟1天5天研究边界"
       ],
       "technical_notes": "修正ext.change_pct单位不明混算、将横截面量大误称自身放量、无限循环及异常全文打印、五档无长度核查；保留代码列表阈值排行和未来扩展但无实际任务/通知。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "6193b1addea8e46b2a554ee8ff5a7b471fb20a8f5920e31d06b0d8a28bb2942c",
       "source_chars": 6667,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1300_B_zhihu",
-      "content_sha256": "cb6a5d4f53af76e137d0e1e871d8e79ea2a3749954d2b6b9571edffd5c5f5fe2",
+      "content_sha256": "58ef7276c23ac903c3b4e383e383dd3180016f1e1d19790487564fa59ffccb45",
       "source_sheet": "Sheet2",
       "source_row": 209,
-      "article_chars": 4043,
+      "article_chars": 4137,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -195,7 +190,6 @@
         "官方SDK入口及内部毫秒日期实现"
       ],
       "technical_notes": "已核对Klines.get start_time/end_time/1d/none；事件与会话表为独立输入，人工假日明确非真实日历，开盘相等时用保守边界；未虚构公告或收益。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "6848e3ae749d522d49063c3e9eca1371c3d462e5f48e4f9a62c70c059d372e46",
@@ -223,10 +217,10 @@
     },
     {
       "article_id": "2026-12-19_1300_C_csdn",
-      "content_sha256": "a403c80f0189df6367831f31633066a2201aa7ab488821057f934af52d2ab7e3",
+      "content_sha256": "1e3b235f0f1f9146e0949f5624a03478fd24ec4fbcab0c7c6a44bad2d5dec8e8",
       "source_sheet": "Sheet2",
       "source_row": 210,
-      "article_chars": 4682,
+      "article_chars": 4783,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -237,7 +231,6 @@
         "核实SDK批量字典返回及技术参考入口"
       ],
       "technical_notes": "实际读Klines.batch及_batch_klines_to_dataframes确认dict返回、start/end毫秒和backward；汇率非接口输出，乘积项保留，人工资产日期差异不隐藏。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "67b22d3d165f960a11e9541e4c93de54fd05d93ee060e1bdfa4ce915e0b7b4f8",
@@ -265,10 +258,10 @@
     },
     {
       "article_id": "2026-12-19_1300_C_tencent-cloud",
-      "content_sha256": "d2de7d14bc83b1573363dd0b0b58e2d907b986ed240c4eb59e0f7db6d32eb9b3",
+      "content_sha256": "abc7df02fa28ed10180388949ce9caf7fcbfb79905e293f70d9626cdc4e87c5e",
       "source_sheet": "腾讯云",
       "source_row": 164,
-      "article_chars": 7231,
+      "article_chars": 7327,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -279,17 +272,16 @@
         "七个选型问题逐项保留及组合使用边界"
       ],
       "technical_notes": "删除开源/商业稳定性绝对比较和宣传；第三方当前具体能力未在线验证不作排名，保留调查方向；批量字典逐请求代码检查缺项预热价格和截止，盘口数组按实长；七个行内决策问题完整保留非FAQ。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "84f792ed368ba0ca5ee4ec4786297350a85044724584294d6502bf9a2c3515e7",
       "source_chars": 6287,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1300_C_zhihu",
-      "content_sha256": "67c2f2bdd3627f162d004a64e767043bf7b55a4e2f0c0a04fe9b3fb8bda7fe13",
+      "content_sha256": "9aafc7b5de3474d8cc04512cb1a65ae1ca3e0819844d6f8aa38ed69be8a24979",
       "source_sheet": "Sheet2",
       "source_row": 210,
-      "article_chars": 4551,
+      "article_chars": 4653,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -300,7 +292,6 @@
         "核实SDK批量字典返回及技术参考入口"
       ],
       "technical_notes": "实际读Klines.batch及_batch_klines_to_dataframes确认dict返回、start/end毫秒和backward；汇率非接口输出，乘积项保留，人工资产日期差异不隐藏。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "67b22d3d165f960a11e9541e4c93de54fd05d93ee060e1bdfa4ce915e0b7b4f8",
@@ -328,10 +319,10 @@
     },
     {
       "article_id": "2026-12-19_1300_D_csdn",
-      "content_sha256": "1d4b8c2b1322ec8519b7e951722b716a413767469f2413ea561e9b23f734fa06",
+      "content_sha256": "727aeb4c5ec65934b07e88a173e1c5b911ded5f28886e38533d21f8b6edf34bc",
       "source_sheet": "Sheet2",
       "source_row": 211,
-      "article_chars": 4402,
+      "article_chars": 4502,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -342,7 +333,6 @@
         "官方SDK参考及时间戳和返回字段核验"
       ],
       "technical_notes": "核实Klines.get end_time/count和日线DataFrame；报告截止与最后观测分列，人工假日非真实日历，明确日K时间戳不证明会话结束。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "4885ba5c8cc4085d224dddc8fe783684d7613240d6547fa8ed6d6883a7f52e53",
@@ -370,10 +360,10 @@
     },
     {
       "article_id": "2026-12-19_1300_D_tencent-cloud",
-      "content_sha256": "4ee8e5f7bc9dc78de91de75efb7b1e8f371e4abda24ac053ea301b6f6bd29d69",
+      "content_sha256": "d02d0b53cda0872dbb956dcf90511cea5cf05490725b77074756b2645e1777a9",
       "source_sheet": "腾讯云",
       "source_row": 165,
-      "article_chars": 8436,
+      "article_chars": 8540,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -384,17 +374,16 @@
         "通用模板及经济含义极端样本过拟合回撤频率六项责任"
       ],
       "technical_notes": "修复净值首行分母、预热与收盘信号区间错配，采用下一开盘评价；反对双shift及组合缺失填0，ext百分比单位未证不混用；所有Codex内容为文本示例未嵌套调用。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "dbd028f53733df8f2c8150d00386afe7abfbd5d369e06e4c10ea44af4a54a169",
       "source_chars": 6883,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1500_A_csdn",
-      "content_sha256": "3b82055d6ada5eafae4934f954781e724e7e7b1f01f726a54a63fcd6b2829c7f",
+      "content_sha256": "23eda0d7360fb0f84de71e2d0d06cf5daa7b633f1acc33b06d1d2460928c5cb6",
       "source_sheet": "Sheet2",
       "source_row": 212,
-      "article_chars": 4890,
+      "article_chars": 4983,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -405,7 +394,6 @@
         "核实SDK日线参数字段异常与技术入口"
       ],
       "technical_notes": "逐读Klines.get与转换trade_date，异常基类status_code及403分支；自建处理器仅历史查询，Key只在进程，不声称官方MCP，协议传输未验证。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d2db74a86d675dc872e0ffa9b5608c8543a7aa98cbe23d45060f5c805d7abfc5",
@@ -433,10 +421,10 @@
     },
     {
       "article_id": "2026-12-19_1500_A_tencent-cloud",
-      "content_sha256": "e7627faace161dd83914fde1f8bb676ece1841ebe46af10953e180cd07c1fb99",
+      "content_sha256": "3abd196728c25c01ab3ec1153c23a07100947a926a464515ff0185f1c93c0e48",
       "source_sheet": "腾讯云",
       "source_row": 166,
-      "article_chars": 9264,
+      "article_chars": 9368,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -447,17 +435,16 @@
         "快照集合80分位筛选五项错误学习路线"
       ],
       "technical_notes": "调整枚举来自模型不代表账户覆盖；修复初始净值、预热和执行时点，采用下一开盘收益；五项行内常见错误均保留，快照分母和横截面量解释修正；全部未联网运行。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "b93e4f9dba6c982b63cbab3d1c01f2322715ce5fb78dbaf2356ff2ea6ccc9539",
       "source_chars": 7236,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1500_A_zhihu",
-      "content_sha256": "34eb75476506c37ca9d9868b22c19f9b78c1c092fd7982ef36563db6be42b12c",
+      "content_sha256": "e8deac05072347a136e1058d2954a2871324e753bf46687df01fe81cf79bc56e",
       "source_sheet": "Sheet2",
       "source_row": 212,
-      "article_chars": 4665,
+      "article_chars": 4759,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -468,7 +455,6 @@
         "核实SDK日线参数字段异常与技术入口"
       ],
       "technical_notes": "逐读Klines.get与转换trade_date，异常基类status_code及403分支；自建处理器仅历史查询，Key只在进程，不声称官方MCP，协议传输未验证。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d2db74a86d675dc872e0ffa9b5608c8543a7aa98cbe23d45060f5c805d7abfc5",
@@ -496,10 +482,10 @@
     },
     {
       "article_id": "2026-12-19_1500_B_csdn",
-      "content_sha256": "e43317e5252059c6213959ceb2cbfdbee36435b09b529494bc3b45e41b2f303c",
+      "content_sha256": "008877081c9e46555d589a8bb8b1fb77c0a637d062fba46a17967e038db86c90",
       "source_sheet": "Sheet2",
       "source_row": 213,
-      "article_chars": 4253,
+      "article_chars": 4346,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -510,7 +496,6 @@
         "核实元数据与快照列表返回并保留入口"
       ],
       "technical_notes": "实际读Instruments.batch/get、models.Instrument和Quotes.get原始列表；候选来自本地表，明确用户选择后才查快照，名称/交易所人工占位非真实身份声明。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e80cf385bbe07a9dac9b17e9dc1df15e22a2f2d98917917cf860884026fbb121",
@@ -538,10 +523,10 @@
     },
     {
       "article_id": "2026-12-19_1500_B_tencent-cloud",
-      "content_sha256": "0b19fea46ee8f545a32a48a3bc9f847ec6fc46c3c29d0bd007b7baf43178e7d4",
+      "content_sha256": "0365a5e04bdd26dfb4dd45713f36225ddfb68a0dd9ec6633eaa0acdd528f8136",
       "source_sheet": "腾讯云",
       "source_row": 167,
-      "article_chars": 6036,
+      "article_chars": 6132,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -552,17 +537,16 @@
         "维护速度经历不作实测保证及迁移合同"
       ],
       "technical_notes": "移除虚构亲历速度稳定性免费额度宣传；5517/涨跌/金额和日线数字标历史未复现，不作当前证据；修正ext百分比、9.9%非统一涨停、金额默认不核算、放量误称及卖档倒标；保留有界第三方调用形态未验证当前接口。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "991b9252b7a400ffb278504cebed6a6e3e9b2e9fe8d1a6117857cd700f187eee",
       "source_chars": 3633,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1500_B_zhihu",
-      "content_sha256": "975f6da442db71d03255a2edd764e9951fc0691fa50b013d74b8fd5d4eafffdb",
+      "content_sha256": "3b195459332bee18a1edb4a7cffdffb52c72e3990e547b17551852fd3d8a8618",
       "source_sheet": "Sheet2",
       "source_row": 213,
-      "article_chars": 4065,
+      "article_chars": 4159,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -573,7 +557,6 @@
         "核实元数据与快照列表返回并保留入口"
       ],
       "technical_notes": "实际读Instruments.batch/get、models.Instrument和Quotes.get原始列表；候选来自本地表，明确用户选择后才查快照，名称/交易所人工占位非真实身份声明。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e80cf385bbe07a9dac9b17e9dc1df15e22a2f2d98917917cf860884026fbb121",
@@ -601,10 +584,10 @@
     },
     {
       "article_id": "2026-12-19_1500_C_csdn",
-      "content_sha256": "fb0d2399c2a2cf196f3804931f9ef0bfa854b9abef9cfd4dde943703fa1470f2",
+      "content_sha256": "5cac861fae5c6f95d243e963a6d45fa91e6d9c0e25e9218d5e07253e8fe3b5cc",
       "source_sheet": "Sheet2",
       "source_row": 214,
-      "article_chars": 6156,
+      "article_chars": 6249,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -615,7 +598,6 @@
         "核实quotes与klines参数及技术参考"
       ],
       "technical_notes": "已核对Quotes.get与Klines.batch及APIError.status_code；示例仅两个读取方法，窗口计数是应用自定而非产品额度，协议/认证/分布式限流未实现，403不改接口重试。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。 本地类不实现网络超时、并发隔离、响应体积或全局配额，正文明确正式服务需另补。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "744995c4b226fff8ef165068e9fcbd6a18256169d2f32e0ca910dba96afbd149",
@@ -643,10 +625,10 @@
     },
     {
       "article_id": "2026-12-19_1500_C_tencent-cloud",
-      "content_sha256": "29577bb39cb705e53e74ea2cebc7996614ac49e2b9ce674f74a84d724098ad83",
+      "content_sha256": "c1c25f8cca09be1ea3bd2d5740ca7eaee008fa9708f72114ba70624096fcc7e3",
       "source_sheet": "腾讯云",
       "source_row": 168,
-      "article_chars": 5292,
+      "article_chars": 5388,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -657,17 +639,16 @@
         "完整标准化获取和5/20均线解耦及总结表"
       ],
       "technical_notes": "去除开源必坏商业必稳及正规渠道未经证实断言；保留两类路径全部比较维度，性能为明确等待算术非测评；完整补齐数据层与策略层验证，不宣称换源语义自动一致。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "c40241b084ea2c271cb713d3999318be2e3f8fc38f09b3d0e00dfb96519b6117",
       "source_chars": 3437,
       "source_faq_count": 0
     },
     {
       "article_id": "2026-12-19_1500_C_zhihu",
-      "content_sha256": "3a4564879842ff6678902a29f5ca22b727a30a4a3467bdaffd0ad47764cf55b2",
+      "content_sha256": "481bf2b58b34cbf3275d97691d82eecd84b0ef42253bf13f5985bdd5822906a8",
       "source_sheet": "Sheet2",
       "source_row": 214,
-      "article_chars": 6036,
+      "article_chars": 6130,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -678,7 +659,6 @@
         "核实quotes与klines参数及技术参考"
       ],
       "technical_notes": "已核对Quotes.get与Klines.batch及APIError.status_code；示例仅两个读取方法，窗口计数是应用自定而非产品额度，协议/认证/分布式限流未实现，403不改接口重试。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。 本地类不实现网络超时、并发隔离、响应体积或全局配额，正文明确正式服务需另补。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "744995c4b226fff8ef165068e9fcbd6a18256169d2f32e0ca910dba96afbd149",
@@ -706,10 +686,10 @@
     },
     {
       "article_id": "2026-12-19_1500_D_csdn",
-      "content_sha256": "85c6bb230be6d88ea388edd2ca7b24afc2ce7c524bef07841e45176ca5e352b4",
+      "content_sha256": "575d2923a5bd2ab3b10aaed5b355132e95fba67cdc677e1714be09d2ecb32378",
       "source_sheet": "Sheet2",
       "source_row": 215,
-      "article_chars": 6160,
+      "article_chars": 6253,
       "article_faq_count": 3,
       "editorial_status": "passed",
       "coverage": [
@@ -720,7 +700,6 @@
         "核实快照模型和日线返回及SDK入口"
       ],
       "technical_notes": "实际读Quote与Kline模型及转换实现；adjust来自请求元数据，快照昨收与日线close分开，验证器逐字段匹配而非只看ID，合成双样本不声称实际行情。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。 受限结构与模板渲染验证，不声称验证任意自由文本。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a492d188e3103a2d7da535607b90de9fdf6e67fa46e0893e55882d79e8780a0e",
@@ -748,10 +727,10 @@
     },
     {
       "article_id": "2026-12-19_1500_D_tencent-cloud",
-      "content_sha256": "db57d9b8418c01ff27b704e2ef1374a552d1890ffcb11504d9c813a578c6ec60",
+      "content_sha256": "321364ecbc050e34070a868edb47b9fb8404aa1014e159bec4662668787d5c86",
       "source_sheet": "腾讯云",
       "source_row": 169,
-      "article_chars": 9449,
+      "article_chars": 9552,
       "article_faq_count": 0,
       "editorial_status": "passed",
       "coverage": [
@@ -762,7 +741,6 @@
         "30秒有界扫描错误日志及全部统计边界"
       ],
       "technical_notes": "修正ext单位未知、9.9/19.9不代表严格涨停、放量与资金流误称、ETF非自动行业分类、金额单位默认不核算；名称和上市日期缺项显式，30秒不建日程，规则数据独立输入不伪称API提供。 Python/Shell仅作静态语法检查，文章代码未联网执行，合成样例不作为行情、性能或回测实测。",
-      "lab_omission_reason": "本环境访问量研台域名的HTTP CONNECT请求返回403 Forbidden，无法核对模板，按仓库离线例外暂不附体验链接；非声称模板不可用。",
       "source_body_sha256": "c6e88eb83300c2e9ac4e21e12646afde225a3a732958b408ab52888600f216d4",
       "source_chars": 5268,
       "source_faq_count": 0

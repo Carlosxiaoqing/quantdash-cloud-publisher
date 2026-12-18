@@ -130,3 +130,4 @@ observed意味着可以陈述目标代码、日期、close与复权口径；abse
 ## 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu)

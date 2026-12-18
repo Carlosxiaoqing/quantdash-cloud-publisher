@@ -1,0 +1,140 @@
+{
+  "original_commit": "71850e9060bd5717159186ba2a9cce2416661114",
+  "revision": "2026-12-19-lab-r1",
+  "checked_at": "2026-12-19T06:56:38.944968+08:00",
+  "description": "仅追加已验证的模板链接。curl 验证线上 HTML 和资源，Chromium 回放校验注册渠道与模板，未上报测试事件，未发布。",
+  "changes": [
+    {
+      "article_id": "2026-12-19_1300_A_csdn",
+      "prior": "f9c5daf1a1433f99f48ab298c09d3d618af40bb78f943d4eb2877224966cdc2c",
+      "updated": "1f093cbb07e73ab30e22402119a87ffacf2ca1d3bb9d4285564ed8051d1f1275",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1300_A_tencent-cloud",
+      "prior": "ab75820b127f6ed9bda0a50c7804a112a0846f8ac2391e79587f84fde3f01b0c",
+      "updated": "e174432c6c186f275cfaa3bb4d5cb271f466f3f7cac9f475d5a6424247d28cea",
+      "url": "https://quantdash-marketlab.pages.dev/?template=strategy&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1300_A_zhihu",
+      "prior": "10fa3ac9ba512f922df7aba1c918b17ddceaa1c41f0f3df1eaa59d1eca90d944",
+      "updated": "1fb4efceef01d82906a1bb67e4d594cc17443c2bda2c5925d3f9a90c0bb0ac5c",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu"
+    },
+    {
+      "article_id": "2026-12-19_1300_B_csdn",
+      "prior": "1698951c6b87ca8aebee0f3e1731e2c490c2900c8d5e74635250b0664f7f75cd",
+      "updated": "5abf035e2f91a543fbfded9309dc11ae3e74707204238fd7e4a7fea31103f27d",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1300_B_tencent-cloud",
+      "prior": "ae2c2149cfaaff10c9ef2df6857f5776c69c27c61532804007de1802f8f7f8e5",
+      "updated": "62e34dfc50c6b9b8b436c3a33c01583dd7068e81b781b13008da4e25195590ed",
+      "url": "https://quantdash-marketlab.pages.dev/?template=volume&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1300_B_zhihu",
+      "prior": "cb6a5d4f53af76e137d0e1e871d8e79ea2a3749954d2b6b9571edffd5c5f5fe2",
+      "updated": "58ef7276c23ac903c3b4e383e383dd3180016f1e1d19790487564fa59ffccb45",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu"
+    },
+    {
+      "article_id": "2026-12-19_1300_C_csdn",
+      "prior": "a403c80f0189df6367831f31633066a2201aa7ab488821057f934af52d2ab7e3",
+      "updated": "1e3b235f0f1f9146e0949f5624a03478fd24ec4fbcab0c7c6a44bad2d5dec8e8",
+      "url": "https://quantdash-marketlab.pages.dev/?template=returns&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1300_C_tencent-cloud",
+      "prior": "d2de7d14bc83b1573363dd0b0b58e2d907b986ed240c4eb59e0f7db6d32eb9b3",
+      "updated": "abc7df02fa28ed10180388949ce9caf7fcbfb79905e293f70d9626cdc4e87c5e",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1300_C_zhihu",
+      "prior": "67c2f2bdd3627f162d004a64e767043bf7b55a4e2f0c0a04fe9b3fb8bda7fe13",
+      "updated": "9aafc7b5de3474d8cc04512cb1a65ae1ca3e0819844d6f8aa38ed69be8a24979",
+      "url": "https://quantdash-marketlab.pages.dev/?template=returns&utm_source=zhihu"
+    },
+    {
+      "article_id": "2026-12-19_1300_D_csdn",
+      "prior": "1d4b8c2b1322ec8519b7e951722b716a413767469f2413ea561e9b23f734fa06",
+      "updated": "727aeb4c5ec65934b07e88a173e1c5b911ded5f28886e38533d21f8b6edf34bc",
+      "url": "https://quantdash-marketlab.pages.dev/?template=export&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1300_D_tencent-cloud",
+      "prior": "4ee8e5f7bc9dc78de91de75efb7b1e8f371e4abda24ac053ea301b6f6bd29d69",
+      "updated": "d02d0b53cda0872dbb956dcf90511cea5cf05490725b77074756b2645e1777a9",
+      "url": "https://quantdash-marketlab.pages.dev/?template=average&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1500_A_csdn",
+      "prior": "3b82055d6ada5eafae4934f954781e724e7e7b1f01f726a54a63fcd6b2829c7f",
+      "updated": "23eda0d7360fb0f84de71e2d0d06cf5daa7b633f1acc33b06d1d2460928c5cb6",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1500_A_tencent-cloud",
+      "prior": "e7627faace161dd83914fde1f8bb676ece1841ebe46af10953e180cd07c1fb99",
+      "updated": "3abd196728c25c01ab3ec1153c23a07100947a926a464515ff0185f1c93c0e48",
+      "url": "https://quantdash-marketlab.pages.dev/?template=average&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1500_A_zhihu",
+      "prior": "34eb75476506c37ca9d9868b22c19f9b78c1c092fd7982ef36563db6be42b12c",
+      "updated": "e8deac05072347a136e1058d2954a2871324e753bf46687df01fe81cf79bc56e",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu"
+    },
+    {
+      "article_id": "2026-12-19_1500_B_csdn",
+      "prior": "e43317e5252059c6213959ceb2cbfdbee36435b09b529494bc3b45e41b2f303c",
+      "updated": "008877081c9e46555d589a8bb8b1fb77c0a637d062fba46a17967e038db86c90",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1500_B_tencent-cloud",
+      "prior": "0b19fea46ee8f545a32a48a3bc9f847ec6fc46c3c29d0bd007b7baf43178e7d4",
+      "updated": "0365a5e04bdd26dfb4dd45713f36225ddfb68a0dd9ec6633eaa0acdd528f8136",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1500_B_zhihu",
+      "prior": "975f6da442db71d03255a2edd764e9951fc0691fa50b013d74b8fd5d4eafffdb",
+      "updated": "3b195459332bee18a1edb4a7cffdffb52c72e3990e547b17551852fd3d8a8618",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu"
+    },
+    {
+      "article_id": "2026-12-19_1500_C_csdn",
+      "prior": "fb0d2399c2a2cf196f3804931f9ef0bfa854b9abef9cfd4dde943703fa1470f2",
+      "updated": "5cac861fae5c6f95d243e963a6d45fa91e6d9c0e25e9218d5e07253e8fe3b5cc",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1500_C_tencent-cloud",
+      "prior": "29577bb39cb705e53e74ea2cebc7996614ac49e2b9ce674f74a84d724098ad83",
+      "updated": "c1c25f8cca09be1ea3bd2d5740ca7eaee008fa9708f72114ba70624096fcc7e3",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent"
+    },
+    {
+      "article_id": "2026-12-19_1500_C_zhihu",
+      "prior": "3a4564879842ff6678902a29f5ca22b727a30a4a3467bdaffd0ad47764cf55b2",
+      "updated": "481bf2b58b34cbf3275d97691d82eecd84b0ef42253bf13f5985bdd5822906a8",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu"
+    },
+    {
+      "article_id": "2026-12-19_1500_D_csdn",
+      "prior": "85c6bb230be6d88ea388edd2ca7b24afc2ce7c524bef07841e45176ca5e352b4",
+      "updated": "575d2923a5bd2ab3b10aaed5b355132e95fba67cdc677e1714be09d2ecb32378",
+      "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn"
+    },
+    {
+      "article_id": "2026-12-19_1500_D_tencent-cloud",
+      "prior": "db57d9b8418c01ff27b704e2ef1374a552d1890ffcb11504d9c813a578c6ec60",
+      "updated": "321364ecbc050e34070a868edb47b9fb8404aa1014e159bec4662668787d5c86",
+      "url": "https://quantdash-marketlab.pages.dev/?template=volume&utm_source=tencent"
+    }
+  ]
+}

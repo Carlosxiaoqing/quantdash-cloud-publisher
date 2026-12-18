@@ -10,32 +10,32 @@
 
 | 文章ID | 平台 | 账号 | 状态 | 正文字符 |
 | --- | --- | --- | --- | --- |
-| 2026-12-19_1300_A_csdn | csdn | csdn_a | 已生成待发布；未创建平台草稿 | 4285 |
-| 2026-12-19_1300_A_tencent-cloud | tencent-cloud | tencent_a | 已生成待发布；未创建平台草稿 | 11059 |
-| 2026-12-19_1300_A_zhihu | zhihu | zhihu_a | 已生成，仅归档，账号暂停 | 4112 |
-| 2026-12-19_1300_B_csdn | csdn | csdn_b | 已生成待发布；未创建平台草稿 | 4219 |
-| 2026-12-19_1300_B_tencent-cloud | tencent-cloud | tencent_b | 已生成待发布；未创建平台草稿 | 9226 |
-| 2026-12-19_1300_B_zhihu | zhihu | zhihu_b | 已生成待发布；未创建平台草稿 | 4043 |
-| 2026-12-19_1300_C_csdn | csdn | csdn_c | 已生成待发布；未创建平台草稿 | 4682 |
-| 2026-12-19_1300_C_tencent-cloud | tencent-cloud | tencent_c | 已生成待发布；未创建平台草稿 | 7231 |
-| 2026-12-19_1300_C_zhihu | zhihu | zhihu_c | 已生成待发布；未创建平台草稿 | 4551 |
-| 2026-12-19_1300_D_csdn | csdn | csdn_d | 已生成待发布；未创建平台草稿 | 4402 |
-| 2026-12-19_1300_D_tencent-cloud | tencent-cloud | tencent_d | 已生成待发布；未创建平台草稿 | 8436 |
-| 2026-12-19_1500_A_csdn | csdn | csdn_a | 已生成待发布；未创建平台草稿 | 4890 |
-| 2026-12-19_1500_A_tencent-cloud | tencent-cloud | tencent_a | 已生成待发布；未创建平台草稿 | 9264 |
-| 2026-12-19_1500_A_zhihu | zhihu | zhihu_a | 已生成，仅归档，账号暂停 | 4665 |
-| 2026-12-19_1500_B_csdn | csdn | csdn_b | 已生成待发布；未创建平台草稿 | 4253 |
-| 2026-12-19_1500_B_tencent-cloud | tencent-cloud | tencent_b | 已生成待发布；未创建平台草稿 | 6036 |
-| 2026-12-19_1500_B_zhihu | zhihu | zhihu_b | 已生成待发布；未创建平台草稿 | 4065 |
-| 2026-12-19_1500_C_csdn | csdn | csdn_c | 已生成待发布；未创建平台草稿 | 6156 |
-| 2026-12-19_1500_C_tencent-cloud | tencent-cloud | tencent_c | 已生成待发布；未创建平台草稿 | 5292 |
-| 2026-12-19_1500_C_zhihu | zhihu | zhihu_c | 已生成待发布；未创建平台草稿 | 6036 |
-| 2026-12-19_1500_D_csdn | csdn | csdn_d | 已生成待发布；未创建平台草稿 | 6160 |
-| 2026-12-19_1500_D_tencent-cloud | tencent-cloud | tencent_d | 已生成待发布；未创建平台草稿 | 9449 |
+| 2026-12-19_1300_A_csdn | csdn | csdn_a | 已生成待发布；未创建平台草稿 | 4378 |
+| 2026-12-19_1300_A_tencent-cloud | tencent-cloud | tencent_a | 已生成待发布；未创建平台草稿 | 11164 |
+| 2026-12-19_1300_A_zhihu | zhihu | zhihu_a | 已生成，仅归档，账号暂停 | 4206 |
+| 2026-12-19_1300_B_csdn | csdn | csdn_b | 已生成待发布；未创建平台草稿 | 4312 |
+| 2026-12-19_1300_B_tencent-cloud | tencent-cloud | tencent_b | 已生成待发布；未创建平台草稿 | 9329 |
+| 2026-12-19_1300_B_zhihu | zhihu | zhihu_b | 已生成待发布；未创建平台草稿 | 4137 |
+| 2026-12-19_1300_C_csdn | csdn | csdn_c | 已生成待发布；未创建平台草稿 | 4783 |
+| 2026-12-19_1300_C_tencent-cloud | tencent-cloud | tencent_c | 已生成待发布；未创建平台草稿 | 7327 |
+| 2026-12-19_1300_C_zhihu | zhihu | zhihu_c | 已生成待发布；未创建平台草稿 | 4653 |
+| 2026-12-19_1300_D_csdn | csdn | csdn_d | 已生成待发布；未创建平台草稿 | 4502 |
+| 2026-12-19_1300_D_tencent-cloud | tencent-cloud | tencent_d | 已生成待发布；未创建平台草稿 | 8540 |
+| 2026-12-19_1500_A_csdn | csdn | csdn_a | 已生成待发布；未创建平台草稿 | 4983 |
+| 2026-12-19_1500_A_tencent-cloud | tencent-cloud | tencent_a | 已生成待发布；未创建平台草稿 | 9368 |
+| 2026-12-19_1500_A_zhihu | zhihu | zhihu_a | 已生成，仅归档，账号暂停 | 4759 |
+| 2026-12-19_1500_B_csdn | csdn | csdn_b | 已生成待发布；未创建平台草稿 | 4346 |
+| 2026-12-19_1500_B_tencent-cloud | tencent-cloud | tencent_b | 已生成待发布；未创建平台草稿 | 6132 |
+| 2026-12-19_1500_B_zhihu | zhihu | zhihu_b | 已生成待发布；未创建平台草稿 | 4159 |
+| 2026-12-19_1500_C_csdn | csdn | csdn_c | 已生成待发布；未创建平台草稿 | 6249 |
+| 2026-12-19_1500_C_tencent-cloud | tencent-cloud | tencent_c | 已生成待发布；未创建平台草稿 | 5388 |
+| 2026-12-19_1500_C_zhihu | zhihu | zhihu_c | 已生成待发布；未创建平台草稿 | 6130 |
+| 2026-12-19_1500_D_csdn | csdn | csdn_d | 已生成待发布；未创建平台草稿 | 6253 |
+| 2026-12-19_1500_D_tencent-cloud | tencent-cloud | tencent_d | 已生成待发布；未创建平台草稿 | 9552 |
 
 ## 引用与网络限制
 
-12月19日起每篇末尾参考保留SDK快速入门入口一次，公开正文无PyPI链接。SDK文档与量研台域名请求在HTTP CONNECT阶段返回403，完整错误见technical-evidence/documentation-access.json；使用已校验官方0.1.0发布包源码静态核实，PyPI地址只在内部证据。体验链接按离线例外暂不附，22篇review均保存lab_omission_reason，不声称模板本身故障。
+12月19日起每篇末尾参考保留SDK快速入门入口一次，公开正文无PyPI链接。SDK文档与量研台域名请求在HTTP CONNECT阶段返回403，完整错误见technical-evidence/documentation-access.json；使用已校验官方0.1.0发布包源码静态核实，PyPI地址只在内部证据。初稿因生成环境 CONNECT 403 省略量研台入口。本次在发布前独立核验了 9 种链接组合，为 22 篇补齐文末体验链接并重新验收。原稿及逐篇哈希见 [修订记录](lab-link-revision.json)。未执行平台操作。
 
 ## 保护与台账
 

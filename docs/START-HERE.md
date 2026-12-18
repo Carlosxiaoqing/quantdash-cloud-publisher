@@ -6,7 +6,7 @@
 
 仅生成：平台草稿/预检/提交/SSH均0。知乎A两篇只归档，继续暂停且须用户确认恢复；每轮最多10实际提交，全部掘金与知乎D禁用，不转投凑数。production_enabled=false，原日程/精确授权/暂停配置未改。后续发布先检查本地和服务器持久收据；12月18日19公开/2暂停/1未知原收据未动，未知及失败不重投，审核驳回不重投。
 
-合稿output/2026-12-19/articles.md，详见当天STATUS、GENERATION-RESULT、quality-review及source-coverage-review。新文末规则已应用：每篇一次SDK快速入门，公开正文无PyPI；量研台域名CONNECT403，22篇按离线例外不附体验链接并逐篇记录lab_omission_reason。技术核查采用已校验官方0.1.0源码，未声称最新SDK或权限/行情实测。checkpoint只补保存这个原因字段，130项测试通过。
+合稿output/2026-12-19/articles.md，详见当天STATUS、GENERATION-RESULT、quality-review及source-coverage-review。新文末规则已应用：每篇一次SDK快速入门，公开正文无PyPI；初稿 CONNECT 403，后续已复核线上资源并按渠道补齐 22 篇体验链接，修订见当日 lab-link-revision.json。技术核查采用已校验官方0.1.0源码，未声称最新SDK或权限/行情实测。checkpoint只补保存这个原因字段，130项测试通过。
 
 原Excel、配置与历史最终收据236个保护文件哈希不变。台账与标记副本已更新，已生成/暂停未发同样已用；当前可选腾讯云212、Sheet2 217，跨表唯一353题。无DOT、旧生成器、嵌套模型CLI、付费API或新日程。下文12月18日发布及库存是历史时点，不能覆盖本日生成状态。
 

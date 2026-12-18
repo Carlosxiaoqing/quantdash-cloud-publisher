@@ -132,3 +132,4 @@ assert attribution(*assets[0][:4])["cny_return"] is None
 ## 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=returns&utm_source=zhihu)

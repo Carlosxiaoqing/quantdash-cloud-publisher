@@ -138,6 +138,7 @@ A股与港股通常有不同收盘时刻，市场信息在两者之间可能继�
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)
 
 ---
 
@@ -491,6 +492,7 @@ API Key只从QUANTDASH_API_KEY读取，不进入源码或模型上下文。
 ##### 11. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=strategy&utm_source=tencent)
 
 ---
 
@@ -626,6 +628,7 @@ A股收盘之后港股可能仍在交易，同一个日历标签并没有创造�
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu)
 
 ---
 
@@ -773,6 +776,7 @@ with QuantDash() as qd:
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)
 
 ---
 
@@ -1079,6 +1083,7 @@ volume高于当次80%分位只表示横截面量较大，不证明相对自身�
 ##### 10. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=average&utm_source=tencent)
 
 ---
 
@@ -1223,6 +1228,7 @@ observed意味着可以陈述目标代码、日期、close与复权口径；abse
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu)
 
 ---
 
@@ -1355,6 +1361,7 @@ Key通过QUANTDASH_API_KEY配置。对返回空、重交易日、非正或缺失
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)
 
 ---
 
@@ -1689,6 +1696,7 @@ qd.close()
 ##### 11. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=volume&utm_source=tencent)
 
 ---
 
@@ -1817,6 +1825,7 @@ if frame["trade_date"].duplicated().any():
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu)
 
 ---
 
@@ -1952,6 +1961,7 @@ with QuantDash() as qd:
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)
 
 ---
 
@@ -2169,6 +2179,7 @@ qd.close()
 ##### 9. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent)
 
 ---
 
@@ -2303,6 +2314,7 @@ with QuantDash() as qd:
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu)
 
 ---
 
@@ -2454,6 +2466,7 @@ assert attribution(*assets[0][:4])["cny_return"] is None
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=returns&utm_source=csdn)
 
 ---
 
@@ -2682,6 +2695,7 @@ Codex能围绕明确客户端合同生成代码，但统一接口不会保证模
 ##### 11. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent)
 
 ---
 
@@ -2828,6 +2842,7 @@ assert attribution(*assets[0][:4])["cny_return"] is None
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=returns&utm_source=zhihu)
 
 ---
 
@@ -2996,6 +3011,7 @@ Key通过QUANTDASH_API_KEY进入服务进程；不出现在schema、聊天消息
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)
 
 ---
 
@@ -3202,6 +3218,7 @@ def analyze(frame):
 ##### 9. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent)
 
 ---
 
@@ -3368,6 +3385,7 @@ QUANTDASH_API_KEY只在本地服务进程环境中读取。客户端输入不包
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu)
 
 ---
 
@@ -3506,6 +3524,7 @@ for item in output:
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=export&utm_source=csdn)
 
 ---
 
@@ -3788,6 +3807,7 @@ def compare_costs(bars):
 ##### 10. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=average&utm_source=tencent)
 
 ---
 
@@ -3959,6 +3979,7 @@ print({"facts":facts,"missing":missing})
 ##### 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)
 
 ---
 
@@ -4272,5 +4293,6 @@ def scan_rounds(rounds=3,interval=30):
 ##### 11. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=volume&utm_source=tencent)
 
 ---

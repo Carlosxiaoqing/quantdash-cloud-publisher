@@ -152,3 +152,4 @@ Key通过QUANTDASH_API_KEY进入服务进程；不出现在schema、聊天消息
 ## 8. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线调试，真实查询需个人 Key](https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn)

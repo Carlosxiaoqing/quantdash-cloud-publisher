@@ -1,6 +1,6 @@
 # QuantDash 云端文章改写与发布
 
-2026-12-19完整22篇已归档：[合稿](output/2026-12-19/articles.md) · [验收与生成结果](output/2026-12-19/GENERATION-RESULT.md)。76段Python/2段Shell/1段JSON静态检查、130项测试与render通过。仅生成，无平台草稿/预检/提交/SSH；知乎A持续暂停、production_enabled=false、原日程不变。每篇参考保留SDK入口一次，量研台CONNECT403按离线例外逐篇记录暂不附链接；原Excel和历史收据保持原哈希，素材台账已同步。
+2026-12-19完整22篇已归档：[合稿](output/2026-12-19/articles.md) · [验收与生成结果](output/2026-12-19/GENERATION-RESULT.md)。76段Python/2段Shell/1段JSON静态检查、130项测试与render通过。仅生成，无平台草稿/预检/提交/SSH；知乎A持续暂停、production_enabled=false、原日程不变。每篇参考保留SDK入口一次，初稿 CONNECT 403，发布前独立复核已为 22 篇补齐[量研台入口](output/2026-12-19/lab-link-revision.json)；原Excel和历史收据保持原哈希，素材台账已同步。
 
 从 2026-12-19 起，全文改写和标题加思路稿件均在文末「参考」中保留以下一行，计入 1–2 条技术参考。用它替换 QuantDash 的 PyPI 发布包链接，已有该文档时只保留一次。版本发布包和源码可用于内部核验，包地址只写入内部核查记录。具体参数、版本差异仍需按实际证据核实。量研台体验链接继续单列在最后。
 

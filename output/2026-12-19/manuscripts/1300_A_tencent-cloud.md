@@ -339,3 +339,4 @@ API Key只从QUANTDASH_API_KEY读取，不进入源码或模型上下文。
 ## 11. 参考
 
 - [QuantDash Python SDK 快速入门](https://docs.quantdash.net/zh-Hans/sdk/python-quickstart)
+- [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=strategy&utm_source=tencent)
