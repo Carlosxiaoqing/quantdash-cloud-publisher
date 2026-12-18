@@ -1,44 +1,15 @@
 {
   "article_id": "2026-12-18_1500_A_tencent-cloud",
-  "status": "ready_to_publish",
+  "status": "published",
   "result": {
-    "status": "ready_to_publish",
-    "remote_id": "365602",
-    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365602",
-    "settings": {
-      "checks": {
-        "article_type_original": true,
-        "tags": true,
-        "keywords": true,
-        "summary": true,
-        "summary_within_200": true
-      },
-      "observed": {
-        "article_type": "original",
-        "tags": [
-          "python",
-          "数据分析"
-        ],
-        "keywords": [
-          "量化交易",
-          "股票数据",
-          "API",
-          "QuantDash"
-        ],
-        "summary": "完整保留盘口分析各模块，修正字典读取、未完全覆盖时均价、数量单位及重复采样，明确静态情景和意图判断限制。"
-      }
-    },
-    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261218070459-225b5407-tencent-cloud-publish-preflight-20261218T070515Z.png",
-    "final_button_clicked": false,
-    "missing_tags": [],
-    "missing_topics": [],
+    "status": "published",
+    "remote_id": "2814972",
+    "public_url": "https://cloud.tencent.com/developer/article/2814972",
     "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218070459-225b5407.json",
-    "sha256": "1f1a4cda5b5382d571e5f4433cfeb772805df0d177b7dc9f0268755a0a9aff44",
-    "draft_settings_verified": false,
-    "draft_topics_verified": false,
-    "publish_session_settings_pending": false
+    "missing_tags": [],
+    "missing_topics": []
   },
   "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a",
   "revision_id": null,
-  "checked_at": "2026-12-18T07:05:15.567388+00:00"
+  "checked_at": "2026-12-18T07:15:55.015117+00:00"
 }
