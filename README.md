@@ -135,4 +135,4 @@ SSH 使用 `PUBLISH_SSH_IDENTITY_FILE` 或 `PUBLISH_SSH_PRIVATE_KEY_B64`，主�
 
 ## 选题和模板
 
-新选题从 B 列标题与 I 列完整思路取材。详见 [来源](data/SOURCE.md)。后续文章引用量研台前先验收 lab.quantdash.net 和对应模板，按平台附上唯一体验入口，技术证据仍需独立核实。原有发布授权、暂停与旧稿不变。
+新选题从 B 列标题与 I 列完整思路取材。详见 [来源](data/SOURCE.md)。后续文章引用量研台前先检查 [量研台](https://quantdash-marketlab.pages.dev/) 和对应模板，按平台附上唯一体验入口，技术证据仍需独立核实。原有发布授权、暂停与旧稿不变。

@@ -181,7 +181,7 @@ def abstract_review_evidence(source, meta):
     return reviewed
 
 
-LAB_URL = re.compile(r'https://lab\.quantdash\.net/\?template=(?:average|volume|returns|drawdown|strategy|export|api)&utm_source=(?:csdn|zhihu|juejin|tencent)')
+LAB_URL = re.compile(r'https://quantdash-marketlab\.pages\.dev/\?template=(?:average|volume|returns|drawdown|strategy|export|api)&utm_source=(?:csdn|zhihu|juejin|tencent)')
 
 
 def verify_abstract_body(aid, body, source, headings, questions):
