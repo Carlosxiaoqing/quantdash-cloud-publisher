@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-18_1300_A_tencent-cloud",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "Python盘后复盘报告：市场分布、自选趋势、风险规则与归档",
+  "source_key": "腾讯云:cf401730cee5a2e210d93686cf95b97cad83429754760e5e94893cea734618db",
+  "source_row": 154,
+  "source_sheet": "腾讯云",
+  "content_sha256": "95f39715c553211e2528009f75d9e1b17a42dc5edfa3723a68427ba5e20f5e83",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2814760",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365487",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-18T05:17:40.965272+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218050413-cd37054f.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "365487",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365487",
+      "public_url": "https://cloud.tencent.com/developer/article/2814760",
+      "final_button_clicked": true,
+      "sha256": "05f640ad7aebb2593ffee3d71ec27b5f6be11d357486edcf0cb9554aded7e417",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_a/artifacts/pending/tencent-cloud-20261218050413-cd37054f.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-18_1300_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2814760",
+      "public_url": "https://cloud.tencent.com/developer/article/2814760",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218050413-cd37054f.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-18T05:11:12.781561+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-18_1300_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-18T05:17:40.965272+00:00",
+    "remote_id": "365487",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365487",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2814760",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "365487",
+      "public_url": "https://cloud.tencent.com/developer/article/2814760",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218050413-cd37054f.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814760",
+      "remote_id": "2814760",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

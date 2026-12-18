@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-18_1300_C_tencent-cloud",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "QuantDash接入backtrader：日线映射、订单回报、多标的与报告",
+  "source_key": "腾讯云:42ffd352f14551114502651ce123543d31affa95cc86c6ce68af8b1f61117417",
+  "source_row": 156,
+  "source_sheet": "腾讯云",
+  "content_sha256": "05428d0a8a59de079826898ddf946e665dbd1852584e9000d071645a82a91b3b",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2814765",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365490",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-18T05:18:30.819695+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261218050712-51259295.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "365490",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365490",
+      "public_url": "https://cloud.tencent.com/developer/article/2814765",
+      "final_button_clicked": true,
+      "sha256": "7e373b20c4bb702012ea3f42f40100260d0968d76662f8d23dd20d5492d75681",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c/artifacts/pending/tencent-cloud-20261218050712-51259295.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-18_1300_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2814765",
+      "public_url": "https://cloud.tencent.com/developer/article/2814765",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261218050712-51259295.json",
+      "verification": "recovered_after_navigation",
+      "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write-new; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261218T051453Z.json"
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-18T05:15:02.284310+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-18_1300_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-18T05:18:30.819695+00:00",
+    "remote_id": "365490",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365490",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2814765",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "365490",
+      "public_url": "https://cloud.tencent.com/developer/article/2814765",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261218050712-51259295.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814765",
+      "remote_id": "2814765",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

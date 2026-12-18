@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-18_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "5分钟OHLC不能还原止盈止损顺序：两种撮合情景与成本检查",
+  "source_key": "Sheet2:writing-idea:ab8b91a39e2be417a096031f99b19a77b54f87b98dd2370cca2d8c4d45f3238d",
+  "source_row": 203,
+  "source_sheet": "Sheet2",
+  "content_sha256": "3c9b3c313287603bb28588ef3c250e75ca2b239d702d5a0c34b825c79399339e",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+  "edit_url": "https://editor.csdn.net/md?articleId=172684698",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-18T05:18:56.182604+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_d/artifacts/remote-drafts/csdn-20261218050812-80770591.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172684698",
+      "edit_url": "https://editor.csdn.net/md?articleId=172684698",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+      "final_button_clicked": true,
+      "sha256": "06b9ec40c704ec1fd37ef09d0ad78458f6ff7b52ab26bed8ec3266e32f90a7c1",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_d/artifacts/pending/csdn-20261218050812-80770591.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-18_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172684698",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_d/artifacts/remote-drafts/csdn-20261218050812-80770591.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-18T05:16:31.675412+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-18_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-18T05:18:56.182604+00:00",
+    "remote_id": "172684698",
+    "edit_url": "https://editor.csdn.net/md?articleId=172684698",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172684698",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_d/artifacts/remote-drafts/csdn-20261218050812-80770591.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-18_1300_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+      "checked_at": "2026-12-18T05:19:55.581071+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+      "expected_title": "5分钟OHLC不能还原止盈止损顺序：两种撮合情景与成本检查",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "33c65d2ad31e1d2793e03837c9f25f674ea4f4ffeabac32f56bedd374b53bb2a",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"cv(0)\", 200); function cv(XI) {var qo, mo=\"\", no=\"\", oo = [0xc6,0xcc,0xab,0x57,0xd6,0x66,0xfc,0x9c,0x2a,0xab,0xb9,0x65,0x65,0xf8,0x84,0x20,0xb7,0x57,0xd4,0xc4,0xe8,0x7a,0xfb,0x7d,0x3f,0xc8,0x4c,0xff,0x77,0x11,0xdd,0x81,0x13,0xb2,0x5a,0xe7,0xc5,0x6d,0xfa,0xa6,0x46,0x36,0x7a,0x28,0xc1,0xcf,0xd5,0xdd,0x59,0x53,0x53,0xf4,0x94,0x98,0xa6,0xa8,0x46,0x4e,0x58,0xf7,0xa1,0x47,0xe6,0xea,0xf2,0xf2,0xc0,0x68,0x06,0xa7,0x4d,0x5d,0x81,0x27,0x25,0xc6,0xcc,0xdc,0xce,0xd0,0x6e,0x66,0x6e,0x7e,0xa5,0x4d,0x4f,0x49,0xf8,0x01,0x8c,0x84,0x88,0x7a,0x7a,0x86,0x4b,0x45,0xec,0xf6,0xf2,0x92,0x5e,0xfd,0xa5,0xb5,0xbd,0xb9,0xd4,0xcc,0xd0,0xd0,0xcc,0xc6,0x9e,0xa2,0x9a,0xa6,0x9a,0xc4,0x48,0xe7,0x59,0xe2,0x7a,0x08,0x52,0xf1,0x7d,0x6d,0x4b,0xd8,0x1c,0xb3,0xc5,0xef,0xf7,0xe9,0x6c,0x7c,0x5e,0xfd,0xa1,0xb1,0x1a,0x28,0x26,0x50,0x52,0x56,0x89,0x87,0x8f,0x87,0x7d,0x7d,0xb4,0xc0,0xe2,0xc6,0x96,0x58,0x49,0x45,0x6f,0x09,0x9c,0x2c,0xa2,0x4a,0xe1,0x77,0x67,0x75,0x18,0xbb,0x47,0xe8,0x76,0x84,0xad,0x3b,0xda"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

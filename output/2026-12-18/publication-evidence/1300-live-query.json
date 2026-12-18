@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-18",
+  "slot": "13:00",
+  "records": [
+    {
+      "article_id": "2026-12-18_1300_A_csdn",
+      "account_id": "csdn_a",
+      "platform": "csdn",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:17:33.359294+00:00",
+      "remote_id": "172684396",
+      "edit_url": "https://editor.csdn.net/md?articleId=172684396",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172684396",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "172684396",
+        "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172684396",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_a/artifacts/remote-drafts/csdn-20261218050328-47a0a71b.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172684396",
+        "verification": "live_public_page"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_A_tencent-cloud",
+      "account_id": "tencent_a",
+      "platform": "tencent-cloud",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:17:40.965272+00:00",
+      "remote_id": "365487",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365487",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814760",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "365487",
+        "public_url": "https://cloud.tencent.com/developer/article/2814760",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218050413-cd37054f.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2814760",
+        "remote_id": "2814760",
+        "verification": "live_adapter_check"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_A_zhihu",
+      "account_id": "zhihu_a",
+      "platform": "zhihu",
+      "status": "account_paused",
+      "final_button_clicked": false,
+      "verification": "account_pause_policy",
+      "detail": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。"
+    },
+    {
+      "article_id": "2026-12-18_1300_B_csdn",
+      "account_id": "csdn_b",
+      "platform": "csdn",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:17:52.183902+00:00",
+      "remote_id": "172684476",
+      "edit_url": "https://editor.csdn.net/md?articleId=172684476",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172684476",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "172684476",
+        "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172684476",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_b/artifacts/remote-drafts/csdn-20261218050435-129e4b08.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172684476",
+        "verification": "live_public_page"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_B_tencent-cloud",
+      "account_id": "tencent_b",
+      "platform": "tencent-cloud",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:17:57.894453+00:00",
+      "remote_id": "365488",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365488",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814762",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "365488",
+        "public_url": "https://cloud.tencent.com/developer/article/2814762",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261218050520-d059a532.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2814762",
+        "remote_id": "2814762",
+        "verification": "live_adapter_check"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_B_zhihu",
+      "account_id": "zhihu_b",
+      "platform": "zhihu",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:18:10.724572+00:00",
+      "remote_id": "2117244174101696864",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2117244174101696864/edit",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117244174101696864",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "2117244174101696864",
+        "public_url": "https://zhuanlan.zhihu.com/p/2117244174101696864",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261218050543-d1025aa1.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://zhuanlan.zhihu.com/p/2117244174101696864",
+        "remote_id": "2117244174101696864",
+        "verification": "live_adapter_check"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_C_csdn",
+      "account_id": "csdn_c",
+      "platform": "csdn",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:18:24.596192+00:00",
+      "remote_id": "172684589",
+      "edit_url": "https://editor.csdn.net/md?articleId=172684589",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172684589",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "172684589",
+        "public_url": "https://blog.csdn.net/2601_96694965/article/details/172684589",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_c/artifacts/remote-drafts/csdn-20261218050625-490dc1d4.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://blog.csdn.net/2601_96694965/article/details/172684589",
+        "verification": "live_public_page"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_C_tencent-cloud",
+      "account_id": "tencent_c",
+      "platform": "tencent-cloud",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:18:30.819695+00:00",
+      "remote_id": "365490",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365490",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814765",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "365490",
+        "public_url": "https://cloud.tencent.com/developer/article/2814765",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261218050712-51259295.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2814765",
+        "remote_id": "2814765",
+        "verification": "live_adapter_check"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_C_zhihu",
+      "account_id": "zhihu_c",
+      "platform": "zhihu",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:18:42.572536+00:00",
+      "remote_id": "2117244637165503539",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2117244637165503539/edit",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117244637165503539",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "2117244637165503539",
+        "public_url": "https://zhuanlan.zhihu.com/p/2117244637165503539",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261218050733-ffe82557.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://zhuanlan.zhihu.com/p/2117244637165503539",
+        "remote_id": "2117244637165503539",
+        "verification": "live_adapter_check"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_D_csdn",
+      "account_id": "csdn_d",
+      "platform": "csdn",
+      "phase": "published",
+      "status": "unknown",
+      "checked_at": "2026-12-18T05:18:56.182604+00:00",
+      "remote_id": "172684698",
+      "edit_url": "https://editor.csdn.net/md?articleId=172684698",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "172684698",
+        "public_url": "https://blog.csdn.net/2601_96639854/article/details/172684698",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/csdn_d/artifacts/remote-drafts/csdn-20261218050812-80770591.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "unknown",
+        "verification": "live_not_confirmed"
+      }
+    },
+    {
+      "article_id": "2026-12-18_1300_D_tencent-cloud",
+      "account_id": "tencent_d",
+      "platform": "tencent-cloud",
+      "phase": "published",
+      "status": "published",
+      "checked_at": "2026-12-18T05:19:30.821027+00:00",
+      "remote_id": "365492",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365492",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814769",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "365492",
+        "public_url": "https://cloud.tencent.com/developer/article/2814769",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261218050857-cbecd676.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2814769",
+        "remote_id": "2814769",
+        "verification": "live_adapter_check"
+      }
+    }
+  ]
+}

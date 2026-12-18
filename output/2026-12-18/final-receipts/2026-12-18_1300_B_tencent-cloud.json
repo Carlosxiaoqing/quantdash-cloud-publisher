@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-18_1300_B_tencent-cloud",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "Python多因子打分：六项价量特征、Rank IC与无泄漏分层",
+  "source_key": "腾讯云:995a0518f48150555c5554010d900ba49735cd47c94406086de1adb437305730",
+  "source_row": 155,
+  "source_sheet": "腾讯云",
+  "content_sha256": "10f46c732576792a94be050a14eca18356005a689ad2aaef6add88168f7c2183",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2814762",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365488",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-18T05:17:57.894453+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261218050520-d059a532.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "365488",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365488",
+      "public_url": "https://cloud.tencent.com/developer/article/2814762",
+      "final_button_clicked": true,
+      "sha256": "6c29f07b56d5ee8262744595ba43e12cdc8841232462c093a40786a2ac736ff6",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_b/artifacts/pending/tencent-cloud-20261218050520-d059a532.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-18_1300_B_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2814762",
+      "public_url": "https://cloud.tencent.com/developer/article/2814762",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261218050520-d059a532.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_b",
+    "revision_id": null,
+    "checked_at": "2026-12-18T05:12:29.725801+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-18_1300_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-18T05:17:57.894453+00:00",
+    "remote_id": "365488",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365488",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2814762",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "365488",
+      "public_url": "https://cloud.tencent.com/developer/article/2814762",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261218050520-d059a532.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814762",
+      "remote_id": "2814762",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}
