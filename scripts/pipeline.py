@@ -580,6 +580,12 @@ def verify_content_review(root, day, date, articles):
         if date >= '2026-12-19':
             verify_sdk_reference(aid, body)
             verify_lab_entry(aid, body, article['platform'], review)
+            if date >= '2026-12-20' and review.get('lab_omission_reason'):
+                check = review.get('lab_check') or {}
+                if (check.get('status') != 'offline' or not check.get('checked_at')
+                        or not LAB_URL.fullmatch(check.get('url', ''))
+                        or 'quantdash-marketlab.pages.dev' in body):
+                    raise ValueError(f'{aid}: run checkpoint_content.py; local proxy errors cannot omit MarketLab')
         questions = re.findall(r'^\*\*Q：(\d+)\. .+?\*\*\n\n\*\*A：\*\* .+', body, re.M)
         headings = re.findall(r'^## (\d+)\. (.+)$', body, re.M)
         if (review.get('content_sha256') != article['content_sha256']

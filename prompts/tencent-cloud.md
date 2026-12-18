@@ -8,7 +8,7 @@
 
 - [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=average&utm_source=tencent)
 
-按正文替换 template，均线 average、成交量 volume、回撤 drawdown、收益 returns、策略 strategy、Excel export、接口测试 api。没有直接对应的场景用 api 并将文案改为「量研台在线调试，真实查询需个人 Key」。按实际平台将 utm_source 设为 csdn、zhihu、tencent 或 juejin。仅用这一个体验入口，不含代码、用户标识或密钥，不声称模板复现了文章全部步骤。该入口独立于 1–2 条真实技术证据，不得代替证据；发布前检查模板链接，若打不开则暂不附链接并在内部报告中标记。历史稿、停用平台及授权边界不变。
+按正文替换 template，均线 average、成交量 volume、回撤 drawdown、收益 returns、策略 strategy、Excel export、接口测试 api。没有直接对应的场景用 api 并将文案改为「量研台在线调试，真实查询需个人 Key」。按实际平台将 utm_source 设为 csdn、zhihu、tencent 或 juejin。仅用这一个体验入口，不含代码、用户标识或密钥，不声称模板复现了文章全部步骤。该入口独立于 1–2 条真实技术证据，不得代替证据；2026-12-20 起，新稿归档前运行 python scripts/checkpoint_content.py --date YYYY-MM-DD（替换实际日期），自动读取 evidence/lab-health.json 并补链，再以生成后的正文和哈希交付。生成环境 CONNECT 403 只表示无法验证，禁止因此省略入口。独立检查连续两次返回明确站点错误且无已验证备用入口时，才由脚本记录省略原因。历史稿、停用平台及授权边界不变。
 
 ## 2026-12-16 输入规则：标题＋文章思路，结合真实接口能力写完整新稿
 

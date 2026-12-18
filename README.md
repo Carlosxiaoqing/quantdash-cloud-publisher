@@ -147,4 +147,10 @@ SSH 使用 `PUBLISH_SSH_IDENTITY_FILE` 或 `PUBLISH_SSH_PRIVATE_KEY_B64`，主�
 
 新选题从 B 列标题与 I 列完整思路取材。详见 [来源](data/SOURCE.md)。后续文章引用量研台前先检查 [量研台](https://quantdash-marketlab.pages.dev/) 和对应模板，按平台附上唯一体验入口，技术证据仍需独立核实。原有发布授权、暂停与旧稿不变。
 
-从 2026-12-19 起，按对应平台 Prompt 首节，在技术参考后单列量研台模板链接，腾讯云来源填 tencent。模板无法打开时不附链接，在 quality-review.json 对应 reviews 条目填写 lab_omission_reason。保留已审核历史稿。
+从 2026-12-19 起，按对应平台 Prompt 首节，在技术参考后单列量研台模板链接，腾讯云来源填 tencent。2026-12-20 起，新稿归档前运行 python scripts/checkpoint_content.py --date YYYY-MM-DD（替换实际日期），自动读取 evidence/lab-health.json 并补链，再以生成后的正文和哈希交付。生成环境 CONNECT 403 只表示无法验证，禁止因此省略入口。独立检查连续两次返回明确站点错误且无已验证备用入口时，才由脚本记录省略原因。保留已审核历史稿。
+
+### 量研台入口检查
+
+[独立任务](.github/workflows/lab-health.yml) 每天北京时间 03:17 通过公开 HTTPS 检查 7 种模板 × 3 种渠道，核对页面与前端脚本，不调用行情或发送用户事件。结果见[最近检查](evidence/lab-health.json)。可在 Actions 中手动运行。此检查不执行 Python 模板。
+
+写稿前同步 main。脚本优先保留编辑指定的有效模板，缺项按标题匹配，默认 api。36 小时内的独立检查若显示模板不可用或未核实，优先使用已验证的同渠道 api 入口。两次相同的 404、410、500、502、503、504 记为离线。超时、403、缺少或过期报告记为未核实，保留标准入口并在审核中标记 unknown。调度延迟时查 Actions 运行状态。发布阶段仅校验，不在签名后补链。

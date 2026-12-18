@@ -11,12 +11,32 @@ import re
 import subprocess
 
 import pipeline as p
+import lab_health
 
 
 def checkpoint(root,date):
     day=root/'output'/p.date_value(date)
     plan=p.read_json(day/'plan.json');inputs=p.read_json(day/'inputs.json')
     editorial=p.read_json(day/'editorial-input.json')
+    health = None
+    changed = {}
+    if date >= '2026-12-20':
+        if any((day / folder).exists() for folder in ('receipts', 'final-receipts', 'publication-evidence')):
+            raise ValueError('Publication already started. Do not modify this batch.')
+        if (day/'validated.json').exists():
+            saved = p.read_json(day/'validated.json')['articles']
+            current = p.validate_articles(plan, p.read_json(day/'articles.json'))
+            if current != saved:
+                raise ValueError('Archived content changed; explicit revision required')
+            p.verify_content_review(root, day, date, current)
+            for item in saved:
+                key = item['article_id'].split('_', 1)[1]
+                text = (day/'manuscripts'/(key+'.md')).read_text().strip()
+                if text != '# ' + item['title'] + '\n\n' + item['body_markdown'].strip():
+                    raise ValueError(f'{key}: archived manuscript requires explicit revision')
+            return {'status':'complete', 'articles':len(saved), 'expected':plan['expected_articles'],
+                    'archived':True}
+        health = lab_health.recent_report(root, dt.datetime.now(dt.timezone.utc))
     articles=[];reviews=[];python_blocks=shell_blocks=json_blocks=text_blocks=0
     for expected in plan['articles']:
         aid=expected['article_id'];key=aid.split('_',1)[1]
@@ -25,6 +45,16 @@ def checkpoint(root,date):
         meta=editorial[key]
         title,body=file.read_text().strip().split('\n\n',1)
         if not title.startswith('# '):raise ValueError(f'{key}: title missing')
+        if health is not None:
+            updated, check = lab_health.footer(title[2:], body, expected['platform'], health)
+            if updated != body:
+                changed[file] = title + '\n\n' + updated + '\n'
+                body = updated
+            meta.pop('lab_omission_reason', None)
+            if check['status'] == 'offline':
+                meta['lab_omission_reason'] = '独立检查两次返回站点错误，未找到已验证的备用入口'
+            if check['status'] == 'unknown':
+                print(f'{key}: MarketLab unverified, retained canonical URL')
         raw={'article_id':aid,'title':title[2:],'body_markdown':body,'summary':meta['summary']}
         single={**plan,'expected_articles':1,'articles':[expected]}
         article=p.validate_articles(single,{'articles':[raw]})[0]
@@ -45,6 +75,8 @@ def checkpoint(root,date):
                 'source_sheet':expected['source_sheet'],'source_row':expected['source_row'],
                 'article_chars':len(body),'article_faq_count':len(re.findall(r'^\*\*Q：',body,re.M)),
                 'editorial_status':'passed','coverage':meta['coverage'],'technical_notes':meta['technical_notes']}
+        if health is not None:
+            review['lab_check'] = check
         if isinstance(meta.get('lab_omission_reason'), str) and meta['lab_omission_reason'].strip():
             review['lab_omission_reason'] = meta['lab_omission_reason'].strip()
         if source.get('source_mode') == p.TITLE_ABSTRACT_MODE:
@@ -56,6 +88,11 @@ def checkpoint(root,date):
                           source_faq_count=len(p.source_faq_questions(source['body_markdown'])))
         reviews.append(review)
     complete=len(articles)==plan['expected_articles']
+    if health is not None:
+        for file, content in changed.items():
+            file.write_text(content, encoding='utf-8')
+        if editorial != p.read_json(day/'editorial-input.json'):
+            p.write_json(day/'editorial-input.json', editorial)
     p.write_json(day/'articles.json',{'date':date,'status':'complete' if complete else 'in_progress','articles':articles})
     report={'standard':'full-source-r1','status':'passed' if complete else 'in_progress',
             'reviewed_at':dt.datetime.now(dt.timezone.utc).isoformat(),'articles':len(articles),

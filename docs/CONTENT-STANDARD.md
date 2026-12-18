@@ -8,7 +8,7 @@
 
 - [量研台在线练习，打开模板后可运行 Python](https://quantdash-marketlab.pages.dev/?template=average&utm_source=csdn)
 
-按正文替换 template，均线 average、成交量 volume、回撤 drawdown、收益 returns、策略 strategy、Excel export、接口测试 api。没有直接对应的场景用 api 并将文案改为「量研台在线调试，真实查询需个人 Key」。按实际平台将 utm_source 设为 csdn、zhihu、tencent 或 juejin。仅用这一个体验入口，不含代码、用户标识或密钥，不声称模板复现了文章全部步骤。该入口独立于 1–2 条真实技术证据，不得代替证据；发布前检查模板链接，若打不开则暂不附链接并在内部报告中标记。历史稿、停用平台及授权边界不变。
+按正文替换 template，均线 average、成交量 volume、回撤 drawdown、收益 returns、策略 strategy、Excel export、接口测试 api。没有直接对应的场景用 api 并将文案改为「量研台在线调试，真实查询需个人 Key」。按实际平台将 utm_source 设为 csdn、zhihu、tencent 或 juejin。仅用这一个体验入口，不含代码、用户标识或密钥，不声称模板复现了文章全部步骤。该入口独立于 1–2 条真实技术证据，不得代替证据；2026-12-20 起，新稿归档前运行 python scripts/checkpoint_content.py --date YYYY-MM-DD（替换实际日期），自动读取 evidence/lab-health.json 并补链，再以生成后的正文和哈希交付。生成环境 CONNECT 403 只表示无法验证，禁止因此省略入口。独立检查连续两次返回明确站点错误且无已验证备用入口时，才由脚本记录省略原因。历史稿、停用平台及授权边界不变。
 
 # 固定写作与验收标准：full-source-r1
 
@@ -60,4 +60,4 @@
 
 每次生成前运行 `python3 scripts/sync_source_usage.py`，恢复已有计划后续做；生成和发布结果保存后再次同步。带标记副本由 `--marked-workbook <输出路径>` 生成，已用行A列为1并带说明，原Excel保持逐字节不变。
 
-从 2026-12-19 起，按对应平台 Prompt 首节，在技术参考后单列量研台模板链接，腾讯云来源填 tencent。模板无法打开时不附链接，在 quality-review.json 对应 reviews 条目填写 lab_omission_reason。保留已审核历史稿。
+从 2026-12-19 起，按对应平台 Prompt 首节，在技术参考后单列量研台模板链接，腾讯云来源填 tencent。2026-12-20 起，新稿归档前运行 python scripts/checkpoint_content.py --date YYYY-MM-DD（替换实际日期），自动读取 evidence/lab-health.json 并补链，再以生成后的正文和哈希交付。生成环境 CONNECT 403 只表示无法验证，禁止因此省略入口。独立检查连续两次返回明确站点错误且无已验证备用入口时，才由脚本记录省略原因。保留已审核历史稿。
