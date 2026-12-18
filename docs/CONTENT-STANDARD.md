@@ -55,3 +55,5 @@
 原始表格为 `data/source_articles.xlsx`，不回写。`data/SOURCE-USAGE.md` 供人读，CSV/JSON供检索；历史交付、已占用、已生成、失败、驳回、未知全部属于已用素材。以工作表+来源哈希排除，并对已用原标题作规范化去重，不能通过换标题或换品牌重复占用同一来源。
 
 每次生成前运行 `python3 scripts/sync_source_usage.py`，恢复已有计划后续做；生成和发布结果保存后再次同步。带标记副本由 `--marked-workbook <输出路径>` 生成，已用行A列为1并带说明，原Excel保持逐字节不变。
+
+从 2026-12-19 起，按对应平台 Prompt 首节，在技术参考后单列量研台模板链接，腾讯云来源填 tencent。模板无法打开时不附链接，在 quality-review.json 对应 reviews 条目填写 lab_omission_reason。保留已审核历史稿。

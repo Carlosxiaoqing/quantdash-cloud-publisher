@@ -13,3 +13,13 @@ class Lab(unittest.TestCase):
         check(tech,lab)
         for urls in [(lab,), (lab,tech), (tech,lab,lab), (tech,lab+'&key=x'),(tech,lab.replace('average','fake'))]:
             with self.assertRaises(ValueError):check(*urls)
+
+    def test_new_platform_links(self):
+        base = '## 4. 参考\n- [技术证据](https://docs.quantdash.net/)'
+        for platform, source in [('csdn','csdn'), ('zhihu','zhihu'), ('tencent-cloud','tencent')]:
+            link = f'- [量研台](https://quantdash-marketlab.pages.dev/?template=volume&utm_source={source})'
+            p.verify_lab_entry('test', base+'\n'+link, platform, {})
+            p.verify_lab_entry('test', base, platform, {'lab_omission_reason':'模板离线'})
+            for wrong in ['',link+'\n'+link,link.replace('='+source+')','=github)'),link+'\nother']:
+                with self.assertRaises(ValueError):
+                    p.verify_lab_entry('test', base+'\n'+wrong, platform, {})

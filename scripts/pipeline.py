@@ -184,6 +184,20 @@ def abstract_review_evidence(source, meta):
 LAB_URL = re.compile(r'https://quantdash-marketlab\.pages\.dev/\?template=(?:average|volume|returns|drawdown|strategy|export|api)&utm_source=(?:csdn|zhihu|juejin|tencent)')
 
 
+def verify_lab_entry(aid, body, platform, review):
+    host = 'quantdash-marketlab.pages.dev'
+    source = 'tencent' if platform == 'tencent-cloud' else platform
+    text = re.sub(r'^```[^\n]*\n.*?^```\s*$', '', body, flags=re.M | re.S).strip()
+    reason = review.get('lab_omission_reason')
+    if host not in text and isinstance(reason, str) and reason.strip():
+        return
+    last = text.splitlines()[-1] if text else ''
+    link = re.fullmatch(r'- \[[^\]]+\]\((https://[^)]+)\)', last.strip())
+    if (text.count(host) != 1 or not link or not LAB_URL.fullmatch(link[1])
+            or not link[1].endswith('&utm_source=' + source)):
+        raise ValueError(f'{aid}: check the final MarketLab template link for {source} or record lab_omission_reason when offline')
+
+
 def verify_abstract_body(aid, body, source, headings, questions):
     """New originals keep the house format, without borrowing fiction as a source."""
     paragraphs = re.sub(r'^\x60\x60\x60[^\n]*\n.*?^\x60\x60\x60\s*$', '', body, flags=re.M | re.S)
@@ -553,6 +567,8 @@ def verify_content_review(root, day, date, articles):
         source = inputs[article['source_key']]
         body = article['body_markdown']
         source_mode = source.get('source_mode')
+        if date >= '2026-12-19':
+            verify_lab_entry(aid, body, article['platform'], review)
         questions = re.findall(r'^\*\*Q：(\d+)\. .+?\*\*\n\n\*\*A：\*\* .+', body, re.M)
         headings = re.findall(r'^## (\d+)\. (.+)$', body, re.M)
         if (review.get('content_sha256') != article['content_sha256']
