@@ -1,0 +1,66 @@
+{
+  "package": "quantdash",
+  "version": "0.1.0",
+  "wheel_sha256": "31f3e5a03e09056adc79c0d7f59832f3570d59efe3fd8904672d566b70d2c0a5",
+  "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+  "inspection_only": true,
+  "package_executed": false,
+  "live_market_requests": 0,
+  "evidence_provenance": "复用2026-12-16已取得并校验的官方精确发布包；本任务逐项阅读相应文件，不声称重新联网取得最新版本。",
+  "checked_at": "2026-12-18T21:34:10.562563+00:00",
+  "docs_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+  "docs_fetch_result": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>",
+  "facts": {
+    "208": {
+      "location": "resources/instruments.py Instruments.batch; resources/klines.py Klines.batch及_batch_klines_to_dataframes; models.py Instrument/CompactKlineData",
+      "checked": "元数据batch为list，日线batch DataFrame为dict；none与毫秒窗口显式。代码身份字段不能证明同发行人映射，接口无本例汇率来源，映射与外汇由外部核查。"
+    },
+    "209": {
+      "location": "resources/klines.py Klines.get/_klines_to_dataframe; utils.py get_region_timezone与US_TZ",
+      "checked": "起止时间毫秒、trade_date按America/New_York转换；接口不提供公告/会话表，人工休会不是现实日历，开盘相等边界明确保守。"
+    },
+    "210": {
+      "location": "resources/klines.py Klines.batch/_batch_klines_to_dataframes; models.py AdjustType; utils.py region_timezone_map",
+      "checked": "batch返回逐symbol表字典，backward为声明口径，实际价格日期须检查；汇率外部输入、乘积恒等式及缺数处理是自写计算，不冒充原生外汇接口。"
+    },
+    "211": {
+      "location": "resources/klines.py Klines.get与_klines_to_dataframe; utils.py instrument_timestamp_to_datetime",
+      "checked": "end_time/count/none为客户端参数，实际trade_date与timestamp分列；K线时间戳不证明收盘，SDK不是本例日历，周报cutoff是应用元数据。"
+    },
+    "212": {
+      "location": "resources/klines.py Klines.get/_klines_to_dataframe; utils.py市场时区; _exceptions.py APIError/raise_for_status",
+      "checked": "历史日线窗口与本地日期匹配，异常有status_code且403映射权限错误；自建纯函数处理器无quotes回落，未提供/验证MCP传输注册和官方服务。"
+    },
+    "213": {
+      "location": "resources/instruments.py Instruments.get/batch; models.py Instrument; resources/quotes.py Quotes.get",
+      "checked": "元数据与原始快照均list，Instrument声明symbol/name/exchange；按代码查询不是中文模糊搜索，别名表和用户确认属应用自建，人工名称不作真实身份材料。"
+    },
+    "214": {
+      "location": "resources/quotes.py Quotes.get; resources/klines.py Klines.batch; client.py/_base_client.py环境认证; _exceptions.py APIError",
+      "checked": "只绑定两个读取方法；数量窗口和频率为应用规则，非官方额度；Key从进程环境读取不传模型，403不改Key或接口；无官方OpenClaw或协议兼容声明。"
+    },
+    "215": {
+      "location": "models.py Quote/CompactKlineData; resources/quotes.py _quotes_to_dataframe; resources/klines.py _klines_to_dataframe",
+      "checked": "last_price/prev_close/timestamp与日线close/trade_date分别存在，adjust由请求元数据绑定；证据ID/逐值校验/渲染为自建，不是官方AI接口。"
+    }
+  },
+  "additional_full_text_facts": {
+    "depth": "字典及价量数组与timestamp；不保证五档完整，不证明单位/新鲜度/可成交量。",
+    "adjustment": "models.AdjustType声明none/forward/backward/forward_additive/backward_additive；不等于账户所有市场支持。",
+    "batch_errors": "Klines._run_batch多chunk中future.result异常被记录于all_errors而最终可能只返回成功数据；单chunk取数可直接抛异常。返回清单必须与请求逐项核对。",
+    "amount": "_klines_to_dataframe在原始缺amount时填0.0；列存在不证明真实金额。报价/盘口/量额单位不由本次源码自动证明。",
+    "backtests": "下一开盘到再下一开盘的教学执行假设；初始资金1、回撤含初始基准，预热不计可评价区间；无成交约束、资金现金流或实测收益保证。"
+  },
+  "file_sha256": {
+    "sdk-0.1.0/quantdash/_exceptions.py": "b34bf6797c73561c47549cfd5ea7991efb0cf531ab94863ff1729e80e4e1a89d",
+    "sdk-0.1.0/quantdash/models.py": "a0b140ff37cd0a971f3898cbca190c7a53eba4cb22f8e22d002e5973955b880b",
+    "sdk-0.1.0/quantdash/client.py": "83973195c6cf3b8d1cae7611c712cc110d7a4c3063407aa4d8593fab61e1d8ca",
+    "sdk-0.1.0/quantdash/utils.py": "74e2685b0e10a00837b9f71c87726d45f166cd307086b168d2d2365825065453",
+    "sdk-0.1.0/quantdash/_batch.py": "042f136fab974083848cbd2b9164b2ec74ed9a635c90cf2b39c738cb200e3316",
+    "sdk-0.1.0/quantdash/_base_client.py": "e37124ee01ab41b94048c281cbd8d55de2ec1cb1bb3b52d211541be0fffa5293",
+    "sdk-0.1.0/quantdash/resources/klines.py": "2730a9bfdecfe2e82a5e041f6fe2b299d074214a671849dd3df4c617602c71c8",
+    "sdk-0.1.0/quantdash/resources/instruments.py": "11033f09f93da6058df201bbc34b401613a52d1404d48de2cf3c9560b1b438e9",
+    "sdk-0.1.0/quantdash/resources/depth.py": "d368b4ac24ab65b262a43d17bd4983105668ea41eac229f26bab8df80fe830eb",
+    "sdk-0.1.0/quantdash/resources/quotes.py": "c82da05f146f5b3d884511753112b28d41d6677a2b7aeb3623bede9c08d30316"
+  }
+}

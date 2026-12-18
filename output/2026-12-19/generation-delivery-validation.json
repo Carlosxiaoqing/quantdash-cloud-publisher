@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "checked_at": "2026-12-19T05:35:14.065321+08:00",
+  "articles": 22,
+  "source_records": 16,
+  "unique_source_titles": 16,
+  "unique_output_titles": 22,
+  "duplicate_previously_used_titles": 0,
+  "platform_counts": {
+    "csdn": 8,
+    "tencent-cloud": 8,
+    "zhihu": 6
+  },
+  "slot_group_counts": {
+    "13:00": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2
+    },
+    "15:00": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2
+    }
+  },
+  "source_modes": {
+    "title-abstract": 14,
+    "full-text": 8
+  },
+  "all_source_cells_match_original_workbook": true,
+  "content_review_and_render": "passed",
+  "quality_standard": "full-source-r1",
+  "source_and_content_hashes_verified": true,
+  "python_static_blocks": 76,
+  "shell_static_blocks": 2,
+  "json_static_blocks": 1,
+  "explicit_faq_groups": 42,
+  "article_chars_total": 132512,
+  "article_chars_min": 4043,
+  "article_chars_max": 11059,
+  "repository_tests_passed": 130,
+  "original_workbook_configuration_and_historical_receipt_hashes_unchanged": true,
+  "protected_files": 236,
+  "publication_drafts_created": 0,
+  "platform_preflights": 0,
+  "final_submissions": 0,
+  "ssh_actions": 0,
+  "article_code_executed": false,
+  "production_enabled": false,
+  "remaining_eligible_records": {
+    "腾讯云": 212,
+    "Sheet2": 217
+  },
+  "remaining_unique_titles": 353,
+  "zhihu_a_paused": true,
+  "future_active_submission_limit_per_slot": 10,
+  "deliverable": "articles.md",
+  "public_sdk_reference_count_per_article": 1,
+  "public_pypi_links": 0,
+  "lab_links_omitted_with_reason": 22,
+  "publication_authorized_by_this_generation_task": false,
+  "deliverable_sha256": "17cdae27f444b2659c8e87500a85694e2e90b7eac0d8ee0bb1e644e6c03d83ee",
+  "validated_sha256": "0de16c51bc56eac540fe10c7bc736edfd2995e656db3b6a195fb918dcf393e39",
+  "quality_review_sha256": "0c926c05565066ccca311b823f146d9bc7fee01eb999e3cb049e36d9579c4a30",
+  "source_workbook_sha256": "04972fa9fef33c7198e8229080b074e206b13e3a0d62f0c261af36ddd187ff34"
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:23:32.078656+00:00",
+  "updated_at": "2026-12-18T21:34:11.826386+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -3045,11 +3045,21 @@
       "title": "给自己搭一个量化研究工作台：AlphaFeed 管数据，Codex 管代码",
       "source_key": "腾讯云:4cc39937f516ed5bcce2a47ec348c30ce97499c0af5a27a5461f351d20e22572",
       "source_body_sha256": "780ac6ab538fb0e02308776cc7f09bb863d7c7fc9f880a5d4e77227b664ecde1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3057,11 +3067,21 @@
       "title": "用 Python 写一个A股盘中行情监控器：从实时行情到异动提醒",
       "source_key": "腾讯云:03d4782673de24d3d6549232be6c538c4fe2817b750c14d95a0b6575a4d6a883",
       "source_body_sha256": "6193b1addea8e46b2a554ee8ff5a7b471fb20a8f5920e31d06b0d8a28bb2942c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3069,11 +3089,21 @@
       "title": "AlphaFeed、akshare、efinance、Tushare 怎么选？从量化数据工程角度聊聊",
       "source_key": "腾讯云:5be79e7b7c2ea5a8f66c73eda6874e44255bf77deaec8d154e14b8bcc2f5e6e5",
       "source_body_sha256": "84f792ed368ba0ca5ee4ec4786297350a85044724584294d6502bf9a2c3515e7",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3081,11 +3111,21 @@
       "title": "不会写量化代码？试试 Codex，让它帮你写策略",
       "source_key": "腾讯云:cf69e7ca912061295a0453cfe5e30dbbf757047305bbed60bc751c924a674262",
       "source_body_sha256": "dbd028f53733df8f2c8150d00386afe7abfbd5d369e06e4c10ea44af4a54a169",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3093,11 +3133,21 @@
       "title": "如何从 0 到 1 跑一个可复现的量化策略",
       "source_key": "腾讯云:fdfdb0da664928be74bcbf40e6f89f87335bf23de95c022f812bcf7ee97bcbc1",
       "source_body_sha256": "b93e4f9dba6c982b63cbab3d1c01f2322715ce5fb78dbaf2356ff2ea6ccc9539",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3105,11 +3155,21 @@
       "title": "被 akshare 限流逼疯之后，我找到了一个能跑全市场的数据方案",
       "source_key": "腾讯云:d5586b8d5393ca750346bd03a8aa14e45bd7e3766c3e2c75aa0117aa14eecd80",
       "source_body_sha256": "991b9252b7a400ffb278504cebed6a6e3e9b2e9fe8d1a6117857cd700f187eee",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3117,11 +3177,21 @@
       "title": "A 股量化数据怎么获取？爬虫和 API 两条路的优劣分析",
       "source_key": "腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9",
       "source_body_sha256": "c40241b084ea2c271cb713d3999318be2e3f8fc38f09b3d0e00dfb96519b6117",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3129,11 +3199,21 @@
       "title": "Python 实现 A 股全市场涨跌幅排行和强势股自动筛选",
       "source_key": "腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244",
       "source_body_sha256": "c6e88eb83300c2e9ac4e21e12646afde225a3a732958b408ab52888600f216d4",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false
     },
     {
       "sheet": "腾讯云",
@@ -3472,11 +3552,13 @@
       "row": 187,
       "title": "同一家公司的 A 股和 H 股哪边更贵？先把币种和可交易时点放到表里",
       "source_key": "腾讯云:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7ed857b4974a73aec3e738657991a126758a2480f305e2a8bc8d2e1d7b22df7c",
@@ -3490,11 +3572,13 @@
       "row": 188,
       "title": "美股公司盘后发公告，哪一根日线才能算事件后的第一根？",
       "source_key": "腾讯云:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "6848e3ae749d522d49063c3e9eca1371c3d462e5f48e4f9a62c70c059d372e46",
@@ -3508,11 +3592,13 @@
       "row": 189,
       "title": "港美股组合只报本币收益够吗？用一张表拆开股价变化和汇率贡献",
       "source_key": "腾讯云:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "67b22d3d165f960a11e9541e4c93de54fd05d93ee060e1bdfa4ce915e0b7b4f8",
@@ -3526,11 +3612,13 @@
       "row": 190,
       "title": "港美假日错开时，怎样给持仓周报标出‘这个价格停在上一个交易日’？",
       "source_key": "腾讯云:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "4885ba5c8cc4085d224dddc8fe783684d7613240d6547fa8ed6d6883a7f52e53",
@@ -3544,11 +3632,13 @@
       "row": 191,
       "title": "让股票 MCP 按日期查价：怎样防住‘用最新价回填历史问题’？",
       "source_key": "腾讯云:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d2db74a86d675dc872e0ffa9b5608c8543a7aa98cbe23d45060f5c805d7abfc5",
@@ -3562,11 +3652,13 @@
       "row": 192,
       "title": "同样是‘查腾讯’，怎么让 AI 先确认股票代码而不是猜？",
       "source_key": "腾讯云:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e80cf385bbe07a9dac9b17e9dc1df15e22a2f2d98917917cf860884026fbb121",
@@ -3580,11 +3672,13 @@
       "row": 193,
       "title": "OpenClaw 接股票数据做观察清单：怎样限制它只查白名单、不触发交易？",
       "source_key": "腾讯云:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "744995c4b226fff8ef165068e9fcbd6a18256169d2f32e0ca910dba96afbd149",
@@ -3598,11 +3692,13 @@
       "row": 194,
       "title": "AI 写股票分析摘要前，怎样让每个价格都能追到原始字段？",
       "source_key": "腾讯云:writing-idea:e9468f5454fcc4fc856b37f3a714ad470890066ff2a840f0e745af0feb6e81bf",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a492d188e3103a2d7da535607b90de9fdf6e67fa46e0893e55882d79e8780a0e",
@@ -11605,11 +11701,28 @@
       "row": 208,
       "title": "同一家公司的 A 股和 H 股哪边更贵？先把币种和可交易时点放到表里",
       "source_key": "Sheet2:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-19_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7ed857b4974a73aec3e738657991a126758a2480f305e2a8bc8d2e1d7b22df7c",
@@ -11623,11 +11736,28 @@
       "row": 209,
       "title": "美股公司盘后发公告，哪一根日线才能算事件后的第一根？",
       "source_key": "Sheet2:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-19_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "6848e3ae749d522d49063c3e9eca1371c3d462e5f48e4f9a62c70c059d372e46",
@@ -11641,11 +11771,28 @@
       "row": 210,
       "title": "港美股组合只报本币收益够吗？用一张表拆开股价变化和汇率贡献",
       "source_key": "Sheet2:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-19_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "67b22d3d165f960a11e9541e4c93de54fd05d93ee060e1bdfa4ce915e0b7b4f8",
@@ -11659,11 +11806,21 @@
       "row": 211,
       "title": "港美假日错开时，怎样给持仓周报标出‘这个价格停在上一个交易日’？",
       "source_key": "Sheet2:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "4885ba5c8cc4085d224dddc8fe783684d7613240d6547fa8ed6d6883a7f52e53",
@@ -11677,11 +11834,28 @@
       "row": 212,
       "title": "让股票 MCP 按日期查价：怎样防住‘用最新价回填历史问题’？",
       "source_key": "Sheet2:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-19_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d2db74a86d675dc872e0ffa9b5608c8543a7aa98cbe23d45060f5c805d7abfc5",
@@ -11695,11 +11869,28 @@
       "row": 213,
       "title": "同样是‘查腾讯’，怎么让 AI 先确认股票代码而不是猜？",
       "source_key": "Sheet2:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-19_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e80cf385bbe07a9dac9b17e9dc1df15e22a2f2d98917917cf860884026fbb121",
@@ -11713,11 +11904,28 @@
       "row": 214,
       "title": "OpenClaw 接股票数据做观察清单：怎样限制它只查白名单、不触发交易？",
       "source_key": "Sheet2:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-19_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "744995c4b226fff8ef165068e9fcbd6a18256169d2f32e0ca910dba96afbd149",
@@ -11731,11 +11939,21 @@
       "row": 215,
       "title": "AI 写股票分析摘要前，怎样让每个价格都能追到原始字段？",
       "source_key": "Sheet2:writing-idea:e9468f5454fcc4fc856b37f3a714ad470890066ff2a840f0e745af0feb6e81bf",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-19_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-19",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a492d188e3103a2d7da535607b90de9fdf6e67fa46e0893e55882d79e8780a0e",

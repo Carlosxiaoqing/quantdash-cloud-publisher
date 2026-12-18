@@ -1,0 +1,29 @@
+{
+  "status": "resolved_before_final_acceptance",
+  "errors": [
+    {
+      "stage": "scratch save",
+      "error": "StopIteration: manuscript key 1300_A_tencent did not match fixed plan platform tencent-cloud",
+      "resolution": "仅修正本地稿件文件key为1300_A_tencent-cloud，删除未匹配临时稿；plan ID/来源未改变，尚未有该稿验收或平台动作。"
+    },
+    {
+      "stage": "complete gate",
+      "error": "title-abstract article needs a visible scope boundary: 1300_C_zhihu, 1500_A_csdn, 1500_C_zhihu",
+      "resolution": "将已有简化收益/历史工具/客户端权限边界写得更明确，未放宽检查。"
+    },
+    {
+      "stage": "scratch final edit",
+      "error": "ValueError: expected phrase 真实权限和数据覆盖仍由账户决定 not found in 1500_C_zhihu",
+      "resolution": "按实际正文的实际权限措辞修订；再次执行全22验收及render通过。"
+    }
+  ],
+  "manual_code_review": [
+    "166批量全部缺项时补空Sharpe列，避免排序KeyError",
+    "169真实涨停价核验增加Asia/Shanghai观测日匹配",
+    "所有Markdown清除行尾空白",
+    "checkpoint仅增加lab_omission_reason传递，未修改验收门槛"
+  ],
+  "final_render": "passed",
+  "tests": "130 passed",
+  "article_code_not_executed": true
+}

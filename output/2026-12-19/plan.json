@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-19",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d",
+        "tencent-cloud": "腾讯云:4cc39937f516ed5bcce2a47ec348c30ce97499c0af5a27a5461f351d20e22572"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd",
+        "tencent-cloud": "腾讯云:03d4782673de24d3d6549232be6c538c4fe2817b750c14d95a0b6575a4d6a883"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966",
+        "tencent-cloud": "腾讯云:5be79e7b7c2ea5a8f66c73eda6874e44255bf77deaec8d154e14b8bcc2f5e6e5"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1",
+        "tencent-cloud": "腾讯云:cf69e7ca912061295a0453cfe5e30dbbf757047305bbed60bc751c924a674262"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13",
+        "tencent-cloud": "腾讯云:fdfdb0da664928be74bcbf40e6f89f87335bf23de95c022f812bcf7ee97bcbc1"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b",
+        "tencent-cloud": "腾讯云:d5586b8d5393ca750346bd03a8aa14e45bd7e3766c3e2c75aa0117aa14eecd80"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d",
+        "tencent-cloud": "腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:e9468f5454fcc4fc856b37f3a714ad470890066ff2a840f0e745af0feb6e81bf",
+        "tencent-cloud": "腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-19_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d",
+      "source_row": 208,
+      "source_sheet": "Sheet2",
+      "source_title": "同一家公司的 A 股和 H 股哪边更贵？先把币种和可交易时点放到表里",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-208",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 208
+    },
+    {
+      "article_id": "2026-12-19_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:4cc39937f516ed5bcce2a47ec348c30ce97499c0af5a27a5461f351d20e22572",
+      "source_row": 162,
+      "source_sheet": "腾讯云",
+      "source_title": "给自己搭一个量化研究工作台：AlphaFeed 管数据，Codex 管代码"
+    },
+    {
+      "article_id": "2026-12-19_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d",
+      "source_row": 208,
+      "source_sheet": "Sheet2",
+      "source_title": "同一家公司的 A 股和 H 股哪边更贵？先把币种和可交易时点放到表里",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-208",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 208
+    },
+    {
+      "article_id": "2026-12-19_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd",
+      "source_row": 209,
+      "source_sheet": "Sheet2",
+      "source_title": "美股公司盘后发公告，哪一根日线才能算事件后的第一根？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-209",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 209
+    },
+    {
+      "article_id": "2026-12-19_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:03d4782673de24d3d6549232be6c538c4fe2817b750c14d95a0b6575a4d6a883",
+      "source_row": 163,
+      "source_sheet": "腾讯云",
+      "source_title": "用 Python 写一个A股盘中行情监控器：从实时行情到异动提醒"
+    },
+    {
+      "article_id": "2026-12-19_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:ce3bdd7d76ac37ded9bdd4b9c8aa4eed35e53965408aedc18f327a5254bd1edd",
+      "source_row": 209,
+      "source_sheet": "Sheet2",
+      "source_title": "美股公司盘后发公告，哪一根日线才能算事件后的第一根？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-209",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 209
+    },
+    {
+      "article_id": "2026-12-19_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966",
+      "source_row": 210,
+      "source_sheet": "Sheet2",
+      "source_title": "港美股组合只报本币收益够吗？用一张表拆开股价变化和汇率贡献",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-210",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 210
+    },
+    {
+      "article_id": "2026-12-19_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:5be79e7b7c2ea5a8f66c73eda6874e44255bf77deaec8d154e14b8bcc2f5e6e5",
+      "source_row": 164,
+      "source_sheet": "腾讯云",
+      "source_title": "AlphaFeed、akshare、efinance、Tushare 怎么选？从量化数据工程角度聊聊"
+    },
+    {
+      "article_id": "2026-12-19_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:31afead26b7ed132a133a12437e23f3f83b6f98b805c9b66946a1cbd6b4f6966",
+      "source_row": 210,
+      "source_sheet": "Sheet2",
+      "source_title": "港美股组合只报本币收益够吗？用一张表拆开股价变化和汇率贡献",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-210",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 210
+    },
+    {
+      "article_id": "2026-12-19_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1",
+      "source_row": 211,
+      "source_sheet": "Sheet2",
+      "source_title": "港美假日错开时，怎样给持仓周报标出‘这个价格停在上一个交易日’？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-211",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 211
+    },
+    {
+      "article_id": "2026-12-19_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:cf69e7ca912061295a0453cfe5e30dbbf757047305bbed60bc751c924a674262",
+      "source_row": 165,
+      "source_sheet": "腾讯云",
+      "source_title": "不会写量化代码？试试 Codex，让它帮你写策略"
+    },
+    {
+      "article_id": "2026-12-19_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13",
+      "source_row": 212,
+      "source_sheet": "Sheet2",
+      "source_title": "让股票 MCP 按日期查价：怎样防住‘用最新价回填历史问题’？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-212",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 212
+    },
+    {
+      "article_id": "2026-12-19_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:fdfdb0da664928be74bcbf40e6f89f87335bf23de95c022f812bcf7ee97bcbc1",
+      "source_row": 166,
+      "source_sheet": "腾讯云",
+      "source_title": "如何从 0 到 1 跑一个可复现的量化策略"
+    },
+    {
+      "article_id": "2026-12-19_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13",
+      "source_row": 212,
+      "source_sheet": "Sheet2",
+      "source_title": "让股票 MCP 按日期查价：怎样防住‘用最新价回填历史问题’？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-212",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 212
+    },
+    {
+      "article_id": "2026-12-19_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b",
+      "source_row": 213,
+      "source_sheet": "Sheet2",
+      "source_title": "同样是‘查腾讯’，怎么让 AI 先确认股票代码而不是猜？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-213",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 213
+    },
+    {
+      "article_id": "2026-12-19_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:d5586b8d5393ca750346bd03a8aa14e45bd7e3766c3e2c75aa0117aa14eecd80",
+      "source_row": 167,
+      "source_sheet": "腾讯云",
+      "source_title": "被 akshare 限流逼疯之后，我找到了一个能跑全市场的数据方案"
+    },
+    {
+      "article_id": "2026-12-19_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b",
+      "source_row": 213,
+      "source_sheet": "Sheet2",
+      "source_title": "同样是‘查腾讯’，怎么让 AI 先确认股票代码而不是猜？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-213",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 213
+    },
+    {
+      "article_id": "2026-12-19_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d",
+      "source_row": 214,
+      "source_sheet": "Sheet2",
+      "source_title": "OpenClaw 接股票数据做观察清单：怎样限制它只查白名单、不触发交易？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-214",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 214
+    },
+    {
+      "article_id": "2026-12-19_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9",
+      "source_row": 168,
+      "source_sheet": "腾讯云",
+      "source_title": "A 股量化数据怎么获取？爬虫和 API 两条路的优劣分析"
+    },
+    {
+      "article_id": "2026-12-19_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d",
+      "source_row": 214,
+      "source_sheet": "Sheet2",
+      "source_title": "OpenClaw 接股票数据做观察清单：怎样限制它只查白名单、不触发交易？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-214",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 214
+    },
+    {
+      "article_id": "2026-12-19_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:e9468f5454fcc4fc856b37f3a714ad470890066ff2a840f0e745af0feb6e81bf",
+      "source_row": 215,
+      "source_sheet": "Sheet2",
+      "source_title": "AI 写股票分析摘要前，怎样让每个价格都能追到原始字段？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-215",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 215
+    },
+    {
+      "article_id": "2026-12-19_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:8e1eff9a65e0d5e834e6ab75c05edfe16e555032e8f865e6bd3865e522c5c244",
+      "source_row": 169,
+      "source_sheet": "腾讯云",
+      "source_title": "Python 实现 A 股全市场涨跌幅排行和强势股自动筛选"
+    }
+  ]
+}
