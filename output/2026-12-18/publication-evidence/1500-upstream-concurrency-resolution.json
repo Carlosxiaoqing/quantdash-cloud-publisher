@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-18T07:13:43.917682+00:00",
+  "initial_push_result": "rejected: remote main contains concurrent commits; fetch first",
+  "preserved_local_branch": "work",
+  "preserved_unpublished_commit": "54188c3",
+  "new_branch": "publish-20261218-1500-sync",
+  "upstream_commit": "6732528",
+  "replayed_receipt_commit": "54ec4d1",
+  "upstream_changed_paths": [
+    "data/SOURCE-USAGE.md",
+    "data/source_articles.xlsx",
+    "data/source_usage.csv",
+    "data/source_usage.json"
+  ],
+  "old_workbook_sha256": "0519abc020c1eaa0d39ee0e2c94f564b3446d5db50f810081fb32d0bc5361969",
+  "new_workbook_sha256": "04972fa9fef33c7198e8229080b074e206b13e3a0d62f0c261af36ddd187ff34",
+  "all16_frozen_source_cells_match": true,
+  "all_signed_content_configuration_noon_and_historical_receipts_unchanged": true,
+  "publish_actions_retried": 0,
+  "force_push": false,
+  "raw_workbook_written_by_this_task": false,
+  "note": "接受用户远端素材更新，原始启动基线单独保留；仅更新活动基线的已核验上游工作簿版本。当前10篇草稿和内容哈希不改。"
+}

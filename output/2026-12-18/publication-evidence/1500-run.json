@@ -15,7 +15,7 @@
     "/workspace/quantdash-cloud-publisher/config/workflow.json": "f0a4b96fc54922b1e2a22170caa536ce1cd4b47cc33908394e0ba3cae44a82bc",
     "/workspace/quantdash-cloud-publisher/config/account-pauses.json": "69b84c0f4469c517622e702950f7c3297d1a934e840465e33dcec4801450c6bb",
     "/workspace/quantdash-cloud-publisher/config/automations.json": "297b6fbc66287eae382acc4fe40b81a68af79303f4648bea2c746bcc584e674d",
-    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "0519abc020c1eaa0d39ee0e2c94f564b3446d5db50f810081fb32d0bc5361969",
+    "/workspace/quantdash-cloud-publisher/data/source_articles.xlsx": "04972fa9fef33c7198e8229080b074e206b13e3a0d62f0c261af36ddd187ff34",
     "/workspace/quantdash-cloud-publisher/output/2026-12-09/final-receipts/2026-12-09_1500_D_tencent-cloud.json": "8a105974907921f71a31cf274397e4b594fdf044dee68b4974c2fef2b2ef2d20",
     "/workspace/quantdash-cloud-publisher/output/2026-12-09/final-receipts/2026-12-09_1500_B_csdn.json": "cdc49a69fe480c56f37eee33633b287b6b6e61739d11e0104323f5ca986aa401",
     "/workspace/quantdash-cloud-publisher/output/2026-12-09/final-receipts/2026-12-09_1300_A_zhihu.json": "1a1df163d5ed093f88f2de0cbc193aaac376dee7f79165a3d36298b209944966",
@@ -368,5 +368,6 @@
     "2026-12-18_1500_D_csdn": "ready_to_publish",
     "2026-12-18_1500_D_tencent-cloud": "ready_to_publish"
   },
-  "preflight_completed_at": "2026-12-18T07:10:45.909170+00:00"
+  "preflight_completed_at": "2026-12-18T07:10:45.909170+00:00",
+  "upstream_concurrency_resolution": "publication-evidence/1500-upstream-concurrency-resolution.json"
 }
