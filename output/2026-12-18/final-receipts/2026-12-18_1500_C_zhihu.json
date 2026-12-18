@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-18_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "买二比买一低两格，是盘口丢包了吗？",
+  "source_key": "Sheet2:writing-idea:28d5849b525457a65114068e2bb94d11c4fa5b54d4db58242c619598e81bc432",
+  "source_row": 206,
+  "source_sheet": "Sheet2",
+  "content_sha256": "1d749c4a9e96683e0094b575a3fb9aba257afec2b532a66543a8d7091665993b",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2117275158536902111",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2117275158536902111/edit",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-18T07:22:47.417139+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261218070850-f04c57cb.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2117275158536902111",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2117275158536902111/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117275158536902111",
+      "final_button_clicked": true,
+      "sha256": "a3b07a172b25f6a533880f5057ff12142da8793180bad1eed804fd41c6aa131f",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/zhihu_c/artifacts/pending/zhihu-20261218070850-f04c57cb.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-18_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2117275158536902111",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117275158536902111",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261218070850-f04c57cb.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-18T07:19:59.819006+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-18_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-18T07:22:47.417139+00:00",
+    "remote_id": "2117275158536902111",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2117275158536902111/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2117275158536902111",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2117275158536902111",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117275158536902111",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261218070850-f04c57cb.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117275158536902111",
+      "remote_id": "2117275158536902111",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

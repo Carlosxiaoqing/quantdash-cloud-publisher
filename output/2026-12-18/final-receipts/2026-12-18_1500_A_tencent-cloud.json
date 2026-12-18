@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-18_1500_A_tencent-cloud",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "Python五档盘口分析：价差、不平衡、静态深度和时间序列",
+  "source_key": "腾讯云:69473c4602396c4577f8c3346c479d51cbe6193f3b18be57c07913f51cd21825",
+  "source_row": 158,
+  "source_sheet": "腾讯云",
+  "content_sha256": "a192c02d778d9b128252c560ed2b5d68c032c8ab02d00ce88365fdeef0fee205",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2814972",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365602",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-18T07:21:48.941487+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218070459-225b5407.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "365602",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365602",
+      "public_url": "https://cloud.tencent.com/developer/article/2814972",
+      "final_button_clicked": true,
+      "sha256": "1f1a4cda5b5382d571e5f4433cfeb772805df0d177b7dc9f0268755a0a9aff44",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a/artifacts/pending/tencent-cloud-20261218070459-225b5407.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-18_1500_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2814972",
+      "public_url": "https://cloud.tencent.com/developer/article/2814972",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218070459-225b5407.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-18T07:15:55.015117+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-18_1500_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-18T07:21:48.941487+00:00",
+    "remote_id": "365602",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=365602",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2814972",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "365602",
+      "public_url": "https://cloud.tencent.com/developer/article/2814972",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-18/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261218070459-225b5407.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2814972",
+      "remote_id": "2814972",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

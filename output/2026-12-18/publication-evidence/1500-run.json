@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "slot": "15:00",
   "automation_id": "Automation_cead9371db888191a298b04a99ae89f3",
-  "status": "querying",
+  "status": "completed",
   "started_at": "2026-12-18T07:02:46.234984+00:00",
   "baseline_sha256": {
     "/workspace/quantdash-cloud-publisher/output/2026-12-18/plan.json": "6993f1971ebe1f79f0db0523cdc1d97089840df9a5fdb494f419a4e34cc00ee4",
@@ -410,5 +410,25 @@
     "2026-12-18_1500_D_csdn": "published",
     "2026-12-18_1500_D_tencent-cloud": "published"
   },
-  "commit_finished_at": "2026-12-18T07:21:13.944445+00:00"
+  "commit_finished_at": "2026-12-18T07:21:13.944445+00:00",
+  "query_statuses": {
+    "2026-12-18_1500_A_csdn": "published",
+    "2026-12-18_1500_A_tencent-cloud": "published",
+    "2026-12-18_1500_A_zhihu": "account_paused",
+    "2026-12-18_1500_B_csdn": "published",
+    "2026-12-18_1500_B_tencent-cloud": "published",
+    "2026-12-18_1500_B_zhihu": "published",
+    "2026-12-18_1500_C_csdn": "published",
+    "2026-12-18_1500_C_tencent-cloud": "published",
+    "2026-12-18_1500_C_zhihu": "published",
+    "2026-12-18_1500_D_csdn": "published",
+    "2026-12-18_1500_D_tencent-cloud": "published"
+  },
+  "completed_at": "2026-12-18T07:23:31.154305+00:00",
+  "actual_state_counts": {
+    "published": 10,
+    "account_paused": 1
+  },
+  "native_final_button_clicked": 10,
+  "articles_with_platform_actions": 10
 }
