@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Save reviewed manuscripts incrementally; never generate text or contact a platform."""
+"""Save reviewed manuscripts incrementally; check public links without submitting articles."""
 import argparse
 import ast
 import collections
@@ -12,6 +12,7 @@ import subprocess
 
 import pipeline as p
 import lab_health
+import skill_links
 
 
 def checkpoint(root,date):
@@ -37,6 +38,9 @@ def checkpoint(root,date):
             return {'status':'complete', 'articles':len(saved), 'expected':plan['expected_articles'],
                     'archived':True}
         health = lab_health.recent_report(root, dt.datetime.now(dt.timezone.utc))
+        complete_set = all((day/'manuscripts'/(a['article_id'].split('_',1)[1]+'.md')).exists()
+                           for a in plan['articles'])
+        skills = skill_links.snapshot(root, date) if complete_set else None
     articles=[];reviews=[];python_blocks=shell_blocks=json_blocks=text_blocks=0
     for expected in plan['articles']:
         aid=expected['article_id'];key=aid.split('_',1)[1]
@@ -46,7 +50,10 @@ def checkpoint(root,date):
         title,body=file.read_text().strip().split('\n\n',1)
         if not title.startswith('# '):raise ValueError(f'{key}: title missing')
         if health is not None:
-            updated, check = lab_health.footer(title[2:], body, expected['platform'], health)
+            updated, check = lab_health.footer(title[2:], skill_links.strip(body), expected['platform'], health)
+            selected = None
+            if skills:
+                updated, selected = skill_links.footer(title[2:], updated, expected['platform'], skills)
             if updated != body:
                 changed[file] = title + '\n\n' + updated + '\n'
                 body = updated
@@ -77,6 +84,7 @@ def checkpoint(root,date):
                 'editorial_status':'passed','coverage':meta['coverage'],'technical_notes':meta['technical_notes']}
         if health is not None:
             review['lab_check'] = check
+            review['skill_link'] = selected
         if isinstance(meta.get('lab_omission_reason'), str) and meta['lab_omission_reason'].strip():
             review['lab_omission_reason'] = meta['lab_omission_reason'].strip()
         if source.get('source_mode') == p.TITLE_ABSTRACT_MODE:
@@ -100,6 +108,9 @@ def checkpoint(root,date):
             'python_blocks_syntax_checked':python_blocks,'bash_blocks_syntax_checked':shell_blocks,
             'json_blocks_syntax_checked':json_blocks,'text_blocks_preserved':text_blocks,
             'live_article_code_executed':False,'reviews':reviews}
+    if health is not None and skills:
+        report['skill_check'] = skills
+        print('SkillHub:', skills, 'linked:', sum(bool(r.get('skill_link')) for r in reviews))
     p.write_json(day/'quality-review.json',report)
     if complete:
         validated=p.validate_articles(plan,{'articles':articles})
@@ -117,6 +128,13 @@ def checkpoint(root,date):
     for r in reviews:
         src = '摘要 ' + str(r['source_abstract_chars']) if r.get('source_mode') == p.TITLE_ABSTRACT_MODE else r['source_chars']
         rows.append(f"| {r['article_id']} | {src} | {r['article_chars']} | {r.get('source_faq_count', '无参考原文')}/{r['article_faq_count']} |")
+    if health is not None and skills:
+        gate = skills['tencent']
+        rejected = list(gate.get('history', {}).values()).count('rejected')
+        status = '开启' if gate['enabled'] else '暂停'
+        rows += ['', '## SkillHub 体验链接', '',
+                 f"腾讯云{status}，近期审核拒绝 {rejected} 篇。核验时间 {skills['checked_at']}。"]
+        rows += [f"- {r['article_id']} · {r['skill_link']}" for r in reviews if r.get('skill_link')]
     rows+=['','## 技术复核记录']
     for r in reviews:rows.append(f"- {r['article_id']}：{r['technical_notes']}")
     (day/'QUALITY-REVIEW.md').write_text('\n'.join(rows)+'\n')

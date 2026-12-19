@@ -577,6 +577,19 @@ def verify_content_review(root, day, date, articles):
         source = inputs[article['source_key']]
         body = article['body_markdown']
         source_mode = source.get('source_mode')
+        technical_body = body
+        if date >= '2026-12-20' and ('skillhub.cn' in body.lower() or review.get('skill_link')):
+            try:
+                import skill_links
+            except ModuleNotFoundError:
+                from scripts import skill_links
+            technical_body = skill_links.strip(body)
+            state = report.get('skill_check') or {}
+            if not state.get('checked_at'):
+                raise ValueError(f'{aid}: missing SkillHub verification')
+            expected_body, selected = skill_links.footer(article['title'], technical_body, article['platform'], state)
+            if not selected or selected != review.get('skill_link') or body != expected_body:
+                raise ValueError(f'{aid}: unexpected SkillHub link')
         if date >= '2026-12-19':
             verify_sdk_reference(aid, body)
             verify_lab_entry(aid, body, article['platform'], review)
@@ -614,7 +627,7 @@ def verify_content_review(root, day, date, articles):
             public_source = source
             if date >= '2026-12-19' and SDK_QUICKSTART not in source['references']:
                 public_source = {**source, 'references': [*source['references'], SDK_QUICKSTART]}
-            verify_abstract_body(aid, body, public_source, headings, questions)
+            verify_abstract_body(aid, technical_body, public_source, headings, questions)
         else:
             if (source_mode not in (None, 'full-text') or article.get('source_mode') == TITLE_ABSTRACT_MODE
                     or (review.get('source_body_sha256') != digest(source['body_markdown']))):
