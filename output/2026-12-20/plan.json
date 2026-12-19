@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-20",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:42e7bdc6804394164bdba1721eb467cf99ba3edbf61f698ef0976a0b7ae49e43",
+        "tencent-cloud": "腾讯云:bb0c5de7e61dbe918801eca4c64cc761d83fbd721c0db85a80b4a988b038b844"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:3461f6340630c273f19a1fcbb7dbcd8e0e2a65f69b0e22dfaa34d1a90d71aec7",
+        "tencent-cloud": "腾讯云:writing-idea:188422632cfbde95fee64b1211b0cab689fcbf446c2ca2af776f9cf197e063ed"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:c90c6e0937ecbd4312dc199fb906fc9ee6f4b75982b4221c233dd7b02c034610",
+        "tencent-cloud": "腾讯云:writing-idea:a88b74c1d248c94070fc9bebb2d091fc9f3e208a0ac2d13efa5deace21bc9786"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:03da9c2ef13280f5762349c9702e3e383109a953084c640372bdfb5a8de5bf5d",
+        "tencent-cloud": "腾讯云:writing-idea:ff083e3f058075cea37b6278ed41e0daa2d0fb17e7a5b31343bc3a5c0b8cd1c3"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:0be9e5f3fb05b459cb0a1c6e33f96940aa14dc03a72ce61f23258ae7c0525835",
+        "tencent-cloud": "腾讯云:writing-idea:df377f503e16743059fa24b8dfc93769dca3f0ed8571c7578c10ca74d5cfc01d"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:693c1f36e6a33cdeeb13981e34926d4900ad432cfc159f78ede922b1bee518f9",
+        "tencent-cloud": "腾讯云:writing-idea:9deb88716c2ab8cf9598c7fece6841264768c80866de23ff576f8d1b0b0346e5"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:83e26672a753e2ad2adef801412044ebb894da7f9d637e0ac278fa04a9413dc4",
+        "tencent-cloud": "腾讯云:writing-idea:433816a3a8ec72d84d7dca71dd882fa9da6755c607dab090512f3f7cce177542"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:277b74f7d41418ee580570438fe2394d98c12693a9b4dff64fa329f74ecdbffa",
+        "tencent-cloud": "腾讯云:writing-idea:ce7f170796e827bd307fb747e903117f9369333de1ff245079863ddca088eae7"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-20_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:42e7bdc6804394164bdba1721eb467cf99ba3edbf61f698ef0976a0b7ae49e43",
+      "source_row": 216,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 API 报价保留几位小数？别让展示舍入改变你的价格比较",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-216",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 216
+    },
+    {
+      "article_id": "2026-12-20_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:bb0c5de7e61dbe918801eca4c64cc761d83fbd721c0db85a80b4a988b038b844",
+      "source_row": 170,
+      "source_sheet": "腾讯云",
+      "source_title": "Python 量化入门：用 pandas 处理 A 股 K 线数据并计算技术指标"
+    },
+    {
+      "article_id": "2026-12-20_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:42e7bdc6804394164bdba1721eb467cf99ba3edbf61f698ef0976a0b7ae49e43",
+      "source_row": 216,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 API 报价保留几位小数？别让展示舍入改变你的价格比较",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-216",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 216
+    },
+    {
+      "article_id": "2026-12-20_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:3461f6340630c273f19a1fcbb7dbcd8e0e2a65f69b0e22dfaa34d1a90d71aec7",
+      "source_row": 217,
+      "source_sheet": "Sheet2",
+      "source_title": "调试股票 API 时，为什么别把 API Key 放进 URL 或分享日志？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-217",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 217
+    },
+    {
+      "article_id": "2026-12-20_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:188422632cfbde95fee64b1211b0cab689fcbf446c2ca2af776f9cf197e063ed",
+      "source_row": 203,
+      "source_sheet": "腾讯云",
+      "source_title": "用其他平台看行情时，怎样给 QuantDash 保留能定位的请求编号？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-203",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 203
+    },
+    {
+      "article_id": "2026-12-20_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:3461f6340630c273f19a1fcbb7dbcd8e0e2a65f69b0e22dfaa34d1a90d71aec7",
+      "source_row": 217,
+      "source_sheet": "Sheet2",
+      "source_title": "调试股票 API 时，为什么别把 API Key 放进 URL 或分享日志？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-217",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 217
+    },
+    {
+      "article_id": "2026-12-20_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:c90c6e0937ecbd4312dc199fb906fc9ee6f4b75982b4221c233dd7b02c034610",
+      "source_row": 218,
+      "source_sheet": "Sheet2",
+      "source_title": "快照和日线上线前如何分别做健康检查？不要每分钟拉一次全市场",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-218",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 218
+    },
+    {
+      "article_id": "2026-12-20_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:a88b74c1d248c94070fc9bebb2d091fc9f3e208a0ac2d13efa5deace21bc9786",
+      "source_row": 204,
+      "source_sheet": "腾讯云",
+      "source_title": "存行情到 NAS 前，怎么从文件本身认出它是不是当前策略能用的版本？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-204",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 204
+    },
+    {
+      "article_id": "2026-12-20_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:c90c6e0937ecbd4312dc199fb906fc9ee6f4b75982b4221c233dd7b02c034610",
+      "source_row": 218,
+      "source_sheet": "Sheet2",
+      "source_title": "快照和日线上线前如何分别做健康检查？不要每分钟拉一次全市场",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-218",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 218
+    },
+    {
+      "article_id": "2026-12-20_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:03da9c2ef13280f5762349c9702e3e383109a953084c640372bdfb5a8de5bf5d",
+      "source_row": 219,
+      "source_sheet": "Sheet2",
+      "source_title": "午间休市要不要让行情看板一直刷新？按数据用途切换请求频率",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-219",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 219
+    },
+    {
+      "article_id": "2026-12-20_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:ff083e3f058075cea37b6278ed41e0daa2d0fb17e7a5b31343bc3a5c0b8cd1c3",
+      "source_row": 205,
+      "source_sheet": "腾讯云",
+      "source_title": "行情从测试脚本搬到定时器后，怎样检查定时器到底读到了哪几只股票？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-205",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 205
+    },
+    {
+      "article_id": "2026-12-20_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:0be9e5f3fb05b459cb0a1c6e33f96940aa14dc03a72ce61f23258ae7c0525835",
+      "source_row": 220,
+      "source_sheet": "Sheet2",
+      "source_title": "累计成交量算出来的增量是负数，该扔掉一条还是重置基线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-220",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 220
+    },
+    {
+      "article_id": "2026-12-20_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:df377f503e16743059fa24b8dfc93769dca3f0ed8571c7578c10ca74d5cfc01d",
+      "source_row": 206,
+      "source_sheet": "腾讯云",
+      "source_title": "一日只拉一次历史股票数据，如何证明你上月错过了哪几天的运行？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-206",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 206
+    },
+    {
+      "article_id": "2026-12-20_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:0be9e5f3fb05b459cb0a1c6e33f96940aa14dc03a72ce61f23258ae7c0525835",
+      "source_row": 220,
+      "source_sheet": "Sheet2",
+      "source_title": "累计成交量算出来的增量是负数，该扔掉一条还是重置基线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-220",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 220
+    },
+    {
+      "article_id": "2026-12-20_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:693c1f36e6a33cdeeb13981e34926d4900ad432cfc159f78ede922b1bee518f9",
+      "source_row": 221,
+      "source_sheet": "Sheet2",
+      "source_title": "换电脑以后同一个行情脚本怎么自证走的是正确的配置？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-221",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 221
+    },
+    {
+      "article_id": "2026-12-20_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:9deb88716c2ab8cf9598c7fece6841264768c80866de23ff576f8d1b0b0346e5",
+      "source_row": 207,
+      "source_sheet": "腾讯云",
+      "source_title": "自用行情验证结果怎么分享给朋友，而不连原始报价也打包出去？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-207",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 207
+    },
+    {
+      "article_id": "2026-12-20_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:693c1f36e6a33cdeeb13981e34926d4900ad432cfc159f78ede922b1bee518f9",
+      "source_row": 221,
+      "source_sheet": "Sheet2",
+      "source_title": "换电脑以后同一个行情脚本怎么自证走的是正确的配置？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-221",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 221
+    },
+    {
+      "article_id": "2026-12-20_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:83e26672a753e2ad2adef801412044ebb894da7f9d637e0ac278fa04a9413dc4",
+      "source_row": 222,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 API 一次查三个市场，怎样区分单个市场未授权与全局故障？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-222",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 222
+    },
+    {
+      "article_id": "2026-12-20_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:433816a3a8ec72d84d7dca71dd882fa9da6755c607dab090512f3f7cce177542",
+      "source_row": 208,
+      "source_sheet": "腾讯云",
+      "source_title": "从新浪、东财脚本迁移时，怎样只换接口而不重写已有的观察规则？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-208",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 208
+    },
+    {
+      "article_id": "2026-12-20_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:83e26672a753e2ad2adef801412044ebb894da7f9d637e0ac278fa04a9413dc4",
+      "source_row": 222,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 API 一次查三个市场，怎样区分单个市场未授权与全局故障？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-222",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 222
+    },
+    {
+      "article_id": "2026-12-20_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:277b74f7d41418ee580570438fe2394d98c12693a9b4dff64fa329f74ecdbffa",
+      "source_row": 223,
+      "source_sheet": "Sheet2",
+      "source_title": "采样周期改成十分钟后，如何估算个人股票脚本的请求预算？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-223",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 223
+    },
+    {
+      "article_id": "2026-12-20_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:ce7f170796e827bd307fb747e903117f9369333de1ff245079863ddca088eae7",
+      "source_row": 209,
+      "source_sheet": "腾讯云",
+      "source_title": "旧行情程序只认识中文字段，迁移时怎样只给 Excel 翻译而不影响计算？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-209",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 209
+    }
+  ]
+}

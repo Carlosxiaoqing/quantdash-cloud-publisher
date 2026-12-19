@@ -146,6 +146,19 @@ class WorkbookIdeaTests(unittest.TestCase):
             with self.subTest(url=url),self.assertRaisesRegex(ValueError,'allowlist'):
                 p.abstract_identity(bad)
 
+    def test_sdk_notice_evidence_allows_only_the_exact_official_file(self):
+        source=p.read_json(ROOT/'data/title_abstract_sources.json')['records'][0]
+        source['references']=['https://github.com/quantdash-net/QuantDash/blob/main/SDK-NOTICE.md']
+        p.abstract_identity(source)
+        for url in ('https://github.com/quantdash-net/QuantDash/blob/main/README.md',
+                    'https://github.com/other/QuantDash/blob/main/SDK-NOTICE.md',
+                    'https://github.com.evil.example/quantdash-net/QuantDash/blob/main/SDK-NOTICE.md',
+                    'https://github.com/quantdash-net/QuantDash/blob/main/SDK-NOTICE.md?raw=1'):
+            bad=copy.deepcopy(source)
+            bad['references']=[url]
+            with self.subTest(url=url),self.assertRaisesRegex(ValueError,'allowlist'):
+                p.abstract_identity(bad)
+
     def test_legacy_idea_reviews_keep_their_original_shape(self):
         source=p.read_json(ROOT/'data/title_abstract_sources.json')['records'][0]
         source.pop('capability_review_required')

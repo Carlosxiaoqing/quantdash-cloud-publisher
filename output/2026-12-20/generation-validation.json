@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20T05:26:38.326917+08:00",
+  "status": "passed",
+  "articles": 22,
+  "source_records": 16,
+  "unique_source_titles": 16,
+  "source_modes": {
+    "title-abstract": 21,
+    "full-text": 1
+  },
+  "accounts_by_slot": {
+    "13:00": [
+      "csdn_a",
+      "tencent_a",
+      "zhihu_a",
+      "csdn_b",
+      "tencent_b",
+      "zhihu_b",
+      "csdn_c",
+      "tencent_c",
+      "zhihu_c",
+      "csdn_d",
+      "tencent_d"
+    ],
+    "15:00": [
+      "csdn_a",
+      "tencent_a",
+      "zhihu_a",
+      "csdn_b",
+      "tencent_b",
+      "zhihu_b",
+      "csdn_c",
+      "tencent_c",
+      "zhihu_c",
+      "csdn_d",
+      "tencent_d"
+    ]
+  },
+  "paused_archive_only_ids": [
+    "2026-12-20_1300_A_zhihu",
+    "2026-12-20_1500_A_zhihu"
+  ],
+  "full_source_faq": 0,
+  "explicit_article_faq_groups": 63,
+  "python_blocks_syntax_checked": 51,
+  "bash_blocks_syntax_checked": 1,
+  "repository_tests_passed": 139,
+  "render_status": "passed",
+  "article_code_executed": false,
+  "protected_files_checked": 266,
+  "protected_files_changed": [],
+  "original_workbook_unchanged": true,
+  "historical_final_receipts_unchanged": true,
+  "configuration_unchanged": true,
+  "platform_drafts_created": 0,
+  "platform_preflight_actions": 0,
+  "platform_commit_actions": 0,
+  "ssh_actions": 0,
+  "production_enabled": false,
+  "lab_links": 22,
+  "lab_health_report_checked_at": "2026-12-18T23:26:14.879352+00:00",
+  "skill_links": 0,
+  "skill_check": {
+    "checked_at": "2026-12-19T21:25:16.773212+00:00",
+    "version": "0.1.0",
+    "listings": {
+      "stock-quotes": "unverified",
+      "market-report": "unverified",
+      "screen-premarket-stocks": "unverified",
+      "akshare-migration": "unverified",
+      "download-market-data": "unverified"
+    },
+    "tencent": {
+      "enabled": true,
+      "history": {}
+    }
+  },
+  "limitations": [
+    "SDK/文档能力为实际静态阅读；文章代码、断言、联网、图表、导出和回测未执行",
+    "文档/报价页CONNECT403为环境访问阻断，不代表站点故障",
+    "SkillHub五项公开正式版本未确认，按规则省略，不声称不可用",
+    "量研台使用36小时内独立健康报告，不冒称今日直接探测",
+    "知乎A仍须用户确认才恢复；归档22篇不是可发布22篇"
+  ]
+}
