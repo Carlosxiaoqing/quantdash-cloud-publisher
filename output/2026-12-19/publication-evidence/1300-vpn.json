@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-19T05:00:21.402601+00:00",
+  "tailscale": {
+    "configured": true,
+    "state": "Running",
+    "routing_ready": true,
+    "observed_at": "2026-12-19T05:00:20.471246+00:00"
+  },
+  "tcp_policy": {
+    "enabled": true,
+    "proxy_port": 8088,
+    "domains": [],
+    "ip_ranges": []
+  },
+  "transport": "Tailscale TCP CONNECT proxy:8088",
+  "private_destination": "100.119.224.76:22",
+  "secrets_disclosed": false
+}

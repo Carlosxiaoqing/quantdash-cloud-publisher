@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-19_1300_A_csdn",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "A股与H股收盘价怎样比较：先核身份、汇率方向和观测日期",
+  "source_key": "Sheet2:writing-idea:525b68f4c8d3455daae444daebc224b79105b5fe3481030194a49ddc558ebf5d",
+  "source_row": 208,
+  "source_sheet": "Sheet2",
+  "content_sha256": "1f093cbb07e73ab30e22402119a87ffacf2ca1d3bb9d4285564ed8051d1f1275",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172742829",
+  "edit_url": "https://editor.csdn.net/md?articleId=172742829",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-19T05:16:22.471104+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_a/artifacts/remote-drafts/csdn-20261219050153-8bd9aea1.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172742829",
+      "edit_url": "https://editor.csdn.net/md?articleId=172742829",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172742829",
+      "final_button_clicked": true,
+      "sha256": "bb06335b9f118502892395be3d4e1de67e35eb710533548e99dc4da233c9b96d",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_a/artifacts/pending/csdn-20261219050153-8bd9aea1.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-19_1300_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172742829",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172742829",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_a/artifacts/remote-drafts/csdn-20261219050153-8bd9aea1.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-19T05:08:51.169385+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-19_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-19T05:16:22.471104+00:00",
+    "remote_id": "172742829",
+    "edit_url": "https://editor.csdn.net/md?articleId=172742829",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172742829",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172742829",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172742829",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_a/artifacts/remote-drafts/csdn-20261219050153-8bd9aea1.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172742829",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-19_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "跨节周报怎样标时：报告截止与港美实际交易日分列",
+  "source_key": "Sheet2:writing-idea:10646e200f1b14397e1ee586c5d77ae22da164ee6e8f0e3f53985b47091486b1",
+  "source_row": 211,
+  "source_sheet": "Sheet2",
+  "content_sha256": "727aeb4c5ec65934b07e88a173e1c5b911ded5f28886e38533d21f8b6edf34bc",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172742879",
+  "edit_url": "https://editor.csdn.net/md?articleId=172742879",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-19T05:17:42.997877+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_d/artifacts/remote-drafts/csdn-20261219050630-1baa87f5.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172742879",
+      "edit_url": "https://editor.csdn.net/md?articleId=172742879",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172742879",
+      "final_button_clicked": true,
+      "sha256": "452a5f3780e87853ed4a3786e40c5268fa6d5169dee6df9384694aa35ebbc6af",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_d/artifacts/pending/csdn-20261219050630-1baa87f5.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-19_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172742879",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172742879",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_d/artifacts/remote-drafts/csdn-20261219050630-1baa87f5.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-19T05:15:02.837076+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-19_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-19T05:17:42.997877+00:00",
+    "remote_id": "172742879",
+    "edit_url": "https://editor.csdn.net/md?articleId=172742879",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172742879",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172742879",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172742879",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/13-00/csdn_d/artifacts/remote-drafts/csdn-20261219050630-1baa87f5.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172742879",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

@@ -1,5 +1,11 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新发布：2026-12-19 13:00已执行并回查
+
+午间真实状态{"published": 10, "account_paused": 1}，原生最终按钮标记10篇；逐篇ID/账号/哈希/状态/链接和错误见当天STATUS、PUBLICATION-RESULT-1300.md、publication-result-1300.json与final-receipts。15:00尚未处理，恢复另一组原稿，知乎A持续暂停、最多10账号；本轮失败未知不重投，不转投凑数。production_enabled=false，原日程/授权/暂停不变；完整22篇和验收、原Excel、历史最终收据及服务器新版Markdown适配器哈希未改。
+
+main已快进到4837c96后新增本轮收据；上游已按lab-r1为今天22篇补齐入口并更新验收哈希，本轮使用该版本，未再改任何稿件。当前可选记录腾讯云212、Sheet2 217，跨表唯一353题。下文“平台动作0/尚未发布”为生成归档时点，由本节及本轮实际收据覆盖。新会话不能重新发布已处理ID，只读查询已有或未知提交。
+
 ## 从 2026-12-20 开始的写稿检查
 
 先同步 main，按平台 Prompt 和 [入口检查说明](../README.md#量研台入口检查) 使用 evidence/lab-health.json。仅生成环境代理拒绝连接时，不能据此标记模板离线。新稿写入 manuscripts 和 editorial-input.json 后运行 `python scripts/checkpoint_content.py --date YYYY-MM-DD`，用实际日期替换占位符。以补链后的正文生成验收统计和交付哈希。遇到本地 403 不要手写省略理由。发布只读取已验收稿，禁止在发布阶段补链或重新签名。
