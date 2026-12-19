@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-19_1500_C_tencent-cloud",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "A股数据获取的两条路径：网页工具与API怎样按任务验收",
+  "source_key": "腾讯云:1c5a30773401d3fb2510f30043a53217073e18710113e2c99b0cc3c0a2fd20d9",
+  "source_row": 168,
+  "source_sheet": "腾讯云",
+  "content_sha256": "c1c25f8cca09be1ea3bd2d5740ca7eaee008fa9708f72114ba70624096fcc7e3",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2815632",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366050",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-19T07:18:02.140322+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261219070748-745c2f54.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "366050",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366050",
+      "public_url": "https://cloud.tencent.com/developer/article/2815632",
+      "final_button_clicked": true,
+      "sha256": "a96ee3e76e6f92daec475c636d2ee1a75a24d7ed530e2bfe7a7c082c9b330b13",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/tencent_c/artifacts/pending/tencent-cloud-20261219070748-745c2f54.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-19_1500_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2815632",
+      "public_url": "https://cloud.tencent.com/developer/article/2815632",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261219070748-745c2f54.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-19T07:14:58.046302+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-19_1500_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-19T07:18:02.140322+00:00",
+    "remote_id": "366050",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366050",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2815632",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "366050",
+      "public_url": "https://cloud.tencent.com/developer/article/2815632",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261219070748-745c2f54.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2815632",
+      "remote_id": "2815632",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

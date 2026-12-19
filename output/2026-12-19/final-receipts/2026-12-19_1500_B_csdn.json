@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-19_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "行情Agent先核股票身份：候选、元数据和用户确认的三段流程",
+  "source_key": "Sheet2:writing-idea:c34af23fc3e1c018764e22a8d6409aa2e8d8af064d5247227162bd43153f214b",
+  "source_row": 213,
+  "source_sheet": "Sheet2",
+  "content_sha256": "008877081c9e46555d589a8bb8b1fb77c0a637d062fba46a17967e038db86c90",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172744053",
+  "edit_url": "https://editor.csdn.net/md?articleId=172744053",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-19T07:17:28.869370+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_b/artifacts/remote-drafts/csdn-20261219070520-44afe57a.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172744053",
+      "edit_url": "https://editor.csdn.net/md?articleId=172744053",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172744053",
+      "final_button_clicked": true,
+      "sha256": "e9bebbebdafaef7d1fb83f1a9a4d9e6e76a58172dfffdc082a6b5e6c0b462f2e",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_b/artifacts/pending/csdn-20261219070520-44afe57a.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-19_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172744053",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172744053",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_b/artifacts/remote-drafts/csdn-20261219070520-44afe57a.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-19T07:12:27.764262+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-19_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-19T07:17:28.869370+00:00",
+    "remote_id": "172744053",
+    "edit_url": "https://editor.csdn.net/md?articleId=172744053",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172744053",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172744053",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172744053",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_b/artifacts/remote-drafts/csdn-20261219070520-44afe57a.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172744053",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

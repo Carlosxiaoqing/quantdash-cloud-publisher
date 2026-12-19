@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-12-19T07:03:32.683996+00:00",
+  "tailscale": {
+    "configured": true,
+    "state": "Running",
+    "routing_ready": true
+  },
+  "tcp": {
+    "enabled": true,
+    "proxy_port": 8088,
+    "domains": [],
+    "ip_ranges": []
+  },
+  "transport": "Tailscale TCP CONNECT proxy:8088",
+  "strict_host_key_checking": true,
+  "host_key_alias": "111.229.157.34"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "upstream_baseline": "b6c8f1d/lab-r1",
+  "afternoon": {
+    "published": 10,
+    "account_paused": 1
+  },
+  "whole_day": {
+    "published": 20,
+    "account_paused": 2
+  },
+  "all22_final_receipts_saved": true,
+  "noon_receipts_and_evidence_unchanged": true,
+  "all_signed_generation_files_unchanged": true,
+  "original_workbook_and_configs_unchanged": true,
+  "server_adapter_hashes_unchanged": true,
+  "ledger_statuses": {
+    "published": 20,
+    "account_paused": 2
+  },
+  "repository_tests_passed": 138,
+  "paused_platform_actions": 0,
+  "repeat_submissions": 0,
+  "production_enabled": false,
+  "schedule_changes": 0,
+  "pending_slots": []
+}

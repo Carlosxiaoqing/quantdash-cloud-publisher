@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-19_1500_A_csdn",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "自建只读MCP历史价格工具：指定日期查询不能回落实时快照",
+  "source_key": "Sheet2:writing-idea:cd17652c1a7a389a2a6e1f709d1b971f4ad74c74000f2f2060dc05e64d40ea13",
+  "source_row": 212,
+  "source_sheet": "Sheet2",
+  "content_sha256": "23eda0d7360fb0f84de71e2d0d06cf5daa7b633f1acc33b06d1d2460928c5cb6",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172744044",
+  "edit_url": "https://editor.csdn.net/md?articleId=172744044",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-19T07:17:12.494178+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_a/artifacts/remote-drafts/csdn-20261219070416-511cd2cd.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172744044",
+      "edit_url": "https://editor.csdn.net/md?articleId=172744044",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172744044",
+      "final_button_clicked": true,
+      "sha256": "705a89f5f04c59aa17b7dbe85289a2342ff90d13fa4aeaf8b64fb7421fd5a81b",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_a/artifacts/pending/csdn-20261219070416-511cd2cd.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-19_1500_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172744044",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172744044",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_a/artifacts/remote-drafts/csdn-20261219070416-511cd2cd.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-19T07:11:12.673419+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-19_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-19T07:17:12.494178+00:00",
+    "remote_id": "172744044",
+    "edit_url": "https://editor.csdn.net/md?articleId=172744044",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172744044",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172744044",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172744044",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_a/artifacts/remote-drafts/csdn-20261219070416-511cd2cd.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172744044",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

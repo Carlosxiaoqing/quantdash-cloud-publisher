@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-19_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "给Agent加只读行情边界：白名单、窗口、限流与脱敏日志",
+  "source_key": "Sheet2:writing-idea:2ce99062e08cc7e4e2ddbef88edbb59023d0cb29a8e1da93260f2b4501abd44d",
+  "source_row": 214,
+  "source_sheet": "Sheet2",
+  "content_sha256": "5cac861fae5c6f95d243e963a6d45fa91e6d9c0e25e9218d5e07253e8fe3b5cc",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172744071",
+  "edit_url": "https://editor.csdn.net/md?articleId=172744071",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-19T07:17:57.080777+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_c/artifacts/remote-drafts/csdn-20261219070704-bc18df73.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172744071",
+      "edit_url": "https://editor.csdn.net/md?articleId=172744071",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172744071",
+      "final_button_clicked": true,
+      "sha256": "7d4a96c4b3cf19c96757c4c4472173f68a6aab4c1eb544aaafb1e01953e83899",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_c/artifacts/pending/csdn-20261219070704-bc18df73.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-19_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172744071",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172744071",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_c/artifacts/remote-drafts/csdn-20261219070704-bc18df73.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-19T07:14:26.311450+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-19_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-19T07:17:57.080777+00:00",
+    "remote_id": "172744071",
+    "edit_url": "https://editor.csdn.net/md?articleId=172744071",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172744071",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172744071",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172744071",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-19/15-00/csdn_c/artifacts/remote-drafts/csdn-20261219070704-bc18df73.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172744071",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

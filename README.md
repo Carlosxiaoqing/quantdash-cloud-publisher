@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+2026-12-19两轮真实发布结果：{"published": 20, "account_paused": 2}，最终按钮标记20篇。[全天逐篇结果](output/2026-12-19/PUBLICATION-RESULT.md)。知乎A持续暂停，未知/失败只查不重投；原日程、授权与production_enabled=false不变。下文未执行/仅生成是历史时点。
+
 2026-12-19午间已执行并真实回查：{"published": 10, "account_paused": 1}，原生最终按钮标记10篇。[逐篇结果](output/2026-12-19/PUBLICATION-RESULT-1300.md)。15:00尚未处理，知乎A持续暂停，未知/失败只查不重投；原每日日程与production_enabled=false不变。下文生成阶段平台动作0是当时记录。
 
 2026-12-19完整22篇已归档：[合稿](output/2026-12-19/articles.md) · [验收与生成结果](output/2026-12-19/GENERATION-RESULT.md)。76段Python/2段Shell/1段JSON静态检查、130项测试与render通过。仅生成，无平台草稿/预检/提交/SSH；知乎A持续暂停、production_enabled=false、原日程不变。每篇参考保留SDK入口一次，初稿 CONNECT 403，发布前独立复核已为 22 篇补齐[量研台入口](output/2026-12-19/lab-link-revision.json)；原Excel和历史收据保持原哈希，素材台账已同步。
