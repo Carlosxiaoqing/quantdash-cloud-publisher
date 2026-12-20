@@ -1,0 +1,662 @@
+{
+  "1300_A_csdn": {
+    "summary": "十日价格、一日快照与空因子表演示输入门槛，避免将当前扩展字段倒填历史。",
+    "editorial_status": "passed",
+    "coverage": [
+      "历史因子与今日快照不能回填",
+      "日期键隔离输入和缺失状态",
+      "十日价格一日快照仍缺因子",
+      "不推断单位及第三方等价",
+      "核实可选QuoteExt及Klines字段"
+    ],
+    "technical_notes": "核实QuoteExt.turnover_rate为可选、原始ext和毫秒时间戳、Klines OHLCV；不把快照当daily_basic历史合同，Tushare当前文档访问受阻，未断言单位或全字段对应。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "历史因子与今日快照不能回填",
+      "method": "日期键隔离输入和缺失状态",
+      "example": "十日价格一日快照仍缺因子",
+      "limitations": "不推断单位及第三方等价",
+      "references": "核实可选QuoteExt及Klines字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实QuoteExt.turnover_rate为可选、原始ext和毫秒时间戳、Klines OHLCV；不把快照当daily_basic历史合同，Tushare当前文档访问受阻，未断言单位或全字段对应。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py QuoteExt/CompactKlineData；resources/quotes.py Quotes.get；resources/klines.py Klines.get；utils.py，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_A_zhihu": {
+    "summary": "从时间含义解释历史因子与当前扩展项的区别，给出完整隔离和SDK接入示例。",
+    "editorial_status": "passed",
+    "coverage": [
+      "历史因子与今日快照不能回填",
+      "日期键隔离输入和缺失状态",
+      "十日价格一日快照仍缺因子",
+      "不推断单位及第三方等价",
+      "核实可选QuoteExt及Klines字段"
+    ],
+    "technical_notes": "核实QuoteExt.turnover_rate为可选、原始ext和毫秒时间戳、Klines OHLCV；不把快照当daily_basic历史合同，Tushare当前文档访问受阻，未断言单位或全字段对应。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "历史因子与今日快照不能回填",
+      "method": "日期键隔离输入和缺失状态",
+      "example": "十日价格一日快照仍缺因子",
+      "limitations": "不推断单位及第三方等价",
+      "references": "核实可选QuoteExt及Klines字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实QuoteExt.turnover_rate为可选、原始ext和毫秒时间戳、Klines OHLCV；不把快照当daily_basic历史合同，Tushare当前文档访问受阻，未断言单位或全字段对应。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py QuoteExt/CompactKlineData；resources/quotes.py Quotes.get；resources/klines.py Klines.get；utils.py，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_A_tencent-cloud": {
+    "summary": "用两周人工账本区分字段验收与来源预算，合格部分退出旧源影子读取，异常局部复核。",
+    "editorial_status": "passed",
+    "coverage": [
+      "双源长期运行缺少退出条件",
+      "按股票字段复权窗口和来源预算分开决策",
+      "两周人工记录三个通过一个局部复核及预算拒绝",
+      "逻辑调用不等于账单，不转移压力绕限制",
+      "核实Klines显式参数和DataFrame"
+    ],
+    "technical_notes": "核实Klines.get显式period/adjust、count与DataFrame，max_retries由客户端接收；人工阈值和预算不代表供应商额度，未核实当前价格；名称解析额外请求单独说明。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "双源长期运行缺少退出条件",
+      "method": "按股票字段复权窗口和来源预算分开决策",
+      "example": "两周人工记录三个通过一个局部复核及预算拒绝",
+      "limitations": "逻辑调用不等于账单，不转移压力绕限制",
+      "references": "核实Klines显式参数和DataFrame"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines.get显式period/adjust、count与DataFrame，max_retries由客户端接收；人工阈值和预算不代表供应商额度，未核实当前价格；名称解析额外请求单独说明。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_resolve_name；client.py QuantDash.__init__，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_csdn": {
+    "summary": "用舍入一致、日期偏移和持续偏差三种人工夹具建立价差复核表，保留外连接缺行。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧CSV与日线价差不能肉眼判精度",
+      "先键口径后OHLC残差形态分类",
+      "两周人工舍入偏移固定差三组夹具",
+      "候选解释不等于真因，不声明哪源更准",
+      "核实1d none和OHLC字段"
+    ],
+    "technical_notes": "核实日线DataFrame的symbol/trade_date/OHLC和显式adjust none；旧CSV来源及精度为待核合同，0.005仅人工舍入一致候选，不自动修正日期或宣称供应商准确性。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧CSV与日线价差不能肉眼判精度",
+      "method": "先键口径后OHLC残差形态分类",
+      "example": "两周人工舍入偏移固定差三组夹具",
+      "limitations": "候选解释不等于真因，不声明哪源更准",
+      "references": "核实1d none和OHLC字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实日线DataFrame的symbol/trade_date/OHLC和显式adjust none；旧CSV来源及精度为待核合同，0.005仅人工舍入一致候选，不自动修正日期或宣称供应商准确性。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe；models.py CompactKlineData，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_zhihu": {
+    "summary": "以三组离线残差实验说明为什么小误差不能自动解释、日期不能静默平移。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧CSV与日线价差不能肉眼判精度",
+      "先键口径后OHLC残差形态分类",
+      "两周人工舍入偏移固定差三组夹具",
+      "候选解释不等于真因，不声明哪源更准",
+      "核实1d none和OHLC字段"
+    ],
+    "technical_notes": "核实日线DataFrame的symbol/trade_date/OHLC和显式adjust none；旧CSV来源及精度为待核合同，0.005仅人工舍入一致候选，不自动修正日期或宣称供应商准确性。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧CSV与日线价差不能肉眼判精度",
+      "method": "先键口径后OHLC残差形态分类",
+      "example": "两周人工舍入偏移固定差三组夹具",
+      "limitations": "候选解释不等于真因，不声明哪源更准",
+      "references": "核实1d none和OHLC字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实日线DataFrame的symbol/trade_date/OHLC和显式adjust none；旧CSV来源及精度为待核合同，0.005仅人工舍入一致候选，不自动修正日期或宣称供应商准确性。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe；models.py CompactKlineData，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_tencent-cloud": {
+    "summary": "用同名两股和一股两名的合成事件表说明历史展示、获知时点与当前元数据的边界。",
+    "editorial_status": "passed",
+    "coverage": [
+      "当前名覆写旧记录和同名误合并",
+      "代码键与生效/获知/观测时间分层",
+      "一股两名两股同名及报表不变夹具",
+      "不承诺历史映射或证券实体永续",
+      "核实Instruments单码字典字段"
+    ],
+    "technical_notes": "核实instruments.get单代码dict及symbol/name/exchange；模型没有更名时间历史服务合同，自写双时间事件表不冒充产品能力，当前快照不补历史生效日期。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "当前名覆写旧记录和同名误合并",
+      "method": "代码键与生效/获知/观测时间分层",
+      "example": "一股两名两股同名及报表不变夹具",
+      "limitations": "不承诺历史映射或证券实体永续",
+      "references": "核实Instruments单码字典字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实instruments.get单代码dict及symbol/name/exchange；模型没有更名时间历史服务合同，自写双时间事件表不冒充产品能力，当前快照不补历史生效日期。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/instruments.py Instruments.get；models.py Instrument，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_csdn": {
+    "summary": "人工变价历史展示两种价格序列的差异，显式固定周线和adjust，记录旧库实际参数。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧周线研究混入不同价格口径",
+      "用途分流及版本/显式adjust合同",
+      "人工变价两份基准和错配拒绝",
+      "不是总回报及算法等价，不保证US覆盖",
+      "核实1w与none/forward枚举和真实返回窗口"
+    ],
+    "technical_notes": "核实0.1.0 Period含1w、AdjustType含none/forward，get转发显式参数；未确认yfinance当前默认，要求记录实际本地版本和调用参数；人工调整序列不冒充算法，账户成本和总回报独立。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧周线研究混入不同价格口径",
+      "method": "用途分流及版本/显式adjust合同",
+      "example": "人工变价两份基准和错配拒绝",
+      "limitations": "不是总回报及算法等价，不保证US覆盖",
+      "references": "核实1w与none/forward枚举和真实返回窗口"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实0.1.0 Period含1w、AdjustType含none/forward，get转发显式参数；未确认yfinance当前默认，要求记录实际本地版本和调用参数；人工调整序列不冒充算法，账户成本和总回报独立。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py Period/AdjustType；resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_zhihu": {
+    "summary": "从周报变化与持仓成本的误用切入，完整演示原价和调整价分流及拒绝错配。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧周线研究混入不同价格口径",
+      "用途分流及版本/显式adjust合同",
+      "人工变价两份基准和错配拒绝",
+      "不是总回报及算法等价，不保证US覆盖",
+      "核实1w与none/forward枚举和真实返回窗口"
+    ],
+    "technical_notes": "核实0.1.0 Period含1w、AdjustType含none/forward，get转发显式参数；未确认yfinance当前默认，要求记录实际本地版本和调用参数；人工调整序列不冒充算法，账户成本和总回报独立。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧周线研究混入不同价格口径",
+      "method": "用途分流及版本/显式adjust合同",
+      "example": "人工变价两份基准和错配拒绝",
+      "limitations": "不是总回报及算法等价，不保证US覆盖",
+      "references": "核实1w与none/forward枚举和真实返回窗口"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实0.1.0 Period含1w、AdjustType含none/forward，get转发显式参数；未确认yfinance当前默认，要求记录实际本地版本和调用参数；人工调整序列不冒充算法，账户成本和总回报独立。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py Period/AdjustType；resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_tencent-cloud": {
+    "summary": "用人工ETF价格和两笔个人事件绘制价格指数与账户指数，区分市场行情和账户事实。",
+    "editorial_status": "passed",
+    "coverage": [
+      "ETF行情不能替代个人现金和份额",
+      "市场价格与分红再投事件分层",
+      "人工分红再投两条曲线和账本断言",
+      "不承诺净值分红服务或真实总回报",
+      "核实日线none和OHLCV返回"
+    ],
+    "technical_notes": "核实Klines.get日线显式不复权及DataFrame字段；ETF代码仅示例，未证明当前覆盖；Decimal个人账本和两条指数为自写模拟，无外部现金流假设已注明。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "ETF行情不能替代个人现金和份额",
+      "method": "市场价格与分红再投事件分层",
+      "example": "人工分红再投两条曲线和账本断言",
+      "limitations": "不承诺净值分红服务或真实总回报",
+      "references": "核实日线none和OHLCV返回"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines.get日线显式不复权及DataFrame字段；ETF代码仅示例，未证明当前覆盖；Decimal个人账本和两条指数为自写模拟，无外部现金流假设已注明。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe；models.py Instrument.type/CompactKlineData，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_D_csdn": {
+    "summary": "模拟失败、短暂恢复和连续合格，保留切换记录，避免一次成功引发反复切源。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧源一次成功后反复切回",
+      "连接数据验收与来源状态分开",
+      "失败短暂成功再失败连续合格只切一次",
+      "不绕频率限制，不称官方自动容灾",
+      "核实Klines日线none及OHLC"
+    ],
+    "technical_notes": "核实Klines显式1d/none及OHLC字段；旧AKShare调用未虚构，状态机和连续阈值为自写离线例子，同一缓存不作为独立样本。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧源一次成功后反复切回",
+      "method": "连接数据验收与来源状态分开",
+      "example": "失败短暂成功再失败连续合格只切一次",
+      "limitations": "不绕频率限制，不称官方自动容灾",
+      "references": "核实Klines日线none及OHLC"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines显式1d/none及OHLC字段；旧AKShare调用未虚构，状态机和连续阈值为自写离线例子，同一缓存不作为独立样本。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_D_tencent-cloud": {
+    "summary": "用月末周末、下一日缺bar和正常样本演示候选日定位，保留缺口复核与未成交状态。",
+    "editorial_status": "passed",
+    "coverage": [
+      "月末收盘信号与执行错时",
+      "信号可用委托拟定候选观测分列",
+      "周末正常缺bar无后续三情境",
+      "下一bar不是成交，缺行不等于停牌",
+      "核实日线none及日期OHLC字段"
+    ],
+    "technical_notes": "核实Klines日线none和DataFrame日期open/close；自写候选算法不冒充交易日历、停牌状态或下单服务，人工expected_next_day与日粒度假设已限定。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "月末收盘信号与执行错时",
+      "method": "信号可用委托拟定候选观测分列",
+      "example": "周末正常缺bar无后续三情境",
+      "limitations": "下一bar不是成交，缺行不等于停牌",
+      "references": "核实日线none及日期OHLC字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines日线none和DataFrame日期open/close；自写候选算法不冒充交易日历、停牌状态或下单服务，人工expected_next_day与日粒度假设已限定。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_csdn": {
+    "summary": "两笔人工成交对接一根日K，验证行数和原金额不变，缺行情时仍保留流水。",
+    "editorial_status": "passed",
+    "coverage": [
+      "成交事实与日线参考不同",
+      "唯一成交键与多对一左连接",
+      "同日两笔一根bar缺参考重复bar夹具",
+      "不读券商不下单，不将收盘当成交",
+      "核实Klines日线none及close日期"
+    ],
+    "technical_notes": "核实Klines的1d/none、symbol/trade_date/close；真实成交schema仅人工合同，many_to_one连接不改原价格金额，沪市示例用上海日期，未声称券商账户或下单能力。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "成交事实与日线参考不同",
+      "method": "唯一成交键与多对一左连接",
+      "example": "同日两笔一根bar缺参考重复bar夹具",
+      "limitations": "不读券商不下单，不将收盘当成交",
+      "references": "核实Klines日线none及close日期"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines的1d/none、symbol/trade_date/close；真实成交schema仅人工合同，many_to_one连接不改原价格金额，沪市示例用上海日期，未声称券商账户或下单能力。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe；utils.py CN_TZ，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_zhihu": {
+    "summary": "从同日两笔成交解释价格来源与连接方向，完整演示缺参考和重复bar的处理。",
+    "editorial_status": "passed",
+    "coverage": [
+      "成交事实与日线参考不同",
+      "唯一成交键与多对一左连接",
+      "同日两笔一根bar缺参考重复bar夹具",
+      "不读券商不下单，不将收盘当成交",
+      "核实Klines日线none及close日期"
+    ],
+    "technical_notes": "核实Klines的1d/none、symbol/trade_date/close；真实成交schema仅人工合同，many_to_one连接不改原价格金额，沪市示例用上海日期，未声称券商账户或下单能力。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "成交事实与日线参考不同",
+      "method": "唯一成交键与多对一左连接",
+      "example": "同日两笔一根bar缺参考重复bar夹具",
+      "limitations": "不读券商不下单，不将收盘当成交",
+      "references": "核实Klines日线none及close日期"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines的1d/none、symbol/trade_date/close；真实成交schema仅人工合同，many_to_one连接不改原价格金额，沪市示例用上海日期，未声称券商账户或下单能力。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe；utils.py CN_TZ，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_tencent-cloud": {
+    "summary": "人工双标的、零价与缺值夹具展示分组前值，拒绝无效配对，不靠裁剪修饰收益。",
+    "editorial_status": "passed",
+    "coverage": [
+      "无穷大收益的零分母缺值跨股问题",
+      "按代码排序配对并保留前值日期",
+      "双标的零价缺前值只算两组有效对",
+      "不裁剪不补零，不假定相邻交易日",
+      "核实batch实际字典及日线close"
+    ],
+    "technical_notes": "核实Klines.batch(to_dataframe=True)实际dict和symbol/trade_date/close；prev_close_observed是本地分组shift，不冒充原生昨收；保留缺失和零价状态，不执行回测。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "无穷大收益的零分母缺值跨股问题",
+      "method": "按代码排序配对并保留前值日期",
+      "example": "双标的零价缺前值只算两组有效对",
+      "limitations": "不裁剪不补零，不假定相邻交易日",
+      "references": "核实batch实际字典及日线close"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines.batch(to_dataframe=True)实际dict和symbol/trade_date/close；prev_close_observed是本地分组shift，不冒充原生昨收；保留缺失和零价状态，不执行回测。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.batch/_batch_klines_to_dataframes/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_csdn": {
+    "summary": "用同一夹具验证价格调用方通过、盘后量或昨收语义需求报错，避免填零兼容。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧函数看似能跑但缺字段语义",
+      "最小OHLC合同及明确unsupported",
+      "只需OHLC通过需盘后量和昨收等拒绝",
+      "不承诺Tushare全字段或单位换算",
+      "核实Klines字段和DataFrame不复制prev_close"
+    ],
+    "technical_notes": "核实Klines OHLC和显式1d/none；CompactKlineData prev_close可选但DataFrame不复制，不冒充Tushare除权昨收；Tushare文档受阻，采用旧应用明确最小合同，量额单位和盘后字段不伪兼容。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧函数看似能跑但缺字段语义",
+      "method": "最小OHLC合同及明确unsupported",
+      "example": "只需OHLC通过需盘后量和昨收等拒绝",
+      "limitations": "不承诺Tushare全字段或单位换算",
+      "references": "核实Klines字段和DataFrame不复制prev_close"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines OHLC和显式1d/none；CompactKlineData prev_close可选但DataFrame不复制，不冒充Tushare除权昨收；Tushare文档受阻，采用旧应用明确最小合同，量额单位和盘后字段不伪兼容。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py CompactKlineData；resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_zhihu": {
+    "summary": "解释最小兼容合同如何保留缺口，完整演示价格需求通过和未核字段拒绝。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧函数看似能跑但缺字段语义",
+      "最小OHLC合同及明确unsupported",
+      "只需OHLC通过需盘后量和昨收等拒绝",
+      "不承诺Tushare全字段或单位换算",
+      "核实Klines字段和DataFrame不复制prev_close"
+    ],
+    "technical_notes": "核实Klines OHLC和显式1d/none；CompactKlineData prev_close可选但DataFrame不复制，不冒充Tushare除权昨收；Tushare文档受阻，采用旧应用明确最小合同，量额单位和盘后字段不伪兼容。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧函数看似能跑但缺字段语义",
+      "method": "最小OHLC合同及明确unsupported",
+      "example": "只需OHLC通过需盘后量和昨收等拒绝",
+      "limitations": "不承诺Tushare全字段或单位换算",
+      "references": "核实Klines字段和DataFrame不复制prev_close"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines OHLC和显式1d/none；CompactKlineData prev_close可选但DataFrame不复制，不冒充Tushare除权昨收；Tushare文档受阻，采用旧应用明确最小合同，量额单位和盘后字段不伪兼容。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py CompactKlineData；resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_tencent-cloud": {
+    "summary": "用固定人工快照比较尾随均线、错误居中窗口和全表标准化，保留完整前缀及预热缺值。",
+    "editorial_status": "passed",
+    "coverage": [
+      "尾随计算可能混入未来数据",
+      "固定快照只扰动未来并比较完整前缀",
+      "三根未来值加尾随居中全表标准化对照",
+      "单项不替代全策略偏差与成交审查",
+      "核实日线none及排序字段"
+    ],
+    "technical_notes": "核实Klines日线none和timestamp/date/close；扰动、rolling及全表标准化为自写离线演示，不跑回测，不证明所有策略无偏；固定快照避免重拉修订混杂。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "尾随计算可能混入未来数据",
+      "method": "固定快照只扰动未来并比较完整前缀",
+      "example": "三根未来值加尾随居中全表标准化对照",
+      "limitations": "单项不替代全策略偏差与成交审查",
+      "references": "核实日线none及排序字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines日线none和timestamp/date/close；扰动、rolling及全表标准化为自写离线演示，不跑回测，不证明所有策略无偏；固定快照避免重拉修订混杂。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_csdn": {
+    "summary": "合成输入、独立黄金输出和公开配置分别绑定，区分无关列、数据变更和代码回归。",
+    "editorial_status": "passed",
+    "coverage": [
+      "停用第二源后仍需可复现验收",
+      "分配置输入实现和独立黄金输出",
+      "必要列无关列错误close及配置数据回归夹具",
+      "离线通过不等于在线数据一致，不共享行情凭据",
+      "核实batch字典及必要字段"
+    ],
+    "technical_notes": "核实Klines.batch实际代码到DataFrame字典与日线none；固定合成数据和独立字面黄金输出区分变动，SHA只标识自有配置和夹具；不读取或打包旧源真实数据/凭据。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "停用第二源后仍需可复现验收",
+      "method": "分配置输入实现和独立黄金输出",
+      "example": "必要列无关列错误close及配置数据回归夹具",
+      "limitations": "离线通过不等于在线数据一致，不共享行情凭据",
+      "references": "核实batch字典及必要字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines.batch实际代码到DataFrame字典与日线none；固定合成数据和独立字面黄金输出区分变动，SHA只标识自有配置和夹具；不读取或打包旧源真实数据/凭据。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.batch/_batch_klines_to_dataframes，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_zhihu": {
+    "summary": "用合成黄金样本保护旧应用合同，区分配置、输入和实现变化，保留在线未验证状态。",
+    "editorial_status": "passed",
+    "coverage": [
+      "停用第二源后仍需可复现验收",
+      "分配置输入实现和独立黄金输出",
+      "必要列无关列错误close及配置数据回归夹具",
+      "离线通过不等于在线数据一致，不共享行情凭据",
+      "核实batch字典及必要字段"
+    ],
+    "technical_notes": "核实Klines.batch实际代码到DataFrame字典与日线none；固定合成数据和独立字面黄金输出区分变动，SHA只标识自有配置和夹具；不读取或打包旧源真实数据/凭据。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "停用第二源后仍需可复现验收",
+      "method": "分配置输入实现和独立黄金输出",
+      "example": "必要列无关列错误close及配置数据回归夹具",
+      "limitations": "离线通过不等于在线数据一致，不共享行情凭据",
+      "references": "核实batch字典及必要字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Klines.batch实际代码到DataFrame字典与日线none；固定合成数据和独立字面黄金输出区分变动，SHA只标识自有配置和夹具；不读取或打包旧源真实数据/凭据。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：resources/klines.py Klines.batch/_batch_klines_to_dataframes，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_tencent-cloud": {
+    "summary": "人工缺close与短volume对照说明列式K线的行对齐，出现可选数组也必须验长度。",
+    "editorial_status": "passed",
+    "coverage": [
+      "列式K线逐列过滤错位",
+      "必需及可选数组长度键顺序验证",
+      "缺close保留原行短volume和可选短列拒绝",
+      "shape不是价格语义通过，不称API损坏",
+      "核实CompactKlineData与原始get"
+    ],
+    "technical_notes": "核实CompactKlineData必要数组和可选prev_close，get原始dict及毫秒时间戳；SDK缺amount兜底不等于真实零。人工None/短列只验本地解析，不指称线上响应损坏。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "列式K线逐列过滤错位",
+      "method": "必需及可选数组长度键顺序验证",
+      "example": "缺close保留原行短volume和可选短列拒绝",
+      "limitations": "shape不是价格语义通过，不称API损坏",
+      "references": "核实CompactKlineData与原始get"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实CompactKlineData必要数组和可选prev_close，get原始dict及毫秒时间戳；SDK缺amount兜底不等于真实零。人工None/短列只验本地解析，不指称线上响应损坏。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py CompactKlineData；resources/klines.py Klines.get/_klines_to_dataframe，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_D_csdn": {
+    "summary": "人工旧值合同覆盖未知枚举、原价和调整价，记录映射依据与版本，禁止静默默认。",
+    "editorial_status": "passed",
+    "coverage": [
+      "旧数字静默落到默认复权",
+      "旧值业务意义新枚举两步和依据记录",
+      "未知数字拒绝无复权调整价三类夹具",
+      "不猜Baostock编码不证明算法或全功能兼容",
+      "核实AdjustType及get参数转发"
+    ],
+    "technical_notes": "核实AdjustType与Klines显式adjust；真实Baostock数值未核实，故只用人工代号演示业务翻译，不捏造官方映射。未知值拒绝，非空evidence不冒充真实审核。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "旧数字静默落到默认复权",
+      "method": "旧值业务意义新枚举两步和依据记录",
+      "example": "未知数字拒绝无复权调整价三类夹具",
+      "limitations": "不猜Baostock编码不证明算法或全功能兼容",
+      "references": "核实AdjustType及get参数转发"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实AdjustType与Klines显式adjust；真实Baostock数值未核实，故只用人工代号演示业务翻译，不捏造官方映射。未知值拒绝，非空evidence不冒充真实审核。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py AdjustType；resources/klines.py Klines.get，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_D_tencent-cloud": {
+    "summary": "以合成亚分价格验证前导零、误改时区和小数截断，保留可重读的文本副本与独立对账。",
+    "editorial_status": "passed",
+    "coverage": [
+      "Excel往返损失代码时区精度",
+      "文本毫秒ISO价格及行标识分开核对",
+      "丢零截价误改时区和同瞬间对照",
+      "不声称港美历史60m或恢复已失精度",
+      "核实60m枚举原始close与ms及CN时区"
+    ],
+    "technical_notes": "核实Period 60m与Klines原始数组、ms和上海时区；仅A股请求示例，未验证覆盖；Excel需openpyxl未落盘，价格字符串不恢复SDK浮点之前精度；UTC同瞬间不误报。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+    "abstract_coverage": {
+      "problem": "Excel往返损失代码时区精度",
+      "method": "文本毫秒ISO价格及行标识分开核对",
+      "example": "丢零截价误改时区和同瞬间对照",
+      "limitations": "不声称港美历史60m或恢复已失精度",
+      "references": "核实60m枚举原始close与ms及CN时区"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "核实Period 60m与Klines原始数组、ms和上海时区；仅A股请求示例，未验证覆盖；Excel需openpyxl未落盘，价格字符串不恢复SDK浮点之前精度；UTC同瞬间不误报。",
+        "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+        "location": "官方quantdash 0.1.0发布包：models.py Period/CompactKlineData；resources/klines.py Klines.get；utils.py CN_TZ，0.1.0",
+        "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+        "status": "verified"
+      }
+    ]
+  }
+}
