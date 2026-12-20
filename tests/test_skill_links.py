@@ -87,3 +87,34 @@ class Skills(unittest.TestCase):
                 self.assertEqual(gate()['enabled'], result == 'approved')
             config.write_text('{"tencent_enabled": false}')
             self.assertFalse(gate()['enabled'])
+
+    def test_additional_tasks(self):
+        for key, title, body in [
+            ('stock-analysis', '个股趋势分析', '单只股票的均线变化'),
+            ('stock-comparison', '两只股票收益对比', '多只股票按共同交易日比较'),
+            ('market-overview', 'A股涨跌家数', '全市场涨跌分布'),
+            ('etf-research', 'ETF 回撤对比', '比较两只 ETF 波动率'),
+            ('minute-research', 'A股早盘分钟线', '分钟行情的成交量'),
+            ('data-quality', '日K清洗', '日线的重复时间与异常价格'),
+            ('build-stock-database', '行情 SQLite 建库', '股票日线表结构')]:
+            self.assertEqual(s.match(title, body), key)
+            self.assertIsNone(s.match(title, '无关正文\n## 参考\n' + body))
+        self.assertIsNone(s.match('美股盘中分钟线', '美股分钟线成交量'))
+        self.assertEqual(len(s.RULES), 12)
+
+    def test_channel_selection(self):
+        key = 'data-quality'
+        body = '行情表质检\n- https://quantdash-marketlab.pages.dev/'
+        state = dict(version=s.VERSION, listings={key:'public'}, clawhub={key:'0.3.1'}, tencent={'enabled':True})
+        for title, links in [('ClawHub 行情质检', s.CLAW), ('行情质检', s.LINES)]:
+            updated, selected = s.footer(title, body, 'csdn', state)
+            self.assertEqual(selected,key)
+            self.assertEqual(updated.splitlines()[-2],links[key])
+            self.assertEqual(s.strip(updated),body)
+        state['listings'] = {}
+        self.assertEqual(s.footer('SkillHub 行情质检', body,'csdn',state),(body,None))
+        self.assertIn(s.CLAW[key],s.footer('行情质检',body,'csdn',state)[0])
+        state['tencent']['enabled'] = False
+        self.assertEqual(s.footer('行情质检',body,'tencent-cloud',state),(body,None))
+        state['clawhub'] = {}
+        self.assertEqual(s.footer('行情质检',body,'csdn',state),(body,None))

@@ -7,7 +7,8 @@ import re
 import urllib.request
 
 OWNER = 'user_4b50b63b'
-VERSION = '0.1.0'
+VERSION = '0.1.0'  # Legacy checkpoint format, independent of published versions.
+CATALOG = 'https://raw.githubusercontent.com/quantdash-net/quantdash-skills/main/channels.json'
 API = 'https://api.skillhub.cn/api/'
 SEARCH = API + 'skills?page=1&pageSize=24&keyword=QuantDash'
 # Require a specific title intent and separate evidence in the article.
@@ -23,9 +24,21 @@ RULES = {
         r'akshare', r'迁移|替换|兼容|接口扫描|改造|切换数据源'),
     'download-market-data': ('股票历史行情批量下载',
         r'历史行情|历史数据|日线|K线|历史股价', r'下载|入库|落库|归档|导出|批量拉取'),
+    'stock-analysis': ('个股趋势分析', r'个股|单只股票|单股', r'趋势|均线|量价|技术分析'),
+    'stock-comparison': ('多股收益对比', r'多股|多只股票|两只股票|股票池|多标的', r'对比|比较|相对收益|收益排名'),
+    'market-overview': ('市场涨跌概览', r'全市场|市场宽度|股票池|沪深|A股|美股|港股', r'涨跌分布|涨跌家数|上涨家数|下跌家数|涨跌比|涨跌统计'),
+    'etf-research': ('ETF 回撤研究', r'ETF', r'回撤|波动率|相对收益|走势对比|收益对比'),
+    'minute-research': ('盘中分钟研究', r'分钟线|分钟K线|分钟行情|分时行情|分钟级', r'盘中|早盘|尾盘|成交量|量价|日内|时段分析'),
+    'data-quality': ('行情数据质检', r'行情|股价|K线|日线|日K|股票数据', r'质检|质量检查|数据质量|重复时间|缺行|查重|异常价格|价格异常|缺失检测|清洗|复权一致性'),
+    'build-stock-database': ('股票行情建库', r'股票|行情|K线|日线', r'建库|SQLite|表结构|数据库设计|增量写入'),
 }
 LINES = {key: f'- [体验 Skill · {label}](https://skillhub.cn/skills/{OWNER}/quantdash-{key})'
          for key, (label, _, _) in RULES.items()}
+
+
+CLAW = {key: f'- [体验 Skill · {label}](https://clawhub.ai/quantdash-net/quantdash-{key})'
+        for key, (label, _, _) in RULES.items()}
+FOOTERS = set(LINES.values()) | set(CLAW.values())
 
 
 def match(title, body):
@@ -35,6 +48,7 @@ def match(title, body):
         return None
     if re.search(r'加密货币|期货|数字货币|比特币|外汇|基金净值|天气|气象|气温', title):
         return None
+    prose = re.sub(r'^# .*$', '', prose, flags=re.M)
     hits = []
     for key, (_, subject, action) in RULES.items():
         if not re.search(subject, title, re.I) or not re.search(action, prose, re.I):
@@ -52,6 +66,10 @@ def match(title, body):
                 continue
             if not re.search(r'股票|个股|A股|美股|港股|沪深|K线|日线', title + prose[:600], re.I):
                 continue
+        if key == 'minute-research' and not re.search(r'A股|沪深|沪市|深市', title + prose, re.I):
+            continue
+        if key == 'minute-research' and re.search('港股|美股', title):
+            continue
         hits.append(key)
     return hits[0] if len(hits) == 1 else None
 
@@ -78,7 +96,7 @@ def allowed(obj):
                     for k in ('reviewStatus', 'auditStatus', 'status', 'moderationStatus') if k in obj))
 
 
-def probe():
+def probe(versions=None):
     result = dict.fromkeys(RULES, 'unverified')
     search = fetch(SEARCH)
     try:
@@ -90,16 +108,18 @@ def probe():
 
     def verify(key):
         slug = 'quantdash-' + key
-        if not any(allowed(row) and row.get('slug') == slug and row.get('version') == VERSION
+        version = next((row.get('version') for row in rows if allowed(row) and row.get('slug') == slug
                    and row.get('source') == 'community' and identity(row.get('namespace'), slug)
-                   for row in rows):
+                   ), None)
+        if (not isinstance(version, str) or not re.fullmatch(r'\d+\.\d+\.\d+', version)
+                or (versions is not None and versions.get(key) != version)):
             return 'not_listed'
         detail = fetch(API + 'v1/skills/' + slug)
         if not allowed(detail) or not identity(detail.get('namespace'), slug):
             return 'unverified'
         skill, latest = detail.get('skill'), detail.get('latestVersion')
         if (allowed(skill) and skill.get('slug') == slug and skill.get('source') == 'community'
-                and allowed(latest) and latest.get('version') == VERSION):
+                and allowed(latest) and latest.get('version') == version):
             return 'public'
         return 'unverified'
 
@@ -137,7 +157,7 @@ def tencent_gate(root, date):
                 continue
             articles = json.loads((day / 'validated.json').read_text())['articles']
             for article in sorted(articles, key=lambda a: a['article_id'], reverse=True):
-                if article['platform'] != 'tencent-cloud' or not set(article['body_markdown'].splitlines()).intersection(LINES.values()):
+                if article['platform'] != 'tencent-cloud' or not set(article['body_markdown'].splitlines()).intersection(FOOTERS):
                     continue
                 aid = article['article_id']
                 if feedback.get(aid) in ('approved', 'rejected'):
@@ -166,25 +186,43 @@ def tencent_gate(root, date):
 
 
 def snapshot(root, date):
+    catalog = fetch(CATALOG)
+    def versions(channel):
+        data = catalog.get(channel) if isinstance(catalog, dict) else None
+        return {k: v for k, v in data.items() if k in RULES and isinstance(v, str)
+                and re.fullmatch(r'\d+\.\d+\.\d+', v)} if isinstance(data, dict) else {}
+    tencent, claw = versions('tencent'), versions('clawhub')
     return {'checked_at': dt.datetime.now(dt.timezone.utc).isoformat(), 'version': VERSION,
-            'listings': probe(), 'tencent': tencent_gate(root, date)}
+            'listings': probe(tencent), 'clawhub': claw, 'versions': tencent,
+            'tencent': tencent_gate(root, date)}
 
 
 def strip(body):
-    lines = [line for line in body.split('\n') if line not in LINES.values()]
+    lines = [line for line in body.split('\n') if line not in FOOTERS]
     clean = '\n'.join(lines).rstrip()
-    if 'skillhub.cn' in clean.lower():
+    if 'skillhub.cn' in clean.lower() or 'clawhub.ai' in clean.lower():
         raise ValueError('Remove manually inserted SkillHub URLs before checkpoint')
     return clean
 
 
 def footer(title, body, platform, state):
     key = match(title, body)
-    if not key or state['version'] != VERSION or state['listings'].get(key) != 'public':
+    if not key or state['version'] != VERSION:
         return body, None
     if platform == 'tencent-cloud' and state['tencent']['enabled'] is not True:
         return body, None
+    public = state['listings'].get(key) == 'public'
+    claw = key in state.get('clawhub', {})
+    prefer_claw = 'clawhub' in title.lower()
+    if prefer_claw or (not public and 'skillhub' not in title.lower()):
+        if not claw:
+            return body, None
+        line = CLAW[key]
+    elif public:
+        line = LINES[key]
+    else:
+        return body, None
     lines = body.split('\n')
     index = len(lines) - int('quantdash-marketlab.pages.dev' in lines[-1])
-    lines.insert(index, LINES[key])
+    lines.insert(index, line)
     return '\n'.join(lines), key

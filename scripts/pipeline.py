@@ -579,7 +579,7 @@ def verify_content_review(root, day, date, articles):
         body = article['body_markdown']
         source_mode = source.get('source_mode')
         technical_body = body
-        if date >= '2026-12-20' and ('skillhub.cn' in body.lower() or review.get('skill_link')):
+        if date >= '2026-12-20' and ('skillhub.cn' in body.lower() or 'clawhub.ai' in body.lower() or review.get('skill_link')):
             try:
                 import skill_links
             except ModuleNotFoundError:

@@ -163,8 +163,8 @@ SSH 使用 `PUBLISH_SSH_IDENTITY_FILE` 或 `PUBLISH_SSH_PRIVATE_KEY_B64`，主�
 
 ## SkillHub 体验链接
 
-从 2026-12-20 起，新稿写作阶段不手填 Skill 链接。合稿前运行 `python3 scripts/checkpoint_content.py --date YYYY-MM-DD`，由脚本核实腾讯 SkillHub 公开搜索与正式版本，按标题和正文匹配，最多在技术参考后、量研台前增加一条体验链接。未确认、无关或匹配冲突时省略，禁止手工补链。腾讯云停用时保留原技术参考和量研台。
+从 2026-12-20 起，新稿写作阶段不手填 Skill 链接。合稿前运行 `python3 scripts/checkpoint_content.py --date YYYY-MM-DD`，由脚本读取 12 个技能的双平台公开清单并核实腾讯 SkillHub 搜索与详情，按标题和正文匹配，最多在技术参考后、量研台前增加一条体验链接。未确认、无关或匹配冲突时省略，禁止手工补链。腾讯云停用时保留原技术参考和量研台。
 
-完整稿归档时查询一次。仅认可 `user_4b50b63b` 的五个指定技能和正式版 `0.1.0`，仅有提交回执或 latest 标签均跳过。每日 `quality-review.json` 的 `skill_check` 保存本批核验和腾讯云判定，各篇 `skill_link` 保存实际选择。已归档或已发稿件不回写。
+完整稿归档时查询一次。以[公开版本清单](https://github.com/quantdash-net/quantdash-skills/blob/main/channels.json)为准。优先腾讯 SkillHub，标题明确提到 ClawHub 时只用 ClawHub，未指定平台且腾讯未核实时可用已公开的 ClawHub。版本跟随各技能独立更新，仅有提交回执或 latest 标签均跳过。每日 `quality-review.json` 的 `skill_check` 保存本批核验和腾讯云判定，各篇 `skill_link` 保存实际选择。已归档或已发稿件不回写。
 
 腾讯云按文章 ID 和内容哈希优先读 final-receipts，再读 receipts。最近 5 篇带链接且结果明确的腾讯云文章中出现 2 次审核拒绝，后续腾讯云新稿停止加链。拒绝不必连续，暂停后无链接稿件不会冲掉记录。超时、结果未知和账号暂停不计。若平台之后单独发出审核通知，可在 [配置](config/skill-links.json) 的 `feedback` 中用真实 article_id 对应 `rejected` 或 `approved` 更新结果。复核更正至低于阈值后下次自动恢复。将 `tencent_enabled` 设为 false 可单独关闭腾讯云。
