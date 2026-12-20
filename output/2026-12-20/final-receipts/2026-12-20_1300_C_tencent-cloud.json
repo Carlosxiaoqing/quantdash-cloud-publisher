@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-20_1300_C_tencent-cloud",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "行情CSV存到NAS前：用旁车核对schema、复权与窗口",
+  "source_key": "腾讯云:writing-idea:a88b74c1d248c94070fc9bebb2d091fc9f3e208a0ac2d13efa5deace21bc9786",
+  "source_row": 204,
+  "source_sheet": "腾讯云",
+  "content_sha256": "92a531d9d62eb3fd97612a9797f7704e9ff1a6fe8c80de91a37835a7d5a893bf",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2816101",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366311",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-20T05:13:14.279074+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261220050347-ec04ff53.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "366311",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366311",
+      "public_url": "https://cloud.tencent.com/developer/article/2816101",
+      "final_button_clicked": true,
+      "sha256": "f166e5b447b7fd88fb5b3b8414e64179269efe3aada0f6a36b3d7e1cca88c28f",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/tencent_c/artifacts/pending/tencent-cloud-20261220050347-ec04ff53.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-20_1300_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2816101",
+      "public_url": "https://cloud.tencent.com/developer/article/2816101",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261220050347-ec04ff53.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-20T05:10:16.108675+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-20_1300_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-20T05:13:14.279074+00:00",
+    "remote_id": "366311",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366311",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2816101",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "366311",
+      "public_url": "https://cloud.tencent.com/developer/article/2816101",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261220050347-ec04ff53.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2816101",
+      "remote_id": "2816101",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

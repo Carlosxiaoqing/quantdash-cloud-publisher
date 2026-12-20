@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-20_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "股票API调试日志怎样脱敏：URL、认证头与异常统一出口",
+  "source_key": "Sheet2:writing-idea:3461f6340630c273f19a1fcbb7dbcd8e0e2a65f69b0e22dfaa34d1a90d71aec7",
+  "source_row": 217,
+  "source_sheet": "Sheet2",
+  "content_sha256": "786cbb44ae9da404f22e28d482816f80bc66d51bb1279cb3d48f007fdaa89607",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172789714",
+  "edit_url": "https://editor.csdn.net/md?articleId=172789714",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-20T05:12:41.961615+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/csdn_b/artifacts/remote-drafts/csdn-20261220050122-6e4c2d86.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172789714",
+      "edit_url": "https://editor.csdn.net/md?articleId=172789714",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172789714",
+      "final_button_clicked": true,
+      "sha256": "b0300f7762584a6ae8c0dd8a25089b432f14f0ad0ea9f94b2b3d41417935d7e3",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/csdn_b/artifacts/pending/csdn-20261220050122-6e4c2d86.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-20_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172789714",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172789714",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/csdn_b/artifacts/remote-drafts/csdn-20261220050122-6e4c2d86.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-20T05:07:59.769450+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-20_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-20T05:12:41.961615+00:00",
+    "remote_id": "172789714",
+    "edit_url": "https://editor.csdn.net/md?articleId=172789714",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172789714",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172789714",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172789714",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/13-00/csdn_b/artifacts/remote-drafts/csdn-20261220050122-6e4c2d86.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172789714",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}

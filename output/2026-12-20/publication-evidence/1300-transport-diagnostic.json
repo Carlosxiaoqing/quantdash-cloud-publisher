@@ -1,0 +1,7 @@
+{
+  "initial_proxy_status_attempt": "HTTP Error 403: Forbidden via inherited HTTP proxy",
+  "resolved_by": "Used documented --noproxy proxy to read proxy:8099 status from outer executor; HTTP CONNECT to authorized destination unchanged",
+  "ssh_transport": "Tailscale TCP CONNECT proxy:8088",
+  "socat": "saved maintained executable available; installation not required",
+  "necessary_variables": "all seven present, exact nonsecret connection settings and pinned public key checked; private values hidden"
+}

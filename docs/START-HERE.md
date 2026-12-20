@@ -1,5 +1,11 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新发布：2026-12-20 13:00已执行并回查
+
+午间真实状态{"published": 10, "account_paused": 1}，原生最终按钮标记10篇；逐篇ID/账号/哈希/状态/链接和错误见当天STATUS、PUBLICATION-RESULT-1300.md、publication-result-1300.json与final-receipts。15:00尚未处理，恢复另一组原稿，知乎A持续暂停、最多10账号；本轮失败未知不重投，不转投凑数。production_enabled=false，原日程/授权/暂停不变；完整22篇和验收、原Excel、历史最终收据及服务器新版Markdown适配器哈希未改。
+
+main已快进到82ae1ef后新增本轮收据；今天22篇是今晨已验收归档版本，新SkillHub匹配规则没有回写已签名稿，本轮未改任何稿件。当前可选记录腾讯云196、Sheet2 202，跨表唯一337题。下文“平台动作0/尚未发布”为生成归档时点，由本节及本轮实际收据覆盖。新会话不能重新发布已处理ID，只读查询已有或未知提交。
+
 ## 最新生成：2026-12-20完整22篇已归档
 
 今日22/22篇、16个新来源（Sheet2 216–223；腾讯云170及203–209）已完成。21篇标题＋思路和1篇全文，原输出结构、账号与两轮3/3/3/2不变；51段Python/1段Shell静态检查、63组FAQ、139项仓库测试与render通过。合稿output/2026-12-20/articles.md，详细真实能力审查、来源指纹和未运行项见当天GENERATION-RESULT.md、quality-review及technical-evidence。没有执行正文代码或真实行情查询。
