@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-20_1500_D_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "366359",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=366359",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "用合成close与prev_close检查独立标签和列名保留，真实日线派生上一根收盘另命名，不冒充原生字段。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261220071019-8f7267b5-tencent-cloud-publish-preflight-20261220T071033Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261220071019-8f7267b5.json",
+    "sha256": "3181614661aa849c48c660dbb4940bb01b2292ef08c8e602384449ccbfc7e16b",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/tencent_d",
+  "revision_id": null,
+  "checked_at": "2026-12-20T07:10:34.142487+00:00"
+}

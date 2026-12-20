@@ -1,0 +1,82 @@
+{
+  "article_id": "2026-12-20_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "港股接口没权限，为什么不该让整个自选股页面变空？",
+  "source_key": "Sheet2:writing-idea:83e26672a753e2ad2adef801412044ebb894da7f9d637e0ac278fa04a9413dc4",
+  "source_row": 222,
+  "source_sheet": "Sheet2",
+  "content_sha256": "6d47b5281bc59778758eebb0ce9120ba85498b81d03e348d6b3acc1718dc25dd",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2117999956556629102",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2117999956556629102/edit",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-20T07:18:33.784026+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261220070856-c7745951.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2117999956556629102",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2117999956556629102/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117999956556629102",
+      "final_button_clicked": true,
+      "sha256": "1198eda9a855a2745901d8921a039aa043adb3a40d655a04da6b952a637c7cff",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/zhihu_c/artifacts/pending/zhihu-20261220070856-c7745951.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-20_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2117999956556629102",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117999956556629102",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261220070856-c7745951.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-20T07:15:57.137596+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-20_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-20T07:18:33.784026+00:00",
+    "remote_id": "2117999956556629102",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2117999956556629102/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2117999956556629102",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2117999956556629102",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117999956556629102",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261220070856-c7745951.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2117999956556629102",
+      "remote_id": "2117999956556629102",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

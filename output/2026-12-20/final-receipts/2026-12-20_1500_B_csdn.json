@@ -1,0 +1,79 @@
+{
+  "article_id": "2026-12-20_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "换电脑后怎样核对行情脚本的版本、目标与公开配置？",
+  "source_key": "Sheet2:writing-idea:693c1f36e6a33cdeeb13981e34926d4900ad432cfc159f78ede922b1bee518f9",
+  "source_row": 221,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a1e6d2c45b35263e64ac33d1d6713c4c59d94665844414f3e528123827cb2658",
+  "status": "published",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172790896",
+  "edit_url": "https://editor.csdn.net/md?articleId=172790896",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-20T07:17:45.002786+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/csdn_b/artifacts/remote-drafts/csdn-20261220070601-72aed2e3.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172790896",
+      "edit_url": "https://editor.csdn.net/md?articleId=172790896",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172790896",
+      "final_button_clicked": true,
+      "sha256": "670547e82f6a0cbc1f90b919724fc485adbfd2fbdbe02ed71f8a30cb6278200a",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/csdn_b/artifacts/pending/csdn-20261220070601-72aed2e3.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-20_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172790896",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172790896",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/csdn_b/artifacts/remote-drafts/csdn-20261220070601-72aed2e3.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-20T07:12:56.563163+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-20_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-20T07:17:45.002786+00:00",
+    "remote_id": "172790896",
+    "edit_url": "https://editor.csdn.net/md?articleId=172790896",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172790896",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172790896",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172790896",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-20/15-00/csdn_b/artifacts/remote-drafts/csdn-20261220070601-72aed2e3.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172790896",
+      "verification": "live_public_page"
+    }
+  },
+  "server_errors": {}
+}
