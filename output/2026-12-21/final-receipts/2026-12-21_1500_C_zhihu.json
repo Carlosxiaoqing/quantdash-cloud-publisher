@@ -1,0 +1,80 @@
+{
+  "article_id": "2026-12-21_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "不再保留第二个行情账号，旧股票程序还怎样做回归验收？",
+  "source_key": "Sheet2:writing-idea:eb742e38b940b4f5acf43196d9795cb20aa9c8e4111d0c5e1e5f49c994645163",
+  "source_row": 237,
+  "source_sheet": "Sheet2",
+  "content_sha256": "ce77a7628cd2e681fa2dc01d829d9a19db809aeb78128cced92175ccf1e30988",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2118360672912291663",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2118360672912291663/edit",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-21T07:12:39.770004+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261221070217-28bab10c.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2118360672912291663",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2118360672912291663/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2118360672912291663",
+      "final_button_clicked": true,
+      "sha256": "709f0dfafa16bd4334f87c18e050d2a2fe9fc6bf8548c1713ca8ecd78d687c6a",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/15-00/zhihu_c/artifacts/pending/zhihu-20261221070217-28bab10c.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-21_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2118360672912291663",
+      "public_url": "https://zhuanlan.zhihu.com/p/2118360672912291663",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261221070217-28bab10c.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-21T07:09:55.873611+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-21_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-21T07:12:39.770004+00:00",
+    "remote_id": "2118360672912291663",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2118360672912291663/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2118360672912291663",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2118360672912291663",
+      "public_url": "https://zhuanlan.zhihu.com/p/2118360672912291663",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261221070217-28bab10c.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2118360672912291663",
+      "remote_id": "2118360672912291663",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}
