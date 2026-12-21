@@ -1,0 +1,95 @@
+{
+  "article_id": "2026-12-21_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "旧收盘价CSV迁移到日线API：先对键，再分类OHLC残差",
+  "source_key": "Sheet2:writing-idea:fd372512c6324f2ad3b3e1e939a9dcc75819fbb4fcfe71d312d74b80cbb49e47",
+  "source_row": 232,
+  "source_sheet": "Sheet2",
+  "content_sha256": "40b15beae6d68ce28d8fbe1985352e7ab7cf5d140d9b16071ff1e0a9e19403f8",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+  "edit_url": "https://editor.csdn.net/md?articleId=172835061",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-21T05:18:24.870858+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/13-00/csdn_b/artifacts/remote-drafts/csdn-20261221050605-c41fce70.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172835061",
+      "edit_url": "https://editor.csdn.net/md?articleId=172835061",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+      "final_button_clicked": true,
+      "sha256": "621ad430a6f641150032263a1cc8b4d359538fe799700d13b8963ea871ff0214",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/13-00/csdn_b/artifacts/pending/csdn-20261221050605-c41fce70.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-21_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172835061",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/13-00/csdn_b/artifacts/remote-drafts/csdn-20261221050605-c41fce70.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-21T05:12:58.295939+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-21_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-21T05:18:24.870858+00:00",
+    "remote_id": "172835061",
+    "edit_url": "https://editor.csdn.net/md?articleId=172835061",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172835061",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-21/13-00/csdn_b/artifacts/remote-drafts/csdn-20261221050605-c41fce70.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-21_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+      "checked_at": "2026-12-21T05:21:41.742697+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172835061",
+      "expected_title": "旧收盘价CSV迁移到日线API：先对键，再分类OHLC残差",
+      "html_titles": [],
+      "h1": [],
+      "expected_title_in_visible_text": false,
+      "expected_title_in_h1": false,
+      "response_sha256": "a44c90eb2016b319bd44997ec3cf6653fa5e212f7d291c8d96e1f519d970e8f4",
+      "diagnostic_excerpt": " window.onload=setTimeout(\"ju(183)\", 200); function ju(OG) {var qo, mo=\"\", no=\"\", oo = [0x7a,0xd6,0x2d,0x8f,0x66,0x47,0x2a,0x9e,0xbf,0x56,0x87,0xe9,0x4b,0xac,0x4b,0xab,0x8b,0x6e,0x53,0xc6,0x66,0xaf,0x46,0xec,0x82,0xe8,0x46,0x2a,0xdf,0x72,0xd4,0x75,0x58,0x3a,0x60,0x4a,0x2c,0x4d,0xaf,0x82,0x77,0x59,0xad,0x94,0x4a,0x00,0x28,0x1e,0xc0,0x12,0xc5,0xbb,0x1e,0x02,0x25,0x87,0x7b,0x9d,0x80,0x13,0xf5,0xec,0x0f,0xf6,0xad,0x94,0x4b,0xf1,0xa5,0x96,0x14,0x08,0x3f,0xe5,0x88,0x79,0x30,0xca,0xad,0x53,0x49,0x3a,0x2e,0x55,0x5d,0x80,0xe7,0xd8,0x50,0x63,0x99,0x41,0x37,0x2d,0xd2,0x49,0x80,0xe7,0x4e,0xf1,0xe5,0xd9,0xca,0xc0,0x28,0x79,0x6d,0xd4,0x88,0xfe,0x66,0xdd,0x6e,0x14,0xc9,0x3e,0xef,0xc2,0x66,0xfd,0x93,0x73,0x99,0x7c,0xd2,0xc7,0x76,0x5f,0xc0,0xd1,0x82,0x34,0x6a,0x13,0x09,0xf9,0x94,0x77,0xd9,0xca,0x2b,0x51,0x88,0x3a,0xef,0x57,0x8b,0x33,0x69,0x5f,0x83,0x3a,0xef,0x91,0x41,0xac,0x85,0x24,0x98,0x4a,0xec,0xa9,0x0b,0xeb,0xcd,0xad,0xce,0xb3,0x80,0xa1,0x04,0x6a,0x0d,0x2e,0x5f,0x6c,0x8d,0x70,0x07,0x7b,0x2d,0xc2,0x"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

@@ -1,0 +1,46 @@
+{
+  "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+  "observed_phase": "running",
+  "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "versions_match": true,
+  "failure": null,
+  "runtime_variables": [
+    {
+      "environment_variable": "PUBLISH_SSH_HOST",
+      "optional": false,
+      "state": "ready"
+    },
+    {
+      "environment_variable": "PUBLISH_SSH_USER",
+      "optional": false,
+      "state": "ready"
+    },
+    {
+      "environment_variable": "PUBLISH_SSH_PORT",
+      "optional": false,
+      "state": "ready"
+    },
+    {
+      "environment_variable": "PUBLISH_SSH_USE_VPN_PROXY",
+      "optional": false,
+      "state": "ready"
+    },
+    {
+      "environment_variable": "PUBLISH_SSH_HOST_KEY_ALIAS",
+      "optional": false,
+      "state": "ready"
+    },
+    {
+      "environment_variable": "PUBLISH_SSH_PRIVATE_KEY_B64",
+      "optional": false,
+      "state": "ready"
+    },
+    {
+      "environment_variable": "PUBLISH_SSH_KNOWN_HOSTS",
+      "optional": false,
+      "state": "ready"
+    }
+  ],
+  "recorded_at": "2026-12-21T05:04:11.937Z"
+}
