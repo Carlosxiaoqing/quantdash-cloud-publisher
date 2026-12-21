@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-22",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6",
+        "tencent-cloud": "腾讯云:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946",
+        "tencent-cloud": "腾讯云:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77",
+        "tencent-cloud": "腾讯云:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0",
+        "tencent-cloud": "腾讯云:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc",
+        "tencent-cloud": "腾讯云:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee",
+        "tencent-cloud": "腾讯云:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337",
+        "tencent-cloud": "腾讯云:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329",
+        "tencent-cloud": "腾讯云:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-22_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6",
+      "source_row": 247,
+      "source_sheet": "Sheet2",
+      "source_title": "用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-247",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 247
+    },
+    {
+      "article_id": "2026-12-22_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80",
+      "source_row": 234,
+      "source_sheet": "腾讯云",
+      "source_title": "同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-234",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 234
+    },
+    {
+      "article_id": "2026-12-22_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6",
+      "source_row": 247,
+      "source_sheet": "Sheet2",
+      "source_title": "用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-247",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 247
+    },
+    {
+      "article_id": "2026-12-22_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946",
+      "source_row": 248,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-248",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 248
+    },
+    {
+      "article_id": "2026-12-22_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd",
+      "source_row": 235,
+      "source_sheet": "腾讯云",
+      "source_title": "用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-235",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 235
+    },
+    {
+      "article_id": "2026-12-22_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946",
+      "source_row": 248,
+      "source_sheet": "Sheet2",
+      "source_title": "如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-248",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 248
+    },
+    {
+      "article_id": "2026-12-22_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77",
+      "source_row": 249,
+      "source_sheet": "Sheet2",
+      "source_title": "Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-249",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 249
+    },
+    {
+      "article_id": "2026-12-22_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d",
+      "source_row": 236,
+      "source_sheet": "腾讯云",
+      "source_title": "检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-236",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 236
+    },
+    {
+      "article_id": "2026-12-22_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77",
+      "source_row": 249,
+      "source_sheet": "Sheet2",
+      "source_title": "Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-249",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 249
+    },
+    {
+      "article_id": "2026-12-22_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0",
+      "source_row": 250,
+      "source_sheet": "Sheet2",
+      "source_title": "Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-250",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 250
+    },
+    {
+      "article_id": "2026-12-22_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779",
+      "source_row": 237,
+      "source_sheet": "腾讯云",
+      "source_title": "五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-237",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 237
+    },
+    {
+      "article_id": "2026-12-22_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc",
+      "source_row": 251,
+      "source_sheet": "Sheet2",
+      "source_title": "同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-251",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 251
+    },
+    {
+      "article_id": "2026-12-22_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0",
+      "source_row": 238,
+      "source_sheet": "腾讯云",
+      "source_title": "盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-238",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 238
+    },
+    {
+      "article_id": "2026-12-22_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc",
+      "source_row": 251,
+      "source_sheet": "Sheet2",
+      "source_title": "同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-251",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 251
+    },
+    {
+      "article_id": "2026-12-22_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee",
+      "source_row": 252,
+      "source_sheet": "Sheet2",
+      "source_title": "做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-252",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 252
+    },
+    {
+      "article_id": "2026-12-22_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d",
+      "source_row": 239,
+      "source_sheet": "腾讯云",
+      "source_title": "五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-239",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 239
+    },
+    {
+      "article_id": "2026-12-22_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee",
+      "source_row": 252,
+      "source_sheet": "Sheet2",
+      "source_title": "做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-252",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 252
+    },
+    {
+      "article_id": "2026-12-22_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337",
+      "source_row": 253,
+      "source_sheet": "Sheet2",
+      "source_title": "用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-253",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 253
+    },
+    {
+      "article_id": "2026-12-22_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599",
+      "source_row": 240,
+      "source_sheet": "腾讯云",
+      "source_title": "从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-240",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 240
+    },
+    {
+      "article_id": "2026-12-22_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337",
+      "source_row": 253,
+      "source_sheet": "Sheet2",
+      "source_title": "用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-253",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 253
+    },
+    {
+      "article_id": "2026-12-22_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329",
+      "source_row": 254,
+      "source_sheet": "Sheet2",
+      "source_title": "Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-254",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 254
+    },
+    {
+      "article_id": "2026-12-22_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f",
+      "source_row": 241,
+      "source_sheet": "腾讯云",
+      "source_title": "行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-241",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 241
+    }
+  ]
+}

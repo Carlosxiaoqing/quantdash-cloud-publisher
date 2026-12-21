@@ -223,22 +223,22 @@
 腾讯云,223,同一段 Python 代码先看涨跌再看未来：怎样给特征做一次未来数据扰动测试？,已使用,否,planned_or_generated,output/2026-12-21,2026-12-21_1500_B_tencent-cloud,tencent_b,published,腾讯云:writing-idea:4ae77e8863a8ad8f7e821a10247a26d11a842f6d85da241209a27474ee1d73f0
 腾讯云,224,从 JSON K 线导入 pandas，为什么要先验列长度再取第 N 根？,已使用,否,planned_or_generated,output/2026-12-21,2026-12-21_1500_C_tencent-cloud,tencent_c,published,腾讯云:writing-idea:99de1744cc4089c16f6acde1f9755ec89390ea3c0e8c050054391a2621c32a07
 腾讯云,225,将小时区间行情导入 Excel 后价格被改了，怎样验证导回 Python 仍是原值？,已使用,否,planned_or_generated,output/2026-12-21,2026-12-21_1500_D_tencent-cloud,tencent_d,published,腾讯云:writing-idea:ce44ca35283575094e640b74c45d1742b931766dcfa8ebf9158b1e24e48b09d9
-腾讯云,226,用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列,未使用,是,,,,,,腾讯云:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6
-腾讯云,227,如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？,未使用,是,,,,,,腾讯云:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946
-腾讯云,228,Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？,未使用,是,,,,,,腾讯云:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77
-腾讯云,229,Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？,未使用,是,,,,,,腾讯云:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0
-腾讯云,230,同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？,未使用,是,,,,,,腾讯云:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc
-腾讯云,231,做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？,未使用,是,,,,,,腾讯云:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee
-腾讯云,232,用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？,未使用,是,,,,,,腾讯云:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337
-腾讯云,233,Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？,未使用,是,,,,,,腾讯云:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329
-腾讯云,234,同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？,未使用,是,,,,,,腾讯云:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80
-腾讯云,235,用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？,未使用,是,,,,,,腾讯云:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd
-腾讯云,236,检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？,未使用,是,,,,,,腾讯云:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d
-腾讯云,237,五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查,未使用,是,,,,,,腾讯云:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779
-腾讯云,238,盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开,未使用,是,,,,,,腾讯云:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0
-腾讯云,239,五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？,未使用,是,,,,,,腾讯云:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d
-腾讯云,240,从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？,未使用,是,,,,,,腾讯云:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599
-腾讯云,241,行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？,未使用,是,,,,,,腾讯云:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f
+腾讯云,226,用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6
+腾讯云,227,如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946
+腾讯云,228,Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77
+腾讯云,229,Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0
+腾讯云,230,同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc
+腾讯云,231,做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee
+腾讯云,232,用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337
+腾讯云,233,Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？,同名禁选,否,same_title_already_used,,,,,腾讯云:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329
+腾讯云,234,同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_A_tencent-cloud,tencent_a,not_submitted,腾讯云:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80
+腾讯云,235,用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_B_tencent-cloud,tencent_b,not_submitted,腾讯云:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd
+腾讯云,236,检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_C_tencent-cloud,tencent_c,not_submitted,腾讯云:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d
+腾讯云,237,五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_D_tencent-cloud,tencent_d,not_submitted,腾讯云:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779
+腾讯云,238,盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_A_tencent-cloud,tencent_a,not_submitted,腾讯云:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0
+腾讯云,239,五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_B_tencent-cloud,tencent_b,not_submitted,腾讯云:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d
+腾讯云,240,从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_C_tencent-cloud,tencent_c,not_submitted,腾讯云:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599
+腾讯云,241,行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_D_tencent-cloud,tencent_d,not_submitted,腾讯云:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f
 腾讯云,242,抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？,未使用,是,,,,,,腾讯云:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b
 腾讯云,243,分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计,未使用,是,,,,,,腾讯云:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba
 腾讯云,244,用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？,未使用,是,,,,,,腾讯云:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1
@@ -643,22 +643,22 @@ Sheet2,243,pandas 回测算出无穷大收益，怎样从 QuantDash 数据行定
 Sheet2,244,同一段 Python 代码先看涨跌再看未来：怎样给特征做一次未来数据扰动测试？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:4ae77e8863a8ad8f7e821a10247a26d11a842f6d85da241209a27474ee1d73f0
 Sheet2,245,从 JSON K 线导入 pandas，为什么要先验列长度再取第 N 根？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:99de1744cc4089c16f6acde1f9755ec89390ea3c0e8c050054391a2621c32a07
 Sheet2,246,将小时区间行情导入 Excel 后价格被改了，怎样验证导回 Python 仍是原值？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:ce44ca35283575094e640b74c45d1742b931766dcfa8ebf9158b1e24e48b09d9
-Sheet2,247,用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列,未使用,是,,,,,,Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6
-Sheet2,248,如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？,未使用,是,,,,,,Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946
-Sheet2,249,Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？,未使用,是,,,,,,Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77
-Sheet2,250,Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？,未使用,是,,,,,,Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0
-Sheet2,251,同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？,未使用,是,,,,,,Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc
-Sheet2,252,做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？,未使用,是,,,,,,Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee
-Sheet2,253,用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？,未使用,是,,,,,,Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337
-Sheet2,254,Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？,未使用,是,,,,,,Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329
-Sheet2,255,同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？,未使用,是,,,,,,Sheet2:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80
-Sheet2,256,用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？,未使用,是,,,,,,Sheet2:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd
-Sheet2,257,检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？,未使用,是,,,,,,Sheet2:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d
-Sheet2,258,五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查,未使用,是,,,,,,Sheet2:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779
-Sheet2,259,盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开,未使用,是,,,,,,Sheet2:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0
-Sheet2,260,五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？,未使用,是,,,,,,Sheet2:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d
-Sheet2,261,从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？,未使用,是,,,,,,Sheet2:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599
-Sheet2,262,行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？,未使用,是,,,,,,Sheet2:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f
+Sheet2,247,用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_A_csdn;2026-12-22_1300_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6
+Sheet2,248,如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_B_csdn;2026-12-22_1300_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946
+Sheet2,249,Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_C_csdn;2026-12-22_1300_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77
+Sheet2,250,Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1300_D_csdn,csdn_d,not_submitted,Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0
+Sheet2,251,同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_A_csdn;2026-12-22_1500_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc
+Sheet2,252,做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_B_csdn;2026-12-22_1500_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee
+Sheet2,253,用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_C_csdn;2026-12-22_1500_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337
+Sheet2,254,Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？,已使用,否,planned_or_generated,output/2026-12-22,2026-12-22_1500_D_csdn,csdn_d,not_submitted,Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329
+Sheet2,255,同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80
+Sheet2,256,用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd
+Sheet2,257,检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d
+Sheet2,258,五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779
+Sheet2,259,盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0
+Sheet2,260,五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d
+Sheet2,261,从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599
+Sheet2,262,行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f
 Sheet2,263,抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？,未使用,是,,,,,,Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b
 Sheet2,264,分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计,未使用,是,,,,,,Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba
 Sheet2,265,用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？,未使用,是,,,,,,Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1

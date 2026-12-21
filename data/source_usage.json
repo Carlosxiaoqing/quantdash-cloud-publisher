@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:13:36.077908+00:00",
+  "updated_at": "2026-12-21T21:16:02.386050+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -4462,11 +4462,13 @@
       "row": 226,
       "title": "用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列",
       "source_key": "腾讯云:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ca68e2176c7ca518f0655fe69a008f9cd49fcd9fceb21a102f0a78bf8a4d75fa",
@@ -4480,11 +4482,13 @@
       "row": 227,
       "title": "如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？",
       "source_key": "腾讯云:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2e15010e7d618837c2ba6404beb79be2c18b60e1c84eced73598a2c5ea3430ef",
@@ -4498,11 +4502,13 @@
       "row": 228,
       "title": "Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？",
       "source_key": "腾讯云:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "4aab0773f1830a242f7ba906ac107aaf0781b747b6846a61d10268da26aa0ca4",
@@ -4516,11 +4522,13 @@
       "row": 229,
       "title": "Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？",
       "source_key": "腾讯云:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "1910d23816f9e488c4dc6dde214a5bd83e67b34e1aa8c97bcdc992d6ccc1332c",
@@ -4534,11 +4542,13 @@
       "row": 230,
       "title": "同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？",
       "source_key": "腾讯云:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "98a04b97ff141f2c3acd41d3448206ea4e43344efb9e682bef5b5742ce873922",
@@ -4552,11 +4562,13 @@
       "row": 231,
       "title": "做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？",
       "source_key": "腾讯云:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0e9a7b92545e1e776cf3455ba5e39c63ab772a1dc8e833b5ceeff6f6fe69dcc9",
@@ -4570,11 +4582,13 @@
       "row": 232,
       "title": "用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？",
       "source_key": "腾讯云:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f3af7deb9550cb7a6d0be13f8e1599e0dc6e12620c62bee7a462b6eb23d8412b",
@@ -4588,11 +4602,13 @@
       "row": 233,
       "title": "Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？",
       "source_key": "腾讯云:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "cea3efe92a9bd174e8f1dae031577667494bde1c0fde532fbad66ad3fedda461",
@@ -4606,11 +4622,21 @@
       "row": 234,
       "title": "同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？",
       "source_key": "腾讯云:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ccc4c2f689a9827de3f535b3e48e854ffb213f81e48dcc1ef41d9c8c9457906e",
@@ -4624,11 +4650,21 @@
       "row": 235,
       "title": "用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？",
       "source_key": "腾讯云:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "dde5a0e04bc0b06bf2ac1c0b3f5df81cfd6411fc7d9391cf99588786ffe89449",
@@ -4642,11 +4678,21 @@
       "row": 236,
       "title": "检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？",
       "source_key": "腾讯云:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d5565890e17a9e4d9bfa32aae092d74f9056c04159c81a021503ac382a7c06ea",
@@ -4660,11 +4706,21 @@
       "row": 237,
       "title": "五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查",
       "source_key": "腾讯云:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "061c4ca3c37045ad91313dfb79a674919bdb4f6be934849079a5ffea97b52463",
@@ -4678,11 +4734,21 @@
       "row": 238,
       "title": "盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开",
       "source_key": "腾讯云:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2ff3dbe4b3b42ab96b046db30f61f39111edec568697e61385fde49c871ccfc0",
@@ -4696,11 +4762,21 @@
       "row": 239,
       "title": "五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？",
       "source_key": "腾讯云:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ac47ecf16a2a483f371a8e4a638298a0594ccaf118d83519f79abbb27f1f8446",
@@ -4714,11 +4790,21 @@
       "row": 240,
       "title": "从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？",
       "source_key": "腾讯云:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0a88a5056a6565cbf9a092fd8dccdf5fc364fa51378a8c0e388d518f49ff8e8e",
@@ -4732,11 +4818,21 @@
       "row": 241,
       "title": "行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？",
       "source_key": "腾讯云:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "752fd037598860ef5357266453d3c358b0c848ae3605ea5a4ffeef31f52d7bf0",
@@ -12991,11 +13087,28 @@
       "row": 247,
       "title": "用 Python 给分钟交易想法做时间分块验证，别随机打乱时间序列",
       "source_key": "Sheet2:writing-idea:5cb408ed614b065b978a477b1f4245759a89502ed3e3a54002611b3785978df6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-22_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ca68e2176c7ca518f0655fe69a008f9cd49fcd9fceb21a102f0a78bf8a4d75fa",
@@ -13009,11 +13122,28 @@
       "row": 248,
       "title": "如何用 Python 读取自选名单过去20个有效交易日，而不是误取20个自然日？",
       "source_key": "Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-22_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2e15010e7d618837c2ba6404beb79be2c18b60e1c84eced73598a2c5ea3430ef",
@@ -13027,11 +13157,28 @@
       "row": 249,
       "title": "Python 跟踪自选股回撤时，怎样标明价格高点来自窗口外还是窗口内？",
       "source_key": "Sheet2:writing-idea:973073404eb6b74357629cb0818696ae7e670e2cb03b345294df34b03713ad77",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-22_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "4aab0773f1830a242f7ba906ac107aaf0781b747b6846a61d10268da26aa0ca4",
@@ -13045,11 +13192,21 @@
       "row": 250,
       "title": "Python 算个股因子排名，怎样让并列与缺失不会被代码顺序改变？",
       "source_key": "Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "1910d23816f9e488c4dc6dde214a5bd83e67b34e1aa8c97bcdc992d6ccc1332c",
@@ -13063,11 +13220,28 @@
       "row": 251,
       "title": "同一个 notebook 多次运行，怎样避免两段不同复权的历史拼成一条线？",
       "source_key": "Sheet2:writing-idea:b08cd0631d0ef3caf482921bc07d0a0e9a7164e3664b40c97bde40ccb4d9c5bc",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-22_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "98a04b97ff141f2c3acd41d3448206ea4e43344efb9e682bef5b5742ce873922",
@@ -13081,11 +13255,28 @@
       "row": 252,
       "title": "做个只用自己历史样本的纸面持仓净值，缺价怎么留出可观察空洞？",
       "source_key": "Sheet2:writing-idea:a713669e83582f77c678e02ef145a5f620e59c9ab0081a5310690a51682354ee",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-22_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0e9a7b92545e1e776cf3455ba5e39c63ab772a1dc8e833b5ceeff6f6fe69dcc9",
@@ -13099,11 +13290,28 @@
       "row": 253,
       "title": "用 Python 复盘日内信号前后两根 K 线，怎样写可重现的事件窗口？",
       "source_key": "Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-22_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f3af7deb9550cb7a6d0be13f8e1599e0dc6e12620c62bee7a462b6eb23d8412b",
@@ -13117,11 +13325,21 @@
       "row": 254,
       "title": "Python 多场景回测报告想省时间，怎样单次取数后让不同假设真正用同一份输入？",
       "source_key": "Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-22_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-22",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "cea3efe92a9bd174e8f1dae031577667494bde1c0fde532fbad66ad3fedda461",
@@ -13135,11 +13353,13 @@
       "row": 255,
       "title": "同一只 A 股当日分时和历史 5 分钟线，如何在收盘后做交接而不重复记一根？",
       "source_key": "Sheet2:writing-idea:476f8107d4ba85493f6a152525d83b89e92b21a4da014d292e69aeef7af57d80",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ccc4c2f689a9827de3f535b3e48e854ffb213f81e48dcc1ef41d9c8c9457906e",
@@ -13153,11 +13373,13 @@
       "row": 256,
       "title": "用 A 股分钟线回看开盘时，为什么别把集合竞价和连续交易当成同一种记录？",
       "source_key": "Sheet2:writing-idea:5d58dbedded3257b8d87e4c5798092b5f4d4071e9a5c58175400e8a42b1884dd",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "dde5a0e04bc0b06bf2ac1c0b3f5df81cfd6411fc7d9391cf99588786ffe89449",
@@ -13171,11 +13393,13 @@
       "row": 257,
       "title": "检查 A 股 1 分钟线最后一根够不够完整，怎样防止半根 bar 触发模型？",
       "source_key": "Sheet2:writing-idea:76c07ff86c727ee168728eca0f7ec0e7ec11be9faa37e72d5f1469e6cb71d65d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d5565890e17a9e4d9bfa32aae092d74f9056c04159c81a021503ac382a7c06ea",
@@ -13189,11 +13413,13 @@
       "row": 258,
       "title": "五档买卖盘的价差为什么会成负数？在本地先做交叉盘口检查",
       "source_key": "Sheet2:writing-idea:9178cbebfa3cc29fba8ae342a0d91fc21131dbdb80745f5649b53e442d7d7779",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "061c4ca3c37045ad91313dfb79a674919bdb4f6be934849079a5ffea97b52463",
@@ -13207,11 +13433,13 @@
       "row": 259,
       "title": "盘口转存只保留前两档够吗？如何把原五档和研究抽取结果分开",
       "source_key": "Sheet2:writing-idea:2ef17ca9b805996b4a23ead2db456dca9a37fccf99dabc20013c9200598af8b0",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "2ff3dbe4b3b42ab96b046db30f61f39111edec568697e61385fde49c871ccfc0",
@@ -13225,11 +13453,13 @@
       "row": 260,
       "title": "五档盘口少一档数量：怎样对齐价格和数量，又不把缺值填成零？",
       "source_key": "Sheet2:writing-idea:2af3cc591f7c1d0daf881c5ae2051f50cc4c5d7bc5575fd2c6bc113a701ad75d",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ac47ecf16a2a483f371a8e4a638298a0594ccaf118d83519f79abbb27f1f8446",
@@ -13243,11 +13473,13 @@
       "row": 261,
       "title": "从股票代码表识别北交所样本，行情中的 .BJ 和证券类型如何交叉核对？",
       "source_key": "Sheet2:writing-idea:70ec9c9f1d20d765ab68f98c049a28ec9e5b2923059caf796f73e9e21b08b599",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0a88a5056a6565cbf9a092fd8dccdf5fc364fa51378a8c0e388d518f49ff8e8e",
@@ -13261,11 +13493,13 @@
       "row": 262,
       "title": "行情池有股票也有 ETF，怎样在报表中保留证券类型却不重复统计同一输入？",
       "source_key": "Sheet2:writing-idea:01dc6b7dbd71620d9b714bb5eea7c8d90908bd952bd2441ec383eaac1363e05f",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "752fd037598860ef5357266453d3c358b0c848ae3605ea5a4ffeef31f52d7bf0",
