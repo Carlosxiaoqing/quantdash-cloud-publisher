@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-22_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "Python因子排名可重现：同日特征、并列政策和缺值一起固定",
+  "source_key": "Sheet2:writing-idea:d1a8eb13f25bfc77d25fa302143340aaa2657c4af7df1db1dfdbea1e0589abc0",
+  "source_row": 250,
+  "source_sheet": "Sheet2",
+  "content_sha256": "12f00720639d04348db37e097a1630048180221f65c5b1fb2567d287b520da15",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+  "edit_url": "https://editor.csdn.net/md?articleId=172885449",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-22T05:23:59.538853+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_d/artifacts/remote-drafts/csdn-20261222051219-5aa469e3.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172885449",
+      "edit_url": "https://editor.csdn.net/md?articleId=172885449",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+      "final_button_clicked": true,
+      "sha256": "9d582ada7f8402ba559d694b2aaca61d0ccf0e60d0e1d13ba4838b0dcd3f5586",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_d/artifacts/pending/csdn-20261222051219-5aa469e3.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-22_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172885449",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_d/artifacts/remote-drafts/csdn-20261222051219-5aa469e3.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-22T05:20:28.864049+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-22_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-22T05:23:59.538853+00:00",
+    "remote_id": "172885449",
+    "edit_url": "https://editor.csdn.net/md?articleId=172885449",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172885449",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_d/artifacts/remote-drafts/csdn-20261222051219-5aa469e3.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-22_1300_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+      "checked_at": "2026-12-22T05:25:20.626632+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172885449",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

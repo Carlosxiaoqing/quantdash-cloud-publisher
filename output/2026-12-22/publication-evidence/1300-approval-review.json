@@ -1,0 +1,10 @@
+{
+  "initial_command_executed": false,
+  "reason": "入口仍将知乎A传入publish，自动审批拒绝",
+  "resolution": "本地入口显式分支排除publication_blocked账号，只写暂停收据；p.publish仅处理10个fresh且未暂停ID",
+  "user_confirmation_required": false,
+  "remaining_blocked_actions": [],
+  "resolution_verified": true,
+  "paused_account_platform_calls": 0,
+  "safer_entry_execution_completed": true
+}

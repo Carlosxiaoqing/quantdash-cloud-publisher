@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-22_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "Python读取最近20个有效行情日：逐股验收日期与样本不足",
+  "source_key": "Sheet2:writing-idea:4b00cbd4c50bd6f9e0ea390973f2f04436287fd07e7a67fb0487043f07e31946",
+  "source_row": 248,
+  "source_sheet": "Sheet2",
+  "content_sha256": "abb6210aee69f5d04e4551eb98181e5baee730b0543be41316e83397ceabab4e",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+  "edit_url": "https://editor.csdn.net/md?articleId=172885408",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-22T05:22:03.532437+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_b/artifacts/remote-drafts/csdn-20261222050854-287cc02c.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172885408",
+      "edit_url": "https://editor.csdn.net/md?articleId=172885408",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+      "final_button_clicked": true,
+      "sha256": "a5104b9a50394b121f2a1ce8c10bbb234c800fce908e883c4bad84ef8727af11",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_b/artifacts/pending/csdn-20261222050854-287cc02c.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-22_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172885408",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_b/artifacts/remote-drafts/csdn-20261222050854-287cc02c.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-22T05:16:37.229516+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-22_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-22T05:22:03.532437+00:00",
+    "remote_id": "172885408",
+    "edit_url": "https://editor.csdn.net/md?articleId=172885408",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172885408",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/13-00/csdn_b/artifacts/remote-drafts/csdn-20261222050854-287cc02c.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-22_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+      "checked_at": "2026-12-22T05:25:20.516660+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172885408",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}
