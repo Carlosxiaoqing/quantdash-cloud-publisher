@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "counts": {
+    "unknown": 4,
+    "published": 6,
+    "account_paused": 1
+  },
+  "article_records": 11,
+  "eligible_accounts": 10,
+  "native_final_clicks": 10,
+  "paused_platform_actions": 0,
+  "repeat_submissions": 0,
+  "source_content_review_hashes_unchanged": true,
+  "current_upstream_workbook_hash_unchanged_by_task": true,
+  "initial_workbook_changed_by_verified_upstream": false,
+  "historical_final_receipts_unchanged": true,
+  "server_adapter_hashes_unchanged": true,
+  "production_enabled": false,
+  "pending_slot": null,
+  "native_json_receipts": 10,
+  "exact_bridge_state_copies": 10,
+  "native_remote_bytes_match_local": true,
+  "noon_artifacts_unchanged": true,
+  "paused_no_remote_directory": true,
+  "ledger_matches_true_results": true,
+  "private_ssh_values_absent_from_deliverables": true,
+  "repository_tests_passed": 141,
+  "upstream_baseline": "f127167",
+  "archived_content_revision": "d2cebed",
+  "protected_files_checked": 397,
+  "status_categories": {
+    "published": 6,
+    "reviewing": 0,
+    "submitted": 0,
+    "draft": 0,
+    "failed": 0,
+    "rejected": 0,
+    "unknown": 4,
+    "account_paused": 1
+  },
+  "whole_day_counts": {
+    "unknown": 8,
+    "published": 12,
+    "account_paused": 2
+  }
+}

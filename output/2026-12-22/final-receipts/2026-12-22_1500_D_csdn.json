@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-22_1500_D_csdn",
+  "group": "D",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "多场景报告只取一次行情：用冻结输入隔离成本假设与数据变化",
+  "source_key": "Sheet2:writing-idea:1a9df171b881237c8f19b9a9477f16aac7294a24d3eefb577d98ef3e659b0329",
+  "source_row": 254,
+  "source_sheet": "Sheet2",
+  "content_sha256": "d06f7982bc7d0f26e98f4062295ee4a033c494626d7a010bebb409daa5dba639",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+  "edit_url": "https://editor.csdn.net/md?articleId=172887596",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-22T07:21:20.062742+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_d/artifacts/remote-drafts/csdn-20261222071023-d3bc715f.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172887596",
+      "edit_url": "https://editor.csdn.net/md?articleId=172887596",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+      "final_button_clicked": true,
+      "sha256": "2175173dbf82ce142bb877b412fb2b88a9ea5da48a9e5b7a6ad74b8700836ab8",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_d/artifacts/pending/csdn-20261222071023-d3bc715f.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-22_1500_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172887596",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_d/artifacts/remote-drafts/csdn-20261222071023-d3bc715f.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-22T07:17:44.345178+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-22_1500_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-22T07:21:20.062742+00:00",
+    "remote_id": "172887596",
+    "edit_url": "https://editor.csdn.net/md?articleId=172887596",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172887596",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_d/artifacts/remote-drafts/csdn-20261222071023-d3bc715f.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-22_1500_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+      "checked_at": "2026-12-22T07:22:30.058569+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172887596",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

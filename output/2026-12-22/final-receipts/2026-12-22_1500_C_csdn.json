@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-22_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "Python分钟事件窗口：固定时区、左右端点与实际匹配行",
+  "source_key": "Sheet2:writing-idea:93099ec02b733ca0a4ba25aa4f02bbefabf783ce8811f9c7374ee71f4c6ac337",
+  "source_row": 253,
+  "source_sheet": "Sheet2",
+  "content_sha256": "55023acfdc31b7ff2b92c4460227a50b47f2a5e3b9809e31e541b898c67d1689",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+  "edit_url": "https://editor.csdn.net/md?articleId=172887552",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-22T07:20:21.827072+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_c/artifacts/remote-drafts/csdn-20261222070837-d88c48cd.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172887552",
+      "edit_url": "https://editor.csdn.net/md?articleId=172887552",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+      "final_button_clicked": true,
+      "sha256": "0d15b401327452228a84bab88f6dd15678934f6710295edcd80e6d9b62b0eb2f",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_c/artifacts/pending/csdn-20261222070837-d88c48cd.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-22_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172887552",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_c/artifacts/remote-drafts/csdn-20261222070837-d88c48cd.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-22T07:15:47.087666+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-22_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-22T07:20:21.827072+00:00",
+    "remote_id": "172887552",
+    "edit_url": "https://editor.csdn.net/md?articleId=172887552",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172887552",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-22/15-00/csdn_c/artifacts/remote-drafts/csdn-20261222070837-d88c48cd.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-22_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+      "checked_at": "2026-12-22T07:22:30.000061+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172887552",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}
