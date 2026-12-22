@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:22:57.957205+00:00",
+  "updated_at": "2026-12-22T21:21:12.305464+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -4846,11 +4846,13 @@
       "row": 242,
       "title": "抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？",
       "source_key": "腾讯云:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "57c3e8ed0161229cd127fc80def3598e87938edd50d1e442f5bccf91a3b09a81",
@@ -4864,11 +4866,13 @@
       "row": 243,
       "title": "分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计",
       "source_key": "腾讯云:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7c6c1fc968f36e425efd8d556b790467acefc81263f1d0a6e112ceb80c031809",
@@ -4882,11 +4886,13 @@
       "row": 244,
       "title": "用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？",
       "source_key": "腾讯云:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "482634031094e2dd18a87a5f4eedce54204aca65344f121739d72f4a2506d6b0",
@@ -4900,11 +4906,13 @@
       "row": 245,
       "title": "港股或美股当前分时查询为什么先做当日验权，不直接承诺某一天历史分钟？",
       "source_key": "腾讯云:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b01495bba6398bdb88ddae8840c55a1fbf6968342b08972d8ebc7debbf7ad3f8",
@@ -4918,11 +4926,13 @@
       "row": 246,
       "title": "在分钟查询里用 count=100，为什么有时只能看见最后一段行情？",
       "source_key": "腾讯云:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b7ac3e9116eee314a48a0ed1a9bf9bdd9d6d0da18b521a3e5bee07be9e306643",
@@ -4936,11 +4946,13 @@
       "row": 247,
       "title": "港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么",
       "source_key": "腾讯云:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "22022fe9288a322cee2926cc334c937e68e0b7d85cb5a6df11875869b5e57a78",
@@ -4954,11 +4966,13 @@
       "row": 248,
       "title": "把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档",
       "source_key": "腾讯云:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d02b8957a256ebd01836012bf9c2b8fda035d59507fce0a8d2c05ce1cd1b251d",
@@ -4972,11 +4986,13 @@
       "row": 249,
       "title": "美股盘前信号能不能和港股收盘报告合并？要先看报价来自哪一个时段",
       "source_key": "腾讯云:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b62167bac2e1203d5f3152d85d63f7b4a4c418d0825a5bc4b2dda30405073e6a",
@@ -4990,11 +5006,21 @@
       "row": 250,
       "title": "ADR 与港股本地股不能直接比一股价格：用可查的换算比例先做敞口核对",
       "source_key": "腾讯云:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "392b012b299307c46b2d91b3997278aedcbf7c5512a4289c32b219da735a5b2c",
@@ -5008,11 +5034,21 @@
       "row": 251,
       "title": "比较香港股票的每股价格与账户‘一手市值’，怎样避免沿用A股的固定手数？",
       "source_key": "腾讯云:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9f26ebad9e58239595ae00217e62ec5f90ef0409041ccce9bb49160654049fad",
@@ -5026,11 +5062,21 @@
       "row": 252,
       "title": "跨市场看波动，交易日数不同应该把5天还是5根K线并排？",
       "source_key": "腾讯云:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "998ecc514960973219f8b66fe3ccd022cde82e49e6782b154e8d88412126104b",
@@ -5044,11 +5090,21 @@
       "row": 253,
       "title": "跨市场存股票日线时，为什么不该用 region 代替完整市场标识？",
       "source_key": "腾讯云:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9be9ae7abf2381f5f914967168c61221870cf688b3d0314f73436b1525254f16",
@@ -5062,11 +5118,21 @@
       "row": 254,
       "title": "在美股数据 API 看估值时，为什么不能拿当前市值配三年前的历史收盘？",
       "source_key": "腾讯云:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d467eec5aee9e5a7018e243653861cd874598d3586cd64402cc83d3330ed9f12",
@@ -5080,11 +5146,21 @@
       "row": 255,
       "title": "港美股合并周报要怎样展示半日市，而不是把它当刚更新了一半？",
       "source_key": "腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f9112e8175aa49c4d186d65a69fd0d771efe5f7e9faec2528f431a4db1eafdf5",
@@ -5098,11 +5174,21 @@
       "row": 256,
       "title": "同一公司在美股代码变更了，为什么历史曲线不该自动把两个代码接起来？",
       "source_key": "腾讯云:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "971c6061ec1be2d3d9ed4ee7a88cdcf41e2a019a24a8d84733077adbdbc919ef",
@@ -5116,11 +5202,21 @@
       "row": 257,
       "title": "港股有行情，为什么我的港股通观察表还要标‘通道状态待确认’？",
       "source_key": "腾讯云:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "3037f347f58d6111fe8aa5183effb0da8cb0b72f919ece398d805a81c0a460a8",
@@ -13513,11 +13609,28 @@
       "row": 263,
       "title": "抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？",
       "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-23_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "57c3e8ed0161229cd127fc80def3598e87938edd50d1e442f5bccf91a3b09a81",
@@ -13531,11 +13644,28 @@
       "row": 264,
       "title": "分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计",
       "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-23_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7c6c1fc968f36e425efd8d556b790467acefc81263f1d0a6e112ceb80c031809",
@@ -13549,11 +13679,28 @@
       "row": 265,
       "title": "用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？",
       "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-23_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "482634031094e2dd18a87a5f4eedce54204aca65344f121739d72f4a2506d6b0",
@@ -13567,11 +13714,21 @@
       "row": 266,
       "title": "港股或美股当前分时查询为什么先做当日验权，不直接承诺某一天历史分钟？",
       "source_key": "Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b01495bba6398bdb88ddae8840c55a1fbf6968342b08972d8ebc7debbf7ad3f8",
@@ -13585,11 +13742,28 @@
       "row": 267,
       "title": "在分钟查询里用 count=100，为什么有时只能看见最后一段行情？",
       "source_key": "Sheet2:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-23_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b7ac3e9116eee314a48a0ed1a9bf9bdd9d6d0da18b521a3e5bee07be9e306643",
@@ -13603,11 +13777,28 @@
       "row": 268,
       "title": "港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么",
       "source_key": "Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-23_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "22022fe9288a322cee2926cc334c937e68e0b7d85cb5a6df11875869b5e57a78",
@@ -13621,11 +13812,28 @@
       "row": 269,
       "title": "把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档",
       "source_key": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-23_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d02b8957a256ebd01836012bf9c2b8fda035d59507fce0a8d2c05ce1cd1b251d",
@@ -13639,11 +13847,21 @@
       "row": 270,
       "title": "美股盘前信号能不能和港股收盘报告合并？要先看报价来自哪一个时段",
       "source_key": "Sheet2:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-23_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-23",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b62167bac2e1203d5f3152d85d63f7b4a4c418d0825a5bc4b2dda30405073e6a",
@@ -13657,11 +13875,13 @@
       "row": 271,
       "title": "ADR 与港股本地股不能直接比一股价格：用可查的换算比例先做敞口核对",
       "source_key": "Sheet2:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "392b012b299307c46b2d91b3997278aedcbf7c5512a4289c32b219da735a5b2c",
@@ -13675,11 +13895,13 @@
       "row": 272,
       "title": "比较香港股票的每股价格与账户‘一手市值’，怎样避免沿用A股的固定手数？",
       "source_key": "Sheet2:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9f26ebad9e58239595ae00217e62ec5f90ef0409041ccce9bb49160654049fad",
@@ -13693,11 +13915,13 @@
       "row": 273,
       "title": "跨市场看波动，交易日数不同应该把5天还是5根K线并排？",
       "source_key": "Sheet2:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "998ecc514960973219f8b66fe3ccd022cde82e49e6782b154e8d88412126104b",
@@ -13711,11 +13935,13 @@
       "row": 274,
       "title": "跨市场存股票日线时，为什么不该用 region 代替完整市场标识？",
       "source_key": "Sheet2:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9be9ae7abf2381f5f914967168c61221870cf688b3d0314f73436b1525254f16",
@@ -13729,11 +13955,13 @@
       "row": 275,
       "title": "在美股数据 API 看估值时，为什么不能拿当前市值配三年前的历史收盘？",
       "source_key": "Sheet2:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "d467eec5aee9e5a7018e243653861cd874598d3586cd64402cc83d3330ed9f12",
@@ -13747,11 +13975,13 @@
       "row": 276,
       "title": "港美股合并周报要怎样展示半日市，而不是把它当刚更新了一半？",
       "source_key": "Sheet2:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f9112e8175aa49c4d186d65a69fd0d771efe5f7e9faec2528f431a4db1eafdf5",
@@ -13765,11 +13995,13 @@
       "row": 277,
       "title": "同一公司在美股代码变更了，为什么历史曲线不该自动把两个代码接起来？",
       "source_key": "Sheet2:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "971c6061ec1be2d3d9ed4ee7a88cdcf41e2a019a24a8d84733077adbdbc919ef",
@@ -13783,11 +14015,13 @@
       "row": 278,
       "title": "港股有行情，为什么我的港股通观察表还要标‘通道状态待确认’？",
       "source_key": "Sheet2:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "3037f347f58d6111fe8aa5183effb0da8cb0b72f919ece398d805a81c0a460a8",

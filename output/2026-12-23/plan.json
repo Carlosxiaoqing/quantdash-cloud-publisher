@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-23",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+        "tencent-cloud": "腾讯云:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+        "tencent-cloud": "腾讯云:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+        "tencent-cloud": "腾讯云:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
+        "tencent-cloud": "腾讯云:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
+        "tencent-cloud": "腾讯云:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
+        "tencent-cloud": "腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+        "tencent-cloud": "腾讯云:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
+        "tencent-cloud": "腾讯云:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-23_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+      "source_row": 263,
+      "source_sheet": "Sheet2",
+      "source_title": "抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-263",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 263
+    },
+    {
+      "article_id": "2026-12-23_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419",
+      "source_row": 250,
+      "source_sheet": "腾讯云",
+      "source_title": "ADR 与港股本地股不能直接比一股价格：用可查的换算比例先做敞口核对",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-250",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 250
+    },
+    {
+      "article_id": "2026-12-23_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+      "source_row": 263,
+      "source_sheet": "Sheet2",
+      "source_title": "抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-263",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 263
+    },
+    {
+      "article_id": "2026-12-23_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+      "source_row": 264,
+      "source_sheet": "Sheet2",
+      "source_title": "分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-264",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 264
+    },
+    {
+      "article_id": "2026-12-23_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da",
+      "source_row": 251,
+      "source_sheet": "腾讯云",
+      "source_title": "比较香港股票的每股价格与账户‘一手市值’，怎样避免沿用A股的固定手数？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-251",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 251
+    },
+    {
+      "article_id": "2026-12-23_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+      "source_row": 264,
+      "source_sheet": "Sheet2",
+      "source_title": "分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-264",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 264
+    },
+    {
+      "article_id": "2026-12-23_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+      "source_row": 265,
+      "source_sheet": "Sheet2",
+      "source_title": "用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-265",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 265
+    },
+    {
+      "article_id": "2026-12-23_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb",
+      "source_row": 252,
+      "source_sheet": "腾讯云",
+      "source_title": "跨市场看波动，交易日数不同应该把5天还是5根K线并排？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-252",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 252
+    },
+    {
+      "article_id": "2026-12-23_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+      "source_row": 265,
+      "source_sheet": "Sheet2",
+      "source_title": "用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-265",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 265
+    },
+    {
+      "article_id": "2026-12-23_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
+      "source_row": 266,
+      "source_sheet": "Sheet2",
+      "source_title": "港股或美股当前分时查询为什么先做当日验权，不直接承诺某一天历史分钟？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-266",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 266
+    },
+    {
+      "article_id": "2026-12-23_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8",
+      "source_row": 253,
+      "source_sheet": "腾讯云",
+      "source_title": "跨市场存股票日线时，为什么不该用 region 代替完整市场标识？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-253",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 253
+    },
+    {
+      "article_id": "2026-12-23_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
+      "source_row": 267,
+      "source_sheet": "Sheet2",
+      "source_title": "在分钟查询里用 count=100，为什么有时只能看见最后一段行情？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-267",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 267
+    },
+    {
+      "article_id": "2026-12-23_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790",
+      "source_row": 254,
+      "source_sheet": "腾讯云",
+      "source_title": "在美股数据 API 看估值时，为什么不能拿当前市值配三年前的历史收盘？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-254",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 254
+    },
+    {
+      "article_id": "2026-12-23_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
+      "source_row": 267,
+      "source_sheet": "Sheet2",
+      "source_title": "在分钟查询里用 count=100，为什么有时只能看见最后一段行情？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-267",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 267
+    },
+    {
+      "article_id": "2026-12-23_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
+      "source_row": 268,
+      "source_sheet": "Sheet2",
+      "source_title": "港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-268",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 268
+    },
+    {
+      "article_id": "2026-12-23_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
+      "source_row": 255,
+      "source_sheet": "腾讯云",
+      "source_title": "港美股合并周报要怎样展示半日市，而不是把它当刚更新了一半？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-255",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 255
+    },
+    {
+      "article_id": "2026-12-23_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
+      "source_row": 268,
+      "source_sheet": "Sheet2",
+      "source_title": "港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-268",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 268
+    },
+    {
+      "article_id": "2026-12-23_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+      "source_row": 269,
+      "source_sheet": "Sheet2",
+      "source_title": "把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-269",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 269
+    },
+    {
+      "article_id": "2026-12-23_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c",
+      "source_row": 256,
+      "source_sheet": "腾讯云",
+      "source_title": "同一公司在美股代码变更了，为什么历史曲线不该自动把两个代码接起来？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-256",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 256
+    },
+    {
+      "article_id": "2026-12-23_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+      "source_row": 269,
+      "source_sheet": "Sheet2",
+      "source_title": "把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-269",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 269
+    },
+    {
+      "article_id": "2026-12-23_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
+      "source_row": 270,
+      "source_sheet": "Sheet2",
+      "source_title": "美股盘前信号能不能和港股收盘报告合并？要先看报价来自哪一个时段",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-270",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 270
+    },
+    {
+      "article_id": "2026-12-23_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13",
+      "source_row": 257,
+      "source_sheet": "腾讯云",
+      "source_title": "港股有行情，为什么我的港股通观察表还要标‘通道状态待确认’？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-257",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 257
+    }
+  ]
+}

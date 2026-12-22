@@ -1,0 +1,472 @@
+{
+  "checked_at": "2026-12-23T05:21:31.801534+08:00",
+  "status": "passed",
+  "source_records": 16,
+  "articles": 22,
+  "source_reviews": [
+    {
+      "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+      "sheet": "Sheet2",
+      "row": 263,
+      "title": "抓到同一标的两个快照时间戳相同却报不同价，哪条可以自动覆盖？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "57c3e8ed0161229cd127fc80def3598e87938edd50d1e442f5bccf91a3b09a81",
+      "source_title_abstract_sha256": "213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+      "source_manifest_sha256": "2e236f307f7a158f0badc0dcb52b6e65d7a04c3100593dc5f245837953b36eea",
+      "article_ids": [
+        "2026-12-23_1300_A_csdn",
+        "2026-12-23_1300_A_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_A_csdn": [
+          "同事件键不同价格静默覆盖风险",
+          "Quotes.get原始列表、毫秒timestamp与本地观测序分层",
+          "同内容重复、同键冲突及迟来旧记录的完整合成例子",
+          "不推断线上根因、不把接收时间当行情事件时间",
+          "官方0.1.0 Quotes与Quote结构实际阅读"
+        ],
+        "2026-12-23_1300_A_zhihu": [
+          "同事件键不同价格静默覆盖风险",
+          "Quotes.get原始列表、毫秒timestamp与本地观测序分层",
+          "同内容重复、同键冲突及迟来旧记录的完整合成例子",
+          "不推断线上根因、不把接收时间当行情事件时间",
+          "官方0.1.0 Quotes与Quote结构实际阅读"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419",
+      "sheet": "腾讯云",
+      "row": 250,
+      "title": "ADR 与港股本地股不能直接比一股价格：用可查的换算比例先做敞口核对",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "392b012b299307c46b2d91b3997278aedcbf7c5512a4289c32b219da735a5b2c",
+      "source_title_abstract_sha256": "b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419",
+      "source_manifest_sha256": "8725a18ee7661d7c22596c96e4cf871aca83e0e1f2ddb3b4fd361a61f90bf419",
+      "article_ids": [
+        "2026-12-23_1300_A_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_A_tencent-cloud": [
+          "ADR单位与本地股单位差异",
+          "已核实外部配对再用get日线、明确P乘FX除份额比例",
+          "合成1:8与缺比例输入完整代码",
+          "外汇与关系外部输入、不支持转换权利或套利结论",
+          "get与返回日期实际源码"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+      "sheet": "Sheet2",
+      "row": 264,
+      "title": "分钟数据里同一交易日的成交额能直接加总吗？先验证这是单 bar 还是累计",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "7c6c1fc968f36e425efd8d556b790467acefc81263f1d0a6e112ceb80c031809",
+      "source_title_abstract_sha256": "49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+      "source_manifest_sha256": "9ed54d310e805bb50e197a4c142821bd62507ce736553dd28086edbb68cf8b89",
+      "article_ids": [
+        "2026-12-23_1300_B_csdn",
+        "2026-12-23_1300_B_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_B_csdn": [
+          "amount求和混淆单bar与累计的问题",
+          "raw分钟与日线候选、单位范围和累计基准门禁",
+          "10/20/30在两模式下60/30、缺bar与异单位完整例子",
+          "DF缺amount兜底0不当真实额、不按差比断言数据质量",
+          "get、紧凑结构及DF amount转换实际核查"
+        ],
+        "2026-12-23_1300_B_zhihu": [
+          "amount求和混淆单bar与累计的问题",
+          "raw分钟与日线候选、单位范围和累计基准门禁",
+          "10/20/30在两模式下60/30、缺bar与异单位完整例子",
+          "DF缺amount兜底0不当真实额、不按差比断言数据质量",
+          "get、紧凑结构及DF amount转换实际核查"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da",
+      "sheet": "腾讯云",
+      "row": 251,
+      "title": "比较香港股票的每股价格与账户‘一手市值’，怎样避免沿用A股的固定手数？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "9f26ebad9e58239595ae00217e62ec5f90ef0409041ccce9bb49160654049fad",
+      "source_title_abstract_sha256": "b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da",
+      "source_manifest_sha256": "efe76a80b96ad24d67b91f481da8dc80a5b2397e2564e1b8d731788bcaad973d",
+      "article_ids": [
+        "2026-12-23_1300_B_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_B_tencent-cloud": [
+          "跨市场默认手数造成预算误算",
+          "Quote价格时间与外部symbol/币种/生效日期合同",
+          "合成港股1000与A股100份、缺规则完整例子",
+          "不含费用不下单、region不推导币种或手数",
+          "Quotes.get及Quote结构源码核实"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+      "sheet": "Sheet2",
+      "row": 265,
+      "title": "用历史除权因子做记录导航：一笔价格跳变能不能自动标为拆股？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "482634031094e2dd18a87a5f4eedce54204aca65344f121739d72f4a2506d6b0",
+      "source_title_abstract_sha256": "c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+      "source_manifest_sha256": "70ec2a6490e4e220cf69e8091b6c5f947eab4f5300e87e5f6a048560797457b7",
+      "article_ids": [
+        "2026-12-23_1300_C_csdn",
+        "2026-12-23_1300_C_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_C_csdn": [
+          "价格跳变误标拆股的风险",
+          "ex_factors返回因子与不复权日价分开、按日期关联",
+          "两次合成跳变仅一次因子及因子不可用三类完整例子",
+          "近邻关联非因果、因子不推导行为金额或持仓收益",
+          "Klines.ex_factors/_factors_to_dataframe及ExFactorEntry实际核实"
+        ],
+        "2026-12-23_1300_C_zhihu": [
+          "价格跳变误标拆股的风险",
+          "ex_factors返回因子与不复权日价分开、按日期关联",
+          "两次合成跳变仅一次因子及因子不可用三类完整例子",
+          "近邻关联非因果、因子不推导行为金额或持仓收益",
+          "Klines.ex_factors/_factors_to_dataframe及ExFactorEntry实际核实"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb",
+      "sheet": "腾讯云",
+      "row": 252,
+      "title": "跨市场看波动，交易日数不同应该把5天还是5根K线并排？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "998ecc514960973219f8b66fe3ccd022cde82e49e6782b154e8d88412126104b",
+      "source_title_abstract_sha256": "d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb",
+      "source_manifest_sha256": "83d18470eaf5e047bdff49b668c28b171223f4d4cdb1bc73e2ade67bfbfcf068",
+      "article_ids": [
+        "2026-12-23_1300_C_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_C_tencent-cloud": [
+          "count5被误当同一周的问题",
+          "batch两种窗口、实际返回映射与逐股日期检查",
+          "合成4/5条及固定5条不同首日完整例子",
+          "不填缺数、不推断日历、不作波动收益保证",
+          "batch及市场日期转换源码核实"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
+      "sheet": "Sheet2",
+      "row": 266,
+      "title": "港股或美股当前分时查询为什么先做当日验权，不直接承诺某一天历史分钟？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "b01495bba6398bdb88ddae8840c55a1fbf6968342b08972d8ebc7debbf7ad3f8",
+      "source_title_abstract_sha256": "538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
+      "source_manifest_sha256": "74ee72939295f0b069b29040a6b72cdc7a550957a2ade60d2a9664bd91009644",
+      "article_ids": [
+        "2026-12-23_1300_D_csdn"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_D_csdn": [
+          "当日分时被误当历史回放的风险",
+          "intraday实际签名、权限错误与按市场时区核日期",
+          "HK日期匹配、US403及港股旧日期拒绝三组合成代码",
+          "无当前账户港美覆盖保证、无历史分钟或延迟承诺",
+          "intraday和utils市场时区源码核实"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8",
+      "sheet": "腾讯云",
+      "row": 253,
+      "title": "跨市场存股票日线时，为什么不该用 region 代替完整市场标识？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "9be9ae7abf2381f5f914967168c61221870cf688b3d0314f73436b1525254f16",
+      "source_title_abstract_sha256": "796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8",
+      "source_manifest_sha256": "c41e9e378de282830d06b2cf74ff69394ab73f7d357765fc7eb630b9e4edb30a",
+      "article_ids": [
+        "2026-12-23_1300_D_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1300_D_tencent-cloud": [
+          "region作身份导致同裸码与类型覆盖",
+          "instruments元数据与batch价格按symbol关联、口径键",
+          "同裸码同区域不同市场及缺type的完整合成例子",
+          "具体exchange枚举不假定、历史稳定身份和交易规则不推导",
+          "Instrument及get/batch实际源码"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
+      "sheet": "Sheet2",
+      "row": 267,
+      "title": "在分钟查询里用 count=100，为什么有时只能看见最后一段行情？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "b7ac3e9116eee314a48a0ed1a9bf9bdd9d6d0da18b521a3e5bee07be9e306643",
+      "source_title_abstract_sha256": "6ef61b927048d0ef416dbd1baeff810aa1d0e828c94d1a12d46436aaeb5dfc54",
+      "source_manifest_sha256": "aec620866c4e30542d331250070c4f43818caaa388864dc0d26742768e0c7839",
+      "article_ids": [
+        "2026-12-23_1500_A_csdn",
+        "2026-12-23_1500_A_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_A_csdn": [
+          "有限count输出被误当全日的问题",
+          "get显式范围与100候选、intraday未传count不注入100的事实修正",
+          "120取尾100、80条和空窗口完整合成覆盖例子",
+          "达到上限仅可能截断、不足不证明完整、非交易日历",
+          "get/intraday参数转发及说明实际核查"
+        ],
+        "2026-12-23_1500_A_zhihu": [
+          "有限count输出被误当全日的问题",
+          "get显式范围与100候选、intraday未传count不注入100的事实修正",
+          "120取尾100、80条和空窗口完整合成覆盖例子",
+          "达到上限仅可能截断、不足不证明完整、非交易日历",
+          "get/intraday参数转发及说明实际核查"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790",
+      "sheet": "腾讯云",
+      "row": 254,
+      "title": "在美股数据 API 看估值时，为什么不能拿当前市值配三年前的历史收盘？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "d467eec5aee9e5a7018e243653861cd874598d3586cd64402cc83d3330ed9f12",
+      "source_title_abstract_sha256": "91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790",
+      "source_manifest_sha256": "7b8b68d27b46be89588ba50aef408fc90e8ca56a8a8a232a9da92a00ef7483ba",
+      "article_ids": [
+        "2026-12-23_1500_A_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_A_tencent-cloud": [
+          "当前股本拼接历史价格的时点错误",
+          "get不复权历史价格与外部股本有效/获知双时间合同",
+          "虚构两期价格份数及缺历史资料完整例子",
+          "不倒灌当前字段、不推导拆股或完整估值能力",
+          "get及InstrumentExt字段实际源码"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
+      "sheet": "Sheet2",
+      "row": 268,
+      "title": "港股几块钱，美股几百美元：跨市场筛股票价格之前先定义你在比较什么",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "22022fe9288a322cee2926cc334c937e68e0b7d85cb5a6df11875869b5e57a78",
+      "source_title_abstract_sha256": "998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
+      "source_manifest_sha256": "fa6d3efd8e8eeb408d775726661630b56fa11dfa74d30761fb20ef33bea45144",
+      "article_ids": [
+        "2026-12-23_1500_B_csdn",
+        "2026-12-23_1500_B_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_B_csdn": [
+          "不同币种原价共用阈值造成错误筛选",
+          "Quote价格时间与外部币种/份数/带方向时点汇率合同",
+          "HKD/USD合成预算及缺汇率、反方向拒绝完整例子",
+          "不推导汇率或手数、不按预算声称便宜或可下单",
+          "Quotes.get及Quote字段实际核实"
+        ],
+        "2026-12-23_1500_B_zhihu": [
+          "不同币种原价共用阈值造成错误筛选",
+          "Quote价格时间与外部币种/份数/带方向时点汇率合同",
+          "HKD/USD合成预算及缺汇率、反方向拒绝完整例子",
+          "不推导汇率或手数、不按预算声称便宜或可下单",
+          "Quotes.get及Quote字段实际核实"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
+      "sheet": "腾讯云",
+      "row": 255,
+      "title": "港美股合并周报要怎样展示半日市，而不是把它当刚更新了一半？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "f9112e8175aa49c4d186d65a69fd0d771efe5f7e9faec2528f431a4db1eafdf5",
+      "source_title_abstract_sha256": "85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
+      "source_manifest_sha256": "b8a93811ac012e258561b8e7e5036a8a4eddbbfac0775a69053576e2d7b21628",
+      "article_ids": [
+        "2026-12-23_1500_B_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_B_tencent-cloud": [
+          "低量被误判半日或未更新的问题",
+          "日线价格日期与外部market/day会话合同",
+          "正常、半日、资料缺失三组完整合成代码",
+          "不由量推会话、不由半日证完整、不依赖港美历史分钟",
+          "get及CompactKlineData结构核实"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+      "sheet": "Sheet2",
+      "row": 269,
+      "title": "把美股周线归到北京时间还是纽约时间？跨年数据别自动重复归档",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "d02b8957a256ebd01836012bf9c2b8fda035d59507fce0a8d2c05ce1cd1b251d",
+      "source_title_abstract_sha256": "cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+      "source_manifest_sha256": "7b338ad3f1183726ce6f7012be73dd27c7a1d6ed450ae8f3568c09e8476c3239",
+      "article_ids": [
+        "2026-12-23_1500_C_csdn",
+        "2026-12-23_1500_C_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_C_csdn": [
+          "跨时区跨年周线错误归档与重复风险",
+          "get 1w/1d与市场日期、外部周界和最后交易日核对",
+          "纽约12月31/北京1月1及合成提前周尾完整例子",
+          "不把API标签当收盘、不假定周尾/日历/完整覆盖",
+          "Period1w、日期转换和utils时区实际阅读"
+        ],
+        "2026-12-23_1500_C_zhihu": [
+          "跨时区跨年周线错误归档与重复风险",
+          "get 1w/1d与市场日期、外部周界和最后交易日核对",
+          "纽约12月31/北京1月1及合成提前周尾完整例子",
+          "不把API标签当收盘、不假定周尾/日历/完整覆盖",
+          "Period1w、日期转换和utils时区实际阅读"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c",
+      "sheet": "腾讯云",
+      "row": 256,
+      "title": "同一公司在美股代码变更了，为什么历史曲线不该自动把两个代码接起来？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "971c6061ec1be2d3d9ed4ee7a88cdcf41e2a019a24a8d84733077adbdbc919ef",
+      "source_title_abstract_sha256": "4a315d196594212c43c28fd367f4a3678ca9aa3148de9bafea49f59af8c61b3c",
+      "source_manifest_sha256": "78bd03a3aeb194d6517d0c289fe9f79db3183236dc0a3b0f01cc2ede32f34b28",
+      "article_ids": [
+        "2026-12-23_1500_C_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_C_tencent-cloud": [
+          "代码变更与重用导致历史误拼的问题",
+          "当前元数据/各码日线与外部身份、生效边界分层",
+          "虚构旧新码、重用主体、无证与有证关联完整代码",
+          "关联非价格连续、不补间隙、不保证旧码退市覆盖",
+          "Instruments.get与日线源码核实"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
+      "sheet": "Sheet2",
+      "row": 270,
+      "title": "美股盘前信号能不能和港股收盘报告合并？要先看报价来自哪一个时段",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "b62167bac2e1203d5f3152d85d63f7b4a4c418d0825a5bc4b2dda30405073e6a",
+      "source_title_abstract_sha256": "e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
+      "source_manifest_sha256": "47739cd180a7fcf6aa20b227de893fa5f26d321b61dd8942b3e3ccf4569b3b3d",
+      "article_ids": [
+        "2026-12-23_1500_D_csdn"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_D_csdn": [
+          "亚洲报告误把旧美股快照当盘前的问题",
+          "Quote毫秒timestamp、市场时区、报告年龄与外部时段分层",
+          "AAPL与HK合成前夜/当日时间两组完整例子",
+          "不从region或时间窗推成交类型、无延迟或盘前覆盖保证",
+          "Quotes.get/Quote与utils时区实际源码"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13",
+      "sheet": "腾讯云",
+      "row": 257,
+      "title": "港股有行情，为什么我的港股通观察表还要标‘通道状态待确认’？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "3037f347f58d6111fe8aa5183effb0da8cb0b72f919ece398d805a81c0a460a8",
+      "source_title_abstract_sha256": "7351e11b3cd4c7cc341277d3d888c88ebf5a9282b276ffe2f686f99fd23f6b13",
+      "source_manifest_sha256": "85a9ca1ffdc1d5438bc4b3cb9cc2816bd2ee1a7f8b9e62c4f77e17573702cd2d",
+      "article_ids": [
+        "2026-12-23_1500_D_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-23_1500_D_tencent-cloud": [
+          "行情成功被误当通道可交易的问题",
+          "quotes只观察市场与外部交易/交收日历分层",
+          "有行情缺日历、有日历但403两种无真实价格夹具",
+          "不推标的账户下单资格、公开日历正文未取得",
+          "Quotes.get/Quote字段及访问失败记录"
+        ]
+      }
+    }
+  ]
+}

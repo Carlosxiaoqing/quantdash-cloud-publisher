@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+  "wheel_sha256": "31f3e5a03e09056adc79c0d7f59832f3570d59efe3fd8904672d566b70d2c0a5",
+  "files": {
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/_exceptions.py": "b34bf6797c73561c47549cfd5ea7991efb0cf531ab94863ff1729e80e4e1a89d",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/models.py": "a0b140ff37cd0a971f3898cbca190c7a53eba4cb22f8e22d002e5973955b880b",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/client.py": "83973195c6cf3b8d1cae7611c712cc110d7a4c3063407aa4d8593fab61e1d8ca",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/utils.py": "74e2685b0e10a00837b9f71c87726d45f166cd307086b168d2d2365825065453",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/_batch.py": "042f136fab974083848cbd2b9164b2ec74ed9a635c90cf2b39c738cb200e3316",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/_base_client.py": "e37124ee01ab41b94048c281cbd8d55de2ec1cb1bb3b52d211541be0fffa5293",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/klines.py": "2730a9bfdecfe2e82a5e041f6fe2b299d074214a671849dd3df4c617602c71c8",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/instruments.py": "11033f09f93da6058df201bbc34b401613a52d1404d48de2cf3c9560b1b438e9",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/depth.py": "d368b4ac24ab65b262a43d17bd4983105668ea41eac229f26bab8df80fe830eb",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/quotes.py": "c82da05f146f5b3d884511753112b28d41d6677a2b7aeb3623bede9c08d30316"
+  },
+  "reviewed_today": [
+    "resources/quotes.py:get",
+    "resources/instruments.py:get",
+    "resources/klines.py:get,batch,intraday,ex_factors,_klines_to_dataframe,_factors_to_dataframe",
+    "models.py:Quote,Instrument,ExFactorEntry,Period,AdjustType",
+    "utils.py:market_timezones"
+  ],
+  "review_date": "2026-12-23"
+}
