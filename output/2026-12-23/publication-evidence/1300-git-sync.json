@@ -1,0 +1,23 @@
+{
+  "status": "pushed_and_verified",
+  "publication_commit": "8a6623bc199b746b79d4a7fbb64b22b44f1777e5",
+  "remote_observed_commit": "8a6623bc199b746b79d4a7fbb64b22b44f1777e5",
+  "verified_at": "2026-12-23T05:21:48.980402+00:00",
+  "target_branch": "main",
+  "normal_push": true,
+  "force_push": false,
+  "counts": {
+    "failed": 2,
+    "published": 5,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "repository_tests_passed": 143,
+  "signed_articles_unchanged": true,
+  "summary_fix_scope": "cloud checkpoint for new unsigned drafts only",
+  "server_adapter_modified": false,
+  "repeat_submissions": 0,
+  "paused_platform_actions": 0,
+  "production_enabled": false,
+  "note": "记录成果提交推送后的独立核对；同步记录另作普通提交后再核对最终HEAD。"
+}
