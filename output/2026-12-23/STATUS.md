@@ -1,21 +1,15 @@
-# 2026-12-23当前状态：完整22篇已归档
+# 2026-12-23当前状态：13:00已执行并回查
 
-2026-12-23完整22/22篇已生成归档。16个未使用且跨表标题唯一来源：Sheet2 263–270、腾讯云250–257，全部为标题＋文章思路，按真实客户端合同和明确本地示例写完整稿，不虚构参考全文或全文哈希。两轮各A/B/C/D=3/3/3/2，CSDN8、腾讯云8、知乎6，JSON/Markdown与原账号矩阵保持。
+本轮未完成项：A组CSDN摘要28字符、C组知乎27字符，均低于服务器既有30字符门槛，在prepare-draft拒绝，未建平台草稿或提交；需明确修订再验收，不能自动改原稿或重投。B/C/D组CSDN已有提交标记，但公开页HTTP521，状态保留未知，仅查询。知乎A继续暂停。云端新稿检查和提示词已补齐摘要门槛，143项测试通过，现有22篇签名稿不变，详见SUMMARY-CONTRACT-INCIDENT.md。
 
-合稿 [articles.md](articles.md)，逐篇来源/内容指纹见quality-review.json及source-coverage-review.json，整体完成和验收见generation-completion.json、generation-validation.json。
+午间真实状态：{"failed": 2, "published": 5, "account_paused": 1, "unknown": 3}；预检通过8，原生最终按钮标记8。逐篇ID/平台/账号/哈希/状态/链接/真实错误看PUBLICATION-RESULT-1300.md、publication-result-1300.json和final-receipts。原生/本地预检提交收据与只读查询另存，stored_receipt没有当作公开证据。已处理、失败、未知只查询不重投；审核驳回不重投。
 
-本任务仅生成归档，平台草稿、平台预检、最终提交、SSH均0。知乎A两篇只归档继续暂停，须用户确认恢复，不按12天自动恢复；掘金全部和知乎D禁用。production_enabled=false，原05:00/13:00/15:00任务、精确授权和暂停配置未改。
+15:00尚未处理：使用当天另一组独立11篇，知乎A继续暂停，实际最多10账号。不能补发本轮未决稿或借暂停恢复凑数。全部掘金/知乎D禁用，production_enabled=false与原日程及精确授权未改。
 
-full-source-r1/passed，逐篇title-abstract-r1绑定实际标题/思路与技术范围manifest，不填假source_body_sha256。44段Python AST、66组显式FAQ、141项仓库测试与render通过。文章代码和人工断言均未执行，没有虚构市场覆盖、行情实测、费用、权限或收益。
+22篇完整稿、来源/内容/质量验收哈希不变；生成时平台动作0是早晨归档时点，不能覆盖当前发布结果。44段Python静态检查、66组FAQ与141项测试属于生成检查，本轮补齐新稿摘要检查后最新143项仓库测试也通过，文章代码未联网或回测实测。原Excel、历史最终收据和配置在本轮前后字节不变。
 
-真实源码阅读、输入思路修正及未核实边界在technical-evidence/API-REVIEW.md。SDK文档/OpenAPI/指定HKEX日历页CONNECT403已保存，外部汇率、手数、身份、会话和通道资料不由股票字段推导。各文章保留独立长段讲解与FAQ。
+严格公钥/HostKeyAlias的Tailscale CONNECT验收成功，平台锁空闲后依次操作；腾讯云已部署新版Markdown模块前后哈希相同，本次未修改或部署适配器。密钥隐藏，无DOT、旧生成器、付费模型API或新日程。
 
-每篇SDK快速入门一次，22个量研台链接由检查点自动添加，独立报告checked_at=2026-12-22T01:33:10.110766+00:00，在36小时内，不是本任务站点实测。Skill核验时间2026-12-22T21:20:48.044282+00:00，12项SkillHub未确认，本批0条Skill体验链接，未手工补链。
+台账继续更新已用状态，当前可选记录腾讯云148、Sheet2 154，跨表唯一289题。本轮快进到0ebbba4，恢复今晨8430e9e归档原稿；上游本次仅更新量研台健康报告，本轮未回写任何已签名正文、来源或验收哈希；已生成/失败/未知仍已用。生成详情GENERATION-RESULT.md；下午任务先恢复本文件、真实收据及原22篇，不能用旧生成阶段0提交说明覆盖实际进度。
 
-16个来源和22篇已标已生成、未提交。原Excel逐字节不变，data/SOURCE-USAGE.md及CSV/JSON已同步，带标记副本[source_usage_marked.xlsx](source_usage_marked.xlsx)。当前可选物理记录腾讯云148、Sheet2 154，共302，跨表唯一289题。预留、生成、失败、未知、暂停未发及同名重复均已用禁选。
-
-565个保护文件哈希不变，含原Excel、配置、昨天全部成果和历史最终收据。云实例运行，源版本与最新发布版本一致，环境ID和版本见generation-environment.json。无DOT、旧生成器/run-cycle、模型CLI、付费模型API或日程变更。
-
-生成无剩余缺篇，今天尚未发布。13:00/15:00各恢复对应11个原ID/来源/哈希，知乎A暂停，每轮最多10实际账号，不凑数转投。先核两端持久收据，已处理、creating_draft/committing、失败或未知只查询，审核驳回不重投；已验收稿件修改须显式修订再验收。
-
-昨天2026-12-22为12公开、8未知、2暂停，8未知均CSDN，两轮各4，已有最终标记及原HTTP521记录。本任务未重查或重投昨天文章，历史原字节保留；不能把历史结果当今天已发布。无SSH或服务器部署，后续沿用既有新版Markdown适配器。Git正常提交和main推送核对另存git-sync.json，失败保留本地，不force push。
+本轮另存8份原生JSON收据和8份bridge-state精确副本，位于 native-receipts/1300，SHA-256与服务器原字节一致；清单 publication-evidence/1300-native-receipt-manifest.json。历史原收据、报告与副本、完整稿件及验收哈希均保持不变。

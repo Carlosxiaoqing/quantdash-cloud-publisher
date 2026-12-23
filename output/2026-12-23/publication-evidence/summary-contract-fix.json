@@ -1,0 +1,12 @@
+{
+  "scope": "new unsigned manuscript checkpoint and prompts only",
+  "server_requirement": "summary.strip() at least30 characters",
+  "current_signed_articles_modified": false,
+  "server_adapter_modified": false,
+  "new_tests": [
+    "unsigned29-character summary rejected before links or artifacts",
+    "archived short summary verified without any rewrite"
+  ],
+  "repository_tests_passed": 143,
+  "current_failures_not_retried": true
+}

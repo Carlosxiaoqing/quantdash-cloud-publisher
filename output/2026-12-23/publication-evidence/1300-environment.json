@@ -1,0 +1,14 @@
+{
+  "environment_id": "ccarenv_b64_Y2NhcmVudl9iOWE2MWI5ZjI4NzQ4MTkxYmNiMGZiZDU5MWJhMzUxMw",
+  "observed_phase": "running",
+  "source_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "latest_published_config_version_id": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+  "failure": null,
+  "versions_match": true,
+  "selected_environment_id": "b9a61b9f28748191bcb0fbd591ba3513",
+  "checked_at": "2026-12-23T05:05:19.861Z",
+  "normalized_environment_id": "b9a61b9f28748191bcb0fbd591ba3513",
+  "identifier_alias_match": true,
+  "identifier_normalization_note": "显示ID为省略padding的base64形式；首次本地解码因padding报错，补标准padding后核对同一底层ID，不改变环境配置。",
+  "identifier_normalization_initial_error": "binascii.Error: Incorrect padding"
+}

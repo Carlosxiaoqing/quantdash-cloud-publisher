@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-23_1300_C_csdn",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "历史因子只做价格跳变导航：有记录也不自动命名拆股",
+  "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+  "source_row": 265,
+  "source_sheet": "Sheet2",
+  "content_sha256": "e76ee698b25efa3833f919a394752f8d52f0dccfc3cfa145bc152f7751a4d3a6",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+  "edit_url": "https://editor.csdn.net/md?articleId=172941896",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-23T05:17:45.549988+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/remote-drafts/csdn-20261223050758-81f27399.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172941896",
+      "edit_url": "https://editor.csdn.net/md?articleId=172941896",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+      "final_button_clicked": true,
+      "sha256": "db25f629755113c910653494f3a30708b174ec2178958498f193fc5f82318539",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/pending/csdn-20261223050758-81f27399.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1300_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172941896",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/remote-drafts/csdn-20261223050758-81f27399.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-23T05:14:09.954935+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1300_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-23T05:17:45.549988+00:00",
+    "remote_id": "172941896",
+    "edit_url": "https://editor.csdn.net/md?articleId=172941896",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172941896",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/remote-drafts/csdn-20261223050758-81f27399.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-23_1300_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+      "checked_at": "2026-12-23T05:19:41.543972+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "scope": "read-only audit of existing22; no platform action for 15:00",
+  "issues": [
+    {
+      "article_id": "2026-12-23_1300_A_csdn",
+      "account_id": "csdn_a",
+      "slot": "13:00",
+      "summary_chars": 28,
+      "server_requirement": "summary must contain at least 30 characters",
+      "content_sha256": "82ca5044350cff7bfb213b7aed696fc8ab588b405496cdee371e846ad086e2bb",
+      "action": "no content change; server failure only when observed; do not retry or publish without explicit revision"
+    },
+    {
+      "article_id": "2026-12-23_1300_A_zhihu",
+      "account_id": "zhihu_a",
+      "slot": "13:00",
+      "summary_chars": 28,
+      "server_requirement": "summary must contain at least 30 characters",
+      "content_sha256": "e556eaef2bbfda8f7008d4ae9d0bdc0d1bc8d9cdc21b1229f66abe1e3a5302f0",
+      "action": "no content change; server failure only when observed; do not retry or publish without explicit revision"
+    },
+    {
+      "article_id": "2026-12-23_1300_C_zhihu",
+      "account_id": "zhihu_c",
+      "slot": "13:00",
+      "summary_chars": 27,
+      "server_requirement": "summary must contain at least 30 characters",
+      "content_sha256": "4350c95e765d6b600f603650ba1841011c3932b50a4f0ab680e7270fb338b58b",
+      "action": "no content change; server failure only when observed; do not retry or publish without explicit revision"
+    }
+  ],
+  "approved_articles_unchanged": true,
+  "requirement_evidence": "1300-preflight-error-readonly.json"
+}

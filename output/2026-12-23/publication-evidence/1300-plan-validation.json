@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-23",
+  "slot": "13:00",
+  "status": "passed",
+  "articles": 22,
+  "source_records": 16,
+  "group_counts_per_slot": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "source_and_content_review_verified": true,
+  "paused_ids": [
+    "2026-12-23_1300_A_zhihu"
+  ],
+  "scope_ids": [
+    "2026-12-23_1300_A_csdn",
+    "2026-12-23_1300_A_tencent-cloud",
+    "2026-12-23_1300_A_zhihu",
+    "2026-12-23_1300_B_csdn",
+    "2026-12-23_1300_B_tencent-cloud",
+    "2026-12-23_1300_B_zhihu",
+    "2026-12-23_1300_C_csdn",
+    "2026-12-23_1300_C_tencent-cloud",
+    "2026-12-23_1300_C_zhihu",
+    "2026-12-23_1300_D_csdn",
+    "2026-12-23_1300_D_tencent-cloud"
+  ],
+  "other_slot_excluded": true,
+  "production_enabled": false
+}

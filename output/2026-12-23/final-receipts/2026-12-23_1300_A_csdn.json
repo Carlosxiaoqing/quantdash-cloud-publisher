@@ -1,0 +1,43 @@
+{
+  "article_id": "2026-12-23_1300_A_csdn",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "行情快照同一时间戳出现不同价格：保留版本，不自动覆盖",
+  "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+  "source_row": 263,
+  "source_sheet": "Sheet2",
+  "content_sha256": "82ca5044350cff7bfb213b7aed696fc8ab588b405496cdee371e846ad086e2bb",
+  "status": "failed",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "submission_result_unknown": false,
+  "verification": "server_prepare_validation",
+  "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 服务器prepare-draft摘要长度校验拒绝，未创建平台草稿或执行最终提交。 prepare-draft.stderr: Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 30 characters\"}]",
+  "checked_at": "2026-12-23T05:16:29.200829+00:00",
+  "bridge_phase": "not_started",
+  "native_receipts": [],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1300_A_csdn",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 127, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_a/prepare-draft.stderr\n",
+    "checked_at": "2026-12-23T05:05:29.897152+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "not_started",
+    "status": "unknown",
+    "checked_at": "2026-12-23T05:16:29.200829+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate"
+  },
+  "server_errors": {
+    "prepare-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Article validation failed: [{\\\"field\\\": \\\"summary\\\", \\\"code\\\": \\\"too_short\\\", \\\"message\\\": \\\"summary must contain at least 30 characters\\\"}]\"\n}\n"
+  }
+}

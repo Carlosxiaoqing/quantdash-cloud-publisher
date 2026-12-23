@@ -1,5 +1,13 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新发布：2026-12-23 13:00已执行并回查
+
+本轮未完成项：A组CSDN摘要28字符、C组知乎27字符，均低于服务器既有30字符门槛，在prepare-draft拒绝，未建平台草稿或提交；需明确修订再验收，不能自动改原稿或重投。B/C/D组CSDN已有提交标记，但公开页HTTP521，状态保留未知，仅查询。知乎A继续暂停。云端新稿检查和提示词已补齐摘要门槛，143项测试通过，现有22篇签名稿不变，详见SUMMARY-CONTRACT-INCIDENT.md。
+
+午间真实状态{"failed": 2, "published": 5, "account_paused": 1, "unknown": 3}，原生最终按钮标记8篇；逐篇ID/账号/哈希/状态/链接和错误见当天STATUS、PUBLICATION-RESULT-1300.md、publication-result-1300.json与final-receipts。15:00尚未处理，恢复另一组原稿，知乎A持续暂停、最多10账号；本轮失败未知不重投，不转投凑数。production_enabled=false，原日程/授权/暂停不变；完整22篇和验收、原Excel、历史最终收据及服务器新版Markdown适配器哈希未改。
+
+main已快进到0ebbba4后新增本轮收据；今天22篇是今晨已验收归档版本，上游仅更新量研台健康报告，本轮未回写任何已签名稿件。当前可选记录腾讯云148、Sheet2 154，跨表唯一289题。下文“平台动作0/尚未发布”为生成归档时点，由本节及本轮实际收据覆盖。新会话不能重新发布已处理ID，只读查询已有或未知提交。
+
 ## 最新生成：2026-12-23完整22篇已归档
 
 今日22/22篇、16个新来源（Sheet2 263–270、腾讯云250–257）全部标题＋思路，按真实SDK合同与明确本地示例完成，原输出结构及两轮3/3/3/2不变。44段Python AST、66组FAQ、141项测试与render通过，合稿output/2026-12-23/articles.md，实际来源/内容指纹、覆盖、取舍及未运行项见GENERATION-RESULT、quality-review、source-coverage-review和technical-evidence。

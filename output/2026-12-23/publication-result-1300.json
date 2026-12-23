@@ -1,0 +1,814 @@
+{
+  "date": "2026-12-23",
+  "logical_slot": "13:00",
+  "actual_execution": "scheduled_daily_1300",
+  "started_at": "2026-12-23T05:04:42.044033+00:00",
+  "checked_at": "2026-12-23T05:19:58.740783+00:00",
+  "planned_articles": 11,
+  "eligible_articles": 10,
+  "preflight_passed": 8,
+  "native_final_button_clicked": 8,
+  "counts": {
+    "failed": 2,
+    "published": 5,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "production_enabled": false,
+  "records": [
+    {
+      "article_id": "2026-12-23_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "title": "行情快照同一时间戳出现不同价格：保留版本，不自动覆盖",
+      "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+      "source_row": 263,
+      "source_sheet": "Sheet2",
+      "content_sha256": "82ca5044350cff7bfb213b7aed696fc8ab588b405496cdee371e846ad086e2bb",
+      "status": "failed",
+      "public_url": "",
+      "edit_url": "",
+      "final_button_clicked": false,
+      "final_submission_attempted": false,
+      "commit_stage_entered": false,
+      "submission_result_unknown": false,
+      "verification": "server_prepare_validation",
+      "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 服务器prepare-draft摘要长度校验拒绝，未创建平台草稿或执行最终提交。 prepare-draft.stderr: Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 30 characters\"}]",
+      "checked_at": "2026-12-23T05:16:29.200829+00:00",
+      "bridge_phase": "not_started",
+      "native_receipts": [],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_A_csdn",
+        "status": "failed_or_unknown",
+        "exit_code": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 127, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_a/prepare-draft.stderr\n",
+        "checked_at": "2026-12-23T05:05:29.897152+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_A_csdn",
+        "account_id": "csdn_a",
+        "platform": "csdn",
+        "phase": "not_started",
+        "status": "unknown",
+        "checked_at": "2026-12-23T05:16:29.200829+00:00",
+        "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate"
+      },
+      "server_errors": {
+        "prepare-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Article validation failed: [{\\\"field\\\": \\\"summary\\\", \\\"code\\\": \\\"too_short\\\", \\\"message\\\": \\\"summary must contain at least 30 characters\\\"}]\"\n}\n"
+      }
+    },
+    {
+      "article_id": "2026-12-23_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "title": "ADR与港股每股价格比较：先核份额比例、币种和资料时点",
+      "source_key": "腾讯云:writing-idea:b2effae88e40f7858e9d86c04cf57fd757e660c5fd27ede8b97b53c8e3236419",
+      "source_row": 250,
+      "source_sheet": "腾讯云",
+      "content_sha256": "8aeffad5f767708b5b2c50917e9ae9a5d665fbe2b3c989a8b884bbac7e37a339",
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2818839",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368040",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": false,
+      "verification": "live_adapter_check",
+      "detail": "",
+      "checked_at": "2026-12-23T05:16:34.191012+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261223050534-023017cd.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "368040",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368040",
+          "public_url": "https://cloud.tencent.com/developer/article/2818839",
+          "final_button_clicked": true,
+          "sha256": "bb1003550e38222a1d3d75f7191f8582165482303931f12829943ff9c2c6894f",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_a/artifacts/pending/tencent-cloud-20261223050534-023017cd.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_A_tencent-cloud",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "2818839",
+          "public_url": "https://cloud.tencent.com/developer/article/2818839",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261223050534-023017cd.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_a",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:11:30.718369+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_A_tencent-cloud",
+        "account_id": "tencent_a",
+        "platform": "tencent-cloud",
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-23T05:16:34.191012+00:00",
+        "remote_id": "368040",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368040",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2818839",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "368040",
+          "public_url": "https://cloud.tencent.com/developer/article/2818839",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261223050534-023017cd.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://cloud.tencent.com/developer/article/2818839",
+          "remote_id": "2818839",
+          "verification": "live_adapter_check"
+        }
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "title": "两次快照时间一样、价格不一样，应该相信哪一次？",
+      "source_key": "Sheet2:writing-idea:213c691b7aa0a5e6700d8eb498e2d9aa373fd2fc3bfc4804b621b13ecbc41b6b",
+      "source_row": 263,
+      "source_sheet": "Sheet2",
+      "content_sha256": "e556eaef2bbfda8f7008d4ae9d0bdc0d1bc8d9cdc21b1229f66abe1e3a5302f0",
+      "status": "account_paused",
+      "public_url": "",
+      "edit_url": "",
+      "final_button_clicked": false,
+      "final_submission_attempted": false,
+      "commit_stage_entered": false,
+      "submission_result_unknown": false,
+      "verification": "policy_skip_no_platform_action",
+      "detail": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+      "checked_at": "2026-12-23T05:19:58.564199+00:00",
+      "bridge_phase": "not_started",
+      "native_receipts": [],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_A_zhihu",
+        "status": "account_paused",
+        "detail": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。",
+        "checked_at": "2026-12-23T05:06:09.582302+00:00",
+        "platform_action": false
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_A_zhihu",
+        "account_id": "zhihu_a",
+        "platform": "zhihu",
+        "status": "account_paused",
+        "final_button_clicked": false,
+        "verification": "account_pause_policy",
+        "detail": "用户于2026-12-08确认zhihu_a因广告营销被禁言，截图显示12天后恢复；立即暂停该账号创建平台草稿和最终提交。"
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "title": "分钟成交额能直接求和吗？先固定逐bar或累计合同",
+      "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+      "source_row": 264,
+      "source_sheet": "Sheet2",
+      "content_sha256": "110775001febe8612d3aafa2d1ebfb4b5ccbcd89b1fbbfe56ee287162b0c99cf",
+      "status": "unknown",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+      "edit_url": "https://editor.csdn.net/md?articleId=172941865",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": true,
+      "verification": "live_not_confirmed",
+      "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+      "checked_at": "2026-12-23T05:16:45.356276+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/remote-drafts/csdn-20261223050612-57e16456.json",
+          "platform": "csdn",
+          "status": "published",
+          "remote_id": "172941865",
+          "edit_url": "https://editor.csdn.net/md?articleId=172941865",
+          "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+          "final_button_clicked": true,
+          "sha256": "9ce95b920e1a1fb473a336353a5ace15b990e6a2ccdabb76aa37d4018312b1c2",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/pending/csdn-20261223050612-57e16456.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_B_csdn",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "172941865",
+          "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/remote-drafts/csdn-20261223050612-57e16456.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:12:16.396735+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_B_csdn",
+        "account_id": "csdn_b",
+        "platform": "csdn",
+        "phase": "published",
+        "status": "unknown",
+        "checked_at": "2026-12-23T05:16:45.356276+00:00",
+        "remote_id": "172941865",
+        "edit_url": "https://editor.csdn.net/md?articleId=172941865",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "172941865",
+          "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/remote-drafts/csdn-20261223050612-57e16456.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "unknown",
+          "verification": "live_not_confirmed"
+        },
+        "anonymous_http_evidence": {
+          "article_id": "2026-12-23_1300_B_csdn",
+          "account_id": "csdn_b",
+          "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+          "checked_at": "2026-12-23T05:19:41.376689+00:00",
+          "verification": "anonymous_http_readonly",
+          "http_status": 521,
+          "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+          "error": "Public page returned HTTP 521; body not processed"
+        },
+        "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "title": "港股每股价与一手金额分开显示：手数规则不能沿用默认值",
+      "source_key": "腾讯云:writing-idea:b86359b1be7d8ddeea21637b582528113046e3f5b6b40d180969d400272b29da",
+      "source_row": 251,
+      "source_sheet": "腾讯云",
+      "content_sha256": "1fbbc26df6b8e98cb2e63cd7b9d997a97528ed454e3c4f0c45c29f2fd5c29619",
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2818840",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368041",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": false,
+      "verification": "live_adapter_check",
+      "detail": "",
+      "checked_at": "2026-12-23T05:17:20.105028+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223050657-369afa59.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "368041",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368041",
+          "public_url": "https://cloud.tencent.com/developer/article/2818840",
+          "final_button_clicked": true,
+          "sha256": "5c661512682d8d225eb2bc0df85619f183bcf010ab35caa0ea3957b79098c4fb",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_b/artifacts/pending/tencent-cloud-20261223050657-369afa59.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_B_tencent-cloud",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "2818840",
+          "public_url": "https://cloud.tencent.com/developer/article/2818840",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223050657-369afa59.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_b",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:12:43.852795+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_B_tencent-cloud",
+        "account_id": "tencent_b",
+        "platform": "tencent-cloud",
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-23T05:17:20.105028+00:00",
+        "remote_id": "368041",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368041",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2818840",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "368041",
+          "public_url": "https://cloud.tencent.com/developer/article/2818840",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223050657-369afa59.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://cloud.tencent.com/developer/article/2818840",
+          "remote_id": "2818840",
+          "verification": "live_adapter_check"
+        }
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "title": "把分钟成交额加起来为什么大了一倍？可能先算错了列的含义",
+      "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+      "source_row": 264,
+      "source_sheet": "Sheet2",
+      "content_sha256": "282318a58fdd85105a44d3c5c58b10fc56b0efa1e182993e4651ca9ab742cbaf",
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119056509074141771",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2119056509074141771/edit",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": false,
+      "verification": "live_adapter_check",
+      "detail": "",
+      "checked_at": "2026-12-23T05:17:32.972495+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261223050717-d1239bdd.json",
+          "platform": "zhihu",
+          "status": "published",
+          "remote_id": "2119056509074141771",
+          "edit_url": "https://zhuanlan.zhihu.com/p/2119056509074141771/edit",
+          "public_url": "https://zhuanlan.zhihu.com/p/2119056509074141771",
+          "final_button_clicked": true,
+          "sha256": "c3aec67500cc210f9818cde3869c422ab2e27848b2054d5f11db970158142002",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_b/artifacts/pending/zhihu-20261223050717-d1239bdd.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_B_zhihu",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "2119056509074141771",
+          "public_url": "https://zhuanlan.zhihu.com/p/2119056509074141771",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261223050717-d1239bdd.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_b",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:13:21.922586+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_B_zhihu",
+        "account_id": "zhihu_b",
+        "platform": "zhihu",
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-23T05:17:32.972495+00:00",
+        "remote_id": "2119056509074141771",
+        "edit_url": "https://zhuanlan.zhihu.com/p/2119056509074141771/edit",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://zhuanlan.zhihu.com/p/2119056509074141771",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "2119056509074141771",
+          "public_url": "https://zhuanlan.zhihu.com/p/2119056509074141771",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261223050717-d1239bdd.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://zhuanlan.zhihu.com/p/2119056509074141771",
+          "remote_id": "2119056509074141771",
+          "verification": "live_adapter_check"
+        }
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "title": "历史因子只做价格跳变导航：有记录也不自动命名拆股",
+      "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+      "source_row": 265,
+      "source_sheet": "Sheet2",
+      "content_sha256": "e76ee698b25efa3833f919a394752f8d52f0dccfc3cfa145bc152f7751a4d3a6",
+      "status": "unknown",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+      "edit_url": "https://editor.csdn.net/md?articleId=172941896",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": true,
+      "verification": "live_not_confirmed",
+      "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+      "checked_at": "2026-12-23T05:17:45.549988+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/remote-drafts/csdn-20261223050758-81f27399.json",
+          "platform": "csdn",
+          "status": "published",
+          "remote_id": "172941896",
+          "edit_url": "https://editor.csdn.net/md?articleId=172941896",
+          "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+          "final_button_clicked": true,
+          "sha256": "db25f629755113c910653494f3a30708b174ec2178958498f193fc5f82318539",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/pending/csdn-20261223050758-81f27399.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_C_csdn",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "172941896",
+          "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/remote-drafts/csdn-20261223050758-81f27399.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:14:09.954935+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_C_csdn",
+        "account_id": "csdn_c",
+        "platform": "csdn",
+        "phase": "published",
+        "status": "unknown",
+        "checked_at": "2026-12-23T05:17:45.549988+00:00",
+        "remote_id": "172941896",
+        "edit_url": "https://editor.csdn.net/md?articleId=172941896",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "172941896",
+          "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_c/artifacts/remote-drafts/csdn-20261223050758-81f27399.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "unknown",
+          "verification": "live_not_confirmed"
+        },
+        "anonymous_http_evidence": {
+          "article_id": "2026-12-23_1300_C_csdn",
+          "account_id": "csdn_c",
+          "public_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+          "checked_at": "2026-12-23T05:19:41.543972+00:00",
+          "verification": "anonymous_http_readonly",
+          "http_status": 521,
+          "final_url": "https://blog.csdn.net/2601_96694965/article/details/172941896",
+          "error": "Public page returned HTTP 521; body not processed"
+        },
+        "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "title": "跨市场比较五天还是五根日K：把窗口口径和实际覆盖一起展示",
+      "source_key": "腾讯云:writing-idea:d067b373ca5716792a2f3f7ac770783a1193ebb7bb203354ce19471fb3092bdb",
+      "source_row": 252,
+      "source_sheet": "腾讯云",
+      "content_sha256": "e02420d523d9009162c5a94c9aa3fe7cff5267c2e9dd7f9985f4ce1b7688f73c",
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2818841",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368044",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": false,
+      "verification": "live_adapter_check",
+      "detail": "",
+      "checked_at": "2026-12-23T05:18:23.117628+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261223050843-40cefd67.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "368044",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368044",
+          "public_url": "https://cloud.tencent.com/developer/article/2818841",
+          "final_button_clicked": true,
+          "sha256": "422ce8c9a7c6373896f280ce0f5b61295c12c5cf1a6eb26aa7022268e0712bc6",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_c/artifacts/pending/tencent-cloud-20261223050843-40cefd67.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_C_tencent-cloud",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "2818841",
+          "public_url": "https://cloud.tencent.com/developer/article/2818841",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261223050843-40cefd67.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_c",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:14:40.263711+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_C_tencent-cloud",
+        "account_id": "tencent_c",
+        "platform": "tencent-cloud",
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-23T05:18:23.117628+00:00",
+        "remote_id": "368044",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368044",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2818841",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "368044",
+          "public_url": "https://cloud.tencent.com/developer/article/2818841",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261223050843-40cefd67.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://cloud.tencent.com/developer/article/2818841",
+          "remote_id": "2818841",
+          "verification": "live_adapter_check"
+        }
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "title": "股价跳了一下，为什么不能看到因子就标成“拆股”？",
+      "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+      "source_row": 265,
+      "source_sheet": "Sheet2",
+      "content_sha256": "4350c95e765d6b600f603650ba1841011c3932b50a4f0ab680e7270fb338b58b",
+      "status": "failed",
+      "public_url": "",
+      "edit_url": "",
+      "final_button_clicked": false,
+      "final_submission_attempted": false,
+      "commit_stage_entered": false,
+      "submission_result_unknown": false,
+      "verification": "server_prepare_validation",
+      "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 服务器prepare-draft摘要长度校验拒绝，未创建平台草稿或执行最终提交。 prepare-draft.stderr: Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 30 characters\"}]",
+      "checked_at": "2026-12-23T05:18:34.026680+00:00",
+      "bridge_phase": "not_started",
+      "native_receipts": [],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_C_zhihu",
+        "status": "failed_or_unknown",
+        "exit_code": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 127, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_c/prepare-draft.stderr\n",
+        "checked_at": "2026-12-23T05:09:03.177612+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_C_zhihu",
+        "account_id": "zhihu_c",
+        "platform": "zhihu",
+        "phase": "not_started",
+        "status": "unknown",
+        "checked_at": "2026-12-23T05:18:34.026680+00:00",
+        "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate"
+      },
+      "server_errors": {
+        "prepare-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Article validation failed: [{\\\"field\\\": \\\"summary\\\", \\\"code\\\": \\\"too_short\\\", \\\"message\\\": \\\"summary must contain at least 30 characters\\\"}]\"\n}\n"
+      }
+    },
+    {
+      "article_id": "2026-12-23_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "title": "港美当日分时与历史分钟分开：先验意图、权限和实际日期",
+      "source_key": "Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
+      "source_row": 266,
+      "source_sheet": "Sheet2",
+      "content_sha256": "f99324b42242e78165fa8de36727409e1458fbfb68999d899edf6b5d95640559",
+      "status": "unknown",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+      "edit_url": "https://editor.csdn.net/md?articleId=172941909",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": true,
+      "verification": "live_not_confirmed",
+      "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+      "checked_at": "2026-12-23T05:18:38.398549+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/remote-drafts/csdn-20261223050908-6d7a840f.json",
+          "platform": "csdn",
+          "status": "published",
+          "remote_id": "172941909",
+          "edit_url": "https://editor.csdn.net/md?articleId=172941909",
+          "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+          "final_button_clicked": true,
+          "sha256": "2ceb5fc25ecca668494905b8a3a7cd94178c0f4f062fc77d6cc5a5187d3619df",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/pending/csdn-20261223050908-6d7a840f.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_D_csdn",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "172941909",
+          "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/remote-drafts/csdn-20261223050908-6d7a840f.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:15:29.114555+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_D_csdn",
+        "account_id": "csdn_d",
+        "platform": "csdn",
+        "phase": "published",
+        "status": "unknown",
+        "checked_at": "2026-12-23T05:18:38.398549+00:00",
+        "remote_id": "172941909",
+        "edit_url": "https://editor.csdn.net/md?articleId=172941909",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "172941909",
+          "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/remote-drafts/csdn-20261223050908-6d7a840f.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "unknown",
+          "verification": "live_not_confirmed"
+        },
+        "anonymous_http_evidence": {
+          "article_id": "2026-12-23_1300_D_csdn",
+          "account_id": "csdn_d",
+          "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+          "checked_at": "2026-12-23T05:19:41.604905+00:00",
+          "verification": "anonymous_http_readonly",
+          "http_status": 521,
+          "final_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+          "error": "Public page returned HTTP 521; body not processed"
+        },
+        "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+      },
+      "server_errors": {}
+    },
+    {
+      "article_id": "2026-12-23_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "title": "跨市场日线存储别用region作主键：完整代码、口径与元数据分层",
+      "source_key": "腾讯云:writing-idea:796febbaf57048fcd605fc9d1cc077cbd183701f5b8594da4f5d9e7f877180c8",
+      "source_row": 253,
+      "source_sheet": "腾讯云",
+      "content_sha256": "f97ea66a09c50a4f326cc937db3b70725770df7647f9a4ac631618fef8d73d86",
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2818843",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368046",
+      "final_button_clicked": true,
+      "final_submission_attempted": true,
+      "commit_stage_entered": true,
+      "submission_result_unknown": false,
+      "verification": "live_adapter_check",
+      "detail": "",
+      "checked_at": "2026-12-23T05:19:13.132860+00:00",
+      "bridge_phase": "published",
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261223050951-38da0ad7.json",
+          "platform": "tencent-cloud",
+          "status": "published",
+          "remote_id": "368046",
+          "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368046",
+          "public_url": "https://cloud.tencent.com/developer/article/2818843",
+          "final_button_clicked": true,
+          "sha256": "eca68cfba331631620227fb46ee4574bf6a0fc5e2faf12b5f9575bd57bc2f8a3",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_d/artifacts/pending/tencent-cloud-20261223050951-38da0ad7.md",
+          "last_error": null
+        }
+      ],
+      "last_pipeline_receipt": {
+        "article_id": "2026-12-23_1300_D_tencent-cloud",
+        "status": "published",
+        "result": {
+          "status": "published",
+          "remote_id": "2818843",
+          "public_url": "https://cloud.tencent.com/developer/article/2818843",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261223050951-38da0ad7.json",
+          "missing_tags": [],
+          "missing_topics": []
+        },
+        "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_d",
+        "revision_id": null,
+        "checked_at": "2026-12-23T05:15:55.749656+00:00"
+      },
+      "live_query": {
+        "article_id": "2026-12-23_1300_D_tencent-cloud",
+        "account_id": "tencent_d",
+        "platform": "tencent-cloud",
+        "phase": "published",
+        "status": "published",
+        "checked_at": "2026-12-23T05:19:13.132860+00:00",
+        "remote_id": "368046",
+        "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368046",
+        "final_button_clicked": true,
+        "stored_status": "published",
+        "public_url": "https://cloud.tencent.com/developer/article/2818843",
+        "cli_exit_code": 0,
+        "query_result": {
+          "status": "published",
+          "remote_id": "368046",
+          "public_url": "https://cloud.tencent.com/developer/article/2818843",
+          "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261223050951-38da0ad7.json",
+          "verification": "stored_receipt"
+        },
+        "live_result": {
+          "status": "published",
+          "public_url": "https://cloud.tencent.com/developer/article/2818843",
+          "remote_id": "2818843",
+          "verification": "live_adapter_check"
+        }
+      },
+      "server_errors": {}
+    }
+  ]
+}

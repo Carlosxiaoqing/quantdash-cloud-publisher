@@ -37,6 +37,16 @@ def checkpoint(root,date):
                     raise ValueError(f'{key}: archived manuscript requires explicit revision')
             return {'status':'complete', 'articles':len(saved), 'expected':plan['expected_articles'],
                     'archived':True}
+        # Match the existing server prepare-draft contract before signing new
+        # content or checking links. Archived batches above stay immutable.
+        for expected in plan['articles']:
+            key = expected['article_id'].split('_', 1)[1]
+            if not (day/'manuscripts'/(key+'.md')).exists():
+                continue
+            summary = editorial[key].get('summary')
+            if not isinstance(summary, str) or len(summary.strip()) < 30:
+                raise ValueError(f'{key}: summary must contain at least 30 characters; '
+                                 'revise unsigned content before archival')
         health = lab_health.recent_report(root, dt.datetime.now(dt.timezone.utc))
         complete_set = all((day/'manuscripts'/(a['article_id'].split('_',1)[1]+'.md')).exists()
                            for a in plan['articles'])

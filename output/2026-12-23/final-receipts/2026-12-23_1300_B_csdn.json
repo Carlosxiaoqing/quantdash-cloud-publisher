@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-23_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "分钟成交额能直接求和吗？先固定逐bar或累计合同",
+  "source_key": "Sheet2:writing-idea:49cadd6ed34b029e9a835ae8535b1bac331f62d611e470df3f4a68f12d39f0ba",
+  "source_row": 264,
+  "source_sheet": "Sheet2",
+  "content_sha256": "110775001febe8612d3aafa2d1ebfb4b5ccbcd89b1fbbfe56ee287162b0c99cf",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+  "edit_url": "https://editor.csdn.net/md?articleId=172941865",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-23T05:16:45.356276+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/remote-drafts/csdn-20261223050612-57e16456.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172941865",
+      "edit_url": "https://editor.csdn.net/md?articleId=172941865",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+      "final_button_clicked": true,
+      "sha256": "9ce95b920e1a1fb473a336353a5ace15b990e6a2ccdabb76aa37d4018312b1c2",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/pending/csdn-20261223050612-57e16456.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172941865",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/remote-drafts/csdn-20261223050612-57e16456.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-23T05:12:16.396735+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-23T05:16:45.356276+00:00",
+    "remote_id": "172941865",
+    "edit_url": "https://editor.csdn.net/md?articleId=172941865",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172941865",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_b/artifacts/remote-drafts/csdn-20261223050612-57e16456.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-23_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+      "checked_at": "2026-12-23T05:19:41.376689+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172941865",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

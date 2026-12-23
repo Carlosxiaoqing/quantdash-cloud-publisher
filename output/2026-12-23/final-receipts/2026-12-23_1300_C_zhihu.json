@@ -1,0 +1,43 @@
+{
+  "article_id": "2026-12-23_1300_C_zhihu",
+  "group": "C",
+  "slot": "13:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "股价跳了一下，为什么不能看到因子就标成“拆股”？",
+  "source_key": "Sheet2:writing-idea:c6e6735061fcb6899568049a3e84c1c762c67fbf1530bd0de44f8d7534fb30b1",
+  "source_row": 265,
+  "source_sheet": "Sheet2",
+  "content_sha256": "4350c95e765d6b600f603650ba1841011c3932b50a4f0ab680e7270fb338b58b",
+  "status": "failed",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": false,
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "submission_result_unknown": false,
+  "verification": "server_prepare_validation",
+  "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 服务器prepare-draft摘要长度校验拒绝，未创建平台草稿或执行最终提交。 prepare-draft.stderr: Article validation failed: [{\"field\": \"summary\", \"code\": \"too_short\", \"message\": \"summary must contain at least 30 characters\"}]",
+  "checked_at": "2026-12-23T05:18:34.026680+00:00",
+  "bridge_phase": "not_started",
+  "native_receipts": [],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1300_C_zhihu",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 127, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: prepare-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/zhihu_c/prepare-draft.stderr\n",
+    "checked_at": "2026-12-23T05:09:03.177612+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1300_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "not_started",
+    "status": "unknown",
+    "checked_at": "2026-12-23T05:18:34.026680+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate"
+  },
+  "server_errors": {
+    "prepare-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Article validation failed: [{\\\"field\\\": \\\"summary\\\", \\\"code\\\": \\\"too_short\\\", \\\"message\\\": \\\"summary must contain at least 30 characters\\\"}]\"\n}\n"
+  }
+}

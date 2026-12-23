@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-23_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "港美当日分时与历史分钟分开：先验意图、权限和实际日期",
+  "source_key": "Sheet2:writing-idea:538ba83df49c37cbfe1549c9ab44bdd006195aef0a35a67d419352ac8aef184e",
+  "source_row": 266,
+  "source_sheet": "Sheet2",
+  "content_sha256": "f99324b42242e78165fa8de36727409e1458fbfb68999d899edf6b5d95640559",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+  "edit_url": "https://editor.csdn.net/md?articleId=172941909",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-23T05:18:38.398549+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/remote-drafts/csdn-20261223050908-6d7a840f.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172941909",
+      "edit_url": "https://editor.csdn.net/md?articleId=172941909",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+      "final_button_clicked": true,
+      "sha256": "2ceb5fc25ecca668494905b8a3a7cd94178c0f4f062fc77d6cc5a5187d3619df",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/pending/csdn-20261223050908-6d7a840f.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172941909",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/remote-drafts/csdn-20261223050908-6d7a840f.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-23T05:15:29.114555+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-23T05:18:38.398549+00:00",
+    "remote_id": "172941909",
+    "edit_url": "https://editor.csdn.net/md?articleId=172941909",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172941909",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/13-00/csdn_d/artifacts/remote-drafts/csdn-20261223050908-6d7a840f.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-23_1300_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+      "checked_at": "2026-12-23T05:19:41.604905+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172941909",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

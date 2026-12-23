@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "counts": {
+    "failed": 2,
+    "published": 5,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "article_records": 11,
+  "eligible_accounts": 10,
+  "native_final_clicks": 8,
+  "paused_platform_actions": 0,
+  "repeat_submissions": 0,
+  "source_content_review_and_original_workbook_hashes_unchanged": true,
+  "historical_final_receipts_unchanged": true,
+  "server_adapter_hashes_unchanged": true,
+  "production_enabled": false,
+  "pending_slot": "15:00",
+  "native_json_receipts": 8,
+  "exact_bridge_state_copies": 8,
+  "native_remote_bytes_match_local": true,
+  "historical_artifacts_unchanged": true,
+  "paused_no_remote_directory": true,
+  "ledger_matches_true_results": true,
+  "private_ssh_values_absent_from_deliverables": true,
+  "repository_tests_passed": 143,
+  "afternoon_slot_untouched": true,
+  "upstream_baseline": "0ebbba4",
+  "archived_content_revision": "8430e9e",
+  "protected_files_checked": 534,
+  "status_categories": {
+    "published": 5,
+    "reviewing": 0,
+    "submitted": 0,
+    "draft": 0,
+    "failed": 2,
+    "rejected": 0,
+    "unknown": 3,
+    "account_paused": 1
+  },
+  "current_day_counts": {
+    "failed": 2,
+    "published": 5,
+    "account_paused": 1,
+    "unknown": 3
+  },
+  "server_prepare_validation_failures": [
+    "2026-12-23_1300_A_csdn",
+    "2026-12-23_1300_C_zhihu"
+  ],
+  "failed_articles_created_no_platform_draft": true,
+  "summary_contract_fix_scope": "new unsigned checkpoints only; signed archive immutable",
+  "server_adapter_modified": false
+}
