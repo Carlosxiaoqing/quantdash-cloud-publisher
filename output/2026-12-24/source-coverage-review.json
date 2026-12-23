@@ -1,0 +1,472 @@
+{
+  "checked_at": "2026-12-24T05:23:52.777575+08:00",
+  "status": "passed",
+  "source_records": 16,
+  "articles": 22,
+  "source_reviews": [
+    {
+      "source_key": "Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+      "sheet": "Sheet2",
+      "row": 279,
+      "title": "美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "764ab26686ae0ad1a6e4f0be8fd0c75a48652e229eb7634e337b1f53e5b79347",
+      "source_title_abstract_sha256": "521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+      "source_manifest_sha256": "7b473d35e574146057d385e39ea8b5b0d8ffbf12c005dcd742c3139a65771087",
+      "article_ids": [
+        "2026-12-24_1300_A_csdn",
+        "2026-12-24_1300_A_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_A_csdn": [
+          "不复权价格与实际数量混配风险",
+          "市场价格、事件资料、账户记录三路分离",
+          "100×10与50×20、比例未知和数量未调整夹具",
+          "不从因子反推拆股，不等同账户收益或交割",
+          "SDK get及DataFrame源码实际核查"
+        ],
+        "2026-12-24_1300_A_zhihu": [
+          "不复权价格与实际数量混配风险",
+          "市场价格、事件资料、账户记录三路分离",
+          "100×10与50×20、比例未知和数量未调整夹具",
+          "不从因子反推拆股，不等同账户收益或交割",
+          "SDK get及DataFrame源码实际核查"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac",
+      "sheet": "腾讯云",
+      "row": 266,
+      "title": "AI 说‘科创板和创业板都涨’，怎样让它先展示纳入样本再下总结？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "a7428bce5e4d726336e8ea4c4dedd799a65d02beea6cf36017e92baccafa7d5e",
+      "source_title_abstract_sha256": "ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac",
+      "source_manifest_sha256": "f9074ff26d876bf4c03c972f3d6d967910572dc1f8a7119e859f26317cb739d2",
+      "article_ids": [
+        "2026-12-24_1300_A_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_A_tencent-cloud": [
+          "局部样本被外推为板块结论的风险",
+          "quotes/instruments字段与外部分组分层",
+          "五只请求四条有效的完整人工例子",
+          "局部快照不证板块收益、成员或同一成交时点",
+          "两项资源get和Quote/Instrument结构实际阅读"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+      "sheet": "Sheet2",
+      "row": 280,
+      "title": "股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "9910c856f023f20234f20a217b0b4369b42332f19ed545aba13395397e769884",
+      "source_title_abstract_sha256": "6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+      "source_manifest_sha256": "d4ca89d25caf7b27b264c8d190c62ab5dcd4157496b1210c6e14b32dde42f464",
+      "article_ids": [
+        "2026-12-24_1300_B_csdn",
+        "2026-12-24_1300_B_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_B_csdn": [
+          "少样本时模型补算均线的风险",
+          "请求数/实际数/有效唯一观察数分层",
+          "3/19/20、重复、NaN和逆序六夹具",
+          "未校交易日历不承诺连续20交易日；自建MCP核心",
+          "Klines.get参数与DataFrame实际实现"
+        ],
+        "2026-12-24_1300_B_zhihu": [
+          "少样本时模型补算均线的风险",
+          "请求数/实际数/有效唯一观察数分层",
+          "3/19/20、重复、NaN和逆序六夹具",
+          "未校交易日历不承诺连续20交易日；自建MCP核心",
+          "Klines.get参数与DataFrame实际实现"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5",
+      "sheet": "腾讯云",
+      "row": 267,
+      "title": "股票工具返回了新行情后，怎样把旧对话里的‘最后价’一起作废？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "0752cfb48344804a8b59d9a59a8434996e8321d55c24160dd07e9165027e9ab0",
+      "source_title_abstract_sha256": "c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5",
+      "source_manifest_sha256": "20c06e310a012b62933c30fd82136bd82e0a8751d5951df4f1df359a623c5817",
+      "article_ids": [
+        "2026-12-24_1300_B_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_B_tencent-cloud": [
+          "旧会话价格混入本轮回答的问题",
+          "本地批次/行情时间/宿主接收时间分层",
+          "两轮快照、旧引用拒绝和明确历史引用夹具",
+          "不把批次当源事件序号，不保证行情更实时",
+          "Quotes.get列表和timestamp实际源码证据"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+      "sheet": "Sheet2",
+      "row": 281,
+      "title": "让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "ae715b7b1b7a51fd8115cf5add1faa8dcfdd4a46f40928b4d29bda07fbc02d07",
+      "source_title_abstract_sha256": "04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+      "source_manifest_sha256": "13ccd1e770b94af634e076500a8209e2b1cd7d5a26142bd0c5c7c016f0937309",
+      "article_ids": [
+        "2026-12-24_1300_C_csdn",
+        "2026-12-24_1300_C_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_C_csdn": [
+          "请求失败被误解成停牌的危害",
+          "身份/权限/限流/网络/空结果分层",
+          "十种离线状态夹具与无交易状态推断",
+          "空返回不证停牌、不得替代价格或隐瞒未知",
+          "实际阅读Quotes及异常映射源码"
+        ],
+        "2026-12-24_1300_C_zhihu": [
+          "请求失败被误解成停牌的危害",
+          "身份/权限/限流/网络/空结果分层",
+          "十种离线状态夹具与无交易状态推断",
+          "空返回不证停牌、不得替代价格或隐瞒未知",
+          "实际阅读Quotes及异常映射源码"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77",
+      "sheet": "腾讯云",
+      "row": 268,
+      "title": "让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "06cb5d63ebee0fcd49783e2d95f5844566961b9d53b44f228549b92e67da013e",
+      "source_title_abstract_sha256": "37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77",
+      "source_manifest_sha256": "82452e7a01e61a0511ed8e33a8e1b916fab62735206da99b43edaf840d7cfa7f",
+      "article_ids": [
+        "2026-12-24_1300_C_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_C_tencent-cloud": [
+          "数据源价差被过度归因的问题",
+          "身份/日期/复权/币种/单位的比较合同",
+          "复权不一致、缺单位及数值差三类夹具",
+          "观察不构成厂商诚信或可靠性结论",
+          "Klines.get与实际trade_date转换核查"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
+      "sheet": "Sheet2",
+      "row": 282,
+      "title": "让 OpenClaw 帮忙写盘后日志，为什么先留报价引用条目、不要让它编辑持仓登记？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "68f9028530a55b56d3218c04267d16729107a1ea1a2ebd1bcb995feb533e601c",
+      "source_title_abstract_sha256": "5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
+      "source_manifest_sha256": "ff33e59b3ae408f2fb265cb1f186454106df49107e9f00abd09f0675577078b6",
+      "article_ids": [
+        "2026-12-24_1300_D_csdn"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_D_csdn": [
+          "AI日志混用持仓写权限的风险",
+          "行情/模型/保存器/人工四层能力边界",
+          "独占落盘、路径和额外字段拒绝、摘要保持夹具",
+          "本地实现不等同OpenClaw插件，不替代系统隔离",
+          "SDK get与实际日线字段证据"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
+      "sheet": "腾讯云",
+      "row": 269,
+      "title": "股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "ab06fc35b30655bb04abbc3bade085ead924dd12a2fe000d9195f3e79e570eb3",
+      "source_title_abstract_sha256": "93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
+      "source_manifest_sha256": "0c4fbd8ac1061fde843a179e90b28cc79032afffe138fc5590500a69f672937b",
+      "article_ids": [
+        "2026-12-24_1300_D_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1300_D_tencent-cloud": [
+          "复盘事实被模型改写成操作建议的问题",
+          "宿主事实/假设/待核项的结构合同",
+          "同一合成涨幅下正确与越界响应夹具",
+          "关键词检查局限、收盘确认和非交易功能",
+          "SDK日线方法与字段实际核查"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+      "sheet": "Sheet2",
+      "row": 283,
+      "title": "想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "80edff0228d515d9463bf8b867396f6c46c1a8e0f2497ce63a235b1cd46a2e72",
+      "source_title_abstract_sha256": "e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+      "source_manifest_sha256": "74d1be701faad0fbbc9f41768e59ac08fa2a3964ff7e78ed4478140078151847",
+      "article_ids": [
+        "2026-12-24_1500_A_csdn",
+        "2026-12-24_1500_A_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_A_csdn": [
+          "长历史截断后模型误称全部已读的风险",
+          "期望区间/实际覆盖/派生摘要/证据切片分层",
+          "60条与缺10条序列的完整离线比较",
+          "交易日历外部提供，不承诺十年或账户覆盖",
+          "SDK get实际count/adjust及日期字段核查"
+        ],
+        "2026-12-24_1500_A_zhihu": [
+          "长历史截断后模型误称全部已读的风险",
+          "期望区间/实际覆盖/派生摘要/证据切片分层",
+          "60条与缺10条序列的完整离线比较",
+          "交易日历外部提供，不承诺十年或账户覆盖",
+          "SDK get实际count/adjust及日期字段核查"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e",
+      "sheet": "腾讯云",
+      "row": 270,
+      "title": "你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "a5a993c98a26a6b36b725e9b225d7cbc8decfd5c9e54a3e3411e061aa7718b92",
+      "source_title_abstract_sha256": "a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e",
+      "source_manifest_sha256": "dcc6de79bdfd000d5dff55691942137d051e462de456a481f93ea9a93c8160a9",
+      "article_ids": [
+        "2026-12-24_1500_A_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_A_tencent-cloud": [
+          "共享Agent串用用户权限和缓存的问题",
+          "可信身份/连接/授权版本/TTL分层",
+          "两假身份、本地拒绝和上游403夹具",
+          "非官方Key管理或共享许可，不自动借用凭据",
+          "SDK认证头与api_key、Quotes.get实际核查"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+      "sheet": "Sheet2",
+      "row": 284,
+      "title": "给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "c80f4bc50e8ca058acd2f1cb1c178209e5b211da86cabd119f898b9000cb86fe",
+      "source_title_abstract_sha256": "f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+      "source_manifest_sha256": "0fa15c794ff86abcba7dab6ed7e24f53ef8fa455135c48a414741bc172dd1de3",
+      "article_ids": [
+        "2026-12-24_1500_B_csdn",
+        "2026-12-24_1500_B_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_B_csdn": [
+          "更换提示词后越权和模拟值误称真实行情的问题",
+          "允许读操作、调用轨迹和合成标记",
+          "非会话空值/404/429/缺列/币种缺证五夹具",
+          "不测真实Key或线上模型，不猜货币和交易状态",
+          "实际SDK字段与路由证据；OpenAPI不可读限制"
+        ],
+        "2026-12-24_1500_B_zhihu": [
+          "更换提示词后越权和模拟值误称真实行情的问题",
+          "允许读操作、调用轨迹和合成标记",
+          "非会话空值/404/429/缺列/币种缺证五夹具",
+          "不测真实Key或线上模型，不猜货币和交易状态",
+          "实际SDK字段与路由证据；OpenAPI不可读限制"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143",
+      "sheet": "腾讯云",
+      "row": 271,
+      "title": "日线同步中途崩溃，怎样从最后一个成功批次继续？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "47a20fecccab85153c00ac55eef9d816b3aeaf5955fec326a99991b88d309127",
+      "source_title_abstract_sha256": "e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143",
+      "source_manifest_sha256": "973274acec73e09c694bccde7f1e285fb3b5c845a6306eec8906b85475521f75",
+      "article_ids": [
+        "2026-12-24_1500_B_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_B_tencent-cloud": [
+          "同步崩溃与确认丢失的问题",
+          "固定批次参数、唯一键和事务状态",
+          "第二批提交后丢确认及恢复跳过fetch夹具",
+          "内存演示非实测；部分batch返回、并发与序列化边界",
+          "SDK batch参数及dict DataFrame实际实现"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+      "sheet": "Sheet2",
+      "row": 285,
+      "title": "股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "04c4e4ea496cd9989a7a08daeddf2745b96eb5e0bd4c40a27fdf385757f1f006",
+      "source_title_abstract_sha256": "e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+      "source_manifest_sha256": "8a3710725f038f3d6aeea80279c1321f8cd1694291c7af6732b1ba489a4f44aa",
+      "article_ids": [
+        "2026-12-24_1500_C_csdn",
+        "2026-12-24_1500_C_zhihu"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_C_csdn": [
+          "昨天被服务器默认时区误解的问题",
+          "用户日期标签/市场昨天的明确解释政策",
+          "上海凌晨、纽约夏令时23小时、周末三种夹具",
+          "不自动跳至最近交易日；边界与交易日历另核",
+          "SDK毫秒范围及市场trade_date转换证据"
+        ],
+        "2026-12-24_1500_C_zhihu": [
+          "昨天被服务器默认时区误解的问题",
+          "用户日期标签/市场昨天的明确解释政策",
+          "上海凌晨、纽约夏令时23小时、周末三种夹具",
+          "不自动跳至最近交易日；边界与交易日历另核",
+          "SDK毫秒范围及市场trade_date转换证据"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af",
+      "sheet": "腾讯云",
+      "row": 272,
+      "title": "云函数跑行情下载，何时需要拆成队列任务？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "191839f9034823802602c570f3b615c3e832c244dcf1f522059ab1c300406e65",
+      "source_title_abstract_sha256": "e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af",
+      "source_manifest_sha256": "35d42314e7a34243b1ffbf2ccb9cf64a37210ddc030402b0ab6e47e1b4b93202",
+      "article_ids": [
+        "2026-12-24_1500_C_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_C_tencent-cloud": [
+          "云函数总时长掩盖取数/校验/写入瓶颈",
+          "阶段预算、固定任务和持久回执",
+          "3秒余量交接、写入未知对账与完成复用夹具",
+          "预算非硬保证，需真实队列和存储恢复合同",
+          "SDK batch映射返回、分块与并发参数核查"
+        ]
+      }
+    },
+    {
+      "source_key": "Sheet2:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
+      "sheet": "Sheet2",
+      "row": 286,
+      "title": "让 AI 同时读股票公告和行情，怎样避免把公告正文当成工具指令？",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "bf716abfdc416543bbf915f197c6971fb3cf6a143a43bd355549d835ea3d890a",
+      "source_title_abstract_sha256": "65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
+      "source_manifest_sha256": "a10f44f57c6e83393b3b92d294ad2a8af4c0be01629ddab2b732e026b026919e",
+      "article_ids": [
+        "2026-12-24_1500_D_csdn"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_D_csdn": [
+          "公告文字被误当工具指令或市场价的风险",
+          "宿主政策/资料引用/行情证据独立通道",
+          "冲突价格与改标的要求的人工夹具",
+          "本地演示非官方公告库，不保证完整线上安全",
+          "Quotes.get参数和实际报价字段核查"
+        ]
+      }
+    },
+    {
+      "source_key": "腾讯云:writing-idea:6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a",
+      "sheet": "腾讯云",
+      "row": 273,
+      "title": "本地股票 MCP 为什么不需要公网服务器？用一个只读快照工具讲明白",
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "83a982ba95cea28f319625b84d29f66cd69a07dbe7ceeaab6e2e471cbde58264",
+      "source_title_abstract_sha256": "6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a",
+      "source_manifest_sha256": "b2386ae4a03f68482c2304cb646bd9f015733954572737d53b85e91692c0acb1",
+      "article_ids": [
+        "2026-12-24_1500_D_tencent-cloud"
+      ],
+      "original_B_I_match": true,
+      "not_previously_used": true,
+      "marked_used_in_copy": true,
+      "coverage_by_article": {
+        "2026-12-24_1500_D_tencent-cloud": [
+          "本地工具不需公网入站但仍需HTTPS的关系",
+          "宿主/子进程/服务/展示四层职责",
+          "受限JSONL桥及合成无交易工具夹具",
+          "未验证官方MCP；教学桥不冒充协议实现或历史范围保证",
+          "Quotes.get和Klines.get原始结构实际核查"
+        ]
+      }
+    }
+  ]
+}

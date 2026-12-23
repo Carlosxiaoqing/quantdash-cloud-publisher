@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+      "checked_at": "2026-12-23T21:22:15.547439+00:00",
+      "exit_code": 56,
+      "http_code": "000",
+      "error": "curl: (56) CONNECT tunnel failed, response 403"
+    },
+    {
+      "url": "https://docs.quantdash.net/zh-Hans/api-reference/openapi.json",
+      "checked_at": "2026-12-23T21:22:15.854355+00:00",
+      "exit_code": 56,
+      "http_code": "000",
+      "error": "curl: (56) CONNECT tunnel failed, response 403"
+    }
+  ],
+  "article_api_queries": 0
+}

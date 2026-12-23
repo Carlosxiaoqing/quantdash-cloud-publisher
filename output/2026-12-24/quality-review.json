@@ -1,0 +1,1099 @@
+{
+  "standard": "full-source-r1",
+  "status": "passed",
+  "reviewed_at": "2026-12-23T21:23:06.795413+00:00",
+  "articles": 22,
+  "expected_articles": 22,
+  "source_records": 16,
+  "python_blocks_syntax_checked": 42,
+  "bash_blocks_syntax_checked": 0,
+  "json_blocks_syntax_checked": 0,
+  "text_blocks_preserved": 0,
+  "live_article_code_executed": false,
+  "reviews": [
+    {
+      "article_id": "2026-12-24_1300_A_csdn",
+      "content_sha256": "b819fd0280c4a226784c17508ed17a8bf6d5babc788de437cacddc15c6690f3a",
+      "source_sheet": "Sheet2",
+      "source_row": 279,
+      "article_chars": 4462,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "不复权价格与实际数量混配风险",
+        "市场价格、事件资料、账户记录三路分离",
+        "100×10与50×20、比例未知和数量未调整夹具",
+        "不从因子反推拆股，不等同账户收益或交割",
+        "SDK get及DataFrame源码实际核查"
+      ],
+      "technical_notes": "核实Klines.get显式adjust=none、count和DataFrame字段；外部拆股比/生效日/账户份数不是SDK返回能力；Decimal估算及合成拆分属于本文本地实现。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "764ab26686ae0ad1a6e4f0be8fd0c75a48652e229eb7634e337b1f53e5b79347",
+      "source_title_abstract_sha256": "521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+      "source_manifest_sha256": "7b473d35e574146057d385e39ea8b5b0d8ffbf12c005dcd742c3139a65771087",
+      "abstract_coverage": {
+        "problem": "不复权价格与实际数量混配风险",
+        "method": "市场价格、事件资料、账户记录三路分离",
+        "example": "100×10与50×20、比例未知和数量未调整夹具",
+        "limitations": "不从因子反推拆股，不等同账户收益或交割",
+        "references": "SDK get及DataFrame源码实际核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.get显式adjust=none、count和DataFrame字段；外部拆股比/生效日/账户份数不是SDK返回能力；Decimal估算及合成拆分属于本文本地实现。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; models.py:CompactKlineData",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 354
+    },
+    {
+      "article_id": "2026-12-24_1300_A_tencent-cloud",
+      "content_sha256": "551d0f05a55d0fdfa4d4b346699252b20cc9ed28ef559ced522cbdbbebdb2c3e",
+      "source_sheet": "腾讯云",
+      "source_row": 266,
+      "article_chars": 4221,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "局部样本被外推为板块结论的风险",
+        "quotes/instruments字段与外部分组分层",
+        "五只请求四条有效的完整人工例子",
+        "局部快照不证板块收益、成员或同一成交时点",
+        "两项资源get和Quote/Instrument结构实际阅读"
+      ],
+      "technical_notes": "核实Quotes.get返回原始列表、last_price/prev_close/timestamp及Instruments.get列表和region；板块成员和样本统计均自建，不宣称官方行业库。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "a7428bce5e4d726336e8ea4c4dedd799a65d02beea6cf36017e92baccafa7d5e",
+      "source_title_abstract_sha256": "ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac",
+      "source_manifest_sha256": "f9074ff26d876bf4c03c972f3d6d967910572dc1f8a7119e859f26317cb739d2",
+      "abstract_coverage": {
+        "problem": "局部样本被外推为板块结论的风险",
+        "method": "quotes/instruments字段与外部分组分层",
+        "example": "五只请求四条有效的完整人工例子",
+        "limitations": "局部快照不证板块收益、成员或同一成交时点",
+        "references": "两项资源get和Quote/Instrument结构实际阅读"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Quotes.get返回原始列表、last_price/prev_close/timestamp及Instruments.get列表和region；板块成员和样本统计均自建，不宣称官方行业库。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py:get; resources/instruments.py:get; models.py:Quote/Instrument",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 357
+    },
+    {
+      "article_id": "2026-12-24_1300_A_zhihu",
+      "content_sha256": "628aeeadadc88911fe31c5aae70fc5023484018c3400dad1a1f08fb481c8676a",
+      "source_sheet": "Sheet2",
+      "source_row": 279,
+      "article_chars": 4384,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "不复权价格与实际数量混配风险",
+        "市场价格、事件资料、账户记录三路分离",
+        "100×10与50×20、比例未知和数量未调整夹具",
+        "不从因子反推拆股，不等同账户收益或交割",
+        "SDK get及DataFrame源码实际核查"
+      ],
+      "technical_notes": "核实Klines.get显式adjust=none、count和DataFrame字段；外部拆股比/生效日/账户份数不是SDK返回能力；Decimal估算及合成拆分属于本文本地实现。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "764ab26686ae0ad1a6e4f0be8fd0c75a48652e229eb7634e337b1f53e5b79347",
+      "source_title_abstract_sha256": "521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+      "source_manifest_sha256": "7b473d35e574146057d385e39ea8b5b0d8ffbf12c005dcd742c3139a65771087",
+      "abstract_coverage": {
+        "problem": "不复权价格与实际数量混配风险",
+        "method": "市场价格、事件资料、账户记录三路分离",
+        "example": "100×10与50×20、比例未知和数量未调整夹具",
+        "limitations": "不从因子反推拆股，不等同账户收益或交割",
+        "references": "SDK get及DataFrame源码实际核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.get显式adjust=none、count和DataFrame字段；外部拆股比/生效日/账户份数不是SDK返回能力；Decimal估算及合成拆分属于本文本地实现。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; models.py:CompactKlineData",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 354
+    },
+    {
+      "article_id": "2026-12-24_1300_B_csdn",
+      "content_sha256": "98698442f599a147f9acc920bd2ae99ee589fa62dabf063f332bdfa20f197ded",
+      "source_sheet": "Sheet2",
+      "source_row": 280,
+      "article_chars": 4234,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "少样本时模型补算均线的风险",
+        "请求数/实际数/有效唯一观察数分层",
+        "3/19/20、重复、NaN和逆序六夹具",
+        "未校交易日历不承诺连续20交易日；自建MCP核心",
+        "Klines.get参数与DataFrame实际实现"
+      ],
+      "technical_notes": "实际核实get period/count/adjust和trade_date/close；均线门禁与六个合成输入为自写逻辑，不宣称官方MCP或SDK均线方法；计数不代表日历连续。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=average&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "9910c856f023f20234f20a217b0b4369b42332f19ed545aba13395397e769884",
+      "source_title_abstract_sha256": "6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+      "source_manifest_sha256": "d4ca89d25caf7b27b264c8d190c62ab5dcd4157496b1210c6e14b32dde42f464",
+      "abstract_coverage": {
+        "problem": "少样本时模型补算均线的风险",
+        "method": "请求数/实际数/有效唯一观察数分层",
+        "example": "3/19/20、重复、NaN和逆序六夹具",
+        "limitations": "未校交易日历不承诺连续20交易日；自建MCP核心",
+        "references": "Klines.get参数与DataFrame实际实现"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际核实get period/count/adjust和trade_date/close；均线门禁与六个合成输入为自写逻辑，不宣称官方MCP或SDK均线方法；计数不代表日历连续。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; models.py:CompactKlineData",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 373
+    },
+    {
+      "article_id": "2026-12-24_1300_B_tencent-cloud",
+      "content_sha256": "0c526d1be47010e22818a4da25c81287c78d10939ea98d71c0570368ea1590c5",
+      "source_sheet": "腾讯云",
+      "source_row": 267,
+      "article_chars": 4162,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "旧会话价格混入本轮回答的问题",
+        "本地批次/行情时间/宿主接收时间分层",
+        "两轮快照、旧引用拒绝和明确历史引用夹具",
+        "不把批次当源事件序号，不保证行情更实时",
+        "Quotes.get列表和timestamp实际源码证据"
+      ],
+      "technical_notes": "实际核实Quotes.get返回列表及timestamp/last_price；版本、归档和引用校验为自建机制，不是官方事件流或SDK内置AI能力。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "0752cfb48344804a8b59d9a59a8434996e8321d55c24160dd07e9165027e9ab0",
+      "source_title_abstract_sha256": "c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5",
+      "source_manifest_sha256": "20c06e310a012b62933c30fd82136bd82e0a8751d5951df4f1df359a623c5817",
+      "abstract_coverage": {
+        "problem": "旧会话价格混入本轮回答的问题",
+        "method": "本地批次/行情时间/宿主接收时间分层",
+        "example": "两轮快照、旧引用拒绝和明确历史引用夹具",
+        "limitations": "不把批次当源事件序号，不保证行情更实时",
+        "references": "Quotes.get列表和timestamp实际源码证据"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际核实Quotes.get返回列表及timestamp/last_price；版本、归档和引用校验为自建机制，不是官方事件流或SDK内置AI能力。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py:get; models.py:Quote",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 349
+    },
+    {
+      "article_id": "2026-12-24_1300_B_zhihu",
+      "content_sha256": "9b00a80909afb11c0b40c61ebadc1bd8cb98915325a0bc12a49ea11b8f92487b",
+      "source_sheet": "Sheet2",
+      "source_row": 280,
+      "article_chars": 4115,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "少样本时模型补算均线的风险",
+        "请求数/实际数/有效唯一观察数分层",
+        "3/19/20、重复、NaN和逆序六夹具",
+        "未校交易日历不承诺连续20交易日；自建MCP核心",
+        "Klines.get参数与DataFrame实际实现"
+      ],
+      "technical_notes": "实际核实get period/count/adjust和trade_date/close；均线门禁与六个合成输入为自写逻辑，不宣称官方MCP或SDK均线方法；计数不代表日历连续。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=average&utm_source=zhihu",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "9910c856f023f20234f20a217b0b4369b42332f19ed545aba13395397e769884",
+      "source_title_abstract_sha256": "6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+      "source_manifest_sha256": "d4ca89d25caf7b27b264c8d190c62ab5dcd4157496b1210c6e14b32dde42f464",
+      "abstract_coverage": {
+        "problem": "少样本时模型补算均线的风险",
+        "method": "请求数/实际数/有效唯一观察数分层",
+        "example": "3/19/20、重复、NaN和逆序六夹具",
+        "limitations": "未校交易日历不承诺连续20交易日；自建MCP核心",
+        "references": "Klines.get参数与DataFrame实际实现"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际核实get period/count/adjust和trade_date/close；均线门禁与六个合成输入为自写逻辑，不宣称官方MCP或SDK均线方法；计数不代表日历连续。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; models.py:CompactKlineData",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 373
+    },
+    {
+      "article_id": "2026-12-24_1300_C_csdn",
+      "content_sha256": "298496ad5aae66ff7b49b2b6321d747ea58cd24be3d57e0dfebd03c8eb91e52b",
+      "source_sheet": "Sheet2",
+      "source_row": 281,
+      "article_chars": 4457,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "请求失败被误解成停牌的危害",
+        "身份/权限/限流/网络/空结果分层",
+        "十种离线状态夹具与无交易状态推断",
+        "空返回不证停牌、不得替代价格或隐瞒未知",
+        "实际阅读Quotes及异常映射源码"
+      ],
+      "technical_notes": "读取Quotes.get原始列表与Quote字段、_exceptions.raise_for_status的401/403/429等映射及APIError.status_code；本地十状态合同不判停牌，max_retries=0仅限制客户端重试。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "ae715b7b1b7a51fd8115cf5add1faa8dcfdd4a46f40928b4d29bda07fbc02d07",
+      "source_title_abstract_sha256": "04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+      "source_manifest_sha256": "13ccd1e770b94af634e076500a8209e2b1cd7d5a26142bd0c5c7c016f0937309",
+      "abstract_coverage": {
+        "problem": "请求失败被误解成停牌的危害",
+        "method": "身份/权限/限流/网络/空结果分层",
+        "example": "十种离线状态夹具与无交易状态推断",
+        "limitations": "空返回不证停牌、不得替代价格或隐瞒未知",
+        "references": "实际阅读Quotes及异常映射源码"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "读取Quotes.get原始列表与Quote字段、_exceptions.raise_for_status的401/403/429等映射及APIError.status_code；本地十状态合同不判停牌，max_retries=0仅限制客户端重试。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py:get; _exceptions.py:APIError/raise_for_status; _base_client.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 403
+    },
+    {
+      "article_id": "2026-12-24_1300_C_tencent-cloud",
+      "content_sha256": "87573f3c488afbcb1201cc00a8c4ca1bc65c356203b342f9807833407730bc6e",
+      "source_sheet": "腾讯云",
+      "source_row": 268,
+      "article_chars": 3698,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "数据源价差被过度归因的问题",
+        "身份/日期/复权/币种/单位的比较合同",
+        "复权不一致、缺单位及数值差三类夹具",
+        "观察不构成厂商诚信或可靠性结论",
+        "Klines.get与实际trade_date转换核查"
+      ],
+      "technical_notes": "核实get显式period/adjust和DataFrame trade_date、timestamp、close；单位/币种/跨源身份需要外部证据，本地比较不宣称真实厂商差异。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "06cb5d63ebee0fcd49783e2d95f5844566961b9d53b44f228549b92e67da013e",
+      "source_title_abstract_sha256": "37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77",
+      "source_manifest_sha256": "82452e7a01e61a0511ed8e33a8e1b916fab62735206da99b43edaf840d7cfa7f",
+      "abstract_coverage": {
+        "problem": "数据源价差被过度归因的问题",
+        "method": "身份/日期/复权/币种/单位的比较合同",
+        "example": "复权不一致、缺单位及数值差三类夹具",
+        "limitations": "观察不构成厂商诚信或可靠性结论",
+        "references": "Klines.get与实际trade_date转换核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实get显式period/adjust和DataFrame trade_date、timestamp、close；单位/币种/跨源身份需要外部证据，本地比较不宣称真实厂商差异。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; utils.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 360
+    },
+    {
+      "article_id": "2026-12-24_1300_C_zhihu",
+      "content_sha256": "ef496957aa015564f47656499e3009e59593ea6b3cc9c89f793182100f0edae1",
+      "source_sheet": "Sheet2",
+      "source_row": 281,
+      "article_chars": 4381,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "请求失败被误解成停牌的危害",
+        "身份/权限/限流/网络/空结果分层",
+        "十种离线状态夹具与无交易状态推断",
+        "空返回不证停牌、不得替代价格或隐瞒未知",
+        "实际阅读Quotes及异常映射源码"
+      ],
+      "technical_notes": "读取Quotes.get原始列表与Quote字段、_exceptions.raise_for_status的401/403/429等映射及APIError.status_code；本地十状态合同不判停牌，max_retries=0仅限制客户端重试。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "ae715b7b1b7a51fd8115cf5add1faa8dcfdd4a46f40928b4d29bda07fbc02d07",
+      "source_title_abstract_sha256": "04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+      "source_manifest_sha256": "13ccd1e770b94af634e076500a8209e2b1cd7d5a26142bd0c5c7c016f0937309",
+      "abstract_coverage": {
+        "problem": "请求失败被误解成停牌的危害",
+        "method": "身份/权限/限流/网络/空结果分层",
+        "example": "十种离线状态夹具与无交易状态推断",
+        "limitations": "空返回不证停牌、不得替代价格或隐瞒未知",
+        "references": "实际阅读Quotes及异常映射源码"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "读取Quotes.get原始列表与Quote字段、_exceptions.raise_for_status的401/403/429等映射及APIError.status_code；本地十状态合同不判停牌，max_retries=0仅限制客户端重试。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py:get; _exceptions.py:APIError/raise_for_status; _base_client.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 403
+    },
+    {
+      "article_id": "2026-12-24_1300_D_csdn",
+      "content_sha256": "384e9cfc95ae760086a55467c605f33e308ca69623c471a114fb8fe6754d040f",
+      "source_sheet": "Sheet2",
+      "source_row": 282,
+      "article_chars": 4040,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "AI日志混用持仓写权限的风险",
+        "行情/模型/保存器/人工四层能力边界",
+        "独占落盘、路径和额外字段拒绝、摘要保持夹具",
+        "本地实现不等同OpenClaw插件，不替代系统隔离",
+        "SDK get与实际日线字段证据"
+      ],
+      "technical_notes": "核实Klines.get仅取行情及DataFrame字段；文件权限、独占保存和摘要比较均本文自建，不宣称SDK/OpenClaw官方文件工具。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "68f9028530a55b56d3218c04267d16729107a1ea1a2ebd1bcb995feb533e601c",
+      "source_title_abstract_sha256": "5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
+      "source_manifest_sha256": "ff33e59b3ae408f2fb265cb1f186454106df49107e9f00abd09f0675577078b6",
+      "abstract_coverage": {
+        "problem": "AI日志混用持仓写权限的风险",
+        "method": "行情/模型/保存器/人工四层能力边界",
+        "example": "独占落盘、路径和额外字段拒绝、摘要保持夹具",
+        "limitations": "本地实现不等同OpenClaw插件，不替代系统隔离",
+        "references": "SDK get与实际日线字段证据"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.get仅取行情及DataFrame字段；文件权限、独占保存和摘要比较均本文自建，不宣称SDK/OpenClaw官方文件工具。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 388
+    },
+    {
+      "article_id": "2026-12-24_1300_D_tencent-cloud",
+      "content_sha256": "a1ec980e7c2f7ee6bac082b33d6002412b697c41689006103f2b795e18aaed87",
+      "source_sheet": "腾讯云",
+      "source_row": 269,
+      "article_chars": 3933,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "复盘事实被模型改写成操作建议的问题",
+        "宿主事实/假设/待核项的结构合同",
+        "同一合成涨幅下正确与越界响应夹具",
+        "关键词检查局限、收盘确认和非交易功能",
+        "SDK日线方法与字段实际核查"
+      ],
+      "technical_notes": "核实Klines.get及DataFrame日期价格字段；三段结构、收益计算与文本审核是本地实现，非官方信号或投顾功能。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "ab06fc35b30655bb04abbc3bade085ead924dd12a2fe000d9195f3e79e570eb3",
+      "source_title_abstract_sha256": "93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
+      "source_manifest_sha256": "0c4fbd8ac1061fde843a179e90b28cc79032afffe138fc5590500a69f672937b",
+      "abstract_coverage": {
+        "problem": "复盘事实被模型改写成操作建议的问题",
+        "method": "宿主事实/假设/待核项的结构合同",
+        "example": "同一合成涨幅下正确与越界响应夹具",
+        "limitations": "关键词检查局限、收盘确认和非交易功能",
+        "references": "SDK日线方法与字段实际核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.get及DataFrame日期价格字段；三段结构、收益计算与文本审核是本地实现，非官方信号或投顾功能。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; models.py:CompactKlineData",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 348
+    },
+    {
+      "article_id": "2026-12-24_1500_A_csdn",
+      "content_sha256": "2ee4e72ceb408fbdca5aadaabd86355080dc1385f334b534bd450da7d9bf1781",
+      "source_sheet": "Sheet2",
+      "source_row": 283,
+      "article_chars": 4340,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "长历史截断后模型误称全部已读的风险",
+        "期望区间/实际覆盖/派生摘要/证据切片分层",
+        "60条与缺10条序列的完整离线比较",
+        "交易日历外部提供，不承诺十年或账户覆盖",
+        "SDK get实际count/adjust及日期字段核查"
+      ],
+      "technical_notes": "实际核查get与DataFrame trade_date/close；覆盖统计和最多6条证据切片为本地演示，缺日期依外部期望日历，不声称SDK十年历史权限。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "80edff0228d515d9463bf8b867396f6c46c1a8e0f2497ce63a235b1cd46a2e72",
+      "source_title_abstract_sha256": "e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+      "source_manifest_sha256": "74d1be701faad0fbbc9f41768e59ac08fa2a3964ff7e78ed4478140078151847",
+      "abstract_coverage": {
+        "problem": "长历史截断后模型误称全部已读的风险",
+        "method": "期望区间/实际覆盖/派生摘要/证据切片分层",
+        "example": "60条与缺10条序列的完整离线比较",
+        "limitations": "交易日历外部提供，不承诺十年或账户覆盖",
+        "references": "SDK get实际count/adjust及日期字段核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际核查get与DataFrame trade_date/close；覆盖统计和最多6条证据切片为本地演示，缺日期依外部期望日历，不声称SDK十年历史权限。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; utils.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 349
+    },
+    {
+      "article_id": "2026-12-24_1500_A_tencent-cloud",
+      "content_sha256": "59447734bf3280448b6c31268992e8dcfe715bab28005315d50a3941cbd085df",
+      "source_sheet": "腾讯云",
+      "source_row": 270,
+      "article_chars": 4203,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "共享Agent串用用户权限和缓存的问题",
+        "可信身份/连接/授权版本/TTL分层",
+        "两假身份、本地拒绝和上游403夹具",
+        "非官方Key管理或共享许可，不自动借用凭据",
+        "SDK认证头与api_key、Quotes.get实际核查"
+      ],
+      "technical_notes": "核实BaseClient.api_key及x-api-key头、Quotes.get和APIError.status_code；身份映射、缓存和权限政策为本地实现，非官方多用户产品。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "a5a993c98a26a6b36b725e9b225d7cbc8decfd5c9e54a3e3411e061aa7718b92",
+      "source_title_abstract_sha256": "a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e",
+      "source_manifest_sha256": "dcc6de79bdfd000d5dff55691942137d051e462de456a481f93ea9a93c8160a9",
+      "abstract_coverage": {
+        "problem": "共享Agent串用用户权限和缓存的问题",
+        "method": "可信身份/连接/授权版本/TTL分层",
+        "example": "两假身份、本地拒绝和上游403夹具",
+        "limitations": "非官方Key管理或共享许可，不自动借用凭据",
+        "references": "SDK认证头与api_key、Quotes.get实际核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实BaseClient.api_key及x-api-key头、Quotes.get和APIError.status_code；身份映射、缓存和权限政策为本地实现，非官方多用户产品。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：_base_client.py:BaseClient._build_headers; client.py; resources/quotes.py:get; _exceptions.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 387
+    },
+    {
+      "article_id": "2026-12-24_1500_A_zhihu",
+      "content_sha256": "f869cea31283ac42062df6f4f2b60a171ad12dc8170bb882f022e573a1f4b13b",
+      "source_sheet": "Sheet2",
+      "source_row": 283,
+      "article_chars": 4266,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "长历史截断后模型误称全部已读的风险",
+        "期望区间/实际覆盖/派生摘要/证据切片分层",
+        "60条与缺10条序列的完整离线比较",
+        "交易日历外部提供，不承诺十年或账户覆盖",
+        "SDK get实际count/adjust及日期字段核查"
+      ],
+      "technical_notes": "实际核查get与DataFrame trade_date/close；覆盖统计和最多6条证据切片为本地演示，缺日期依外部期望日历，不声称SDK十年历史权限。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "80edff0228d515d9463bf8b867396f6c46c1a8e0f2497ce63a235b1cd46a2e72",
+      "source_title_abstract_sha256": "e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+      "source_manifest_sha256": "74d1be701faad0fbbc9f41768e59ac08fa2a3964ff7e78ed4478140078151847",
+      "abstract_coverage": {
+        "problem": "长历史截断后模型误称全部已读的风险",
+        "method": "期望区间/实际覆盖/派生摘要/证据切片分层",
+        "example": "60条与缺10条序列的完整离线比较",
+        "limitations": "交易日历外部提供，不承诺十年或账户覆盖",
+        "references": "SDK get实际count/adjust及日期字段核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际核查get与DataFrame trade_date/close；覆盖统计和最多6条证据切片为本地演示，缺日期依外部期望日历，不声称SDK十年历史权限。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; utils.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 349
+    },
+    {
+      "article_id": "2026-12-24_1500_B_csdn",
+      "content_sha256": "799538cf6d6f91226c4dc1f14e2d5decef772c86ff19b8e396c3ec5c18146317",
+      "source_sheet": "Sheet2",
+      "source_row": 284,
+      "article_chars": 4424,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "更换提示词后越权和模拟值误称真实行情的问题",
+        "允许读操作、调用轨迹和合成标记",
+        "非会话空值/404/429/缺列/币种缺证五夹具",
+        "不测真实Key或线上模型，不猜货币和交易状态",
+        "实际SDK字段与路由证据；OpenAPI不可读限制"
+      ],
+      "technical_notes": "实际阅读Quotes/Instrument/CompactKlineData SDK字段与资源路由及异常映射；OpenAPI访问未获成功，五用例采用已核SDK字段子集和自建合同，不冒充官方全量模式验收。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "c80f4bc50e8ca058acd2f1cb1c178209e5b211da86cabd119f898b9000cb86fe",
+      "source_title_abstract_sha256": "f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+      "source_manifest_sha256": "0fa15c794ff86abcba7dab6ed7e24f53ef8fa455135c48a414741bc172dd1de3",
+      "abstract_coverage": {
+        "problem": "更换提示词后越权和模拟值误称真实行情的问题",
+        "method": "允许读操作、调用轨迹和合成标记",
+        "example": "非会话空值/404/429/缺列/币种缺证五夹具",
+        "limitations": "不测真实Key或线上模型，不猜货币和交易状态",
+        "references": "实际SDK字段与路由证据；OpenAPI不可读限制"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际阅读Quotes/Instrument/CompactKlineData SDK字段与资源路由及异常映射；OpenAPI访问未获成功，五用例采用已核SDK字段子集和自建合同，不冒充官方全量模式验收。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py; resources/instruments.py; resources/klines.py; models.py; _exceptions.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 385
+    },
+    {
+      "article_id": "2026-12-24_1500_B_tencent-cloud",
+      "content_sha256": "3fd5a110f20e4bdeeb47d13a4c2e114db454b21cfef8ae8b6329276fdad1714b",
+      "source_sheet": "腾讯云",
+      "source_row": 271,
+      "article_chars": 4891,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "同步崩溃与确认丢失的问题",
+        "固定批次参数、唯一键和事务状态",
+        "第二批提交后丢确认及恢复跳过fetch夹具",
+        "内存演示非实测；部分batch返回、并发与序列化边界",
+        "SDK batch参数及dict DataFrame实际实现"
+      ],
+      "technical_notes": "实际核实Klines.batch返回dict of DataFrames、支持count/end_time/adjust及分块部分成功；SQLite任务事务为自写例子，未证实固定一年回溯承诺。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "47a20fecccab85153c00ac55eef9d816b3aeaf5955fec326a99991b88d309127",
+      "source_title_abstract_sha256": "e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143",
+      "source_manifest_sha256": "973274acec73e09c694bccde7f1e285fb3b5c845a6306eec8906b85475521f75",
+      "abstract_coverage": {
+        "problem": "同步崩溃与确认丢失的问题",
+        "method": "固定批次参数、唯一键和事务状态",
+        "example": "第二批提交后丢确认及恢复跳过fetch夹具",
+        "limitations": "内存演示非实测；部分batch返回、并发与序列化边界",
+        "references": "SDK batch参数及dict DataFrame实际实现"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际核实Klines.batch返回dict of DataFrames、支持count/end_time/adjust及分块部分成功；SQLite任务事务为自写例子，未证实固定一年回溯承诺。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:batch/_fetch_batch_chunk/_batch_klines_to_dataframes; _base_client.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 303
+    },
+    {
+      "article_id": "2026-12-24_1500_B_zhihu",
+      "content_sha256": "24384daca01dab4e43d8ccfcfc198f1fa01ec6940235717066c0b877731783e9",
+      "source_sheet": "Sheet2",
+      "source_row": 284,
+      "article_chars": 4196,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "更换提示词后越权和模拟值误称真实行情的问题",
+        "允许读操作、调用轨迹和合成标记",
+        "非会话空值/404/429/缺列/币种缺证五夹具",
+        "不测真实Key或线上模型，不猜货币和交易状态",
+        "实际SDK字段与路由证据；OpenAPI不可读限制"
+      ],
+      "technical_notes": "实际阅读Quotes/Instrument/CompactKlineData SDK字段与资源路由及异常映射；OpenAPI访问未获成功，五用例采用已核SDK字段子集和自建合同，不冒充官方全量模式验收。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "c80f4bc50e8ca058acd2f1cb1c178209e5b211da86cabd119f898b9000cb86fe",
+      "source_title_abstract_sha256": "f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+      "source_manifest_sha256": "0fa15c794ff86abcba7dab6ed7e24f53ef8fa455135c48a414741bc172dd1de3",
+      "abstract_coverage": {
+        "problem": "更换提示词后越权和模拟值误称真实行情的问题",
+        "method": "允许读操作、调用轨迹和合成标记",
+        "example": "非会话空值/404/429/缺列/币种缺证五夹具",
+        "limitations": "不测真实Key或线上模型，不猜货币和交易状态",
+        "references": "实际SDK字段与路由证据；OpenAPI不可读限制"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "实际阅读Quotes/Instrument/CompactKlineData SDK字段与资源路由及异常映射；OpenAPI访问未获成功，五用例采用已核SDK字段子集和自建合同，不冒充官方全量模式验收。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py; resources/instruments.py; resources/klines.py; models.py; _exceptions.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 385
+    },
+    {
+      "article_id": "2026-12-24_1500_C_csdn",
+      "content_sha256": "b83a00dfb3813b1197211f8a482cebe06151660250a3c36fdb3364cb5ee340a7",
+      "source_sheet": "Sheet2",
+      "source_row": 285,
+      "article_chars": 4328,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "昨天被服务器默认时区误解的问题",
+        "用户日期标签/市场昨天的明确解释政策",
+        "上海凌晨、纽约夏令时23小时、周末三种夹具",
+        "不自动跳至最近交易日；边界与交易日历另核",
+        "SDK毫秒范围及市场trade_date转换证据"
+      ],
+      "technical_notes": "核实Klines.get start_time/end_time为毫秒且DataFrame trade_date按市场时区生成；自然日期解析和半开区间为本地合同，服务边界包含性未核，不推断周末行情。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "04c4e4ea496cd9989a7a08daeddf2745b96eb5e0bd4c40a27fdf385757f1f006",
+      "source_title_abstract_sha256": "e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+      "source_manifest_sha256": "8a3710725f038f3d6aeea80279c1321f8cd1694291c7af6732b1ba489a4f44aa",
+      "abstract_coverage": {
+        "problem": "昨天被服务器默认时区误解的问题",
+        "method": "用户日期标签/市场昨天的明确解释政策",
+        "example": "上海凌晨、纽约夏令时23小时、周末三种夹具",
+        "limitations": "不自动跳至最近交易日；边界与交易日历另核",
+        "references": "SDK毫秒范围及市场trade_date转换证据"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.get start_time/end_time为毫秒且DataFrame trade_date按市场时区生成；自然日期解析和半开区间为本地合同，服务边界包含性未核，不推断周末行情。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; utils.py:get_region_timezone",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 378
+    },
+    {
+      "article_id": "2026-12-24_1500_C_tencent-cloud",
+      "content_sha256": "5d44724b6f7f211307f168ee7d246c932ef60448b3039f358426e8ac3d92b001",
+      "source_sheet": "腾讯云",
+      "source_row": 272,
+      "article_chars": 4413,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "云函数总时长掩盖取数/校验/写入瓶颈",
+        "阶段预算、固定任务和持久回执",
+        "3秒余量交接、写入未知对账与完成复用夹具",
+        "预算非硬保证，需真实队列和存储恢复合同",
+        "SDK batch映射返回、分块与并发参数核查"
+      ],
+      "technical_notes": "核实Klines.batch max_workers/batch_size和dict DataFrame返回；阶段预算、队列及状态机为本地示例，不承诺云执行时限或固定回溯权限。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "191839f9034823802602c570f3b615c3e832c244dcf1f522059ab1c300406e65",
+      "source_title_abstract_sha256": "e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af",
+      "source_manifest_sha256": "35d42314e7a34243b1ffbf2ccb9cf64a37210ddc030402b0ab6e47e1b4b93202",
+      "abstract_coverage": {
+        "problem": "云函数总时长掩盖取数/校验/写入瓶颈",
+        "method": "阶段预算、固定任务和持久回执",
+        "example": "3秒余量交接、写入未知对账与完成复用夹具",
+        "limitations": "预算非硬保证，需真实队列和存储恢复合同",
+        "references": "SDK batch映射返回、分块与并发参数核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.batch max_workers/batch_size和dict DataFrame返回；阶段预算、队列及状态机为本地示例，不承诺云执行时限或固定回溯权限。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:batch/_fetch_batch_chunk/_batch_klines_to_dataframes",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 290
+    },
+    {
+      "article_id": "2026-12-24_1500_C_zhihu",
+      "content_sha256": "97076a6d2f6d32ad2f7729cb850c3f861130610773b6b8fb4a59325265600c76",
+      "source_sheet": "Sheet2",
+      "source_row": 285,
+      "article_chars": 4199,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "昨天被服务器默认时区误解的问题",
+        "用户日期标签/市场昨天的明确解释政策",
+        "上海凌晨、纽约夏令时23小时、周末三种夹具",
+        "不自动跳至最近交易日；边界与交易日历另核",
+        "SDK毫秒范围及市场trade_date转换证据"
+      ],
+      "technical_notes": "核实Klines.get start_time/end_time为毫秒且DataFrame trade_date按市场时区生成；自然日期解析和半开区间为本地合同，服务边界包含性未核，不推断周末行情。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=zhihu",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "04c4e4ea496cd9989a7a08daeddf2745b96eb5e0bd4c40a27fdf385757f1f006",
+      "source_title_abstract_sha256": "e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+      "source_manifest_sha256": "8a3710725f038f3d6aeea80279c1321f8cd1694291c7af6732b1ba489a4f44aa",
+      "abstract_coverage": {
+        "problem": "昨天被服务器默认时区误解的问题",
+        "method": "用户日期标签/市场昨天的明确解释政策",
+        "example": "上海凌晨、纽约夏令时23小时、周末三种夹具",
+        "limitations": "不自动跳至最近交易日；边界与交易日历另核",
+        "references": "SDK毫秒范围及市场trade_date转换证据"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Klines.get start_time/end_time为毫秒且DataFrame trade_date按市场时区生成；自然日期解析和半开区间为本地合同，服务边界包含性未核，不推断周末行情。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/klines.py:get/_klines_to_dataframe; utils.py:get_region_timezone",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 378
+    },
+    {
+      "article_id": "2026-12-24_1500_D_csdn",
+      "content_sha256": "1a50c9ff486bfb943fa3553a1b58942952c964d2fc6bc2ec0ce199f0a894088b",
+      "source_sheet": "Sheet2",
+      "source_row": 286,
+      "article_chars": 3879,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "公告文字被误当工具指令或市场价的风险",
+        "宿主政策/资料引用/行情证据独立通道",
+        "冲突价格与改标的要求的人工夹具",
+        "本地演示非官方公告库，不保证完整线上安全",
+        "Quotes.get参数和实际报价字段核查"
+      ],
+      "technical_notes": "核实Quotes.get的symbols/to_dataframe与Quote symbol/timestamp/last_price；政策白名单和资料隔离是自建软件逻辑，不宣称官方MCP/OpenClaw能力。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=csdn",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "bf716abfdc416543bbf915f197c6971fb3cf6a143a43bd355549d835ea3d890a",
+      "source_title_abstract_sha256": "65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
+      "source_manifest_sha256": "a10f44f57c6e83393b3b92d294ad2a8af4c0be01629ddab2b732e026b026919e",
+      "abstract_coverage": {
+        "problem": "公告文字被误当工具指令或市场价的风险",
+        "method": "宿主政策/资料引用/行情证据独立通道",
+        "example": "冲突价格与改标的要求的人工夹具",
+        "limitations": "本地演示非官方公告库，不保证完整线上安全",
+        "references": "Quotes.get参数和实际报价字段核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Quotes.get的symbols/to_dataframe与Quote symbol/timestamp/last_price；政策白名单和资料隔离是自建软件逻辑，不宣称官方MCP/OpenClaw能力。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py:get; models.py:Quote",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 392
+    },
+    {
+      "article_id": "2026-12-24_1500_D_tencent-cloud",
+      "content_sha256": "7deda7c7957f6f2cdb0780904d2dd1c40527b1d9a44bb0222878f3cc47b80da9",
+      "source_sheet": "腾讯云",
+      "source_row": 273,
+      "article_chars": 4450,
+      "article_faq_count": 3,
+      "editorial_status": "passed",
+      "coverage": [
+        "本地工具不需公网入站但仍需HTTPS的关系",
+        "宿主/子进程/服务/展示四层职责",
+        "受限JSONL桥及合成无交易工具夹具",
+        "未验证官方MCP；教学桥不冒充协议实现或历史范围保证",
+        "Quotes.get和Klines.get原始结构实际核查"
+      ],
+      "technical_notes": "核实Quotes.get列表、Klines.get紧凑列式数据与api_key配置；get_quotes/get_klines及JSONL桥为自定义教学实现，不声称官方MCP协议或工具验证。 只静态阅读方法与字段并检查语法；文章中的SDK调用、合成断言、图表和联网示例未执行，不证明当前账户覆盖、额度、延迟或收益。",
+      "lab_check": {
+        "url": "https://quantdash-marketlab.pages.dev/?template=api&utm_source=tencent",
+        "status": "ok",
+        "checked_at": "2026-12-22T23:52:33.412129+00:00"
+      },
+      "skill_link": null,
+      "source_mode": "title-abstract",
+      "review_standard": "title-abstract-r1",
+      "source_abstract_sha256": "83a982ba95cea28f319625b84d29f66cd69a07dbe7ceeaab6e2e471cbde58264",
+      "source_title_abstract_sha256": "6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a",
+      "source_manifest_sha256": "b2386ae4a03f68482c2304cb646bd9f015733954572737d53b85e91692c0acb1",
+      "abstract_coverage": {
+        "problem": "本地工具不需公网入站但仍需HTTPS的关系",
+        "method": "宿主/子进程/服务/展示四层职责",
+        "example": "受限JSONL桥及合成无交易工具夹具",
+        "limitations": "未验证官方MCP；教学桥不冒充协议实现或历史范围保证",
+        "references": "Quotes.get和Klines.get原始结构实际核查"
+      },
+      "evidence_scope_reviewed": true,
+      "unsupported_claims_reviewed": true,
+      "capability_evidence": [
+        {
+          "claim": "核实Quotes.get列表、Klines.get紧凑列式数据与api_key配置；get_quotes/get_klines及JSONL桥为自定义教学实现，不声称官方MCP协议或工具验证。",
+          "reference_url": "https://pypi.org/project/quantdash/0.1.0/",
+          "location": "官方quantdash 0.1.0发布包：resources/quotes.py:get; resources/klines.py:get; _base_client.py; client.py",
+          "verification_notes": "本任务实际阅读对应源码；精确wheel SHA与文件SHA见technical-evidence。只核实客户端合同及自写示例与之关系，不把写作思路当接口证明，未运行真实查询。",
+          "status": "verified"
+        }
+      ],
+      "source_abstract_chars": 288
+    }
+  ],
+  "skill_check": {
+    "checked_at": "2026-12-23T21:23:06.306411+00:00",
+    "version": "0.1.0",
+    "listings": {
+      "stock-quotes": "unverified",
+      "market-report": "unverified",
+      "screen-premarket-stocks": "unverified",
+      "akshare-migration": "unverified",
+      "download-market-data": "unverified",
+      "stock-analysis": "unverified",
+      "stock-comparison": "unverified",
+      "market-overview": "unverified",
+      "etf-research": "unverified",
+      "minute-research": "unverified",
+      "data-quality": "unverified",
+      "build-stock-database": "unverified"
+    },
+    "clawhub": {
+      "akshare-migration": "0.2.5",
+      "build-stock-database": "0.2.5",
+      "data-quality": "0.2.5",
+      "download-market-data": "0.2.5",
+      "etf-research": "0.2.5",
+      "market-overview": "0.2.5",
+      "market-report": "0.2.5",
+      "minute-research": "0.2.5",
+      "screen-premarket-stocks": "0.2.5",
+      "stock-analysis": "0.2.5",
+      "stock-comparison": "0.2.5",
+      "stock-quotes": "0.2.5"
+    },
+    "versions": {
+      "akshare-migration": "0.2.5",
+      "build-stock-database": "0.2.5",
+      "data-quality": "0.2.5",
+      "download-market-data": "0.2.5",
+      "etf-research": "0.2.5",
+      "market-overview": "0.2.5",
+      "market-report": "0.2.5",
+      "minute-research": "0.2.5",
+      "screen-premarket-stocks": "0.2.5",
+      "stock-analysis": "0.2.5",
+      "stock-comparison": "0.2.5",
+      "stock-quotes": "0.2.5"
+    },
+    "tencent": {
+      "enabled": true,
+      "history": {}
+    }
+  }
+}

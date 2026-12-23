@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:39:04.892395+00:00",
+  "updated_at": "2026-12-23T21:23:51.871975+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -5230,11 +5230,13 @@
       "row": 258,
       "title": "美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？",
       "source_key": "腾讯云:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "764ab26686ae0ad1a6e4f0be8fd0c75a48652e229eb7634e337b1f53e5b79347",
@@ -5248,11 +5250,13 @@
       "row": 259,
       "title": "股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？",
       "source_key": "腾讯云:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9910c856f023f20234f20a217b0b4369b42332f19ed545aba13395397e769884",
@@ -5266,11 +5270,13 @@
       "row": 260,
       "title": "让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？",
       "source_key": "腾讯云:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ae715b7b1b7a51fd8115cf5add1faa8dcfdd4a46f40928b4d29bda07fbc02d07",
@@ -5284,11 +5290,13 @@
       "row": 261,
       "title": "让 OpenClaw 帮忙写盘后日志，为什么先留报价引用条目、不要让它编辑持仓登记？",
       "source_key": "腾讯云:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "68f9028530a55b56d3218c04267d16729107a1ea1a2ebd1bcb995feb533e601c",
@@ -5302,11 +5310,13 @@
       "row": 262,
       "title": "想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？",
       "source_key": "腾讯云:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "80edff0228d515d9463bf8b867396f6c46c1a8e0f2497ce63a235b1cd46a2e72",
@@ -5320,11 +5330,13 @@
       "row": 263,
       "title": "给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key",
       "source_key": "腾讯云:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "c80f4bc50e8ca058acd2f1cb1c178209e5b211da86cabd119f898b9000cb86fe",
@@ -5338,11 +5350,13 @@
       "row": 264,
       "title": "股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？",
       "source_key": "腾讯云:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "04c4e4ea496cd9989a7a08daeddf2745b96eb5e0bd4c40a27fdf385757f1f006",
@@ -5356,11 +5370,13 @@
       "row": 265,
       "title": "让 AI 同时读股票公告和行情，怎样避免把公告正文当成工具指令？",
       "source_key": "腾讯云:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "bf716abfdc416543bbf915f197c6971fb3cf6a143a43bd355549d835ea3d890a",
@@ -5374,11 +5390,21 @@
       "row": 266,
       "title": "AI 说‘科创板和创业板都涨’，怎样让它先展示纳入样本再下总结？",
       "source_key": "腾讯云:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a7428bce5e4d726336e8ea4c4dedd799a65d02beea6cf36017e92baccafa7d5e",
@@ -5392,11 +5418,21 @@
       "row": 267,
       "title": "股票工具返回了新行情后，怎样把旧对话里的‘最后价’一起作废？",
       "source_key": "腾讯云:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0752cfb48344804a8b59d9a59a8434996e8321d55c24160dd07e9165027e9ab0",
@@ -5410,11 +5446,21 @@
       "row": 268,
       "title": "让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？",
       "source_key": "腾讯云:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "06cb5d63ebee0fcd49783e2d95f5844566961b9d53b44f228549b92e67da013e",
@@ -5428,11 +5474,21 @@
       "row": 269,
       "title": "股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？",
       "source_key": "腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ab06fc35b30655bb04abbc3bade085ead924dd12a2fe000d9195f3e79e570eb3",
@@ -5446,11 +5502,21 @@
       "row": 270,
       "title": "你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？",
       "source_key": "腾讯云:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a5a993c98a26a6b36b725e9b225d7cbc8decfd5c9e54a3e3411e061aa7718b92",
@@ -5464,11 +5530,21 @@
       "row": 271,
       "title": "日线同步中途崩溃，怎样从最后一个成功批次继续？",
       "source_key": "腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "47a20fecccab85153c00ac55eef9d816b3aeaf5955fec326a99991b88d309127",
@@ -5482,11 +5558,21 @@
       "row": 272,
       "title": "云函数跑行情下载，何时需要拆成队列任务？",
       "source_key": "腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "191839f9034823802602c570f3b615c3e832c244dcf1f522059ab1c300406e65",
@@ -5500,11 +5586,21 @@
       "row": 273,
       "title": "本地股票 MCP 为什么不需要公网服务器？用一个只读快照工具讲明白",
       "source_key": "腾讯云:writing-idea:6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "83a982ba95cea28f319625b84d29f66cd69a07dbe7ceeaab6e2e471cbde58264",
@@ -14035,11 +14131,28 @@
       "row": 279,
       "title": "美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？",
       "source_key": "Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-24_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "764ab26686ae0ad1a6e4f0be8fd0c75a48652e229eb7634e337b1f53e5b79347",
@@ -14053,11 +14166,28 @@
       "row": 280,
       "title": "股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？",
       "source_key": "Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-24_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9910c856f023f20234f20a217b0b4369b42332f19ed545aba13395397e769884",
@@ -14071,11 +14201,28 @@
       "row": 281,
       "title": "让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？",
       "source_key": "Sheet2:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-24_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ae715b7b1b7a51fd8115cf5add1faa8dcfdd4a46f40928b4d29bda07fbc02d07",
@@ -14089,11 +14236,21 @@
       "row": 282,
       "title": "让 OpenClaw 帮忙写盘后日志，为什么先留报价引用条目、不要让它编辑持仓登记？",
       "source_key": "Sheet2:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "68f9028530a55b56d3218c04267d16729107a1ea1a2ebd1bcb995feb533e601c",
@@ -14107,11 +14264,28 @@
       "row": 283,
       "title": "想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？",
       "source_key": "Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-24_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "80edff0228d515d9463bf8b867396f6c46c1a8e0f2497ce63a235b1cd46a2e72",
@@ -14125,11 +14299,28 @@
       "row": 284,
       "title": "给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key",
       "source_key": "Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-24_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "c80f4bc50e8ca058acd2f1cb1c178209e5b211da86cabd119f898b9000cb86fe",
@@ -14143,11 +14334,28 @@
       "row": 285,
       "title": "股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？",
       "source_key": "Sheet2:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-24_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "04c4e4ea496cd9989a7a08daeddf2745b96eb5e0bd4c40a27fdf385757f1f006",
@@ -14161,11 +14369,21 @@
       "row": 286,
       "title": "让 AI 同时读股票公告和行情，怎样避免把公告正文当成工具指令？",
       "source_key": "Sheet2:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-24_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-24",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "bf716abfdc416543bbf915f197c6971fb3cf6a143a43bd355549d835ea3d890a",
@@ -14179,11 +14397,13 @@
       "row": 287,
       "title": "AI 说‘科创板和创业板都涨’，怎样让它先展示纳入样本再下总结？",
       "source_key": "Sheet2:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a7428bce5e4d726336e8ea4c4dedd799a65d02beea6cf36017e92baccafa7d5e",
@@ -14197,11 +14417,13 @@
       "row": 288,
       "title": "股票工具返回了新行情后，怎样把旧对话里的‘最后价’一起作废？",
       "source_key": "Sheet2:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0752cfb48344804a8b59d9a59a8434996e8321d55c24160dd07e9165027e9ab0",
@@ -14215,11 +14437,13 @@
       "row": 289,
       "title": "让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？",
       "source_key": "Sheet2:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "06cb5d63ebee0fcd49783e2d95f5844566961b9d53b44f228549b92e67da013e",
@@ -14233,11 +14457,13 @@
       "row": 290,
       "title": "股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？",
       "source_key": "Sheet2:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ab06fc35b30655bb04abbc3bade085ead924dd12a2fe000d9195f3e79e570eb3",
@@ -14251,11 +14477,13 @@
       "row": 291,
       "title": "你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？",
       "source_key": "Sheet2:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e",
-      "used": false,
+      "used": true,
       "actually_consumed": false,
-      "usage_reasons": [],
+      "usage_reasons": [
+        "same_title_already_used"
+      ],
       "articles": [],
-      "eligible_for_new_topic": true,
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a5a993c98a26a6b36b725e9b225d7cbc8decfd5c9e54a3e3411e061aa7718b92",

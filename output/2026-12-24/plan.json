@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-24",
+  "kind": "daily",
+  "expected_articles": 22,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+        "tencent-cloud": "腾讯云:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+        "tencent-cloud": "腾讯云:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+        "tencent-cloud": "腾讯云:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "13:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
+        "tencent-cloud": "腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e"
+      }
+    },
+    {
+      "group": "A",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+        "tencent-cloud": "腾讯云:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+        "tencent-cloud": "腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+        "tencent-cloud": "腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "15:00",
+      "sources": {
+        "default": "Sheet2:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
+        "tencent-cloud": "腾讯云:writing-idea:6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-24_1300_A_csdn",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+      "source_row": 279,
+      "source_sheet": "Sheet2",
+      "source_title": "美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-279",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 279
+    },
+    {
+      "article_id": "2026-12-24_1300_A_tencent-cloud",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:ed9a3db4a5507633ddb455889ed5957235b739ecb4957e5c0a48cfbd24cd84ac",
+      "source_row": 266,
+      "source_sheet": "腾讯云",
+      "source_title": "AI 说‘科创板和创业板都涨’，怎样让它先展示纳入样本再下总结？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-266",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 266
+    },
+    {
+      "article_id": "2026-12-24_1300_A_zhihu",
+      "group": "A",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+      "source_row": 279,
+      "source_sheet": "Sheet2",
+      "source_title": "美股拆股后复盘持仓市值：怎样同时核对原价和自己的持股数量？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-279",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 279
+    },
+    {
+      "article_id": "2026-12-24_1300_B_csdn",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+      "source_row": 280,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-280",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 280
+    },
+    {
+      "article_id": "2026-12-24_1300_B_tencent-cloud",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:c202c0c9a5c2b34a7b2da4db5371c91b49f411c07567ea99bca447032f31e9f5",
+      "source_row": 267,
+      "source_sheet": "腾讯云",
+      "source_title": "股票工具返回了新行情后，怎样把旧对话里的‘最后价’一起作废？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-267",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 267
+    },
+    {
+      "article_id": "2026-12-24_1300_B_zhihu",
+      "group": "B",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+      "source_row": 280,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 MCP 只给 AI 三条 K 线，怎样让它拒绝回答20日均线？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-280",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 280
+    },
+    {
+      "article_id": "2026-12-24_1300_C_csdn",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+      "source_row": 281,
+      "source_sheet": "Sheet2",
+      "source_title": "让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-281",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 281
+    },
+    {
+      "article_id": "2026-12-24_1300_C_tencent-cloud",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77",
+      "source_row": 268,
+      "source_sheet": "腾讯云",
+      "source_title": "让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-268",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 268
+    },
+    {
+      "article_id": "2026-12-24_1300_C_zhihu",
+      "group": "C",
+      "slot": "13:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:04f8f3051f03eceda150df5b86763cd5359706d14a77aa7e5ed1941b8d5a00c7",
+      "source_row": 281,
+      "source_sheet": "Sheet2",
+      "source_title": "让 Agent 查盘中行情，怎样防止模型把失败请求说成‘这只股票停牌了’？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-281",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 281
+    },
+    {
+      "article_id": "2026-12-24_1300_D_csdn",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
+      "source_row": 282,
+      "source_sheet": "Sheet2",
+      "source_title": "让 OpenClaw 帮忙写盘后日志，为什么先留报价引用条目、不要让它编辑持仓登记？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-282",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 282
+    },
+    {
+      "article_id": "2026-12-24_1300_D_tencent-cloud",
+      "group": "D",
+      "slot": "13:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
+      "source_row": 269,
+      "source_sheet": "腾讯云",
+      "source_title": "股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-269",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 269
+    },
+    {
+      "article_id": "2026-12-24_1500_A_csdn",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+      "source_row": 283,
+      "source_sheet": "Sheet2",
+      "source_title": "想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-283",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 283
+    },
+    {
+      "article_id": "2026-12-24_1500_A_tencent-cloud",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e",
+      "source_row": 270,
+      "source_sheet": "腾讯云",
+      "source_title": "你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-270",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 270
+    },
+    {
+      "article_id": "2026-12-24_1500_A_zhihu",
+      "group": "A",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+      "source_row": 283,
+      "source_sheet": "Sheet2",
+      "source_title": "想让 AI 读长期股票历史，怎样先在工具侧压缩而不是把十年K线塞进对话？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-283",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 283
+    },
+    {
+      "article_id": "2026-12-24_1500_B_csdn",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+      "source_row": 284,
+      "source_sheet": "Sheet2",
+      "source_title": "给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-284",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 284
+    },
+    {
+      "article_id": "2026-12-24_1500_B_tencent-cloud",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143",
+      "source_row": 271,
+      "source_sheet": "腾讯云",
+      "source_title": "日线同步中途崩溃，怎样从最后一个成功批次继续？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-271",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 271
+    },
+    {
+      "article_id": "2026-12-24_1500_B_zhihu",
+      "group": "B",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+      "source_row": 284,
+      "source_sheet": "Sheet2",
+      "source_title": "给股票查询 Agent 加可复用的轻量测试，不需要真实 API Key",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-284",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 284
+    },
+    {
+      "article_id": "2026-12-24_1500_C_csdn",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+      "source_row": 285,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-285",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 285
+    },
+    {
+      "article_id": "2026-12-24_1500_C_tencent-cloud",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af",
+      "source_row": 272,
+      "source_sheet": "腾讯云",
+      "source_title": "云函数跑行情下载，何时需要拆成队列任务？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-272",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 272
+    },
+    {
+      "article_id": "2026-12-24_1500_C_zhihu",
+      "group": "C",
+      "slot": "15:00",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:e3fa09f4fef91b196b960c054eb32eb6a2cced8c037f8abea93a1978e13c55d5",
+      "source_row": 285,
+      "source_sheet": "Sheet2",
+      "source_title": "股票 MCP 的参数写‘昨天’，怎样让工具先把用户的时区变成可审计参数？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-285",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 285
+    },
+    {
+      "article_id": "2026-12-24_1500_D_csdn",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:65fd9c1cd5057cc343e6cb8e53f952a151b7aab33f19dd1642a6454622caa1dc",
+      "source_row": 286,
+      "source_sheet": "Sheet2",
+      "source_title": "让 AI 同时读股票公告和行情，怎样避免把公告正文当成工具指令？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-286",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 286
+    },
+    {
+      "article_id": "2026-12-24_1500_D_tencent-cloud",
+      "group": "D",
+      "slot": "15:00",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a",
+      "source_row": 273,
+      "source_sheet": "腾讯云",
+      "source_title": "本地股票 MCP 为什么不需要公网服务器？用一个只读快照工具讲明白",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-273",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 273
+    }
+  ]
+}

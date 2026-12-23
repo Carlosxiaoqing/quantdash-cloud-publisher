@@ -1,0 +1,173 @@
+{
+  "status": "passed",
+  "articles": 22,
+  "python_ast_blocks": 42,
+  "article_code_executed": false,
+  "repeated_long_prose_paragraphs": [],
+  "summary_minimum": 30,
+  "rows": [
+    {
+      "key": "1300_D_tencent-cloud",
+      "characters": 3970,
+      "prose_characters": 1650,
+      "summary_characters": 47,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_B_zhihu",
+      "characters": 4152,
+      "prose_characters": 1725,
+      "summary_characters": 44,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_C_zhihu",
+      "characters": 4414,
+      "prose_characters": 1688,
+      "summary_characters": 46,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_C_csdn",
+      "characters": 4359,
+      "prose_characters": 1756,
+      "summary_characters": 53,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_C_tencent-cloud",
+      "characters": 4448,
+      "prose_characters": 1714,
+      "summary_characters": 52,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_A_csdn",
+      "characters": 4372,
+      "prose_characters": 1766,
+      "summary_characters": 52,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_C_tencent-cloud",
+      "characters": 3730,
+      "prose_characters": 1630,
+      "summary_characters": 48,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_B_tencent-cloud",
+      "characters": 4923,
+      "prose_characters": 1767,
+      "summary_characters": 53,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_A_csdn",
+      "characters": 4497,
+      "prose_characters": 1785,
+      "summary_characters": 41,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_C_csdn",
+      "characters": 4493,
+      "prose_characters": 1767,
+      "summary_characters": 53,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_A_tencent-cloud",
+      "characters": 4253,
+      "prose_characters": 1764,
+      "summary_characters": 47,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_D_tencent-cloud",
+      "characters": 4488,
+      "prose_characters": 1849,
+      "summary_characters": 52,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_A_zhihu",
+      "characters": 4298,
+      "prose_characters": 1692,
+      "summary_characters": 48,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_A_tencent-cloud",
+      "characters": 4238,
+      "prose_characters": 1793,
+      "summary_characters": 57,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_B_csdn",
+      "characters": 4267,
+      "prose_characters": 1840,
+      "summary_characters": 44,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_C_zhihu",
+      "characters": 4237,
+      "prose_characters": 1634,
+      "summary_characters": 46,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_A_zhihu",
+      "characters": 4421,
+      "prose_characters": 1709,
+      "summary_characters": 47,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_B_csdn",
+      "characters": 4459,
+      "prose_characters": 1900,
+      "summary_characters": 48,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_D_csdn",
+      "characters": 4076,
+      "prose_characters": 1756,
+      "summary_characters": 48,
+      "faq_groups": 3
+    },
+    {
+      "key": "1300_B_tencent-cloud",
+      "characters": 4196,
+      "prose_characters": 1761,
+      "summary_characters": 49,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_B_zhihu",
+      "characters": 4238,
+      "prose_characters": 1679,
+      "summary_characters": 45,
+      "faq_groups": 3
+    },
+    {
+      "key": "1500_D_csdn",
+      "characters": 3914,
+      "prose_characters": 1727,
+      "summary_characters": 47,
+      "faq_groups": 3
+    }
+  ],
+  "static_corrections": [
+    "均线观察数不代表交易日连续性",
+    "快照时间戳布尔值/正值与正价格校验",
+    "离线回归夹具补时间戳类型/正值检查",
+    "权限缓存拒绝非字典行、不缓存空成功并复制结果",
+    "批次落库补ISO日期和正有限收盘校验",
+    "未验证官方MCP、完整OpenAPI和固定一年回溯，不冒充既有能力",
+    "一个FAQ中的原测试字样改为已有用例"
+  ]
+}
