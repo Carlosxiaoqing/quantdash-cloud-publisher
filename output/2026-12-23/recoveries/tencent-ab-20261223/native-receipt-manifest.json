@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "slot": "15:00",
+  "checked_at": "2026-12-23T09:37:47.374879+00:00",
+  "files": [
+    {
+      "article_id": "2026-12-23_1500_A_tencent-cloud",
+      "account_id": "tencent_a",
+      "local_file": "output/2026-12-23/recoveries/tencent-ab-20261223/native-receipts/2026-12-23_1500_A_tencent-cloud/bridge-state.json",
+      "remote_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a/bridge-state.json",
+      "sha256": "180c6d2b8e29caa7921e812b7b6cf3a7a42f9c4a4e35d5d7a94d03148193823d"
+    },
+    {
+      "article_id": "2026-12-23_1500_A_tencent-cloud",
+      "account_id": "tencent_a",
+      "local_file": "output/2026-12-23/recoveries/tencent-ab-20261223/native-receipts/2026-12-23_1500_A_tencent-cloud/artifacts/remote-drafts/tencent-cloud-20261223070209-2ab5ea6f.json",
+      "remote_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261223070209-2ab5ea6f.json",
+      "sha256": "a77f263dca379e4fe348baef4ead22840e370a18c7c73f6a03029326dfc6c3f7"
+    },
+    {
+      "article_id": "2026-12-23_1500_B_tencent-cloud",
+      "account_id": "tencent_b",
+      "local_file": "output/2026-12-23/recoveries/tencent-ab-20261223/native-receipts/2026-12-23_1500_B_tencent-cloud/bridge-state.json",
+      "remote_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/bridge-state.json",
+      "sha256": "1e0b81ff8a9cc06be2b688e9918c5f1d7df776cc316d5c9f0c884f405d7263a2"
+    },
+    {
+      "article_id": "2026-12-23_1500_B_tencent-cloud",
+      "account_id": "tencent_b",
+      "local_file": "output/2026-12-23/recoveries/tencent-ab-20261223/native-receipts/2026-12-23_1500_B_tencent-cloud/artifacts/remote-drafts/tencent-cloud-20261223070334-f9902911.json",
+      "remote_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223070334-f9902911.json",
+      "sha256": "43e16920f26ff48963c2783296bd08b4e75df97f6d79f1f71741a03c0429a49a"
+    }
+  ],
+  "remote_bytes_match_local": true
+}

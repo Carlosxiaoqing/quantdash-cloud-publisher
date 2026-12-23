@@ -1,0 +1,21 @@
+{
+  "status": "consumed_completed",
+  "marker": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/recovery-authorizations/tencent-ab-20261223.json",
+  "adapter_sha256": "27327bc91b46bb3f8f7aecedde45dbe299872d4184a49b6c19f8771fcd18f8b4",
+  "records": [
+    {
+      "article_id": "2026-12-23_1500_A_tencent-cloud",
+      "account_id": "tencent_a",
+      "public_url": "https://cloud.tencent.com/developer/article/2819171",
+      "content_sha256": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a",
+      "status": "published"
+    },
+    {
+      "article_id": "2026-12-23_1500_B_tencent-cloud",
+      "account_id": "tencent_b",
+      "public_url": "https://cloud.tencent.com/developer/article/2819172",
+      "content_sha256": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3",
+      "status": "published"
+    }
+  ]
+}

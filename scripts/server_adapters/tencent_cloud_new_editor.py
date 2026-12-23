@@ -3,6 +3,9 @@ from __future__ import annotations
 
 import re
 import time
+import json
+from contextlib import contextmanager
+from pathlib import Path
 from typing import Any
 from .tencent_cloud_browser import (
     TencentCloudBrowserPublisher, _TencentCloudDraftLoadIncomplete,
@@ -52,7 +55,57 @@ class TencentCloudNewEditorPublisher(TencentCloudBrowserPublisher):
     platform rejection handling, and independent publication queries unchanged.
     """
 
+    @contextmanager
+    def _open_page(self):
+        # The shared profile restores its previous tabs asynchronously. Never
+        # navigate one of those tabs while Chromium may still restore it.
+        with super()._open_page() as restored:
+            page = restored.context.new_page()
+            try:
+                yield page
+            finally:
+                page.close()
+
+    def _editor_diagnostic(self, page: Any, reason: str, started: float) -> dict:
+        from urllib.parse import urlsplit, parse_qs
+        location = urlsplit(page.url)
+        details = {'reason': reason, 'host': location.hostname,
+                   'path': location.path, 'query_keys': sorted(parse_qs(location.query)),
+                   'elapsed_seconds': round(time.monotonic() - started, 2)}
+        try:
+            details['controls'] = page.evaluate(r"""() => {
+              const visible = n => !!(n.getClientRects().length &&
+                getComputedStyle(n).visibility !== 'hidden');
+              const count = s => [...document.querySelectorAll(s)].filter(visible).length;
+              const nodes = [...document.querySelectorAll('.cm-content')].filter(visible);
+              return {ready_state: document.readyState,
+                native_titles: count('textarea.cdc-article-editor__title-input'),
+                legacy_titles: count('textarea.article-title'),
+                markdown_nodes: nodes.length,
+                markdown_models: nodes.filter(n => n.cmTile?.view?.contentDOM === n &&
+                  typeof n.cmTile.view.state?.doc?.toString === 'function' &&
+                  typeof n.cmTile.view.dispatch === 'function').length};
+            }""")
+        except Exception:
+            details['inspection_failed'] = True
+        try:
+            self.artifacts_dir.mkdir(parents=True, exist_ok=True)
+            path = self.artifacts_dir / ('tencent-native-init-' + str(time.time_ns()) + '.json')
+            path.write_text(json.dumps(details, ensure_ascii=False, indent=2), encoding='utf-8')
+        except (OSError, AttributeError):
+            details['diagnostic_write_failed'] = True
+        return details
+
     def _prepare_markdown_editor(self, page: Any) -> None:
+        started = time.monotonic()
+        try:
+            self._prepare_blank_editor(page)
+        except Exception as exc:
+            diagnostic = self._editor_diagnostic(page, type(exc).__name__, started)
+            raise RuntimeError(str(exc) + '; diagnostic=' +
+                               json.dumps(diagnostic, ensure_ascii=False)) from exc
+
+    def _prepare_blank_editor(self, page: Any) -> None:
         from urllib.parse import urlparse
         deadline = time.monotonic() + 45
         switched = False

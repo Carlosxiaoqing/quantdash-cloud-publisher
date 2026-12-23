@@ -1,0 +1,706 @@
+{
+  "records": [
+    {
+      "account_id": "tencent_a",
+      "round": 1,
+      "status": "passed",
+      "full_body_roundtrip_exact": true,
+      "content_sha256": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a",
+      "settings_verified": true,
+      "missing_tags": [],
+      "final_button_enabled": true,
+      "elapsed_seconds": 9.22,
+      "checked_at": "2026-12-23T09:30:00.589948+00:00",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/api/getClientUserInfo"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/s/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/rmkt/collect/940175154/"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        }
+      ],
+      "final_button_clicked": false,
+      "platform_drafts_created": 0,
+      "platform_submissions": 0
+    },
+    {
+      "account_id": "tencent_b",
+      "round": 1,
+      "status": "passed",
+      "full_body_roundtrip_exact": true,
+      "content_sha256": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3",
+      "settings_verified": true,
+      "missing_tags": [],
+      "final_button_enabled": true,
+      "elapsed_seconds": 9.55,
+      "checked_at": "2026-12-23T09:30:10.836967+00:00",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/api/getClientUserInfo"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/s/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/rmkt/collect/940175154/"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/rmkt/collect/940175154/"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        }
+      ],
+      "final_button_clicked": false,
+      "platform_drafts_created": 0,
+      "platform_submissions": 0
+    },
+    {
+      "account_id": "tencent_a",
+      "round": 2,
+      "status": "passed",
+      "full_body_roundtrip_exact": true,
+      "content_sha256": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a",
+      "settings_verified": true,
+      "missing_tags": [],
+      "final_button_enabled": true,
+      "elapsed_seconds": 9.48,
+      "checked_at": "2026-12-23T09:30:21.007114+00:00",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/api/getClientUserInfo"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/rmkt/collect/940175154/"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/rmkt/collect/940175154/"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        }
+      ],
+      "final_button_clicked": false,
+      "platform_drafts_created": 0,
+      "platform_submissions": 0
+    },
+    {
+      "account_id": "tencent_b",
+      "round": 2,
+      "status": "passed",
+      "full_body_roundtrip_exact": true,
+      "content_sha256": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3",
+      "settings_verified": true,
+      "missing_tags": [],
+      "final_button_enabled": true,
+      "elapsed_seconds": 8.9,
+      "checked_at": "2026-12-23T09:30:30.598205+00:00",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/api/getClientUserInfo"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/rmkt/collect/940175154/"
+        },
+        {
+          "method": "POST",
+          "path": "/ccm/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        },
+        {
+          "method": "POST",
+          "path": "/collect"
+        },
+        {
+          "method": "POST",
+          "path": "/speed"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/sa"
+        },
+        {
+          "method": "POST",
+          "path": "/analytics/v2_upload"
+        }
+      ],
+      "final_button_clicked": false,
+      "platform_drafts_created": 0,
+      "platform_submissions": 0
+    }
+  ],
+  "candidate_sha256": "27327bc91b46bb3f8f7aecedde45dbe299872d4184a49b6c19f8771fcd18f8b4",
+  "writes_blocked": true
+}

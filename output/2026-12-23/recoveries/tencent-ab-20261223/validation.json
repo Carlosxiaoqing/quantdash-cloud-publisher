@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "protected_files_unchanged": 536,
+  "original_failed_receipts_backed_up_exactly": true,
+  "other_20_final_receipts_unchanged": true,
+  "old_1500_report_and_native_copies_unchanged": true,
+  "signed_manuscripts_and_quality_review_unchanged": true,
+  "original_workbook_and_configs_unchanged": true,
+  "exact_native_files": 4,
+  "native_remote_sha_matches": true,
+  "ledger_matches_final_receipts": true,
+  "all22_final_records_preserved": true,
+  "repository_tests_passed": 145,
+  "candidate_full_preflight_passes": 4,
+  "deployed_full_preflight_passes": 2,
+  "recovered_public_articles": 2,
+  "duplicates": 0,
+  "server_authorization_consumed": true,
+  "production_enabled": false,
+  "history_failure_reproduced": false,
+  "historical_unique_root_cause_confirmed": false,
+  "whole_day_counts": {
+    "failed": 2,
+    "published": 11,
+    "account_paused": 2,
+    "unknown": 7
+  },
+  "sensitive_ssh_values_absent": true
+}

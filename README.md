@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+2026-12-23腾讯云A/B用户授权恢复后均已公开：[恢复结果](output/2026-12-23/recoveries/tencent-ab-20261223/RESULT.md)。脚本已修复部署，145项测试通过；授权已消费，不重投，完整稿/原日程/production_enabled=false不变。
+
 2026-12-23两轮真实发布结果：{"failed": 2, "published": 9, "account_paused": 2, "unknown": 9}，最终按钮标记16篇。[全天逐篇结果](output/2026-12-23/PUBLICATION-RESULT.md)。知乎A持续暂停，未知/失败只查不重投；原日程、授权与production_enabled=false不变。下文未执行/仅生成是历史时点。
 
 2026-12-23午间已执行并真实回查：{"failed": 2, "published": 5, "account_paused": 1, "unknown": 3}，原生最终按钮标记8篇。[逐篇结果](output/2026-12-23/PUBLICATION-RESULT-1300.md)。15:00尚未处理，知乎A持续暂停，未知/失败只查不重投；原每日日程与production_enabled=false不变。下文生成阶段平台动作0是当时记录。

@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-23_1500_B_tencent-cloud",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "跨市场周报如何标半日市：会话证据与行情完整性分列",
+  "source_key": "腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
+  "source_row": 255,
+  "source_sheet": "腾讯云",
+  "content_sha256": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3",
+  "status": "unknown",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": null,
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "submission_result_unknown": false,
+  "verification": "",
+  "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 create-draft.stderr: Tencent native Markdown editor did not become uniquely ready 创建阶段未取得可核验收据，不重复创建。",
+  "checked_at": "2026-12-23T07:15:40.844016+00:00",
+  "bridge_phase": "creating_draft",
+  "native_receipts": [],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_B_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/create-draft.stderr\n",
+    "checked_at": "2026-12-23T07:04:44.465288+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "creating_draft",
+    "status": "unknown",
+    "checked_at": "2026-12-23T07:15:40.844016+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "submission_status": "not_submitted"
+  },
+  "server_errors": {
+    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Tencent native Markdown editor did not become uniquely ready\"\n}\n"
+  }
+}

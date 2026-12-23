@@ -1,0 +1,20 @@
+{
+  "recovery_id": "tencent-ab-20261223",
+  "authorized_at": "2026-12-23T09:33:03.260775+00:00",
+  "authorized_by": "用户明确要求排查腾讯云A/B、修复并同步服务器、验证后处理这两篇，先确认草稿避免重复发布。",
+  "scope": "user_requested_two_article_recovery",
+  "publication_authorized": true,
+  "article_ids": [
+    "2026-12-23_1500_A_tencent-cloud",
+    "2026-12-23_1500_B_tencent-cloud"
+  ],
+  "approved_content_hashes": {
+    "2026-12-23_1500_A_tencent-cloud": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a",
+    "2026-12-23_1500_B_tencent-cloud": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3"
+  },
+  "deployed_adapter_sha256": "27327bc91b46bb3f8f7aecedde45dbe299872d4184a49b6c19f8771fcd18f8b4",
+  "production_enabled": false,
+  "precondition": "complete platform inventory has no exact or normalized target; no native receipt or final submission marker; original content unchanged",
+  "status": "consumed",
+  "consumed_at": "2026-12-23T09:39:03.030489+00:00"
+}

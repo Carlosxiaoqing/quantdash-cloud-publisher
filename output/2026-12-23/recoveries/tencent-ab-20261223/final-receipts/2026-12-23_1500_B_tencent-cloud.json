@@ -1,0 +1,104 @@
+{
+  "article_id": "2026-12-23_1500_B_tencent-cloud",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "跨市场周报如何标半日市：会话证据与行情完整性分列",
+  "source_key": "腾讯云:writing-idea:85e7de6a1c24595e5583d0f215e34767d21bf3071d90d2e391c672a47652956c",
+  "source_row": 255,
+  "source_sheet": "腾讯云",
+  "content_sha256": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2819172",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368269",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "用户明确授权恢复；两次完整查重无目标，备份旧创建失败现场后按原稿创建并最终提交一次，实时确认公开，发布后列表各仅新增一条目标。",
+  "checked_at": "2026-12-23T09:36:45.482391+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223070334-f9902911.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "368269",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368269",
+      "public_url": "https://cloud.tencent.com/developer/article/2819172",
+      "final_button_clicked": true,
+      "sha256": "0d95098b4e52c75417aaad9b888f4114c5bd6b39dfab8083075a2b74ac8d54ed",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/artifacts/pending/tencent-cloud-20261223070334-f9902911.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_B_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2819172",
+      "public_url": "https://cloud.tencent.com/developer/article/2819172",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223070334-f9902911.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b",
+    "revision_id": null,
+    "checked_at": "2026-12-23T09:36:08.571165+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-23T09:36:45.482391+00:00",
+    "remote_id": "368269",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368269",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2819172",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "368269",
+      "public_url": "https://cloud.tencent.com/developer/article/2819172",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261223070334-f9902911.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2819172",
+      "remote_id": "2819172",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {},
+  "recovery_id": "tencent-ab-20261223",
+  "previous_receipt_backup": "output/2026-12-23/recoveries/tencent-ab-20261223/before/final-receipts/2026-12-23_1500_B_tencent-cloud.json",
+  "anonymous_public_verification": {
+    "article_id": "2026-12-23_1500_B_tencent-cloud",
+    "url": "https://cloud.tencent.com/developer/article/2819172",
+    "checked_at": "2026-12-23T09:40:05.701472+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "title_matches_h1": true,
+    "page_sha256": "f61e5985f63fd52749de70ba4e571a357ebffd534bfd0cb716b34454202ed28d",
+    "review_notice_present": false
+  },
+  "creator_status_recheck": {
+    "account_id": "tencent_b",
+    "visible_row": "跨市场周报如何标半日市：会话证据与行情完整性分列\npython数据分析\n\n已发布\n\n一句话回答： 先用适用市场与日期的已核实会话资料标注正常、半日或未知；日线成交量小不能自动解释成半日市或行情不完整。\n2026-12-23 17:36:02\n000\n编辑删除",
+    "record": {
+      "articleId": 2819172,
+      "title": "跨市场周报如何标半日市：会话证据与行情完整性分列",
+      "status": 2,
+      "hostStatus": 2,
+      "rejectInfo": null
+    },
+    "checked_at": "2026-12-23T09:40:10.021967+00:00"
+  }
+}

@@ -5,6 +5,8 @@ from pathlib import Path
 import sys
 import types
 import unittest
+import tempfile
+from contextlib import contextmanager
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +28,39 @@ def editor_namespace():
 
 
 class NativeEditorTests(unittest.TestCase):
+    def test_profile_restored_tab_is_not_used_for_a_new_task(self):
+        ns = editor_namespace()
+        fresh = types.SimpleNamespace(closed=False)
+        fresh.close = lambda: setattr(fresh, 'closed', True)
+        restored = types.SimpleNamespace(context=types.SimpleNamespace(new_page=lambda: fresh))
+        @contextmanager
+        def opened(self):
+            yield restored
+        ns['TencentCloudBrowserPublisher']._open_page = opened
+        pub = ns['TencentCloudNewEditorPublisher']()
+        with pub._open_page() as page:
+            self.assertIs(page, fresh)
+            self.assertIsNot(page, restored)
+            self.assertFalse(fresh.closed)
+        self.assertTrue(fresh.closed)
+
+    def test_initialization_failure_saves_counts_without_url_secrets_or_text(self):
+        ns = editor_namespace()
+        pub = ns['TencentCloudNewEditorPublisher']()
+        with tempfile.TemporaryDirectory() as folder:
+            pub.artifacts_dir = Path(folder)
+            page = types.SimpleNamespace(
+                url='https://cloud.tencent.com/developer/article/write-new?draftId=123&token=PRIVATE_VALUE',
+                evaluate=lambda _: {'native_titles': 0, 'markdown_models': 0})
+            with self.assertRaisesRegex(RuntimeError, 'blank'):
+                pub._prepare_markdown_editor(page)
+            records = list(Path(folder).glob('tencent-native-init-*.json'))
+            self.assertEqual(len(records), 1)
+            text = records[0].read_text()
+            self.assertIn('markdown_models', text)
+            self.assertNotIn('PRIVATE_VALUE', text)
+            self.assertNotIn('123', text)
+
     def test_text_fences_are_preserved_and_accepted(self):
         ns=editor_namespace();body='说明\n```text\n0 10 * * 6 example\n```\n```python\nx = 2 * 3\n```'
         original=body;ns['validate_code_fences'](body);self.assertEqual(body,original)

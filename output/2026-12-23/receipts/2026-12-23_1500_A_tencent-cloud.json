@@ -1,7 +1,15 @@
 {
   "article_id": "2026-12-23_1500_A_tencent-cloud",
-  "status": "failed_or_unknown",
-  "exit_code": 1,
-  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a/create-draft.stderr\n",
-  "checked_at": "2026-12-23T07:02:46.204942+00:00"
+  "status": "published",
+  "result": {
+    "status": "published",
+    "remote_id": "2819171",
+    "public_url": "https://cloud.tencent.com/developer/article/2819171",
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261223070209-2ab5ea6f.json",
+    "verification": "recovered_after_navigation",
+    "publish_warning": "Tencent Cloud sent or may have sent a publish request, but its status is unknown; last_url=https://cloud.tencent.com/developer/article/write-new; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-publish-status-unknown-20261223T093533Z.json"
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a",
+  "revision_id": null,
+  "checked_at": "2026-12-23T09:35:42.653457+00:00"
 }

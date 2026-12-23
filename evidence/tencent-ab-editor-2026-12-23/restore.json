@@ -1,0 +1,20 @@
+{
+  "status": "restored_once",
+  "records": [
+    {
+      "article_id": "2026-12-23_1500_A_tencent-cloud",
+      "previous_phase": "creating_draft",
+      "phase": "prepared",
+      "backup": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/recovery-backups/tencent-ab-20261223/tencent_a",
+      "sha256": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a"
+    },
+    {
+      "article_id": "2026-12-23_1500_B_tencent-cloud",
+      "previous_phase": "creating_draft",
+      "phase": "prepared",
+      "backup": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/recovery-backups/tencent-ab-20261223/tencent_b",
+      "sha256": "cf4e0b54eec7cb5569070f5a34573854d8a2be8b30da01b5bcd6a16a688093d3"
+    }
+  ],
+  "platform_actions": 0
+}

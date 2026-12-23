@@ -1,0 +1,28 @@
+{
+  "recovery_id": "tencent-ab-20261223",
+  "status": "completed",
+  "started_at": "2026-12-23T09:33:24.553506+00:00",
+  "article_ids": [
+    "2026-12-23_1500_A_tencent-cloud",
+    "2026-12-23_1500_B_tencent-cloud"
+  ],
+  "preflight_started": [
+    "2026-12-23_1500_A_tencent-cloud",
+    "2026-12-23_1500_B_tencent-cloud"
+  ],
+  "commit_started": [
+    "2026-12-23_1500_A_tencent-cloud",
+    "2026-12-23_1500_B_tencent-cloud"
+  ],
+  "preflight_statuses": {
+    "2026-12-23_1500_A_tencent-cloud": "ready_to_publish",
+    "2026-12-23_1500_B_tencent-cloud": "ready_to_publish"
+  },
+  "commit_completed_at": "2026-12-23T09:36:08.575337+00:00",
+  "completed_at": "2026-12-23T09:39:03.030489+00:00",
+  "counts": {
+    "published": 2
+  },
+  "repeat_submissions": 0,
+  "publication_authorization_consumed": true
+}
