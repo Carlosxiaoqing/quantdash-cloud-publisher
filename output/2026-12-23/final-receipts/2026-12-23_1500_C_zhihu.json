@@ -1,0 +1,82 @@
+{
+  "article_id": "2026-12-23_1500_C_zhihu",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_c",
+  "title": "北京已经元旦了，美股这一周该算哪一年？",
+  "source_key": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+  "source_row": 269,
+  "source_sheet": "Sheet2",
+  "content_sha256": "8cca02a51b1831f5e21b105dfcfa12be5523f00995ee8955640c6febe47b8cb1",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2119086517897392709",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2119086517897392709/edit",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-23T07:16:46.571841+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261223070631-fab7fd0c.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2119086517897392709",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2119086517897392709/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086517897392709",
+      "final_button_clicked": true,
+      "sha256": "666d35b4b91da4c548d1ff5fa2796d5fb47ef64ac374705fbdf230709d033721",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_c/artifacts/pending/zhihu-20261223070631-fab7fd0c.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2119086517897392709",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086517897392709",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261223070631-fab7fd0c.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-23T07:12:48.622967+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-23T07:16:46.571841+00:00",
+    "remote_id": "2119086517897392709",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2119086517897392709/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2119086517897392709",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2119086517897392709",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086517897392709",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_c/artifacts/remote-drafts/zhihu-20261223070631-fab7fd0c.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086517897392709",
+      "remote_id": "2119086517897392709",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

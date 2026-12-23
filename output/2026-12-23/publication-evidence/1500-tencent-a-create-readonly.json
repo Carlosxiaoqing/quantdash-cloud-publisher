@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "slot": "15:00",
+  "checked_at": "2026-12-23T07:03:23.116458+00:00",
+  "records": [
+    {
+      "article_id": "2026-12-23_1500_A_tencent-cloud",
+      "account_id": "tencent_a",
+      "directory_exists": true,
+      "phase": "creating_draft",
+      "sha256": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a",
+      "draft": null,
+      "native_receipts": [],
+      "errors": {
+        "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Expected the blank Tencent compose page; refusing editor migration\"\n}\n"
+      }
+    }
+  ],
+  "adapter_sha256": {
+    "csdn_browser.py": "ebe5b6fb0f90697bbf6659666326207782d10f1c51a9ed216228bd7d75fa0e24",
+    "tencent_cloud_browser.py": "4cb2cf43bc8c9b1378d7086c636868fa80e640feb467d4876bb02c5690bdec44",
+    "tencent_cloud_new_editor.py": "ac8e1f4d9d9478b61e59e2107fcfdef7a56f233c732064e24a006c7091094b93",
+    "zhihu_browser.py": "847e75228ada2dde50c7b307ff276138e27c19a6f78baf5c3a1423434730ccc6"
+  },
+  "tencent_default_urls": {
+    "editor_url": "https://cloud.tencent.com/developer/article/write-new",
+    "create_url": null,
+    "write_url": null
+  }
+}

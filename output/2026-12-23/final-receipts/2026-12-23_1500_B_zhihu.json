@@ -1,0 +1,83 @@
+{
+  "article_id": "2026-12-23_1500_B_zhihu",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "zhihu",
+  "account_id": "zhihu_b",
+  "title": "港股几块、美股几百，为什么不能按一个价格门槛筛？",
+  "source_key": "Sheet2:writing-idea:998c0bd0c60d5591818b091e6b95ca9de15e26f803af2ba12266ad3ee112cd80",
+  "source_row": 268,
+  "source_sheet": "Sheet2",
+  "content_sha256": "a12c7c2a56a2ce63eedb1e840d3905f809a678ad1e0f39218ed5237aa34572b7",
+  "status": "published",
+  "public_url": "https://zhuanlan.zhihu.com/p/2119086086425154148",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2119086086425154148/edit",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_adapter_check",
+  "detail": "",
+  "checked_at": "2026-12-23T07:15:45.734038+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261223070449-8e8e470e.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2119086086425154148",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2119086086425154148/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086086425154148",
+      "final_button_clicked": true,
+      "sha256": "07f916286f1754f6172f3c9b3473880fcf219daff7eea688b5eb5e2d313401ae",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_b/artifacts/pending/zhihu-20261223070449-8e8e470e.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2119086086425154148",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086086425154148",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261223070449-8e8e470e.json",
+      "missing_tags": [],
+      "missing_topics": [
+        "股票数据",
+        "python"
+      ]
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-23T07:10:54.245749+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-23T07:15:45.734038+00:00",
+    "remote_id": "2119086086425154148",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2119086086425154148/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2119086086425154148",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2119086086425154148",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086086425154148",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261223070449-8e8e470e.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2119086086425154148",
+      "remote_id": "2119086086425154148",
+      "verification": "live_adapter_check"
+    }
+  },
+  "server_errors": {}
+}

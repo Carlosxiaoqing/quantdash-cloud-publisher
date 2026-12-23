@@ -1,15 +1,17 @@
-# 2026-12-23当前状态：13:00已执行并回查
+# 2026-12-23当前状态：两轮发布均已回查
 
-本轮未完成项：A组CSDN摘要28字符、C组知乎27字符，均低于服务器既有30字符门槛，在prepare-draft拒绝，未建平台草稿或提交；需明确修订再验收，不能自动改原稿或重投。B/C/D组CSDN已有提交标记，但公开页HTTP521，状态保留未知，仅查询。知乎A继续暂停。云端新稿检查和提示词已补齐摘要门槛，143项测试通过，现有22篇签名稿不变，详见SUMMARY-CONTRACT-INCIDENT.md。
+下午A/B/C/D四篇CSDN均已有最终提交标记和返回地址，但普通公开HTTP检查均为521，无法确认公开，保留未知；HTTP521不是审核驳回证据，仅查询不重投。
 
-午间真实状态：{"failed": 2, "published": 5, "account_paused": 1, "unknown": 3}；预检通过8，原生最终按钮标记8。逐篇ID/平台/账号/哈希/状态/链接/真实错误看PUBLICATION-RESULT-1300.md、publication-result-1300.json和final-receipts。原生/本地预检提交收据与只读查询另存，stored_receipt没有当作公开证据。已处理、失败、未知只查询不重投；审核驳回不重投。
+下午腾讯云A创建阶段返回Expected the blank Tencent compose page; refusing editor migration；腾讯云B返回Tencent native Markdown editor did not become uniquely ready。两者bridge均停在creating_draft且无可验证原生草稿收据，未进入最终提交；创建结果保留未知，只读查询，不自动重建。腾讯云C/D新版Markdown预检通过，其余账号以逐篇真实结果为准。
 
-15:00尚未处理：使用当天另一组独立11篇，知乎A继续暂停，实际最多10账号。不能补发本轮未决稿或借暂停恢复凑数。全部掘金/知乎D禁用，production_enabled=false与原日程及精确授权未改。
+午间A组CSDN和C组知乎因摘要低于服务器30字符门槛在prepare-draft拒绝，未建草稿/提交；需用户明确修订后再验收，不能自动改写或补发。午间3个CSDN未知保留原收据仅查询。云端新稿摘要检查已补齐，143项测试通过；本批下午摘要均达到门槛，原签名稿未改。详见SUMMARY-CONTRACT-INCIDENT.md。
 
-22篇完整稿、来源/内容/质量验收哈希不变；生成时平台动作0是早晨归档时点，不能覆盖当前发布结果。44段Python静态检查、66组FAQ与141项测试属于生成检查，本轮补齐新稿摘要检查后最新143项仓库测试也通过，文章代码未联网或回测实测。原Excel、历史最终收据和配置在本轮前后字节不变。
+2026-12-23两轮已处理并独立回查。下午真实状态{"unknown": 6, "account_paused": 1, "published": 4}，最终按钮标记8篇；全天{"failed": 2, "published": 9, "account_paused": 2, "unknown": 9}，最终按钮标记16篇。逐篇文章ID/平台/账号/哈希/实际状态/链接/真实错误见PUBLICATION-RESULT.md、分轮报告、publication-result.json及final-receipts。午间报告与原收据逐字节保留；下文“15:00尚未处理/仅生成”是历史时点，不能覆盖当前结果。
 
-严格公钥/HostKeyAlias的Tailscale CONNECT验收成功，平台锁空闲后依次操作；腾讯云已部署新版Markdown模块前后哈希相同，本次未修改或部署适配器。密钥隐藏，无DOT、旧生成器、付费模型API或新日程。
+已处理、creating_draft/committing、失败和未知只允许查询，不重复创建或点发布，审核驳回不重投。知乎A两篇持续暂停，无平台草稿/预检/提交，须用户确认恢复；掘金全部及知乎D禁用，不凑数转投。
 
-台账继续更新已用状态，当前可选记录腾讯云148、Sheet2 154，跨表唯一289题。本轮快进到0ebbba4，恢复今晨8430e9e归档原稿；上游本次仅更新量研台健康报告，本轮未回写任何已签名正文、来源或验收哈希；已生成/失败/未知仍已用。生成详情GENERATION-RESULT.md；下午任务先恢复本文件、真实收据及原22篇，不能用旧生成阶段0提交说明覆盖实际进度。
+完整22篇、16来源、内容验收哈希、午间及历史最终收据、原Excel和配置不变。严格Tailscale CONNECT proxy:8088、公钥/HostKeyAlias校验，密钥隐藏；腾讯云沿用已部署新版Markdown适配器，模块前后哈希一致，本轮没有修改或部署服务器代码。production_enabled=false，原每日日程与精确授权不变，无DOT、旧生成器、嵌套模型CLI或付费模型API。
 
-本轮另存8份原生JSON收据和8份bridge-state精确副本，位于 native-receipts/1300，SHA-256与服务器原字节一致；清单 publication-evidence/1300-native-receipt-manifest.json。历史原收据、报告与副本、完整稿件及验收哈希均保持不变。
+44段Python静态检查、66组FAQ与141项测试属于生成验收；下午最新143项仓库测试通过，见1500-tests.log，正文代码未联网或回测实测。素材台账继续更新，已占用/已生成/失败/未知均已用；当前可选记录腾讯云148、Sheet2 154，跨表唯一289题。main基线为d64a8d9，今天两轮均恢复今晨已验收归档稿；本轮没有改写正文、体验链接、来源或验收哈希，没有重选题或生成新稿。完整生成详情见GENERATION-RESULT.md。
+
+本轮另存8份原生JSON收据和10份bridge-state精确副本，位于 native-receipts/1500，SHA-256与服务器原字节一致；清单 publication-evidence/1500-native-receipt-manifest.json。午间原收据、报告与副本、完整稿件及验收哈希均保持不变。

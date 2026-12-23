@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-23_1500_C_csdn",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_c",
+  "title": "美股周线跨年归档：市场日期、北京时间展示和业务周尾分开",
+  "source_key": "Sheet2:writing-idea:cfac4ceece48d0addf556f2e016b6a9a3dafcac539d8977891b6389c65e53aa6",
+  "source_row": 269,
+  "source_sheet": "Sheet2",
+  "content_sha256": "87487fee5e8b245bd5d8e7511c2ed7e7d0b7b8af3c9fbfd4d3b6121d9102476c",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+  "edit_url": "https://editor.csdn.net/md?articleId=172944057",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-23T07:15:59.595987+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_c/artifacts/remote-drafts/csdn-20261223070526-3a272fd1.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172944057",
+      "edit_url": "https://editor.csdn.net/md?articleId=172944057",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+      "final_button_clicked": true,
+      "sha256": "fa77b875f56d5e00bcfa5d239c9729cf00591d7aa2e188c7026225615a18bdf4",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_c/artifacts/pending/csdn-20261223070526-3a272fd1.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172944057",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_c/artifacts/remote-drafts/csdn-20261223070526-3a272fd1.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-23T07:11:41.467786+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-23T07:15:59.595987+00:00",
+    "remote_id": "172944057",
+    "edit_url": "https://editor.csdn.net/md?articleId=172944057",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172944057",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_c/artifacts/remote-drafts/csdn-20261223070526-3a272fd1.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-23_1500_C_csdn",
+      "account_id": "csdn_c",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+      "checked_at": "2026-12-23T07:18:01.990450+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96694965/article/details/172944057",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

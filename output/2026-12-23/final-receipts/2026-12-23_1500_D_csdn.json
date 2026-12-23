@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-23_1500_D_csdn",
+  "group": "D",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "美股快照能写成盘前信号吗？先核行情时间、时段证据与覆盖",
+  "source_key": "Sheet2:writing-idea:e66308791bab44a829375f437c8d55ccb38273734872a0b5f58c7b812ed67615",
+  "source_row": 270,
+  "source_sheet": "Sheet2",
+  "content_sha256": "ce7ae25e24c64e9a75f63f3f054d3a118830621b541a122aa059a9b20186c42e",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+  "edit_url": "https://editor.csdn.net/md?articleId=172944092",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-23T07:16:58.780939+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_d/artifacts/remote-drafts/csdn-20261223070710-6c3285c5.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172944092",
+      "edit_url": "https://editor.csdn.net/md?articleId=172944092",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+      "final_button_clicked": true,
+      "sha256": "586584b0f9a5ea4267d16b5b0de3ec0157fa40fde4503ab9def2e85b51a4715f",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_d/artifacts/pending/csdn-20261223070710-6c3285c5.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172944092",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_d/artifacts/remote-drafts/csdn-20261223070710-6c3285c5.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-23T07:13:38.060203+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-23T07:16:58.780939+00:00",
+    "remote_id": "172944092",
+    "edit_url": "https://editor.csdn.net/md?articleId=172944092",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172944092",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/csdn_d/artifacts/remote-drafts/csdn-20261223070710-6c3285c5.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-23_1500_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+      "checked_at": "2026-12-23T07:18:02.051204+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172944092",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

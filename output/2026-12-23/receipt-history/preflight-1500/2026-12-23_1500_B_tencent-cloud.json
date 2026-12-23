@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-23_1500_B_tencent-cloud",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_b/create-draft.stderr\n",
+  "checked_at": "2026-12-23T07:04:44.465288+00:00"
+}

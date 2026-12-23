@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-23_1500_A_tencent-cloud",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_a",
+  "title": "历史美股价格配当前股本会算错：时点市值需要当时份数",
+  "source_key": "腾讯云:writing-idea:91916f9061a660c42bd6fbc63d4e5c3bcdbe90d375e05923230661ebe385d790",
+  "source_row": 254,
+  "source_sheet": "腾讯云",
+  "content_sha256": "0e72dd7e57cf331e989dbc7a815100bd4860750b55aadfcdeee1b3325ca09d3a",
+  "status": "unknown",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": null,
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "submission_result_unknown": false,
+  "verification": "",
+  "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 create-draft.stderr: Expected the blank Tencent compose page; refusing editor migration 创建阶段未取得可核验收据，不重复创建。",
+  "checked_at": "2026-12-23T07:14:58.851965+00:00",
+  "bridge_phase": "creating_draft",
+  "native_receipts": [],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-23_1500_A_tencent-cloud",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-23/15-00/tencent_a/create-draft.stderr\n",
+    "checked_at": "2026-12-23T07:02:46.204942+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-23_1500_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "creating_draft",
+    "status": "unknown",
+    "checked_at": "2026-12-23T07:14:58.851965+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "submission_status": "not_submitted"
+  },
+  "server_errors": {
+    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"Expected the blank Tencent compose page; refusing editor migration\"\n}\n"
+  }
+}
