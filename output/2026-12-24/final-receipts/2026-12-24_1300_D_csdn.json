@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-24_1300_D_csdn",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_d",
+  "title": "盘后日志Agent的文件边界：行情只读、持仓不传、草稿独立落盘",
+  "source_key": "Sheet2:writing-idea:5c0032a4debaf49c81c034b5d92b459bdf7f6935affcf9cdc58835df00411884",
+  "source_row": 282,
+  "source_sheet": "Sheet2",
+  "content_sha256": "384e9cfc95ae760086a55467c605f33e308ca69623c471a114fb8fe6754d040f",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+  "edit_url": "https://editor.csdn.net/md?articleId=172997556",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-24T05:16:43.196719+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_d/artifacts/remote-drafts/csdn-20261224050507-71f14825.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172997556",
+      "edit_url": "https://editor.csdn.net/md?articleId=172997556",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+      "final_button_clicked": true,
+      "sha256": "36421ae39dbf2a649ea3f4fb188f596adde4e14542bf8bda905c2ab33d5e45a5",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_d/artifacts/pending/csdn-20261224050507-71f14825.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1300_D_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172997556",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_d/artifacts/remote-drafts/csdn-20261224050507-71f14825.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_d",
+    "revision_id": null,
+    "checked_at": "2026-12-24T05:13:05.358282+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1300_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-24T05:16:43.196719+00:00",
+    "remote_id": "172997556",
+    "edit_url": "https://editor.csdn.net/md?articleId=172997556",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172997556",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_d/artifacts/remote-drafts/csdn-20261224050507-71f14825.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1300_D_csdn",
+      "account_id": "csdn_d",
+      "public_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+      "checked_at": "2026-12-24T05:17:44.760789+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/2601_96639854/article/details/172997556",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

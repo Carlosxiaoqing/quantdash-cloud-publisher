@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-24_1300_B_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "368649",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368649",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "为每次行情读取建立不可复用的本地批次，将当前事实与历史引用分开，拒绝AI把旧报价继续当作本轮观察。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-20261224050216-5659a04e-tencent-cloud-publish-preflight-20261224T050231Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261224050216-5659a04e.json",
+    "sha256": "9ee82c3a5e03bbbb49cd72c21d5253c4eeb5697532514202dd7b32dc60721334",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_b",
+  "revision_id": null,
+  "checked_at": "2026-12-24T05:02:31.793350+00:00"
+}

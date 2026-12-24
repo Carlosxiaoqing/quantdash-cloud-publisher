@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-24_1300_A_csdn",
+  "group": "A",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "拆股前后持仓估值对账：不复权价格、事件比例与实际份数分开核验",
+  "source_key": "Sheet2:writing-idea:521e8a766938358d32d19d2a988adc5629aab02cf5de4d82b915cd88bd6f2335",
+  "source_row": 279,
+  "source_sheet": "Sheet2",
+  "content_sha256": "b819fd0280c4a226784c17508ed17a8bf6d5babc788de437cacddc15c6690f3a",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+  "edit_url": "https://editor.csdn.net/md?articleId=172997484",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-24T05:13:49.448320+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_a/artifacts/remote-drafts/csdn-20261224050023-98b28ce9.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172997484",
+      "edit_url": "https://editor.csdn.net/md?articleId=172997484",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+      "final_button_clicked": true,
+      "sha256": "69f4d9d9b21920aab721e022261e61738c5ab4dd6d2cce90c966be24d3487bba",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_a/artifacts/pending/csdn-20261224050023-98b28ce9.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1300_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172997484",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_a/artifacts/remote-drafts/csdn-20261224050023-98b28ce9.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-24T05:07:24.768661+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-24T05:13:49.448320+00:00",
+    "remote_id": "172997484",
+    "edit_url": "https://editor.csdn.net/md?articleId=172997484",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172997484",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_a/artifacts/remote-drafts/csdn-20261224050023-98b28ce9.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1300_A_csdn",
+      "account_id": "csdn_a",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+      "checked_at": "2026-12-24T05:17:44.479226+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/weixin_45515140/article/details/172997484",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

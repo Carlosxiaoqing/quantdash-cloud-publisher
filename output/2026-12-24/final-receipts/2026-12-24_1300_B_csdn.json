@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-24_1300_B_csdn",
+  "group": "B",
+  "slot": "13:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "股票查询工具的20根均线门禁：计数、去歧义和缺数返回合同",
+  "source_key": "Sheet2:writing-idea:6c54176c0038c7d1ef0f24abe4c5a6ff1b9dc3b758c25b68c9fc4a06d8da0cac",
+  "source_row": 280,
+  "source_sheet": "Sheet2",
+  "content_sha256": "98698442f599a147f9acc920bd2ae99ee589fa62dabf063f332bdfa20f197ded",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+  "edit_url": "https://editor.csdn.net/md?articleId=172997506",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-24T05:14:35.428153+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_b/artifacts/remote-drafts/csdn-20261224050131-44b37030.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172997506",
+      "edit_url": "https://editor.csdn.net/md?articleId=172997506",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+      "final_button_clicked": true,
+      "sha256": "e29a94384c6b44eb88540eeaef0d665a3a0c69b35442777cecd721f1557aa14c",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_b/artifacts/pending/csdn-20261224050131-44b37030.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1300_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172997506",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_b/artifacts/remote-drafts/csdn-20261224050131-44b37030.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-24T05:08:38.808239+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1300_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-24T05:14:35.428153+00:00",
+    "remote_id": "172997506",
+    "edit_url": "https://editor.csdn.net/md?articleId=172997506",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172997506",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/csdn_b/artifacts/remote-drafts/csdn-20261224050131-44b37030.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1300_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+      "checked_at": "2026-12-24T05:17:44.557442+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172997506",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}

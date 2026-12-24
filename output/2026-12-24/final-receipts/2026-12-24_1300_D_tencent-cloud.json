@@ -1,0 +1,90 @@
+{
+  "article_id": "2026-12-24_1300_D_tencent-cloud",
+  "group": "D",
+  "slot": "13:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_d",
+  "title": "股票AI复盘的三段输出：事实、假设和待核项，不让涨幅变成操作指令",
+  "source_key": "腾讯云:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e",
+  "source_row": 269,
+  "source_sheet": "腾讯云",
+  "content_sha256": "a1ec980e7c2f7ee6bac082b33d6002412b697c41689006103f2b795e18aaed87",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2819795",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368653",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "",
+  "checked_at": "2026-12-24T05:17:50.419147+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261224050551-98c75706.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "368653",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368653",
+      "public_url": "https://cloud.tencent.com/developer/article/2819795",
+      "final_button_clicked": true,
+      "sha256": "bb2c0421ab7d85bfded3caecb56ea391cb2174ba2eae8cd6379d9a51b7a7ae5a",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_d/artifacts/pending/tencent-cloud-20261224050551-98c75706.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1300_D_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2819795",
+      "public_url": "https://cloud.tencent.com/developer/article/2819795",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261224050551-98c75706.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_d",
+    "revision_id": null,
+    "checked_at": "2026-12-24T05:13:32.827639+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1300_D_tencent-cloud",
+    "account_id": "tencent_d",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-24T05:17:50.419147+00:00",
+    "remote_id": "368653",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368653",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2819795",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "368653",
+      "public_url": "https://cloud.tencent.com/developer/article/2819795",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261224050551-98c75706.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2819795",
+      "remote_id": "2819795",
+      "verification": "live_adapter_check"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1300_D_tencent-cloud",
+      "public_url": "https://cloud.tencent.com/developer/article/2819795",
+      "checked_at": "2026-12-24T05:17:50.419147+00:00",
+      "anonymous_no_cookies": true,
+      "http_status": 200,
+      "expected_title_in_h1": true,
+      "response_sha256": "3ecaeffb084d8b306711fbf13f1abb85c206e365569874ab8b4f4352e8fda5c6"
+    },
+    "verification": "live_public_page"
+  },
+  "server_errors": {}
+}
