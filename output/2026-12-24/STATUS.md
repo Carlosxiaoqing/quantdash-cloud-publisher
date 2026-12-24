@@ -1,15 +1,15 @@
-# 2026-12-24当前状态：13:00已执行并回查
+# 2026-12-24当前状态：两轮发布均已回查
 
-本轮4个未知均为A/B/C/D组CSDN：已保留原生最终提交标记与返回地址，普通公开页检查均HTTP521，不能确认公开，也不是审核驳回证据；只查询不重投，不移到15:00补发。腾讯云4篇已通过无Cookie HTTP200和精确H1核验，昨天的独立任务页修复本轮未再修改或部署。
+下午15:00原计划11篇：6篇已公开、4篇未知、知乎A暂停1篇；预检通过9篇，最终提交标记9篇。全天22篇当前为12公开、8未知、2暂停，最终提交标记19篇。逐篇ID、平台、账号、来源/内容哈希、真实状态、链接和错误见PUBLICATION-RESULT.md、两份分轮报告、publication-result.json及final-receipts。
 
-午间真实状态：{"unknown": 4, "published": 6, "account_paused": 1}；预检通过10，原生最终按钮标记10。逐篇ID/平台/账号/哈希/状态/链接/真实错误看PUBLICATION-RESULT-1300.md、publication-result-1300.json和final-receipts。原生/本地预检提交收据与只读查询另存，stored_receipt没有当作公开证据。已处理、失败、未知只查询不重投；审核驳回不重投。
+下午6篇公开为腾讯云A/B/C/D和知乎B/C；腾讯云4篇另外通过无Cookie HTTP200及精确H1匹配。当前已部署新版Markdown适配器SHA为27327bc91b46bb3f8f7aecedde45dbe299872d4184a49b6c19f8771fcd18f8b4，本轮前后相同，没有修改或部署代码。
 
-15:00尚未处理：使用当天另一组独立11篇，知乎A继续暂停，实际最多10账号。不能补发本轮未决稿或借暂停恢复凑数。全部掘金/知乎D禁用，production_enabled=false与原日程及精确授权未改。
+下午未完成项分开处理：A组CSDN创建阶段报 `CSDN category column picker did not open`，bridge停在creating_draft，无可核验原生草稿收据，未进入最终提交；创建结果记未知，不自动重建。B/C/D组CSDN各有最终提交标记和返回地址，普通公开页检查均HTTP521，公开可见性未知；HTTP521不证明审核驳回。上述4篇只允许查询，不再次创建或点击发布。午间4篇CSDN未知保留原字节，本轮没有重查或混入补发。
 
-22篇完整稿、来源/内容/质量验收哈希不变；生成时平台动作0是早晨归档时点，不能覆盖当前发布结果。42段Python静态检查、66组FAQ与145项测试属于生成检查，本轮最新145项仓库测试也通过，文章代码未联网或回测实测。原Excel、历史最终收据和配置在本轮前后字节不变。
+知乎A两篇持续暂停，没有平台草稿、预检或提交，须用户确认才恢复；不按12天自动解禁，不转投凑数。全部掘金和知乎D仍禁用。原每日日程、精确授权及production_enabled=false未变。无DOT、旧生成器、模型CLI、付费API或新日程。
 
-严格公钥/HostKeyAlias的Tailscale CONNECT验收成功，平台锁空闲后依次操作；腾讯云已部署新版Markdown模块前后哈希相同，本次未修改或部署适配器。密钥隐藏，无DOT、旧生成器、付费模型API或新日程。
+恢复今晨5865056归档的原22篇和16来源，main基线7a7dc48；本轮未重选题、生成、改稿、改链接或重新签名。145项仓库测试、render和9篇服务器正文/原生草稿身份核对通过；712个保护文件前后SHA不变，包括完整稿、来源、验收、原Excel、配置、午间及历史成果。生成验收的42段Python AST、66组FAQ与145项测试只代表静态检查，文章代码未执行或回测实测。
 
-台账继续更新已用状态，当前可选记录腾讯云132、Sheet2 141，跨表唯一273题。本轮快进到7cd7c42，恢复今晨5865056归档原稿；上游本次仅更新量研台健康报告，本轮未回写任何已签名正文、来源或验收哈希；已生成/失败/未知仍已用。生成详情GENERATION-RESULT.md；下午任务先恢复本文件、真实收据及原22篇，不能用旧生成阶段0提交说明覆盖实际进度。
+本轮保留9份原生JSON和10份bridge-state精确副本，服务器原字节SHA匹配，清单publication-evidence/1500-native-receipt-manifest.json；A组CSDN只有bridge-state，无原生收据。严格Tailscale CONNECT proxy:8088、StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34及可信公钥验证通过，密钥未输出或入库。
 
-本轮另存10份原生JSON收据和10份bridge-state精确副本，位于 native-receipts/1300，SHA-256与服务器原字节一致；清单 publication-evidence/1300-native-receipt-manifest.json。历史原收据、报告与副本、完整稿件及验收哈希均保持不变。
+素材台账和已用标记Excel已同步；原Excel只读，已占用/生成/失败/未知/暂停未发及同名题均已用。当前可选腾讯云132、Sheet2 141，跨表唯一273题。完整生成详情GENERATION-RESULT.md；下文尚未发布或平台动作0属于早先时点，不能覆盖本轮真实结果。

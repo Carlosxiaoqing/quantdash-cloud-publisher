@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-24_1500_A_csdn",
+  "group": "A",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_a",
+  "title": "给AI压缩股票历史前，先生成可审计的覆盖摘要与证据切片",
+  "source_key": "Sheet2:writing-idea:e985658784f917d3a636dd8dbb5fb5d3a3354ebca81c4b97810d14de79a298c6",
+  "source_row": 283,
+  "source_sheet": "Sheet2",
+  "content_sha256": "2ee4e72ceb408fbdca5aadaabd86355080dc1385f334b534bd450da7d9bf1781",
+  "status": "unknown",
+  "public_url": "",
+  "edit_url": "",
+  "final_button_clicked": null,
+  "final_submission_attempted": false,
+  "commit_stage_entered": false,
+  "submission_result_unknown": false,
+  "verification": "",
+  "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 create-draft.stderr: CSDN category column picker did not open 创建阶段未取得可核验收据，不重复创建。",
+  "checked_at": "2026-12-24T07:19:07.115715+00:00",
+  "bridge_phase": "creating_draft",
+  "native_receipts": [],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1500_A_csdn",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/create-draft.stderr\n",
+    "checked_at": "2026-12-24T07:07:17.596982+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "creating_draft",
+    "status": "unknown",
+    "checked_at": "2026-12-24T07:19:07.115715+00:00",
+    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
+    "submission_status": "not_submitted"
+  },
+  "server_errors": {
+    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"CSDN category column picker did not open\"\n}\n"
+  }
+}

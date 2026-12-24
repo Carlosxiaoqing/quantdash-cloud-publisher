@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-24_1500_B_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "368743",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368743",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "用第二批落库后丢失确认的离线示例，演示固定任务参数、唯一键和同事务完成标记，防止恢复时重复处理已提交批次。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-20261224070828-9515a56d-tencent-cloud-publish-preflight-20261224T070842Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261224070828-9515a56d.json",
+    "sha256": "e476a2d6c9ef37d654fd44eaa629ba67cbbc23c1a9ca5e20e89ccac672ee8476",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b",
+  "revision_id": null,
+  "checked_at": "2026-12-24T07:08:43.187946+00:00"
+}

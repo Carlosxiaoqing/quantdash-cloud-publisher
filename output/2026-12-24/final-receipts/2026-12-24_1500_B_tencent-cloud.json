@@ -1,0 +1,91 @@
+{
+  "article_id": "2026-12-24_1500_B_tencent-cloud",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_b",
+  "title": "日线同步丢失确认后怎样恢复：固定任务口径与原子完成标记",
+  "source_key": "腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143",
+  "source_row": 271,
+  "source_sheet": "腾讯云",
+  "content_sha256": "3fd5a110f20e4bdeeb47d13a4c2e114db454b21cfef8ae8b6329276fdad1714b",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2819950",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368743",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "公开页无Cookie HTTP200且精确H1匹配批准标题。",
+  "checked_at": "2026-12-24T07:22:26.890773+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261224070828-9515a56d.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "368743",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368743",
+      "public_url": "https://cloud.tencent.com/developer/article/2819950",
+      "final_button_clicked": true,
+      "sha256": "e476a2d6c9ef37d654fd44eaa629ba67cbbc23c1a9ca5e20e89ccac672ee8476",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b/artifacts/pending/tencent-cloud-20261224070828-9515a56d.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1500_B_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2819950",
+      "public_url": "https://cloud.tencent.com/developer/article/2819950",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261224070828-9515a56d.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b",
+    "revision_id": null,
+    "checked_at": "2026-12-24T07:14:59.712568+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1500_B_tencent-cloud",
+    "account_id": "tencent_b",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-24T07:22:26.890773+00:00",
+    "remote_id": "368743",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368743",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2819950",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "368743",
+      "public_url": "https://cloud.tencent.com/developer/article/2819950",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261224070828-9515a56d.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2819950",
+      "remote_id": "2819950",
+      "verification": "live_adapter_check"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1500_B_tencent-cloud",
+      "public_url": "https://cloud.tencent.com/developer/article/2819950",
+      "checked_at": "2026-12-24T07:22:26.890773+00:00",
+      "anonymous_no_cookies": true,
+      "http_status": 200,
+      "expected_title_in_h1": true,
+      "response_sha256": "4e6c58567bc58863ff756dae39c8fc15256e26935f32d66aa4369089da42a332"
+    },
+    "verification": "live_public_page",
+    "detail": "公开页无Cookie HTTP200且精确H1匹配批准标题。"
+  },
+  "server_errors": {}
+}

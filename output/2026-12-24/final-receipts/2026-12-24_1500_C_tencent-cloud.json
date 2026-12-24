@@ -1,0 +1,91 @@
+{
+  "article_id": "2026-12-24_1500_C_tencent-cloud",
+  "group": "C",
+  "slot": "15:00",
+  "platform": "tencent-cloud",
+  "account_id": "tencent_c",
+  "title": "云函数行情任务何时拆队列：分阶段计时、余量判断与未知写入对账",
+  "source_key": "腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af",
+  "source_row": 272,
+  "source_sheet": "腾讯云",
+  "content_sha256": "5d44724b6f7f211307f168ee7d246c932ef60448b3039f358426e8ac3d92b001",
+  "status": "published",
+  "public_url": "https://cloud.tencent.com/developer/article/2819953",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368744",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": false,
+  "verification": "live_public_page",
+  "detail": "公开页无Cookie HTTP200且精确H1匹配批准标题。",
+  "checked_at": "2026-12-24T07:22:27.256233+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261224071015-48f3c985.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "368744",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368744",
+      "public_url": "https://cloud.tencent.com/developer/article/2819953",
+      "final_button_clicked": true,
+      "sha256": "59eb4783cf356ebdd6ef83724492a3309badfa4b070c9ad26963515aea760a54",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_c/artifacts/pending/tencent-cloud-20261224071015-48f3c985.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1500_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2819953",
+      "public_url": "https://cloud.tencent.com/developer/article/2819953",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261224071015-48f3c985.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-24T07:16:54.076712+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1500_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-24T07:22:27.256233+00:00",
+    "remote_id": "368744",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=368744",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2819953",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "368744",
+      "public_url": "https://cloud.tencent.com/developer/article/2819953",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261224071015-48f3c985.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2819953",
+      "remote_id": "2819953",
+      "verification": "live_adapter_check"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1500_C_tencent-cloud",
+      "public_url": "https://cloud.tencent.com/developer/article/2819953",
+      "checked_at": "2026-12-24T07:22:27.256233+00:00",
+      "anonymous_no_cookies": true,
+      "http_status": 200,
+      "expected_title_in_h1": true,
+      "response_sha256": "acfa3e564c152648462be3660b39d7aa2314c478cf2bd1582b2b8db5c2092f06"
+    },
+    "verification": "live_public_page",
+    "detail": "公开页无Cookie HTTP200且精确H1匹配批准标题。"
+  },
+  "server_errors": {}
+}

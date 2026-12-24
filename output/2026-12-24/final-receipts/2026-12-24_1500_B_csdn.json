@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-24_1500_B_csdn",
+  "group": "B",
+  "slot": "15:00",
+  "platform": "csdn",
+  "account_id": "csdn_b",
+  "title": "股票查询Agent的离线回归：固定读操作、五类夹具与合成标记",
+  "source_key": "Sheet2:writing-idea:f1be843b0acc6b964a458fb1e33610ace534f6e488076b91823f5129e8292589",
+  "source_row": 284,
+  "source_sheet": "Sheet2",
+  "content_sha256": "799538cf6d6f91226c4dc1f14e2d5decef772c86ff19b8e396c3ec5c18146317",
+  "status": "unknown",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+  "edit_url": "https://editor.csdn.net/md?articleId=172999963",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
+  "submission_result_unknown": true,
+  "verification": "live_not_confirmed",
+  "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。 已进入最终提交阶段但结果尚未确认，只查询，不重新点击。",
+  "checked_at": "2026-12-24T07:19:22.141923+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_b/artifacts/remote-drafts/csdn-20261224070742-8cefa0e6.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "172999963",
+      "edit_url": "https://editor.csdn.net/md?articleId=172999963",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+      "final_button_clicked": true,
+      "sha256": "7361f4f3ea8f20475f8f49d28aed6e4ac2c12d82de8f05e4ced5c720b1adc2f4",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_b/artifacts/pending/csdn-20261224070742-8cefa0e6.md",
+      "last_error": null
+    }
+  ],
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-24_1500_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "172999963",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_b/artifacts/remote-drafts/csdn-20261224070742-8cefa0e6.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-24T07:14:31.890422+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-24_1500_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-24T07:19:22.141923+00:00",
+    "remote_id": "172999963",
+    "edit_url": "https://editor.csdn.net/md?articleId=172999963",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "172999963",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_b/artifacts/remote-drafts/csdn-20261224070742-8cefa0e6.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    },
+    "anonymous_http_evidence": {
+      "article_id": "2026-12-24_1500_B_csdn",
+      "account_id": "csdn_b",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+      "checked_at": "2026-12-24T07:22:21.163313+00:00",
+      "verification": "anonymous_http_readonly",
+      "http_status": 521,
+      "final_url": "https://blog.csdn.net/quantdash_cc/article/details/172999963",
+      "error": "Public page returned HTTP 521; body not processed"
+    },
+    "detail": "公开页HTTP521，公开可见性仍未确认；只查询不重投。"
+  },
+  "server_errors": {}
+}
