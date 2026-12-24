@@ -13,3 +13,10 @@
 本轮保留9份原生JSON和10份bridge-state精确副本，服务器原字节SHA匹配，清单publication-evidence/1500-native-receipt-manifest.json；A组CSDN只有bridge-state，无原生收据。严格Tailscale CONNECT proxy:8088、StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34及可信公钥验证通过，密钥未输出或入库。
 
 素材台账和已用标记Excel已同步；原Excel只读，已占用/生成/失败/未知/暂停未发及同名题均已用。当前可选腾讯云132、Sheet2 141，跨表唯一273题。完整生成详情GENERATION-RESULT.md；下文尚未发布或平台动作0属于早先时点，不能覆盖本轮真实结果。
+
+## A组CSDN两天漏发核对：2026-12-24 15:35后只读诊断
+
+昨天13:00缺稿是摘要28<30，被prepare-draft拒绝；新稿摘要门槛已修复，但旧稿未修订或补发。今天15:00完整稿已生成，CSDN分类选择器报错，停在显式保存草稿之前，没有原生草稿ID、未进入最终提交；是否平台自动保存仍须查重，不能直接重建。服务器分类选择器点击后名义等待约2秒，历史没有截图/DOM，具体触发条件未证实；该CSDN脚本本次未修改或部署，腾讯云补丁不能覆盖它。
+
+详情与4篇原ID核对见 `output/2026-12-24/diagnostics/csdn-a-two-days/RESULT.md`。昨日15点/今日13点已有提交标记与文章地址，原HTTP521未知收据保留。此次平台动作0，未重发或改任何原稿/收据；原日程和production_enabled=false不变。
+
