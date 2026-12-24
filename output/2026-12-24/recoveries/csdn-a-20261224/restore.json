@@ -1,0 +1,22 @@
+{
+  "status": "restored_once",
+  "article_id": "2026-12-24_1500_A_csdn",
+  "previous_phase": "creating_draft",
+  "phase": "prepared",
+  "backup": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/recovery-backups/csdn-a-20261224/csdn_a",
+  "backup_file_hashes": {
+    "article.json": "2fcb8f0d6c1f5c8b815f857cfa77f3f5562cafa69f3a35974048c6c226c20925",
+    "create-draft.stderr": "81de67066c486930d4d74966ad69cbab95da855c455cd48733cb367d05f1acfc",
+    "prepare-draft.stdout": "7a057b2bb6d344b416fe902ac53f8ef499d8a894a1129bb17aceb06791caf1af",
+    "prepare-draft.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "create-draft.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bridge-state.json": "ddec96df2afe12d28a46de9bdb5ebb0fe41c81994b69186f73e988aff75b2e89",
+    "artifacts/pending/csdn-20261224070649-a37ac56a.md": "28746f0b45f50a17390878d4de035e608c073afd96070ced268301d9dafd1f69",
+    "platforms/csdn/prompt.md": "06097ec98fce916a937962e91870d1b036391d5aa3d7385346a5f5be3abcdec4",
+    "platforms/csdn/platform.json": "f1654caeec425e5d6a532471fb68cca458ff56268818d365eb6ea31901c94928",
+    "platforms/csdn/browser.json": "16c81f19d4e08a6bc91803735b14df68716d7c3acdbd56a22db2709f07551ff8",
+    "platforms/csdn/topics.yaml": "1205e22ab852b5e6bd8a82f2012e602cb7fbdc1090a22d8f4e7ee98e01f69e32"
+  },
+  "sha256": "2ee4e72ceb408fbdca5aadaabd86355080dc1385f334b534bd450da7d9bf1781",
+  "platform_actions": 0
+}

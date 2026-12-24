@@ -1,0 +1,230 @@
+{
+  "records": [
+    {
+      "round": 1,
+      "status": "passed",
+      "settings_verified": {
+        "checks": {
+          "summary": true,
+          "tags": true,
+          "columns": true,
+          "topics": true,
+          "article_type_original": true,
+          "visibility_public": true,
+          "template_default": true,
+          "multiplatform_no": true
+        },
+        "observed": {
+          "summary": "用60条与缺10条的合成序列演示工具侧压缩，明确请求区间、实际覆盖和派生字段，防止模型误称看完全部历史。",
+          "tags": [
+            "python",
+            "pandas",
+            "QuantDash",
+            "量化交易",
+            "股票数据",
+            "数据分析"
+          ],
+          "columns": [
+            "量化交易",
+            "股票数据",
+            "python量化"
+          ],
+          "topics": [
+            "IT疑难杂症诊疗室"
+          ],
+          "article_type_original": true,
+          "visibility_public": true,
+          "template_default": true,
+          "multiplatform_no": true
+        },
+        "ai_declaration": "部分内容由AI辅助生成"
+      },
+      "content_sha256": "2ee4e72ceb408fbdca5aadaabd86355080dc1385f334b534bd450da7d9bf1781",
+      "final_button_enabled": true,
+      "elapsed_seconds": 19.29,
+      "checked_at": "2026-12-24T07:47:40.438470+00:00",
+      "blocked_write_requests": [
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "passport.csdn.net",
+          "path": "/v1/api/check/userstatus"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/article/get-quality-score"
+        },
+        {
+          "method": "POST",
+          "host": "passport.csdn.net",
+          "path": "/v1/api/check/userstatus"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/get-recommend-tags"
+        },
+        {
+          "method": "POST",
+          "host": "arms-retcode.aliyuncs.com",
+          "path": "/r.png"
+        },
+        {
+          "method": "POST",
+          "host": "arms-retcode.aliyuncs.com",
+          "path": "/r.png"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/search-recommend-tag"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/search-recommend-tag"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/search-recommend-tag"
+        },
+        {
+          "method": "POST",
+          "host": "arms-retcode.aliyuncs.com",
+          "path": "/r.png"
+        },
+        {
+          "method": "POST",
+          "host": "arms-retcode.aliyuncs.com",
+          "path": "/r.png"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/search-recommend-tag"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/search-recommend-tag"
+        },
+        {
+          "method": "POST",
+          "host": "bizapi.csdn.net",
+          "path": "/blog/phoenix/console/v1/tag/search-recommend-tag"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "eva2.csdn.net",
+          "path": "/v3/06981375190026432f77c01bfca33e32/lts/groups/dadde766-b087-42da-8e67-d2499a520ee7/streams/412d5f9c-d4c8-47be-8da5-26a2cb8c8498/logs"
+        },
+        {
+          "method": "POST",
+          "host": "arms-retcode.aliyuncs.com",
+          "path": "/r.png"
+        },
+        {
+          "method": "POST",
+          "host": "arms-retcode.aliyuncs.com",
+          "path": "/r.png"
+        }
+      ],
+      "final_button_clicked": false,
+      "platform_drafts_created": 0,
+      "platform_submissions": 0
+    }
+  ],
+  "candidate_sha256": "d4ef701bf248faea70aebf9bbdd0aecadf84117431a2c18407c052d61e8221b6",
+  "writes_blocked": true
+}

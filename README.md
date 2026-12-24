@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+2026-12-24下午A组CSDN已按用户新授权补发，后台已发布列表唯一确认：[补发结果](output/2026-12-24/recoveries/csdn-a-20261224/RESULT.md)。分类等待补丁已部署，150项测试通过；模型6.3 astra/中要求已记录，任务设置实际切换尚待完成。
+
 2026-12-24两轮真实发布结果：{"unknown": 8, "published": 12, "account_paused": 2}，最终按钮标记19篇。[全天逐篇结果](output/2026-12-24/PUBLICATION-RESULT.md)。知乎A持续暂停，未知/失败只查不重投；原日程、授权与production_enabled=false不变。下文未执行/仅生成是历史时点。
 
 2026-12-24午间已执行并真实回查：{"unknown": 4, "published": 6, "account_paused": 1}，原生最终按钮标记10篇。[逐篇结果](output/2026-12-24/PUBLICATION-RESULT-1300.md)。15:00尚未处理，知乎A持续暂停，未知/失败只查不重投；原每日日程与production_enabled=false不变。下文生成阶段平台动作0是当时记录。

@@ -9,36 +9,91 @@
   "source_row": 283,
   "source_sheet": "Sheet2",
   "content_sha256": "2ee4e72ceb408fbdca5aadaabd86355080dc1385f334b534bd450da7d9bf1781",
-  "status": "unknown",
-  "public_url": "",
-  "edit_url": "",
-  "final_button_clicked": null,
-  "final_submission_attempted": false,
-  "commit_stage_entered": false,
+  "status": "published",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+  "edit_url": "https://editor.csdn.net/md?articleId=173000844",
+  "final_button_clicked": true,
+  "final_submission_attempted": true,
+  "commit_stage_entered": true,
   "submission_result_unknown": false,
-  "verification": "",
-  "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate 本轮提交资格未通过，未再次创建或提交；保留真实错误。 create-draft.stderr: CSDN category column picker did not open 创建阶段未取得可核验收据，不重复创建。",
-  "checked_at": "2026-12-24T07:19:07.115715+00:00",
-  "bridge_phase": "creating_draft",
-  "native_receipts": [],
+  "verification": "live_creator_console_list",
+  "detail": "用户本次明确授权恢复；两次完整查重无目标，备份原创建失败现场后按原ID/原稿提交一次。补发后后台已发布列表462→463，唯一目标ID173000844、status=1，草稿仍11且无同标题。普通公开页回查未确认，原始unknown查询保留，不冒称匿名HTTP200。",
+  "checked_at": "2026-12-24T07:52:11.368275+00:00",
+  "bridge_phase": "published",
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173000844",
+      "edit_url": "https://editor.csdn.net/md?articleId=173000844",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+      "final_button_clicked": true,
+      "sha256": "28746f0b45f50a17390878d4de035e608c073afd96070ced268301d9dafd1f69",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/pending/csdn-20261224070649-a37ac56a.md",
+      "last_error": null
+    }
+  ],
   "last_pipeline_receipt": {
     "article_id": "2026-12-24_1500_A_csdn",
-    "status": "failed_or_unknown",
-    "exit_code": 1,
-    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 163, in <module>\n  File \"<string>\", line 139, in run\n  File \"<string>\", line 107, in cli\nRuntimeError: create-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/create-draft.stderr\n",
-    "checked_at": "2026-12-24T07:07:17.596982+00:00"
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173000844",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-24T07:51:05.535882+00:00"
   },
   "live_query": {
     "article_id": "2026-12-24_1500_A_csdn",
     "account_id": "csdn_a",
     "platform": "csdn",
-    "phase": "creating_draft",
+    "phase": "published",
     "status": "unknown",
-    "checked_at": "2026-12-24T07:19:07.115715+00:00",
-    "detail": "No verified native draft receipt; inspect existing diagnostics, do not recreate",
-    "submission_status": "not_submitted"
+    "checked_at": "2026-12-24T07:51:24.663698+00:00",
+    "remote_id": "173000844",
+    "edit_url": "https://editor.csdn.net/md?articleId=173000844",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173000844",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    }
   },
-  "server_errors": {
-    "create-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"CSDN category column picker did not open\"\n}\n"
-  }
+  "creator_inventory_verification": {
+    "checked_at": "2026-12-24T07:52:11.368275+00:00",
+    "creator_total_before": 462,
+    "creator_total_after": 463,
+    "draft_total_before": 11,
+    "draft_total_after": 11,
+    "target_match_count": 1,
+    "target_row": {
+      "articleId": "173000844",
+      "title": "给AI压缩股票历史前，先生成可审计的覆盖摘要与证据切片",
+      "status": "1",
+      "username": "weixin_45515140",
+      "postTime": "2026-12-24 15:51:02",
+      "scheduledTime": 0,
+      "isLock": false,
+      "deprecated": false
+    }
+  },
+  "public_http_visibility": "not_confirmed",
+  "server_errors": {},
+  "recovery_id": "csdn-a-20261224",
+  "previous_receipt_backup": "output/2026-12-24/recoveries/csdn-a-20261224/before/final-receipts/2026-12-24_1500_A_csdn.json"
 }

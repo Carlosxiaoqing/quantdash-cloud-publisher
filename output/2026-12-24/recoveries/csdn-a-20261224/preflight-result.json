@@ -1,0 +1,61 @@
+{
+  "receipts": [
+    {
+      "article_id": "2026-12-24_1500_A_csdn",
+      "status": "ready_to_publish",
+      "result": {
+        "status": "ready_to_publish",
+        "remote_id": "173000844",
+        "edit_url": "https://editor.csdn.net/md/?articleId=173000844",
+        "settings": {
+          "checks": {
+            "summary": true,
+            "tags": true,
+            "columns": true,
+            "topics": true,
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "observed": {
+            "summary": "用60条与缺10条的合成序列演示工具侧压缩，明确请求区间、实际覆盖和派生字段，防止模型误称看完全部历史。",
+            "tags": [
+              "python",
+              "pandas",
+              "QuantDash",
+              "量化交易",
+              "股票数据",
+              "数据分析"
+            ],
+            "columns": [
+              "量化交易",
+              "股票数据",
+              "python量化"
+            ],
+            "topics": [
+              "IT疑难杂症诊疗室"
+            ],
+            "article_type_original": true,
+            "visibility_public": true,
+            "template_default": true,
+            "multiplatform_no": true
+          },
+          "ai_declaration": "部分内容由AI辅助生成"
+        },
+        "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/browser/csdn-20261224070649-a37ac56a-publish-preflight-20261224T074958Z.png",
+        "final_button_clicked": false,
+        "missing_tags": [],
+        "missing_topics": [],
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+        "sha256": "28746f0b45f50a17390878d4de035e608c073afd96070ced268301d9dafd1f69",
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false
+      },
+      "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a",
+      "revision_id": null,
+      "checked_at": "2026-12-24T07:49:59.111258+00:00"
+    }
+  ]
+}

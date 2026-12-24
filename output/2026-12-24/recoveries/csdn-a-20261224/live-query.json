@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-24",
+  "slot": "15:00",
+  "records": [
+    {
+      "article_id": "2026-12-24_1500_A_csdn",
+      "account_id": "csdn_a",
+      "platform": "csdn",
+      "phase": "published",
+      "status": "unknown",
+      "checked_at": "2026-12-24T07:51:24.663698+00:00",
+      "remote_id": "173000844",
+      "edit_url": "https://editor.csdn.net/md?articleId=173000844",
+      "final_button_clicked": true,
+      "stored_status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+      "cli_exit_code": 0,
+      "query_result": {
+        "status": "published",
+        "remote_id": "173000844",
+        "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+        "verification": "stored_receipt"
+      },
+      "live_result": {
+        "status": "unknown",
+        "verification": "live_not_confirmed"
+      }
+    }
+  ]
+}

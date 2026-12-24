@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-24",
+  "slot": "15:00",
+  "checked_at": "2026-12-24T07:52:00.811337+00:00",
+  "records": [
+    {
+      "article_id": "2026-12-24_1500_A_csdn",
+      "account_id": "csdn_a",
+      "directory_exists": true,
+      "phase": "published",
+      "sha256": "2ee4e72ceb408fbdca5aadaabd86355080dc1385f334b534bd450da7d9bf1781",
+      "draft": {
+        "status": "draft",
+        "remote_id": "173000844",
+        "edit_url": "https://editor.csdn.net/md?articleId=173000844",
+        "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+        "publish_settings_apply_at_publish": true,
+        "draft_settings_verified": false,
+        "draft_topics_verified": false,
+        "publish_session_settings_pending": false,
+        "missing_tags": [],
+        "missing_topics": []
+      },
+      "native_receipts": [
+        {
+          "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/remote-drafts/csdn-20261224070649-a37ac56a.json",
+          "platform": "csdn",
+          "status": "published",
+          "remote_id": "173000844",
+          "edit_url": "https://editor.csdn.net/md?articleId=173000844",
+          "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173000844",
+          "final_button_clicked": true,
+          "sha256": "28746f0b45f50a17390878d4de035e608c073afd96070ced268301d9dafd1f69",
+          "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-24/15-00/csdn_a/artifacts/pending/csdn-20261224070649-a37ac56a.md",
+          "last_error": null
+        }
+      ],
+      "errors": {}
+    }
+  ],
+  "adapter_sha256": {
+    "csdn_browser.py": "d4ef701bf248faea70aebf9bbdd0aecadf84117431a2c18407c052d61e8221b6",
+    "tencent_cloud_browser.py": "4cb2cf43bc8c9b1378d7086c636868fa80e640feb467d4876bb02c5690bdec44",
+    "tencent_cloud_new_editor.py": "27327bc91b46bb3f8f7aecedde45dbe299872d4184a49b6c19f8771fcd18f8b4",
+    "zhihu_browser.py": "847e75228ada2dde50c7b307ff276138e27c19a6f78baf5c3a1423434730ccc6"
+  },
+  "tencent_default_urls": {
+    "editor_url": "https://cloud.tencent.com/developer/article/write-new",
+    "create_url": null,
+    "write_url": null
+  }
+}

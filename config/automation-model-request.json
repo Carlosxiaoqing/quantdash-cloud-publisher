@@ -1,0 +1,35 @@
+{
+  "requested_at_date": "2026-12-24",
+  "requested_model_display_name": "6.3 astra",
+  "requested_reasoning_effort": "medium",
+  "status": "pending_task_settings_change",
+  "actual_change_verified": false,
+  "reason": "Automation update tool exposes no model or reasoning_effort input. Cloud browser requirements failed and native input provider unavailable; no task setting was changed. Writing this file does not change the execution model.",
+  "schedule_changed": false,
+  "tasks": [
+    {
+      "id": "Automation_7126d3b6ef8c8191bd7789c318f3c1b8",
+      "title": "QuantDash 每日完整稿生成",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T050000\nRRULE:FREQ=DAILY;BYHOUR=5;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "is_enabled": true,
+      "reported_model": null,
+      "reported_reasoning_effort": null
+    },
+    {
+      "id": "Automation_8e1c27d569288191bf0068a91ee66409",
+      "title": "QuantDash 午间发布 11 篇",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T130000\nRRULE:FREQ=DAILY;BYHOUR=13;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "is_enabled": true,
+      "reported_model": null,
+      "reported_reasoning_effort": null
+    },
+    {
+      "id": "Automation_cead9371db888191a298b04a99ae89f3",
+      "title": "QuantDash 下午发布 11 篇",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Shanghai:20261208T150000\nRRULE:FREQ=DAILY;BYHOUR=15;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "is_enabled": true,
+      "reported_model": null,
+      "reported_reasoning_effort": null
+    }
+  ]
+}

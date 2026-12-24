@@ -1,0 +1,21 @@
+# 2026-12-24当前状态：两轮发布均已回查
+
+下午15:00原计划11篇：6篇已公开、4篇未知、知乎A暂停1篇；预检通过9篇，最终提交标记9篇。全天22篇当前为12公开、8未知、2暂停，最终提交标记19篇。逐篇ID、平台、账号、来源/内容哈希、真实状态、链接和错误见PUBLICATION-RESULT.md、两份分轮报告、publication-result.json及final-receipts。
+
+下午6篇公开为腾讯云A/B/C/D和知乎B/C；腾讯云4篇另外通过无Cookie HTTP200及精确H1匹配。当前已部署新版Markdown适配器SHA为27327bc91b46bb3f8f7aecedde45dbe299872d4184a49b6c19f8771fcd18f8b4，本轮前后相同，没有修改或部署代码。
+
+下午未完成项分开处理：A组CSDN创建阶段报 `CSDN category column picker did not open`，bridge停在creating_draft，无可核验原生草稿收据，未进入最终提交；创建结果记未知，不自动重建。B/C/D组CSDN各有最终提交标记和返回地址，普通公开页检查均HTTP521，公开可见性未知；HTTP521不证明审核驳回。上述4篇只允许查询，不再次创建或点击发布。午间4篇CSDN未知保留原字节，本轮没有重查或混入补发。
+
+知乎A两篇持续暂停，没有平台草稿、预检或提交，须用户确认才恢复；不按12天自动解禁，不转投凑数。全部掘金和知乎D仍禁用。原每日日程、精确授权及production_enabled=false未变。无DOT、旧生成器、模型CLI、付费API或新日程。
+
+恢复今晨5865056归档的原22篇和16来源，main基线7a7dc48；本轮未重选题、生成、改稿、改链接或重新签名。145项仓库测试、render和9篇服务器正文/原生草稿身份核对通过；712个保护文件前后SHA不变，包括完整稿、来源、验收、原Excel、配置、午间及历史成果。生成验收的42段Python AST、66组FAQ与145项测试只代表静态检查，文章代码未执行或回测实测。
+
+本轮保留9份原生JSON和10份bridge-state精确副本，服务器原字节SHA匹配，清单publication-evidence/1500-native-receipt-manifest.json；A组CSDN只有bridge-state，无原生收据。严格Tailscale CONNECT proxy:8088、StrictHostKeyChecking=yes、HostKeyAlias=111.229.157.34及可信公钥验证通过，密钥未输出或入库。
+
+素材台账和已用标记Excel已同步；原Excel只读，已占用/生成/失败/未知/暂停未发及同名题均已用。当前可选腾讯云132、Sheet2 141，跨表唯一273题。完整生成详情GENERATION-RESULT.md；下文尚未发布或平台动作0属于早先时点，不能覆盖本轮真实结果。
+
+## A组CSDN两天漏发核对：2026-12-24 15:35后只读诊断
+
+昨天13:00缺稿是摘要28<30，被prepare-draft拒绝；新稿摘要门槛已修复，但旧稿未修订或补发。今天15:00完整稿已生成，CSDN分类选择器报错，停在显式保存草稿之前，没有原生草稿ID、未进入最终提交；是否平台自动保存仍须查重，不能直接重建。服务器分类选择器点击后名义等待约2秒，历史没有截图/DOM，具体触发条件未证实；该CSDN脚本本次未修改或部署，腾讯云补丁不能覆盖它。
+
+详情与4篇原ID核对见 `output/2026-12-24/diagnostics/csdn-a-two-days/RESULT.md`。昨日15点/今日13点已有提交标记与文章地址，原HTTP521未知收据保留。此次平台动作0，未重发或改任何原稿/收据；原日程和production_enabled=false不变。
