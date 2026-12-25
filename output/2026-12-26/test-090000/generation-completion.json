@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-26",
+  "status": "passed",
+  "sha256": {
+    "plan.json": "f1a5415004cbab0e0fdba7a12ada98697bd6d24b30c90a9c0c5b57818f762b8a",
+    "inputs.json": "4feaccd1f4ced984504454da90492886fda5f7fe7b9f8b30a94e0b54a8cbf849",
+    "articles.json": "6e9fa4de77ba4dbe73e3df309784cb6cb341c7223e276497d6a2a90733fa9d3e",
+    "quality-review.json": "d7faac6023f88400c8acab6022c6404507c7c74857a951750acfd229255c3fb7",
+    "articles.md": "e82bd795f51f6cb049db365ae9d81a612e641066d791d2a19ff6fa0c2fe1abf6"
+  },
+  "articles": 11,
+  "sources": 8,
+  "FAQ": 22,
+  "python_AST": 22,
+  "body_characters": 26901,
+  "min_summary": 50,
+  "disabled": [
+    "zhihu_a"
+  ],
+  "platform_actions_during_generation": 0,
+  "sdk_source_checked": {
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/_exceptions.py": "b34bf6797c73561c47549cfd5ea7991efb0cf531ab94863ff1729e80e4e1a89d",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/models.py": "a0b140ff37cd0a971f3898cbca190c7a53eba4cb22f8e22d002e5973955b880b",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/client.py": "83973195c6cf3b8d1cae7611c712cc110d7a4c3063407aa4d8593fab61e1d8ca",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/utils.py": "74e2685b0e10a00837b9f71c87726d45f166cd307086b168d2d2365825065453",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/_batch.py": "042f136fab974083848cbd2b9164b2ec74ed9a635c90cf2b39c738cb200e3316",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/_base_client.py": "e37124ee01ab41b94048c281cbd8d55de2ec1cb1bb3b52d211541be0fffa5293",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/klines.py": "2730a9bfdecfe2e82a5e041f6fe2b299d074214a671849dd3df4c617602c71c8",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/instruments.py": "11033f09f93da6058df201bbc34b401613a52d1404d48de2cf3c9560b1b438e9",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/depth.py": "d368b4ac24ab65b262a43d17bd4983105668ea41eac229f26bab8df80fe830eb",
+    "output/2026-12-19/technical-evidence/sdk-0.1.0/quantdash/resources/quotes.py": "c82da05f146f5b3d884511753112b28d41d6677a2b7aeb3623bede9c08d30316"
+  },
+  "sdk": "0.1.0",
+  "runtime_tests": false,
+  "notes": "逐篇核对标题和思路。按归档源码静态核查客户端合同，未验证线上权限、套餐、统一一年回溯承诺或接口延迟，未执行文中示例。"
+}
