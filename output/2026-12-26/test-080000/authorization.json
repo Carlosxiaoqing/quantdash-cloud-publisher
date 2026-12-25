@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "batch": "test-080000",
+  "timezone": "Asia/Shanghai",
+  "authorized_hour": 8,
+  "allowed_ids": [
+    "2026-12-26_test-080000_A_csdn",
+    "2026-12-26_test-080000_A_tencent-cloud",
+    "2026-12-26_test-080000_B_csdn",
+    "2026-12-26_test-080000_B_tencent-cloud",
+    "2026-12-26_test-080000_B_zhihu",
+    "2026-12-26_test-080000_C_csdn",
+    "2026-12-26_test-080000_C_tencent-cloud",
+    "2026-12-26_test-080000_C_zhihu",
+    "2026-12-26_test-080000_D_csdn",
+    "2026-12-26_test-080000_D_tencent-cloud"
+  ],
+  "sha256": {
+    "plan.json": "940a242e9d4bf3e891d020824374754d7fbcc627c5569839b872d42e11a2676e",
+    "inputs.json": "d45115bc3328117f14972c62767401aed52bb13231cad774ec4c202689b9cc88",
+    "articles.json": "0638ef076eec8ae9cce762a683b63858f0b2aec8b1b73c1f1a8a743f883bf545",
+    "quality-review.json": "9e0a9442ccf08a91a07784e76f7503924b2a428597764fcc8b1609f1a2f48bbd",
+    "articles.md": "cc49433ca7a66d5c1e189294065c83c452139c9becec7ed3d1c0fd2231ae9682"
+  },
+  "final_submission": true,
+  "scope": "用户2026-12-26要求仅今天08点、09点额外各发一批新稿。每批单独绑定，含新建草稿及最终提交。仅全新且本轮预检通过者，已处理和不确定者只查不重投。"
+}

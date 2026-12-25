@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:05:04.742182+00:00",
+  "updated_at": "2026-12-25T23:40:11.527657+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -5838,11 +5838,21 @@
       "row": 282,
       "title": "网页行情每秒刷新一次，如何证明慢请求没有越积越多？",
       "source_key": "腾讯云:writing-idea:c35fa4d49d9a19de5511479adf3b9fec3956eeed4d6563a52b4f0f24dfd8a5b1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "8bc8b4e8e1187ebf3b66ff317cb2db11e213a9bc60aa9257f1b324979083cc53",
@@ -5856,11 +5866,21 @@
       "row": 283,
       "title": "同一秒有二十个页面查同一只股票，如何只发起一次上游读取？",
       "source_key": "腾讯云:writing-idea:ad427bcb338c08a7a9da6fe5da54aeece2451e5175ff84a03423ed02de98aa03",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "00410b5f2f0ddd531198c8b94e56afbc044b1435944ff215b52c3395b9608de8",
@@ -5874,11 +5894,21 @@
       "row": 284,
       "title": "历史日线有两份不同结果，怎么同时保留当时所见和最新修订？",
       "source_key": "腾讯云:writing-idea:9d5879396ec52b9d3c13dd53115a7e19398db074eb04ec0ce90ad52f21b394f2",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a4accba363a7a065aa30eb188fa89890cd36e4c89153e582a514da3242a04e69",
@@ -5892,11 +5922,21 @@
       "row": 285,
       "title": "行情 API 的平均延迟与 P95 差多少才会影响盘中任务？",
       "source_key": "腾讯云:writing-idea:e384a1c8c2cff665214d34208862f58f624c13a494e2333a48e6198ec70beb7f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "65219a99b19265bc8b0eb92fed95b713a2fd842cfbf68fcc966e6edb5f17b1c8",
@@ -5910,11 +5950,21 @@
       "row": 286,
       "title": "多个行情任务同时启动，怎样把配额分给交互查询与后台补数？",
       "source_key": "腾讯云:writing-idea:67e7cb6bd3bf974f536bc63676437c836d536e3030ab1ab909a45d192ee7ab51",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "5257d1cedd8b00dd1affff79c80063651e2fef38b961ef0148adf37a0eeb332a",
@@ -5928,11 +5978,21 @@
       "row": 287,
       "title": "股票 MCP 应该拆成几个工具？从查报价和查历史的参数冲突谈起",
       "source_key": "腾讯云:writing-idea:4119640a3304a9c80559ca9d700021bdd947c2bd559a92bf18a2c0f02d2ed5c1",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "3222578a96a6cd71ba169577f2c2175364824b1a1c98197f4821ae9c761f4084",
@@ -5946,11 +6006,21 @@
       "row": 288,
       "title": "行情监控重启后如何恢复冷却时间？给开源提醒工具设计一个本地状态表",
       "source_key": "腾讯云:writing-idea:a3a26efaf215818cd3a02434d0d72d4f5d3d241f6a01be64fe0552435a724f02",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b0b224093afa350e11437b939985adaf3ab1e4d4877acea3f745e4b5cac952f0",
@@ -5964,11 +6034,21 @@
       "row": 289,
       "title": "量化教学网页如何让旧图表请求不会覆盖刚切换的新股票？",
       "source_key": "腾讯云:writing-idea:1c821b71cf0671f5882b006683a9875f5d0a880290b4c5b44cd38879f5e0b22f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "3cad860a91c3227e6363e8d5336bda0f6d96f4aac05acaa9c39edcb2f4bee7f9",
@@ -5982,11 +6062,21 @@
       "row": 290,
       "title": "如何让行情接口在上游故障时明确显示最后一次成功数据？",
       "source_key": "腾讯云:writing-idea:0bdc40a2194ff5e7b2dbeaada789e4ce7929d23046bb71555cb04940b450f5ba",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "9b8c47a0f6032cd47311f2b4def09eb82d57b6fb9662b7df1b2be57eba3ae9a3",
@@ -6000,11 +6090,21 @@
       "row": 291,
       "title": "如何给每天生成的股票研究报告附上机器可读的数据清单？",
       "source_key": "腾讯云:writing-idea:f629cffe777e6f66a1be1889c0e2f22fe5b2f9de031a4a09ecc04f4e5d564da5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e256fbd6dee920a93e5b7693d3fe42c849b1231d131eb663526acac99ab61459",
@@ -6018,11 +6118,21 @@
       "row": 292,
       "title": "HTTP 长连接对股票轮询是否有帮助？设计一组可重复的对照测试",
       "source_key": "腾讯云:writing-idea:42d73b2ee42582795c9b58fd87332154d9e7dbf95ae686774cd8a6648541e767",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e060b302ce4125bcdc5ca67e301aeea0cf3f467b75a37eabef1185c2c9e9583e",
@@ -6036,11 +6146,21 @@
       "row": 293,
       "title": "怎样让一批行情迟到的分区不拖住所有研究任务？",
       "source_key": "腾讯云:writing-idea:81a7a87d866acf3efbf0c0a8595f49b186439827bd54d4630c4a15ae1eb93241",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "10816852fc1423218d2c48e5427be6c517afc6d8071f199b13610adcdd2a0b32",
@@ -6054,11 +6174,21 @@
       "row": 294,
       "title": "为何开发机能查行情，放进容器就提示证书错误？",
       "source_key": "腾讯云:writing-idea:83365addcc7bc5eaebbc5a977f360cf6593170aeb597a098d303a252f608f3ec",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7f1a40adbb0fc043c46a59de69a4b0d50edd37e6d060b83baaebe42bd2fd5ddb",
@@ -6072,11 +6202,21 @@
       "row": 295,
       "title": "监控程序一直显示在线，怎样发现它其实没完成过一轮扫描？",
       "source_key": "腾讯云:writing-idea:7c9abac97e9b215843c7cef859699be28319a4c436c4dd9023e2ed5262405845",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7bf0f4f2c059ffdc08d1246bc699db36101babec01dcca31d3ff7455524be72c",
@@ -6090,11 +6230,21 @@
       "row": 296,
       "title": "如何给浏览器版 pandas 配置缓存，让更新后不混用新旧运行包？",
       "source_key": "腾讯云:writing-idea:ab70b67e77b48ef12c68b858896a6ced60d3968d2830affe59f7b09e6802a16f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f02c55978fb7ae7a98f576b973ca061d2cc0c7b36d02ed1c4103f2320fee71e6",
@@ -6108,11 +6258,21 @@
       "row": 297,
       "title": "股票 API 里价格到底要用 Decimal 还是 float？",
       "source_key": "腾讯云:writing-idea:ed793e52a9dfa7d652776530b654327c6e3c100dea72962a6eeaf6d1421583ec",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ec4cf481f2b9b32bdd16f740b4e144821ab861fbd975f161b0c2609b6b622738",
@@ -14843,11 +15003,28 @@
       "row": 300,
       "title": "量研台导出的 Excel 过了一周还能看懂吗？",
       "source_key": "Sheet2:writing-idea:bdfe22cda6d4099e9d4b5ddcfed3c6c435950804070e068297481b5f3a228cbb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "deb6432967b7432423b2d2a379812644a0da69bada1ee53b1898fe323c91098f",
@@ -14861,11 +15038,28 @@
       "row": 301,
       "title": "电脑合盖再打开，盘中异动提醒还可信吗？",
       "source_key": "Sheet2:writing-idea:c1907a7b785f78be99cb38335b5ef650ea634604ed288a8e43a5660f6f2fe46d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "8cb13bc99139a80637fa5c2c8d0878864c73fd061d0690a9409face23d51acf9",
@@ -14879,11 +15073,28 @@
       "row": 302,
       "title": "该给 AI 一个 Markdown 文件、安装 Skill，还是配置 MCP？",
       "source_key": "Sheet2:writing-idea:2e74ab5bf16c0b6eed597d4cdb94c42bb97938e243d3dedd6b9a1a4e63833ba6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "f262114e11219b83bc524eec05f232f7cc8d4c2833bcdee4a0f54629b0c270a7",
@@ -14897,11 +15108,21 @@
       "row": 303,
       "title": "盘前候选池只看前 300 只历史，会漏掉哪些股票？",
       "source_key": "Sheet2:writing-idea:8aad07948a0699bbdb0faeb6995410892b4d88919ca5711f734c771cf1e04bcd",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "df6c0c8babebbc2ff1752b668caaa32c673cf7da39c8bfaaa67e0ab4782fd0b0",
@@ -14915,11 +15136,28 @@
       "row": 304,
       "title": "为什么单只日线能查，换成全市场行情就不行？",
       "source_key": "Sheet2:writing-idea:cc39e40b296136efe208a2dd80eef924cd6ffd39609fb13e192a8f943a5dbba8",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ff85c9d580ae95c26c7d83a07d7ca6afeb76c24d64d5fee1cb3ad335d5e9eaac",
@@ -14933,11 +15171,28 @@
       "row": 305,
       "title": "一只股票全天涨幅很小，如何拆开隔夜跳空与日内变化？",
       "source_key": "Sheet2:writing-idea:09974dabd9a7b08d38a5c0da55070891f074d01d16e07a61842a5bdbda19ffe6",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "692e25062f7eded706d28d548b4e356ddeefbe65b5d40f2c9a977b5a91b1e122",
@@ -14951,11 +15206,28 @@
       "row": 306,
       "title": "在 VS Code 能取行情，Jupyter 却报没有安装 quantdash 怎么办？",
       "source_key": "Sheet2:writing-idea:5faa1207adbe0e91071b598f0bf23c0648640384b9e06e8acd1f21e61928d8d2",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "a8140d75989278a0ee2554bb7ec5ae616d32879d2dbc3ffd85c4cf9eaf3a7304",
@@ -14969,11 +15241,21 @@
       "row": 307,
       "title": "把两年 A 股日线交给只接受 366 天的适配器怎么办？",
       "source_key": "Sheet2:writing-idea:6b5fd0cdc4aefe0de272e56392ac22e15cb872f136684b869c72eca1de8b107b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-26",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b8c3fbd94342b719a7d65a53bafbc8ce765828c19a85d9c9fe5158500c65b1ee",
@@ -14987,11 +15269,28 @@
       "row": 308,
       "title": "到价提醒已经发了，为什么券商里看不到成交？",
       "source_key": "Sheet2:writing-idea:f83f7c0e48d4dd814136f6a8f0e1f93178482bd777adf924ea2837b4bc31018d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_test-080000_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ce7c5a38fc2ce96817292a33090866be6e25f9bd6bd4de04a9cef559197ab851",
@@ -15005,11 +15304,28 @@
       "row": 309,
       "title": "让 AI 帮我查“平安”，怎样防止选错股票？",
       "source_key": "Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_test-080000_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "cf12f30668568f9bf8f61b8b98716c20708087ea0b1588884472830e308b8779",
@@ -15023,11 +15339,28 @@
       "row": 310,
       "title": "同一只股票因子没变，为什么盘前综合分数变了？",
       "source_key": "Sheet2:writing-idea:349b688dff1b846d926181616dfd624e96c51b069f23636c4a1091baa64de2eb",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_test-080000_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "38eb931123b62a17808ec49152e40e7606d6903e3e25eca1c73bc553ffdd56a2",
@@ -15041,11 +15374,21 @@
       "row": 311,
       "title": "买分钟数据前，如何证明你要的是历史分钟线还是今天的分时？",
       "source_key": "Sheet2:writing-idea:7589ac47156ae9545457c315dd954f6a8619ad8f2a9ccbe47113222463ff9f16",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-080000_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-26/test-080000",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "03998e6b63162aa9c10ff639faa3d13f5a01ce60f26abbe106fb879ac6966c1e",
@@ -15059,11 +15402,28 @@
       "row": 312,
       "title": "自选股一天上涨，究竟是多数标的上涨还是少数大涨拉动？",
       "source_key": "Sheet2:writing-idea:674af268433a95bc281a594cde72cc084a5754db41e4d94d3d74530e7913cefe",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_test-090000_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "c662cad818ce00b5d2ecf71f60d6907f6e5e16184457f7dbef2bdf02e63bd9f6",
@@ -15077,11 +15437,28 @@
       "row": 313,
       "title": "自选股拖进 CSV 后 000001 成了 1，哪些代码可以安全修复？",
       "source_key": "Sheet2:writing-idea:234b0498f8fac4ec358ca8694738d7c689c6a44c5b3d487f42fd7a4b8baf0914",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_test-090000_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "255f3ce6071165a6f32bdced151ee8d1d90870616c1e89b9ac0afa165a426eab",
@@ -15095,11 +15472,28 @@
       "row": 314,
       "title": "AKShare 迁移前，如何在同一个 notebook 里保留两个入口？",
       "source_key": "Sheet2:writing-idea:808680dbf427eebc802483ccdecf1119ada53ac0b8461131e09237fd8caef47d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-26_test-090000_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "553046f53b2cb484faebc9b9827b3ab6e19a1e09de96901bd4ac27e3761bc999",
@@ -15113,11 +15507,21 @@
       "row": 315,
       "title": "同一张图上跑策略和直接查 SDK，为什么拿到的行数不同？",
       "source_key": "Sheet2:writing-idea:e5d10c1e1cfa24a74788b2a6568e9787a57401ffe66cfc8a90e19133caa0b85d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-26_test-090000_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-26/test-090000",
+          "article_status": "reserved",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "7383198c71bae86054d683e6534cd118942a4482387fd8036bfc1714bdfa0fb5",

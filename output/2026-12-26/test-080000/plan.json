@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-26",
+  "kind": "test",
+  "expected_articles": 11,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "test-080000",
+      "sources": {
+        "default": "Sheet2:writing-idea:f83f7c0e48d4dd814136f6a8f0e1f93178482bd777adf924ea2837b4bc31018d",
+        "tencent-cloud": "腾讯云:writing-idea:0bdc40a2194ff5e7b2dbeaada789e4ce7929d23046bb71555cb04940b450f5ba"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "test-080000",
+      "sources": {
+        "default": "Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec",
+        "tencent-cloud": "腾讯云:writing-idea:f629cffe777e6f66a1be1889c0e2f22fe5b2f9de031a4a09ecc04f4e5d564da5"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "test-080000",
+      "sources": {
+        "default": "Sheet2:writing-idea:349b688dff1b846d926181616dfd624e96c51b069f23636c4a1091baa64de2eb",
+        "tencent-cloud": "腾讯云:writing-idea:42d73b2ee42582795c9b58fd87332154d9e7dbf95ae686774cd8a6648541e767"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "test-080000",
+      "sources": {
+        "default": "Sheet2:writing-idea:7589ac47156ae9545457c315dd954f6a8619ad8f2a9ccbe47113222463ff9f16",
+        "tencent-cloud": "腾讯云:writing-idea:81a7a87d866acf3efbf0c0a8595f49b186439827bd54d4630c4a15ae1eb93241"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-26_test-080000_A_csdn",
+      "group": "A",
+      "slot": "test-080000",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:f83f7c0e48d4dd814136f6a8f0e1f93178482bd777adf924ea2837b4bc31018d",
+      "source_row": 308,
+      "source_sheet": "Sheet2",
+      "source_title": "到价提醒已经发了，为什么券商里看不到成交？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-308",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 308
+    },
+    {
+      "article_id": "2026-12-26_test-080000_A_tencent-cloud",
+      "group": "A",
+      "slot": "test-080000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:0bdc40a2194ff5e7b2dbeaada789e4ce7929d23046bb71555cb04940b450f5ba",
+      "source_row": 290,
+      "source_sheet": "腾讯云",
+      "source_title": "如何让行情接口在上游故障时明确显示最后一次成功数据？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-290",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 290
+    },
+    {
+      "article_id": "2026-12-26_test-080000_A_zhihu",
+      "group": "A",
+      "slot": "test-080000",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:f83f7c0e48d4dd814136f6a8f0e1f93178482bd777adf924ea2837b4bc31018d",
+      "source_row": 308,
+      "source_sheet": "Sheet2",
+      "source_title": "到价提醒已经发了，为什么券商里看不到成交？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-308",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 308
+    },
+    {
+      "article_id": "2026-12-26_test-080000_B_csdn",
+      "group": "B",
+      "slot": "test-080000",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec",
+      "source_row": 309,
+      "source_sheet": "Sheet2",
+      "source_title": "让 AI 帮我查“平安”，怎样防止选错股票？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-309",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 309
+    },
+    {
+      "article_id": "2026-12-26_test-080000_B_tencent-cloud",
+      "group": "B",
+      "slot": "test-080000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:f629cffe777e6f66a1be1889c0e2f22fe5b2f9de031a4a09ecc04f4e5d564da5",
+      "source_row": 291,
+      "source_sheet": "腾讯云",
+      "source_title": "如何给每天生成的股票研究报告附上机器可读的数据清单？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-291",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 291
+    },
+    {
+      "article_id": "2026-12-26_test-080000_B_zhihu",
+      "group": "B",
+      "slot": "test-080000",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec",
+      "source_row": 309,
+      "source_sheet": "Sheet2",
+      "source_title": "让 AI 帮我查“平安”，怎样防止选错股票？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-309",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 309
+    },
+    {
+      "article_id": "2026-12-26_test-080000_C_csdn",
+      "group": "C",
+      "slot": "test-080000",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:349b688dff1b846d926181616dfd624e96c51b069f23636c4a1091baa64de2eb",
+      "source_row": 310,
+      "source_sheet": "Sheet2",
+      "source_title": "同一只股票因子没变，为什么盘前综合分数变了？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-310",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 310
+    },
+    {
+      "article_id": "2026-12-26_test-080000_C_tencent-cloud",
+      "group": "C",
+      "slot": "test-080000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:42d73b2ee42582795c9b58fd87332154d9e7dbf95ae686774cd8a6648541e767",
+      "source_row": 292,
+      "source_sheet": "腾讯云",
+      "source_title": "HTTP 长连接对股票轮询是否有帮助？设计一组可重复的对照测试",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-292",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 292
+    },
+    {
+      "article_id": "2026-12-26_test-080000_C_zhihu",
+      "group": "C",
+      "slot": "test-080000",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:349b688dff1b846d926181616dfd624e96c51b069f23636c4a1091baa64de2eb",
+      "source_row": 310,
+      "source_sheet": "Sheet2",
+      "source_title": "同一只股票因子没变，为什么盘前综合分数变了？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-310",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 310
+    },
+    {
+      "article_id": "2026-12-26_test-080000_D_csdn",
+      "group": "D",
+      "slot": "test-080000",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:7589ac47156ae9545457c315dd954f6a8619ad8f2a9ccbe47113222463ff9f16",
+      "source_row": 311,
+      "source_sheet": "Sheet2",
+      "source_title": "买分钟数据前，如何证明你要的是历史分钟线还是今天的分时？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-311",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 311
+    },
+    {
+      "article_id": "2026-12-26_test-080000_D_tencent-cloud",
+      "group": "D",
+      "slot": "test-080000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:81a7a87d866acf3efbf0c0a8595f49b186439827bd54d4630c4a15ae1eb93241",
+      "source_row": 293,
+      "source_sheet": "腾讯云",
+      "source_title": "怎样让一批行情迟到的分区不拖住所有研究任务？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-293",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 293
+    }
+  ]
+}

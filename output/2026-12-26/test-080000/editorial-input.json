@@ -1,0 +1,332 @@
+{
+  "test-080000_A_csdn": {
+    "summary": "用两个有效报价可以计算向上穿越，但只有券商提供的委托编号和成交明细才能把这件事同账户里的交易关联起来。",
+    "editorial_status": "passed",
+    "coverage": [
+      "到价提醒已经发了，为什么券商里看不到成交？",
+      "把一条通知拆成四种记录。假设 10:00:01 看到 9.97，两秒后是 10.04，观察线为 10 元。程序把通知发送时间写回行情时间列，导出的表就像在 10 元完成了交易。改表时先把报价、规则、委托和成交分开。即便提醒系统只有前两张表也完全合理，后两张表缺席时绝不能自行填入价格。",
+      "下面用相对毫秒和十进制字符串模拟三次轮询。第一次判断应通知，第二次仍在上方要保持安静。再把顺序反过来，旧包只能触发基线重建。五秒是演示允许的间隔，不能跨收盘保留它。",
+      "合成例只支持同一交易段、同一标的和同一规则。跳空时无法证实中间曾出现恰好 10 元的成交。通知重试用代码、方向、规则版本和触发时间做唯一键。若人工另行发单，按券商回报分别核对已报、部分成交、撤销与拒绝，别把消息送达回执写入成交量。",
+      "QuantDash SDK 0.1.0 quotes.py:get/_quotes_to_dataframe"
+    ],
+    "technical_notes": "quotes.get 按完整代码查快照，时间戳为毫秒，last_price、prev_close 分别表示最新价和昨收。 在获权后端安装 quantdash 和 pandas，由进程读取 QUANTDASH_API_KEY。调用 snapshot 后按代码维护前一条观测，把毫秒 timestamp 和 str(last_price) 传入判断。prev_close 可解释日涨幅，不能替代上次采样价。SDK 0.1.0 的这条取数路径没有发单动作。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "到价提醒已经发了，为什么券商里看不到成交？",
+      "method": "把一条通知拆成四种记录。假设 10:00:01 看到 9.97，两秒后是 10.04，观察线为 10 元。程序把通知发送时间写回行情时间列，导出的表就像在 10 元完成了交易。改表时先把报价、规则、委托和成交分开。即便提醒系统只有前两张表也完全合理，后两张表缺席时绝不能自行填入价格。",
+      "example": "下面用相对毫秒和十进制字符串模拟三次轮询。第一次判断应通知，第二次仍在上方要保持安静。再把顺序反过来，旧包只能触发基线重建。五秒是演示允许的间隔，不能跨收盘保留它。",
+      "limitations": "合成例只支持同一交易段、同一标的和同一规则。跳空时无法证实中间曾出现恰好 10 元的成交。通知重试用代码、方向、规则版本和触发时间做唯一键。若人工另行发单，按券商回报分别核对已报、部分成交、撤销与拒绝，别把消息送达回执写入成交量。",
+      "references": "QuantDash SDK 0.1.0 quotes.py:get/_quotes_to_dataframe"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "quotes.get 按完整代码查快照，时间戳为毫秒，last_price、prev_close 分别表示最新价和昨收。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/quotes.py:get/_quotes_to_dataframe",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_A_zhihu": {
+    "summary": "先找提醒所用的两次报价，再去券商查同一账户的委托流水。即使提醒判断正确，也可能从头到尾都没有委托。",
+    "editorial_status": "passed",
+    "coverage": [
+      "到价提醒已经发了，为什么券商里看不到成交？",
+      "通知里那个十元到底是什么。把观察线想成一把尺。第一次看尺子，价格在 9.97，第二次已经在 10.04。你确实看见它从线下到了线上，却没看见两次之间每一笔买卖。尤其容易误读的是手机弹窗只写了“到达 10 元”，看上去很像一个准确的成交价。把它改写为“上次 9.97，本次 10.04，跨过 10 元”，证据就清楚多了。",
+      "可以把下面三次观察当成手机屏幕的三张截图。最后一次虽然价格更高，却没有再从线下走一遍。最后一行专门试一次时间倒流，看看延迟消息会不会骗过规则。数字全是构造的，时间从零开始计。",
+      "这套解释仅适用于观察型提醒。如果另有委托服务，沿着通知编号找对应操作记录，再用账户及委托号向券商核对。委托可能排队、撤回或只成交一部分。缺少委托证据时先查清原状态，避免为了试验再下同一笔单。",
+      "QuantDash SDK 0.1.0 quotes.py:get/_quotes_to_dataframe"
+    ],
+    "technical_notes": "quotes.get 按完整代码查快照，时间戳为毫秒，last_price、prev_close 分别表示最新价和昨收。 查行情只需要知道标的。示例函数在配置了个人环境变量的 Python 端读取快照，取回最新价、昨收和源时间。昨收回答的是相对前一交易日涨跌了多少。即使它低于目标，今天也可能早就越过目标很多次。这个函数既不连接券商账户，也不读取持仓。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "到价提醒已经发了，为什么券商里看不到成交？",
+      "method": "通知里那个十元到底是什么。把观察线想成一把尺。第一次看尺子，价格在 9.97，第二次已经在 10.04。你确实看见它从线下到了线上，却没看见两次之间每一笔买卖。尤其容易误读的是手机弹窗只写了“到达 10 元”，看上去很像一个准确的成交价。把它改写为“上次 9.97，本次 10.04，跨过 10 元”，证据就清楚多了。",
+      "example": "可以把下面三次观察当成手机屏幕的三张截图。最后一次虽然价格更高，却没有再从线下走一遍。最后一行专门试一次时间倒流，看看延迟消息会不会骗过规则。数字全是构造的，时间从零开始计。",
+      "limitations": "这套解释仅适用于观察型提醒。如果另有委托服务，沿着通知编号找对应操作记录，再用账户及委托号向券商核对。委托可能排队、撤回或只成交一部分。缺少委托证据时先查清原状态，避免为了试验再下同一笔单。",
+      "references": "QuantDash SDK 0.1.0 quotes.py:get/_quotes_to_dataframe"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "quotes.get 按完整代码查快照，时间戳为毫秒，last_price、prev_close 分别表示最新价和昨收。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/quotes.py:get/_quotes_to_dataframe",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_A_tencent-cloud": {
+    "summary": "把源时间、成功接收时间和失败状态分开存，按使用场景计算报价年龄，超过期限就撤下数值，预警在取数失败时直接暂停。",
+    "editorial_status": "passed",
+    "coverage": [
+      "如何让行情接口在上游故障时明确显示最后一次成功数据？",
+      "为什么缓存命中率升高，用户却一直看到旧价格。设想网关在超时后返回缓存，每次命中都更新响应里的时间。浏览器的时钟在走，报价的时钟却停了。排查时保留原始快照，另建一条尝试记录。失败只能更新错误类别和尝试时间，不准碰成功记录。多租户缓存键还要带授权范围，不能因为上游离线就扩大可见范围。",
+      "用两个场景和一条模拟报价做演练。两秒时教学页应标旧值，提醒暂停。十九秒时提醒已超时；超过一百二十秒，两个场景都不再返回价格。把现在时间拨回到样本之前也应拒绝展示。阈值只为演示。",
+      "年龄以毫秒计算，依赖两端时钟的可比性。市场休市要显示最近收盘所属日期，不能照搬盘中阈值。示例不支持跨进程一致性，真实读写用带版本条件的更新防止慢请求覆盖。鉴权失败要先撤销不再允许的访问，不能执行普通网络故障回退。",
+      "QuantDash SDK 0.1.0 quotes.py:get/_quotes_to_dataframe"
+    ],
+    "technical_notes": "quotes.get 按完整代码查快照，时间戳为毫秒，last_price、prev_close 分别表示最新价和昨收。 后端使用环境变量提供授权，调用示例函数后把代码和来源名称随结果存下。对 last_price 做有限正值检查，同时检查 timestamp 是否比同代码的已有记录新。即使这次正常收包，旧时间戳也不能让年龄归零。客户端收到降级标识后应取消闪烁和方向箭头。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "如何让行情接口在上游故障时明确显示最后一次成功数据？",
+      "method": "为什么缓存命中率升高，用户却一直看到旧价格。设想网关在超时后返回缓存，每次命中都更新响应里的时间。浏览器的时钟在走，报价的时钟却停了。排查时保留原始快照，另建一条尝试记录。失败只能更新错误类别和尝试时间，不准碰成功记录。多租户缓存键还要带授权范围，不能因为上游离线就扩大可见范围。",
+      "example": "用两个场景和一条模拟报价做演练。两秒时教学页应标旧值，提醒暂停。十九秒时提醒已超时；超过一百二十秒，两个场景都不再返回价格。把现在时间拨回到样本之前也应拒绝展示。阈值只为演示。",
+      "limitations": "年龄以毫秒计算，依赖两端时钟的可比性。市场休市要显示最近收盘所属日期，不能照搬盘中阈值。示例不支持跨进程一致性，真实读写用带版本条件的更新防止慢请求覆盖。鉴权失败要先撤销不再允许的访问，不能执行普通网络故障回退。",
+      "references": "QuantDash SDK 0.1.0 quotes.py:get/_quotes_to_dataframe"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "quotes.get 按完整代码查快照，时间戳为毫秒，last_price、prev_close 分别表示最新价和昨收。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/quotes.py:get/_quotes_to_dataframe",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_B_csdn": {
+    "summary": "把用户提供的候选代码逐个查成标的卡片，确认市场、类型和完整代码之后再读报价，模型只能在本轮候选中选择。",
+    "editorial_status": "passed",
+    "coverage": [
+      "让 AI 帮我查“平安”，怎样防止选错股票？",
+      "先定义问答程序允许进入的状态。“平安今天怎么样”很容易在检索的第一步就跑偏。若直接取名称中含有平安的第一项，即使价格和收益算法都正确，最后也可能回答了另一家公司。把候选集合的版本存进本轮会话，确认动作带上这个版本，切换自选清单后旧按钮立即失效。",
+      "本地示例使用两条手写元数据，交易所缩写只用于演示。首次调用应返回两个选择；第二次显式确认银行；第三次变更后缀必须退回核对。真实服务还应验证确认来自用户交互事件，不能把模型自己生成的 confirmed 字段当授权。",
+      "示例只支持预先提供的候选，并且决策层限定境内股票。元数据请求失败就停止该轮，不要删掉失败项后自动认定剩下的唯一候选。报价缺行与昨收为零都应中止收益计算，二者分别记录为缺数和分母无效。",
+      "QuantDash SDK 0.1.0 instruments.py:get、quotes.py:get、models.py:Instrument"
+    ],
+    "technical_notes": "instruments.get 接收完整代码，返回标的地区、类型与交易所；quotes.get 按代码读报价。 在后端设置 QUANTDASH_API_KEY。先以空确认列表调用 inspect_codes，核对返回的 name、region、type、exchange，随后将经确认的单个代码交给同一版本的候选集合。SDK 的 instruments.get 按标识读取元数据，这里没有假设它能做任意中文模糊搜索。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "让 AI 帮我查“平安”，怎样防止选错股票？",
+      "method": "先定义问答程序允许进入的状态。“平安今天怎么样”很容易在检索的第一步就跑偏。若直接取名称中含有平安的第一项，即使价格和收益算法都正确，最后也可能回答了另一家公司。把候选集合的版本存进本轮会话，确认动作带上这个版本，切换自选清单后旧按钮立即失效。",
+      "example": "本地示例使用两条手写元数据，交易所缩写只用于演示。首次调用应返回两个选择；第二次显式确认银行；第三次变更后缀必须退回核对。真实服务还应验证确认来自用户交互事件，不能把模型自己生成的 confirmed 字段当授权。",
+      "limitations": "示例只支持预先提供的候选，并且决策层限定境内股票。元数据请求失败就停止该轮，不要删掉失败项后自动认定剩下的唯一候选。报价缺行与昨收为零都应中止收益计算，二者分别记录为缺数和分母无效。",
+      "references": "QuantDash SDK 0.1.0 instruments.py:get、quotes.py:get、models.py:Instrument"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "instruments.get 接收完整代码，返回标的地区、类型与交易所；quotes.get 按代码读报价。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/instruments.py:get、quotes.py:get、models.py:Instrument",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_B_zhihu": {
+    "summary": "让回答先列出你给的候选和市场，再由你点名要看的那一个。只给出精确到两位小数的涨幅，仍然无法证明股票选对了。",
+    "editorial_status": "passed",
+    "coverage": [
+      "让 AI 帮我查“平安”，怎样防止选错股票？",
+      "一个简称藏着两个选择。假设你的清单里同时有平安银行和中国平安。今天关注的是银行，昨天刚讨论过保险。此时把昨天的对话当作默认代码，很可能得到一段听上去流畅、对象却错了的解释。一次有用的追问应同时展示公司名称、完整代码和证券类型，让你可以明确否定所有候选。",
+      "试着把第三次选择改成一个从未列出的代码。合理的行为是回到确认页，不能因为数字相似而自动纠正。这个小实验用的是合成候选，匹配只在字面上完成，没有接入证券目录。",
+      "简称的字面命中不代表公司身份已经确定。同一家公司还可能在不同市场挂牌，币种与交易时间各不相同。若问题问的是今天相对昨收的变化，还得核实快照所属交易日、昨收有效性以及取数时间，才能谈百分比。",
+      "QuantDash SDK 0.1.0 instruments.py:get、quotes.py:get、models.py:Instrument"
+    ],
+    "technical_notes": "instruments.get 接收完整代码，返回标的地区、类型与交易所；quotes.get 按代码读报价。 让查询程序在可信环境读取个人密钥，先把两枚候选代码交给元数据函数，确认时再传回选中的那枚。返回的代码、地区和证券类型都能拿来交叉检查。假如报价列表里没有它，函数会在第二个返回值列出缺项，下一句应说明现在缺报价。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "让 AI 帮我查“平安”，怎样防止选错股票？",
+      "method": "一个简称藏着两个选择。假设你的清单里同时有平安银行和中国平安。今天关注的是银行，昨天刚讨论过保险。此时把昨天的对话当作默认代码，很可能得到一段听上去流畅、对象却错了的解释。一次有用的追问应同时展示公司名称、完整代码和证券类型，让你可以明确否定所有候选。",
+      "example": "试着把第三次选择改成一个从未列出的代码。合理的行为是回到确认页，不能因为数字相似而自动纠正。这个小实验用的是合成候选，匹配只在字面上完成，没有接入证券目录。",
+      "limitations": "简称的字面命中不代表公司身份已经确定。同一家公司还可能在不同市场挂牌，币种与交易时间各不相同。若问题问的是今天相对昨收的变化，还得核实快照所属交易日、昨收有效性以及取数时间，才能谈百分比。",
+      "references": "QuantDash SDK 0.1.0 instruments.py:get、quotes.py:get、models.py:Instrument"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "instruments.get 接收完整代码，返回标的地区、类型与交易所；quotes.get 按代码读报价。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/instruments.py:get、quotes.py:get、models.py:Instrument",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_B_tencent-cloud": {
+    "summary": "把非敏感查询参数、输入指纹、规则版本与输出指纹分开存，复算时先比输入，再比配置，最后检查报告渲染。",
+    "editorial_status": "passed",
+    "coverage": [
+      "如何给每天生成的股票研究报告附上机器可读的数据清单？",
+      "一次筛选变化为何牵动整份报告。周一的研究表有两行，周二复算只剩一行。若归档时只留了报告 PDF 的摘要值，最多知道文件变了，页眉时间不同也会触发这个结果。把计算数据的指纹与文件指纹拆开，前者锁定实际参与计算的内容，后者负责检查交付物有没有被替换。",
+      "用两条构造的记录比较 80 和 100 两个门槛。预期只有 rule 和 output_sha 改变。再把第一条记录改为 95，检查 input_sha 如何变化。示例采用整数避免浮点表示差异，毫秒数只是演示顺序，成交量沿用同一输入单位。",
+      "摘要不代表数据本身，更不能用它恢复已被覆盖的历史版本。保留受权限约束的输入快照，先落临时文件再原子切换清单。过滤条件仅允许白名单字段，不能归档密钥、请求头和带凭证的调试地址。跨语言计算还应固定编码和小数表示。",
+      "QuantDash SDK 0.1.0 klines.py:get/_klines_to_dataframe"
+    ],
+    "technical_notes": "klines.get 可显式指定 1d、count 和 none；DataFrame 转换在原始 amount 缺失时可能补零。 获权服务端从环境读取密钥，取回不复权日线。真实清单应将 demo 改为实际来源、记录客户端版本和取数时刻，用实际发布提交号代替示例代号。转成字典列表前要统一缺失值和数值序列化，amount 为零时还要核对原始数据是否真的提供该字段。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "如何给每天生成的股票研究报告附上机器可读的数据清单？",
+      "method": "一次筛选变化为何牵动整份报告。周一的研究表有两行，周二复算只剩一行。若归档时只留了报告 PDF 的摘要值，最多知道文件变了，页眉时间不同也会触发这个结果。把计算数据的指纹与文件指纹拆开，前者锁定实际参与计算的内容，后者负责检查交付物有没有被替换。",
+      "example": "用两条构造的记录比较 80 和 100 两个门槛。预期只有 rule 和 output_sha 改变。再把第一条记录改为 95，检查 input_sha 如何变化。示例采用整数避免浮点表示差异，毫秒数只是演示顺序，成交量沿用同一输入单位。",
+      "limitations": "摘要不代表数据本身，更不能用它恢复已被覆盖的历史版本。保留受权限约束的输入快照，先落临时文件再原子切换清单。过滤条件仅允许白名单字段，不能归档密钥、请求头和带凭证的调试地址。跨语言计算还应固定编码和小数表示。",
+      "references": "QuantDash SDK 0.1.0 klines.py:get/_klines_to_dataframe"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "klines.get 可显式指定 1d、count 和 none；DataFrame 转换在原始 amount 缺失时可能补零。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/klines.py:get/_klines_to_dataframe",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_C_csdn": {
+    "summary": "把原始因子、对手集合、并列处理和权重分栏输出，同一标的即使两项原值不动，也可能仅因样本新增而改变综合分。",
+    "editorial_status": "passed",
+    "coverage": [
+      "同一只股票因子没变，为什么盘前综合分数变了？",
+      "给分数增加一个可解释的分母。定义相对位置为胜出的对手数加半个平局数，再除以对手总数。这样三个标的时分母为二，加入一个就变成三。两个因子都按越大越高处理，增长项占六成，流动性占四成。这个定义便于逐项对账，换用包含自身的百分位函数时要同步修改预期。",
+      "先把下面的 CSV 字符串换成手工能核对的四行。D 的增长强于 A，流动性却弱于 A。两项分数方向相反，权重不等使最终结果略降。如果把 D 改成 A 的完全复制品，平局计半就能保持两项位置不变。",
+      "这里自写的权重不代表任何现成筛选工具的内部公式。未验证账户能读取整池或足量历史。缺行时同时输出截取前名单、缺失名单、用于评分的交集；不能把没有历史的标的记成负增长。默认仅考虑最近一年内获权样本。",
+      "QuantDash SDK 0.1.0 quotes.py:get、klines.py:batch"
+    ],
+    "technical_notes": "quotes.get 支持 universes 参数；klines.batch 可请求 forward 前复权日线。 若要把实验接入获权盘前任务，可先按快照成交额截取候选，保存每只代码的时间戳，再请求二十一根前复权日线。以首尾有效收盘价计算二十段变化时，须先确认交易日一致、首价为正且当日未完成的日线已剔除。量纲统一后再映射到 CSV 字段。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "同一只股票因子没变，为什么盘前综合分数变了？",
+      "method": "给分数增加一个可解释的分母。定义相对位置为胜出的对手数加半个平局数，再除以对手总数。这样三个标的时分母为二，加入一个就变成三。两个因子都按越大越高处理，增长项占六成，流动性占四成。这个定义便于逐项对账，换用包含自身的百分位函数时要同步修改预期。",
+      "example": "先把下面的 CSV 字符串换成手工能核对的四行。D 的增长强于 A，流动性却弱于 A。两项分数方向相反，权重不等使最终结果略降。如果把 D 改成 A 的完全复制品，平局计半就能保持两项位置不变。",
+      "limitations": "这里自写的权重不代表任何现成筛选工具的内部公式。未验证账户能读取整池或足量历史。缺行时同时输出截取前名单、缺失名单、用于评分的交集；不能把没有历史的标的记成负增长。默认仅考虑最近一年内获权样本。",
+      "references": "QuantDash SDK 0.1.0 quotes.py:get、klines.py:batch"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "quotes.get 支持 universes 参数；klines.batch 可请求 forward 前复权日线。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/quotes.py:get、klines.py:batch",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_C_zhihu": {
+    "summary": "一个相对分数同时描述自己和同场比较的人。只要进入榜单的成员变了，即使股票的两个指标都没动，分数也可以下降。",
+    "editorial_status": "passed",
+    "coverage": [
+      "同一只股票因子没变，为什么盘前综合分数变了？",
+      "算一遍新成员对老成员的影响。假设 A 在增长上胜过 B、输给 C，在流动性上恰好相反。两个维度都赢了一半。再加入增长更高但流动性稍弱的 D，A 现在的成绩是一胜两负和两胜一负。因为第一个维度更受重视，两个方向没有抵消。你不需要假设行情突然发生了变化，就能解释这个小幅下降。",
+      "下面是一个可以替换名单的离线算例。运行时先看每次打印的原始行，再看人数、两项胜率和最后的加权值。把 0.6 与 0.4 互换，会发现同一个新成员还能让 A 加分。并列的同行各算半胜，自己排除在外。",
+      "综合分不代表预期回报。特别要留意样本是不是在盘前临时减少了：有时是新成员进入，有时是旧成员历史不足被排除。把没有足够记录的股票单列出来，复核相同交易日、相同价格口径和相同名单后再比较。",
+      "QuantDash SDK 0.1.0 quotes.py:get、klines.py:batch"
+    ],
+    "technical_notes": "quotes.get 支持 universes 参数；klines.batch 可请求 forward 前复权日线。 带着这个疑问去看数据来源，值得保留的是参加比较的代码及快照时刻。示例在有相应权限时按成交额收窄范围，再查二十一根前复权日线。它只准备报价与历史，增长和流动性怎样定义、停牌要不要参加，仍要由研究者明说。离线例子与接口可分开阅读。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "同一只股票因子没变，为什么盘前综合分数变了？",
+      "method": "算一遍新成员对老成员的影响。假设 A 在增长上胜过 B、输给 C，在流动性上恰好相反。两个维度都赢了一半。再加入增长更高但流动性稍弱的 D，A 现在的成绩是一胜两负和两胜一负。因为第一个维度更受重视，两个方向没有抵消。你不需要假设行情突然发生了变化，就能解释这个小幅下降。",
+      "example": "下面是一个可以替换名单的离线算例。运行时先看每次打印的原始行，再看人数、两项胜率和最后的加权值。把 0.6 与 0.4 互换，会发现同一个新成员还能让 A 加分。并列的同行各算半胜，自己排除在外。",
+      "limitations": "综合分不代表预期回报。特别要留意样本是不是在盘前临时减少了：有时是新成员进入，有时是旧成员历史不足被排除。把没有足够记录的股票单列出来，复核相同交易日、相同价格口径和相同名单后再比较。",
+      "references": "QuantDash SDK 0.1.0 quotes.py:get、klines.py:batch"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "quotes.get 支持 universes 参数；klines.batch 可请求 forward 前复权日线。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/quotes.py:get、klines.py:batch",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_C_tencent-cloud": {
+    "summary": "在相同标的、频率和请求预算下比较连接建立次数及端到端耗时，同时记录连接被回收的情况，才能判断客户端复用带来了多少节省。",
+    "editorial_status": "passed",
+    "coverage": [
+      "HTTP 长连接对股票轮询是否有帮助？设计一组可重复的对照测试",
+      "先约定一次请求从哪里开始计时。服务每隔十秒查一次行情，容器里却常出现短连接。只看客户端对象的数量容易误判：同一个对象也可能在代理超时后重新握手。把计时点放在建立连接前、完成 TLS 后和读完整个响应体后。关闭时间单独记录，避免把公共清理成本算进读取阶段。",
+      "先用模拟数据检查汇总。第二组第一次同样支付建连成本，后两次为零，读取本身并没有明显缩短。把最后一行改成重新连接，可以观察短样本对单次故障有多敏感。下面所有数字均为构造，不能用来评价供应商。",
+      "这个对照仅适用于直连或路径一致的环境。两组交替安排并留足冷却间隔，不并发压测。响应指示关闭时下一轮需重新建连，读超时或状态异常直接结束并另记失败，不能悄悄重试凑满成功样本。状态码通过后仍应在业务层验证返回代码与时间戳。",
+      "QuantDash SDK 0.1.0 quotes.py:get、_base_client.py:_build_headers"
+    ],
+    "technical_notes": "单代码快照可经 GET /v1/quotes 查询，默认主机 api.quantdash.net，认证头为 x-api-key。 这个获权后端实验直接请求 GET /v1/quotes，symbols 只给一个完整代码。用同一密钥、同一台机器、相同次数分别调用 trial(False) 和 trial(True)，耗尽预算前停止。标准库客户端便于看到连接生命周期，未套用 SDK 的分批和重试。先确认账户允许测试频率，勿打印请求头。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "HTTP 长连接对股票轮询是否有帮助？设计一组可重复的对照测试",
+      "method": "先约定一次请求从哪里开始计时。服务每隔十秒查一次行情，容器里却常出现短连接。只看客户端对象的数量容易误判：同一个对象也可能在代理超时后重新握手。把计时点放在建立连接前、完成 TLS 后和读完整个响应体后。关闭时间单独记录，避免把公共清理成本算进读取阶段。",
+      "example": "先用模拟数据检查汇总。第二组第一次同样支付建连成本，后两次为零，读取本身并没有明显缩短。把最后一行改成重新连接，可以观察短样本对单次故障有多敏感。下面所有数字均为构造，不能用来评价供应商。",
+      "limitations": "这个对照仅适用于直连或路径一致的环境。两组交替安排并留足冷却间隔，不并发压测。响应指示关闭时下一轮需重新建连，读超时或状态异常直接结束并另记失败，不能悄悄重试凑满成功样本。状态码通过后仍应在业务层验证返回代码与时间戳。",
+      "references": "QuantDash SDK 0.1.0 quotes.py:get、_base_client.py:_build_headers"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "单代码快照可经 GET /v1/quotes 查询，默认主机 api.quantdash.net，认证头为 x-api-key。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/quotes.py:get、_base_client.py:_build_headers",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_D_csdn": {
+    "summary": "把上个交易日上午的回放与今天上午的跟踪拆成两个用例，分别核对查询入口、时间戳归属和缺口，不能凭返回四十八行判定历史可用。",
+    "editorial_status": "passed",
+    "coverage": [
+      "买分钟数据前，如何证明你要的是历史分钟线还是今天的分时？",
+      "先把与需求不符的结果列出来。数据表里恰好四十八行，最后一行属于今天下午。如果要复现上一交易日开盘后的走势，这张表可能一行也用不上。先按市场交易日历找两个相邻交易日，再指定同一代码、五分钟周期和上午交易段。节假日前后不要直接用自然日减一。",
+      "下面只测试日期分组，合成时间戳一前一后，两个日期各应得到一个标签。窗口两端先都保留，方便辨认 09:30 是起始标签还是集合竞价标记。正式验收再按供应方规则构造应有标签，做缺项和额外项的集合差。",
+      "下列判断仅适用于示例 A 股时段。当前账户的历史分钟权限、最早日期和实际更新延迟未验证。只在获权且最近一年内核查；午休、停牌和未完成的最后一根分别标注。当日分时价格口径没有核清前不要直接与不复权历史做价差。",
+      "QuantDash SDK 0.1.0 klines.py:get/intraday"
+    ],
+    "technical_notes": "klines.get 接受 5m 和 count；intraday 返回当日分钟片段，两者不可直接视作同一时间段。 获权后端可用 SDK 0.1.0 的两个入口各取一次样本。get 的 count 是最近条数，若不涵盖目标日，改用以毫秒表示的 start_time、end_time 限定范围，避免与 count 混用。intraday 面向当日，未提供任意历史日选择器。空表先记录，非空才读取 timestamp 列。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "买分钟数据前，如何证明你要的是历史分钟线还是今天的分时？",
+      "method": "先把与需求不符的结果列出来。数据表里恰好四十八行，最后一行属于今天下午。如果要复现上一交易日开盘后的走势，这张表可能一行也用不上。先按市场交易日历找两个相邻交易日，再指定同一代码、五分钟周期和上午交易段。节假日前后不要直接用自然日减一。",
+      "example": "下面只测试日期分组，合成时间戳一前一后，两个日期各应得到一个标签。窗口两端先都保留，方便辨认 09:30 是起始标签还是集合竞价标记。正式验收再按供应方规则构造应有标签，做缺项和额外项的集合差。",
+      "limitations": "下列判断仅适用于示例 A 股时段。当前账户的历史分钟权限、最早日期和实际更新延迟未验证。只在获权且最近一年内核查；午休、停牌和未完成的最后一根分别标注。当日分时价格口径没有核清前不要直接与不复权历史做价差。",
+      "references": "QuantDash SDK 0.1.0 klines.py:get/intraday"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "klines.get 接受 5m 和 count；intraday 返回当日分钟片段，两者不可直接视作同一时间段。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/klines.py:get/intraday",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  },
+  "test-080000_D_tencent-cloud": {
+    "summary": "按交易日、数据版本和代码维护分区清单，让下游只检查自己的依赖，并把文件缺失、未提交和零行结果分别记录。",
+    "editorial_status": "passed",
+    "coverage": [
+      "怎样让一批行情迟到的分区不拖住所有研究任务？",
+      "从整批等待改成按任务验收。三只标的中，一只正常落盘，一只成功返回空表，另一只还没收到结果。如果只看批处理进程是否退出，单股图表会一直等，而依赖两只股票的价差分析反倒可能读到半张表。调度器需要读取生产者最后发布的清单，不能直接数目录里的文件。",
+      "离线清单用四元组表示日期、版本、提交标记和行数。运行后 chart 可以启动，spread 报 B 为空，basket 报 C 缺失。可将 B 改成上一版本的三十行，验证旧文件不会冒充当天就绪。生产环境还应按不同任务设最小历史长度。",
+      "文件存在不代表写入完成。先在不可变版本目录写数据、校验摘要，再原子发布清单。跨存储系统要用可验证的版本指针。迟到分区到达后只唤醒阻塞的消费者，已完成任务按任务名和清单版本做幂等保护，避免覆盖早期报告。",
+      "QuantDash SDK 0.1.0 klines.py:batch/_batch_klines_to_dataframes"
+    ],
+    "technical_notes": "klines.batch 内部分块，表格模式按代码组织返回表，缺失分块要另查。 获权服务按代码批量查不复权日线。SDK 0.1.0 的表格转换按代码给出表，先以请求集合核对键，再验每张表的目标交易日和时间戳唯一性。示例将缺失与空表汇总提醒，生成清单时要回到 frames 分别判断。逻辑任务数、实际分块请求、重试和成功写入量各计一次独立指标。 取数与演示仅静态检查，未执行示例、访问行情、核验套餐或进行性能实测。",
+    "abstract_coverage": {
+      "problem": "怎样让一批行情迟到的分区不拖住所有研究任务？",
+      "method": "从整批等待改成按任务验收。三只标的中，一只正常落盘，一只成功返回空表，另一只还没收到结果。如果只看批处理进程是否退出，单股图表会一直等，而依赖两只股票的价差分析反倒可能读到半张表。调度器需要读取生产者最后发布的清单，不能直接数目录里的文件。",
+      "example": "离线清单用四元组表示日期、版本、提交标记和行数。运行后 chart 可以启动，spread 报 B 为空，basket 报 C 缺失。可将 B 改成上一版本的三十行，验证旧文件不会冒充当天就绪。生产环境还应按不同任务设最小历史长度。",
+      "limitations": "文件存在不代表写入完成。先在不可变版本目录写数据、校验摘要，再原子发布清单。跨存储系统要用可验证的版本指针。迟到分区到达后只唤醒阻塞的消费者，已完成任务按任务名和清单版本做幂等保护，避免覆盖早期报告。",
+      "references": "QuantDash SDK 0.1.0 klines.py:batch/_batch_klines_to_dataframes"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "klines.batch 内部分块，表格模式按代码组织返回表，缺失分块要另查。",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "quantdash 0.1.0 /quantdash/resources/klines.py:batch/_batch_klines_to_dataframes",
+        "verification_notes": "由版本化客户端源码及模型定义核对。快速入门为入口，调用以所列版本为限。未执行联网查询，业务逻辑由文中自行实现。",
+        "status": "verified"
+      }
+    ]
+  }
+}

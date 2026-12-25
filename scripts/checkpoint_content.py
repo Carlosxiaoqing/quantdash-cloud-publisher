@@ -15,8 +15,8 @@ import lab_health
 import skill_links
 
 
-def checkpoint(root,date):
-    day=root/'output'/p.date_value(date)
+def checkpoint(root,date,batch=None):
+    day=p.batch_directory(root,date,batch)
     plan=p.read_json(day/'plan.json');inputs=p.read_json(day/'inputs.json')
     editorial=p.read_json(day/'editorial-input.json')
     health = None
@@ -131,7 +131,7 @@ def checkpoint(root,date):
             if a['group']==b['group'] and a['slot']==b['slot'] and a['platform']!='tencent-cloud' and b['platform']!='tencent-cloud':
                 if prose(a['body_markdown'])&prose(b['body_markdown']):raise ValueError(f'{a["article_id"]}: reused prose paragraph')
         p.verify_content_review(root,day,date,validated)
-        p.render(root,date)
+        p.render(root,date,batch)
     rows=['# '+date+' 内容检查点','',f'完整稿 {len(articles)}/{plan["expected_articles"]} 篇；状态：'+('已完成内容复核' if complete else '生成中，不能发布')+'。',
           '',f'Python语法检查{python_blocks}块，Shell语法检查{shell_blocks}块。未执行文章中的联网命令或模型调用。',
           '', '| 文章ID | 来源字符 | 正文字符 | FAQ 来源/正文 |','| --- | --- | --- | --- |']
@@ -156,4 +156,5 @@ def checkpoint(root,date):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--date',required=True);parser.add_argument('--root',type=Path,default=p.ROOT)
-    args=parser.parse_args();print(checkpoint(args.root,args.date))
+    parser.add_argument('--batch')
+    args=parser.parse_args();print(checkpoint(args.root,args.date,args.batch))

@@ -1,5 +1,10 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 2026-12-26 仅今天增加早间两批新稿
+
+常规 13、15 点保留当日根目录 22 篇计划。08、09 点分别只用 [临时批次操作说明](MORNING-20261226.md) 对应的 test-080000、test-090000 目录和单独 authorization.json。临时批次只走 scripts/morning_20261226.py 的有时限入口。每批 11 篇归档，知乎 A 暂停，最多 10 篇实际提交。无批次授权文件或验收未通过不得提交。昨天的稿件不重投。原生产开关和常规授权均未改变。
+
+
 ## 最新生成：2026-12-25 完整22篇已归档
 
 2026-12-25 完整22篇已由用户授权接续并生成归档：[合稿](../output/2026-12-25/articles.md) · [验收结果](../output/2026-12-25/GENERATION-RESULT.md) · [已用标记Excel](../output/2026-12-25/source_usage_marked.xlsx)。43段Python AST、1段Shell、66组FAQ及150项测试和render通过。仅生成，无平台动作；知乎A持续暂停，原Excel、日程、授权和production_enabled=false保持。下面历史结果不代表本日发布。

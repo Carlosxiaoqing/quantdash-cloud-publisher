@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-26",
+  "kind": "test",
+  "expected_articles": 11,
+  "timezone": "Asia/Shanghai",
+  "assignments": [
+    {
+      "group": "A",
+      "slot": "test-090000",
+      "sources": {
+        "default": "Sheet2:writing-idea:674af268433a95bc281a594cde72cc084a5754db41e4d94d3d74530e7913cefe",
+        "tencent-cloud": "腾讯云:writing-idea:83365addcc7bc5eaebbc5a977f360cf6593170aeb597a098d303a252f608f3ec"
+      }
+    },
+    {
+      "group": "B",
+      "slot": "test-090000",
+      "sources": {
+        "default": "Sheet2:writing-idea:234b0498f8fac4ec358ca8694738d7c689c6a44c5b3d487f42fd7a4b8baf0914",
+        "tencent-cloud": "腾讯云:writing-idea:7c9abac97e9b215843c7cef859699be28319a4c436c4dd9023e2ed5262405845"
+      }
+    },
+    {
+      "group": "C",
+      "slot": "test-090000",
+      "sources": {
+        "default": "Sheet2:writing-idea:808680dbf427eebc802483ccdecf1119ada53ac0b8461131e09237fd8caef47d",
+        "tencent-cloud": "腾讯云:writing-idea:ab70b67e77b48ef12c68b858896a6ced60d3968d2830affe59f7b09e6802a16f"
+      }
+    },
+    {
+      "group": "D",
+      "slot": "test-090000",
+      "sources": {
+        "default": "Sheet2:writing-idea:e5d10c1e1cfa24a74788b2a6568e9787a57401ffe66cfc8a90e19133caa0b85d",
+        "tencent-cloud": "腾讯云:writing-idea:ed793e52a9dfa7d652776530b654327c6e3c100dea72962a6eeaf6d1421583ec"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "2026-12-26_test-090000_A_csdn",
+      "group": "A",
+      "slot": "test-090000",
+      "platform": "csdn",
+      "account_id": "csdn_a",
+      "source_key": "Sheet2:writing-idea:674af268433a95bc281a594cde72cc084a5754db41e4d94d3d74530e7913cefe",
+      "source_row": 312,
+      "source_sheet": "Sheet2",
+      "source_title": "自选股一天上涨，究竟是多数标的上涨还是少数大涨拉动？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-312",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 312
+    },
+    {
+      "article_id": "2026-12-26_test-090000_A_tencent-cloud",
+      "group": "A",
+      "slot": "test-090000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_a",
+      "source_key": "腾讯云:writing-idea:83365addcc7bc5eaebbc5a977f360cf6593170aeb597a098d303a252f608f3ec",
+      "source_row": 294,
+      "source_sheet": "腾讯云",
+      "source_title": "为何开发机能查行情，放进容器就提示证书错误？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-294",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 294
+    },
+    {
+      "article_id": "2026-12-26_test-090000_A_zhihu",
+      "group": "A",
+      "slot": "test-090000",
+      "platform": "zhihu",
+      "account_id": "zhihu_a",
+      "source_key": "Sheet2:writing-idea:674af268433a95bc281a594cde72cc084a5754db41e4d94d3d74530e7913cefe",
+      "source_row": 312,
+      "source_sheet": "Sheet2",
+      "source_title": "自选股一天上涨，究竟是多数标的上涨还是少数大涨拉动？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-312",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 312
+    },
+    {
+      "article_id": "2026-12-26_test-090000_B_csdn",
+      "group": "B",
+      "slot": "test-090000",
+      "platform": "csdn",
+      "account_id": "csdn_b",
+      "source_key": "Sheet2:writing-idea:234b0498f8fac4ec358ca8694738d7c689c6a44c5b3d487f42fd7a4b8baf0914",
+      "source_row": 313,
+      "source_sheet": "Sheet2",
+      "source_title": "自选股拖进 CSV 后 000001 成了 1，哪些代码可以安全修复？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-313",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 313
+    },
+    {
+      "article_id": "2026-12-26_test-090000_B_tencent-cloud",
+      "group": "B",
+      "slot": "test-090000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_b",
+      "source_key": "腾讯云:writing-idea:7c9abac97e9b215843c7cef859699be28319a4c436c4dd9023e2ed5262405845",
+      "source_row": 295,
+      "source_sheet": "腾讯云",
+      "source_title": "监控程序一直显示在线，怎样发现它其实没完成过一轮扫描？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-295",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 295
+    },
+    {
+      "article_id": "2026-12-26_test-090000_B_zhihu",
+      "group": "B",
+      "slot": "test-090000",
+      "platform": "zhihu",
+      "account_id": "zhihu_b",
+      "source_key": "Sheet2:writing-idea:234b0498f8fac4ec358ca8694738d7c689c6a44c5b3d487f42fd7a4b8baf0914",
+      "source_row": 313,
+      "source_sheet": "Sheet2",
+      "source_title": "自选股拖进 CSV 后 000001 成了 1，哪些代码可以安全修复？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-313",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 313
+    },
+    {
+      "article_id": "2026-12-26_test-090000_C_csdn",
+      "group": "C",
+      "slot": "test-090000",
+      "platform": "csdn",
+      "account_id": "csdn_c",
+      "source_key": "Sheet2:writing-idea:808680dbf427eebc802483ccdecf1119ada53ac0b8461131e09237fd8caef47d",
+      "source_row": 314,
+      "source_sheet": "Sheet2",
+      "source_title": "AKShare 迁移前，如何在同一个 notebook 里保留两个入口？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-314",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 314
+    },
+    {
+      "article_id": "2026-12-26_test-090000_C_tencent-cloud",
+      "group": "C",
+      "slot": "test-090000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_c",
+      "source_key": "腾讯云:writing-idea:ab70b67e77b48ef12c68b858896a6ced60d3968d2830affe59f7b09e6802a16f",
+      "source_row": 296,
+      "source_sheet": "腾讯云",
+      "source_title": "如何给浏览器版 pandas 配置缓存，让更新后不混用新旧运行包？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-296",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 296
+    },
+    {
+      "article_id": "2026-12-26_test-090000_C_zhihu",
+      "group": "C",
+      "slot": "test-090000",
+      "platform": "zhihu",
+      "account_id": "zhihu_c",
+      "source_key": "Sheet2:writing-idea:808680dbf427eebc802483ccdecf1119ada53ac0b8461131e09237fd8caef47d",
+      "source_row": 314,
+      "source_sheet": "Sheet2",
+      "source_title": "AKShare 迁移前，如何在同一个 notebook 里保留两个入口？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-314",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 314
+    },
+    {
+      "article_id": "2026-12-26_test-090000_D_csdn",
+      "group": "D",
+      "slot": "test-090000",
+      "platform": "csdn",
+      "account_id": "csdn_d",
+      "source_key": "Sheet2:writing-idea:e5d10c1e1cfa24a74788b2a6568e9787a57401ffe66cfc8a90e19133caa0b85d",
+      "source_row": 315,
+      "source_sheet": "Sheet2",
+      "source_title": "同一张图上跑策略和直接查 SDK，为什么拿到的行数不同？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-Sheet2-315",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 315
+    },
+    {
+      "article_id": "2026-12-26_test-090000_D_tencent-cloud",
+      "group": "D",
+      "slot": "test-090000",
+      "platform": "tencent-cloud",
+      "account_id": "tencent_d",
+      "source_key": "腾讯云:writing-idea:ed793e52a9dfa7d652776530b654327c6e3c100dea72962a6eeaf6d1421583ec",
+      "source_row": 297,
+      "source_sheet": "腾讯云",
+      "source_title": "股票 API 里价格到底要用 Decimal 还是 float？",
+      "source_mode": "title-abstract",
+      "source_idea_id": "xlsx-腾讯云-297",
+      "source_document": "data/source_articles.xlsx",
+      "source_line": 297
+    }
+  ]
+}
