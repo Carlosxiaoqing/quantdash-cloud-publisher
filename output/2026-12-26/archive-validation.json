@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-26T07:55:04.819423+08:00",
+  "articles": 44,
+  "platforms": {
+    "csdn": 16,
+    "tencent-cloud": 16,
+    "zhihu": 12
+  },
+  "slots": {
+    "test-080000": {
+      "archived": 11,
+      "eligible_max": 10,
+      "paused": "zhihu_a"
+    },
+    "test-090000": {
+      "archived": 11,
+      "eligible_max": 10,
+      "paused": "zhihu_a"
+    },
+    "13:00": {
+      "archived": 11,
+      "eligible_max": 10,
+      "paused": "zhihu_a"
+    },
+    "15:00": {
+      "archived": 11,
+      "eligible_max": 10,
+      "paused": "zhihu_a"
+    }
+  },
+  "source_count": 32,
+  "prior_title_overlap": 0,
+  "unique_titles": 44,
+  "unique_content_hashes": 44,
+  "marked_rows_verified": 32,
+  "remaining": {
+    "腾讯云": 108,
+    "Sheet2": 117
+  },
+  "original_excel_sha256": "04972fa9fef33c7198e8229080b074e206b13e3a0d62f0c261af36ddd187ff34",
+  "min_body": 1749,
+  "max_body": 2843,
+  "python_blocks": 88,
+  "faq": 88,
+  "generation_platform_writes": 0,
+  "unittests": 154
+}

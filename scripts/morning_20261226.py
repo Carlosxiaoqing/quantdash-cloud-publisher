@@ -4,6 +4,7 @@ from datetime import datetime
 import hashlib
 import os
 import subprocess
+import shutil
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -46,6 +47,16 @@ def verify(root, batch, ids):
     return cfg
 
 
+def ready(aid, receipt):
+    result = receipt.get("result", {})
+    status = receipt.get("status")
+    return (receipt.get("article_id") == aid
+            and result.get("final_button_clicked") is False
+            and (status == "ready_to_publish"
+                 or (aid.endswith("_zhihu") and status == "publish_controls_validated"
+                     and result.get("publish_session_settings_verified") is True)))
+
+
 def publish(batch, ids, commit=False):
     # Keep the global workflow and recurring authorization unchanged. Each
     # invocation gets a separate, expiring one-batch workflow and real receipts.
@@ -55,6 +66,8 @@ def publish(batch, ids, commit=False):
                 "USE_VPN_PROXY": "true", "HOST_KEY_ALIAS": "111.229.157.34"}
     if any(os.getenv("PUBLISH_SSH_"+k) != v for k,v in required.items()):
         raise ValueError("Unexpected SSH destination or proxy configuration")
+    if not shutil.which("socat"):
+        raise ValueError("Configure the saved socat on PATH before starting")
     with p.ssh_files() as (_, known):
         match = subprocess.run(["ssh-keygen","-F",required["HOST_KEY_ALIAS"],"-f",known],
                                capture_output=True,text=True,check=True)
@@ -68,8 +81,7 @@ def publish(batch, ids, commit=False):
             raise ValueError("Prior attempt, query only")
         if commit:
             if (not (day/"attempts"/(aid+".preflight")).is_file()
-                    or not file.is_file() or p.read_json(file).get("status") != "ready_to_publish"
-                    or p.read_json(file).get("article_id") != aid):
+                    or not file.is_file() or not ready(aid, p.read_json(file))):
                 raise ValueError("No matching ready preflight")
         elif file.exists():
             raise ValueError("Existing receipt, query only")

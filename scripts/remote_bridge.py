@@ -46,6 +46,29 @@ def assert_revision_eligible(account_root, revision_root, previous_sha256):
             raise ValueError('Another revision already has durable state; reconcile first')
 
 
+def guard_morning_draft(base, root, state, commit, sha):
+    """Under the existing platform lock, never recreate a missing morning draft."""
+    if not commit:
+        if root.exists() or state:
+            raise ValueError('Existing morning attempt; query only')
+        return
+    drafts = list((root / 'artifacts/remote-drafts').glob('*.json'))
+    if (state.get('phase') != 'draft' or state.get('sha256') != sha or len(drafts) != 1
+            or str(drafts[0]) != state.get('draft', {}).get('receipt_file')):
+        raise ValueError('Missing or ambiguous morning draft; query only')
+    native = json.loads(drafts[0].read_text())
+    if (native.get('status') != 'draft' or native.get('final_button_clicked') is not False
+            or not native.get('sha256') or native['sha256'] != state['prepared'].get('sha256')
+            or native.get('edit_url') != state['draft'].get('edit_url')):
+        raise ValueError('Morning receipt not eligible for submission')
+    sys.path.insert(0, str(base / 'app/src'))
+    from article_publisher.artifacts import read_article_file
+    article = read_article_file(Path(native['local_file']))
+    content = article.title.strip() + '\n' + article.body_markdown.strip()
+    if hashlib.sha256(content.encode()).hexdigest() != sha:
+        raise ValueError('Pending morning content differs from approval')
+
+
 def run(payload):
     a = payload['article']
     platform, account = a['platform'], a['account_id']
@@ -108,6 +131,14 @@ def run(payload):
         return json.loads(proc.stdout)
 
     try:
+        if date == '2026-12-26' and slot in ('test-080000', 'test-090000'):
+            from datetime import datetime
+            from zoneinfo import ZoneInfo
+            now = datetime.now(ZoneInfo('Asia/Shanghai'))
+            if (now.date().isoformat() != date or now.hour != int(slot[5:7])
+                    or revision or account == 'zhihu_a'):
+                raise ValueError('Outside the temporary morning scope')
+            guard_morning_draft(base, root, state, payload['commit'], sha)
         if revision:
             assert_revision_eligible(account_root, root, a.get('replaces_content_sha256'))
         root.mkdir(parents=True, exist_ok=True)
