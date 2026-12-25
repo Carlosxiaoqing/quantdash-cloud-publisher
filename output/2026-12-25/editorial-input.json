@@ -1,0 +1,676 @@
+{
+  "1300_A_csdn": {
+    "summary": "如何从调用、列访问和导出表头识别旧脚本真正依赖的字段，并用两套合成输入决定是否安全迁移。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：迁移调用扫描与六列契约",
+      "方法技术核验：适配器 CLI 扫描；自写列索引预检；单只不复权已结束日线",
+      "可复现示例：均线六列可通过，成交额列缺失阻断",
+      "适用限制及边界：动态引用、复权、交易量及等价性单独审核",
+      "技术资料核对：已核适配器 cli.py 和锁定首版兼容文档、SDK日线接口"
+    ],
+    "technical_notes": "方法技术核验：适配器 CLI 扫描；自写列索引预检；单只不复权已结束日线；适用限制及边界：动态引用、复权、交易量及等价性单独审核。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：迁移调用扫描与六列契约",
+      "method": "方法技术核验：适配器 CLI 扫描；自写列索引预检；单只不复权已结束日线",
+      "example": "可复现示例：均线六列可通过，成交额列缺失阻断",
+      "limitations": "适用限制及边界：动态引用、复权、交易量及等价性单独审核",
+      "references": "技术资料核对：已核适配器 cli.py 和锁定首版兼容文档、SDK日线接口"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "SDK日线的period、count、adjust=none与trade_date/OHLC字段；迁移器另核",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K线、复权方式；resources/klines.py:get及DataFrame转换；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：已核适配器 cli.py 和锁定首版兼容文档、SDK日线接口。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      },
+      {
+        "claim": "原六列迁移接口不支持成交量额，现行扫描器是独立候选调用识别",
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "location": "锁定提交2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3 docs/compatibility.md；实际阅读最新主线CLI与README另见API-REVIEW",
+        "verification_notes": "核查旧入口严格支持单只A股不复权日线及六列，动态调用识别与history扩展另核。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_A_zhihu": {
+    "summary": "用日线均线和成交额两个实际消费场景说明怎样识别可迁移、需补证和必须保留的旧依赖，避免运行成功却算错。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：无报错不等于可替换",
+      "方法技术核验：人工消费清单；静态定位；SDK不复权日期对照",
+      "可复现示例：合成列与位置合同双门禁",
+      "适用限制及边界：不要自动补额或推断权限",
+      "技术资料核对：首版六列兼容范围及 SDK 日线"
+    ],
+    "technical_notes": "方法技术核验：人工消费清单；静态定位；SDK不复权日期对照；适用限制及边界：不要自动补额或推断权限。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：无报错不等于可替换",
+      "method": "方法技术核验：人工消费清单；静态定位；SDK不复权日期对照",
+      "example": "可复现示例：合成列与位置合同双门禁",
+      "limitations": "适用限制及边界：不要自动补额或推断权限",
+      "references": "技术资料核对：首版六列兼容范围及 SDK 日线"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "SDK日线的显式不复权及trade_date、close适合作共同窗口对照",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K线、复权方式；resources/klines.py:get；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：首版六列兼容范围及 SDK 日线。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      },
+      {
+        "claim": "原六列迁移接口不支持成交量额，现行扫描器是独立候选调用识别",
+        "reference_url": "https://github.com/quantdash-net/quantdash-akshare-adapter/blob/2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3/docs/compatibility.md",
+        "location": "锁定提交2c4af2af89ef434e001e1fe6a370c63fa5b8b7f3 docs/compatibility.md；实际阅读最新主线CLI与README另见API-REVIEW",
+        "verification_notes": "核查旧入口严格支持单只A股不复权日线及六列，动态调用识别与history扩展另核。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_A_tencent-cloud": {
+    "summary": "以行情快照为告警输入，通过每个渠道独立状态和失败分类演示飞书、企业微信只按证据重试，避免超时导致重复推送。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：多渠道部分成功问题",
+      "方法技术核验：SDK快照；本地事件回执与显式拒绝重试",
+      "可复现示例：飞书确认/企业微信超时/拒绝",
+      "适用限制及边界：超时不等于未送达、无恰好一次承诺",
+      "技术资料核对：SDK快照及本地状态机"
+    ],
+    "technical_notes": "方法技术核验：SDK快照；本地事件回执与显式拒绝重试；适用限制及边界：超时不等于未送达、无恰好一次承诺。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：多渠道部分成功问题",
+      "method": "方法技术核验：SDK快照；本地事件回执与显式拒绝重试",
+      "example": "可复现示例：飞书确认/企业微信超时/拒绝",
+      "limitations": "适用限制及边界：超时不等于未送达、无恰好一次承诺",
+      "references": "技术资料核对：SDK快照及本地状态机"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Quotes.get支持symbols和to_dataframe，快照含last_price、prev_close、timestamp",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "获取实时行情按标的代码；resources/quotes.py、models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK快照及本地状态机。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_csdn": {
+    "summary": "以浏览器量研台和纯计算函数为入口，从模拟行情计算涨跌平与缺值分母，再独立验证获权 SDK 日线查询。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：已加载行情统计",
+      "方法技术核验：纯Python计数；实验模板与获权SDK查询分开",
+      "可复现示例：六个合成收盘含缺数、相邻变化",
+      "适用限制及边界：没有真实数据则示例，不能从缺口补价格",
+      "技术资料核对：SDK快速入门及独立量研台健康证据"
+    ],
+    "technical_notes": "方法技术核验：纯Python计数；实验模板与获权SDK查询分开；适用限制及边界：没有真实数据则示例，不能从缺口补价格。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：已加载行情统计",
+      "method": "方法技术核验：纯Python计数；实验模板与获权SDK查询分开",
+      "example": "可复现示例：六个合成收盘含缺数、相邻变化",
+      "limitations": "适用限制及边界：没有真实数据则示例，不能从缺口补价格",
+      "references": "技术资料核对：SDK快速入门及独立量研台健康证据"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Klines.get支持count=30日线及显式不复权；数据列trade_date与close可核",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K线、复权方式；resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK快速入门及独立量研台健康证据。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_zhihu": {
+    "summary": "通过浏览器练习和邻近日线对照理解统计分母、未知值与真实 Key 的关系，让初学者先掌握可重复的计算。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：入门零安装与数据授权差别",
+      "方法技术核验：使用量研台模板与本地纯函数；独立日线调用",
+      "可复现示例：人工五根收盘与空值计数",
+      "适用限制及边界：不推断图表对象、不声称真行情或收益",
+      "技术资料核对：SDK quickstart及量研台健康检查"
+    ],
+    "technical_notes": "方法技术核验：使用量研台模板与本地纯函数；独立日线调用；适用限制及边界：不推断图表对象、不声称真行情或收益。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：入门零安装与数据授权差别",
+      "method": "方法技术核验：使用量研台模板与本地纯函数；独立日线调用",
+      "example": "可复现示例：人工五根收盘与空值计数",
+      "limitations": "适用限制及边界：不推断图表对象、不声称真行情或收益",
+      "references": "技术资料核对：SDK quickstart及量研台健康检查"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Klines.get日线按市场交易日期返回，前复权与不复权参数可显式指定",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K线、复权方式；resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK quickstart及量研台健康检查。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_B_tencent-cloud": {
+    "summary": "对照静态托管、浏览器 Python 计算与服务器端接口，使用离线夹具和独立 SDK 查询设计断网复验及数据快照识别。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：实验室计算位置",
+      "方法技术核验：静态与计算与网络拆分；已加载数据断网实验；SDK日线",
+      "可复现示例：合成夹具统计与断网观察步骤",
+      "适用限制及边界：不确认实际Worker部署或浏览器缓存范围",
+      "技术资料核对：SDK日线；量研台健康仅链接检查"
+    ],
+    "technical_notes": "方法技术核验：静态与计算与网络拆分；已加载数据断网实验；SDK日线；适用限制及边界：不确认实际Worker部署或浏览器缓存范围。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：实验室计算位置",
+      "method": "方法技术核验：静态与计算与网络拆分；已加载数据断网实验；SDK日线",
+      "example": "可复现示例：合成夹具统计与断网观察步骤",
+      "limitations": "适用限制及边界：不确认实际Worker部署或浏览器缓存范围",
+      "references": "技术资料核对：SDK日线；量研台健康仅链接检查"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "独立SDK客户端可经获权接口取日线并返回trade_date与close",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "SDK初始化与日K线；resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK日线；量研台健康仅链接检查。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_csdn": {
+    "summary": "从报价时间与用户观察线出发，用模拟价格序列对照普通冷却与滞回状态机，避免在阈值附近连续触发消息。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：观察价反复跨线的告警噪声",
+      "方法技术核验：SDK快照与本地滞回状态机；现有alerts冷却区别",
+      "可复现示例：九个合成快照与重放结果",
+      "适用限制及边界：快照不代表逐笔；阈值非交易建议",
+      "技术资料核对：已阅读alerts price_levels/rule.py 与SDK"
+    ],
+    "technical_notes": "方法技术核验：SDK快照与本地滞回状态机；现有alerts冷却区别；适用限制及边界：快照不代表逐笔；阈值非交易建议。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：观察价反复跨线的告警噪声",
+      "method": "方法技术核验：SDK快照与本地滞回状态机；现有alerts冷却区别",
+      "example": "可复现示例：九个合成快照与重放结果",
+      "limitations": "适用限制及边界：快照不代表逐笔；阈值非交易建议",
+      "references": "技术资料核对：已阅读alerts price_levels/rule.py 与SDK"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Quotes.get返回报价字段last_price、prev_close、timestamp毫秒；本地滞回不属于SDK",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "按标的报价；resources/quotes.py、models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：已阅读alerts price_levels/rule.py 与SDK。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_zhihu": {
+    "summary": "用普通上穿、冷却和复位带三种触发规则说明报价噪声的处理区别，并给出本地合成时间线验证方法。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：提醒频繁与真实穿越的区别",
+      "方法技术核验：人工滞回复位规则，现有price_levels仅核已读源码",
+      "可复现示例：七个合成报价输出两种事件序列",
+      "适用限制及边界：不承诺行情连续，不交易，不等同逐笔",
+      "技术资料核对：SDK快照与alerts规则"
+    ],
+    "technical_notes": "方法技术核验：人工滞回复位规则，现有price_levels仅核已读源码；适用限制及边界：不承诺行情连续，不交易，不等同逐笔。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：提醒频繁与真实穿越的区别",
+      "method": "方法技术核验：人工滞回复位规则，现有price_levels仅核已读源码",
+      "example": "可复现示例：七个合成报价输出两种事件序列",
+      "limitations": "适用限制及边界：不承诺行情连续，不交易，不等同逐笔",
+      "references": "技术资料核对：SDK快照与alerts规则"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Quotes.get按指定代码返回报价列表，last_price和timestamp可核",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "获取实时行情；resources/quotes.py、models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK快照与alerts规则。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_C_tencent-cloud": {
+    "summary": "基于QuantDash报价路由和已核SDK返回结构设计应用层判定，区分网络成功、空结果、字段错误和完整结果。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：HTTP状态与业务状态差异",
+      "方法技术核验：SDK /v1/quotes、x-api-key、data；应用合同",
+      "可复现示例：四个合成JSON及状态判定",
+      "适用限制及边界：不冒充官方所有错误码，不把空数据算成功",
+      "技术资料核对：实际阅读SDK Quotes.get、BaseClient与文档"
+    ],
+    "technical_notes": "方法技术核验：SDK /v1/quotes、x-api-key、data；应用合同；适用限制及边界：不冒充官方所有错误码，不把空数据算成功。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：HTTP状态与业务状态差异",
+      "method": "方法技术核验：SDK /v1/quotes、x-api-key、data；应用合同",
+      "example": "可复现示例：四个合成JSON及状态判定",
+      "limitations": "适用限制及边界：不冒充官方所有错误码，不把空数据算成功",
+      "references": "技术资料核对：实际阅读SDK Quotes.get、BaseClient与文档"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "单代码GET /v1/quotes、x-api-key及data数组由SDK实现核对；分层合同自建",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "resources/quotes.py:get，_base_client.py、models.py及官方快入；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：实际阅读SDK Quotes.get、BaseClient与文档。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_D_csdn": {
+    "summary": "从Skill说明、可执行Python环境、授权HTTP和MCP注册分开排查，用真实工具清单和单标的查询辨别数据能力缺口。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：已下载Skill但没有运行能力",
+      "方法技术核验：实际源码核实MCP get_quotes/get_klines；SDK适配与本地能力分流",
+      "可复现示例：三种宿主合成能力清单及独立只读SDK查询",
+      "适用限制及边界：不能替宿主扩大权限，未验证实际连接",
+      "技术资料核对：MCP cfcc7fca qd_server.py与SDK quickstart"
+    ],
+    "technical_notes": "方法技术核验：实际源码核实MCP get_quotes/get_klines；SDK适配与本地能力分流；适用限制及边界：不能替宿主扩大权限，未验证实际连接。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：已下载Skill但没有运行能力",
+      "method": "方法技术核验：实际源码核实MCP get_quotes/get_klines；SDK适配与本地能力分流",
+      "example": "可复现示例：三种宿主合成能力清单及独立只读SDK查询",
+      "limitations": "适用限制及边界：不能替宿主扩大权限，未验证实际连接",
+      "references": "技术资料核对：MCP cfcc7fca qd_server.py与SDK quickstart"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "报价及K线SDK方法已核；MCP注册行为另以对应官方源码验证",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "按代码获取报价与日K线；resources/quotes.py、resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：MCP cfcc7fca qd_server.py与SDK quickstart。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1300_D_tencent-cloud": {
+    "summary": "使用完整证券代码和市场身份建立带观测区间的本地标的表，将两次抓取差异与业务真实生效日期分离。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：标的元数据跨项目复用",
+      "方法技术核验：Instruments.get与Quotes.get；自写观察区间",
+      "可复现示例：两次模拟名称与状态记录、一次缺返回",
+      "适用限制及边界：观测不等于实际生效/退市，不推断状态",
+      "技术资料核对：SDK instruments资源、Quote字段"
+    ],
+    "technical_notes": "方法技术核验：Instruments.get与Quotes.get；自写观察区间；适用限制及边界：观测不等于实际生效/退市，不推断状态。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：标的元数据跨项目复用",
+      "method": "方法技术核验：Instruments.get与Quotes.get；自写观察区间",
+      "example": "可复现示例：两次模拟名称与状态记录、一次缺返回",
+      "limitations": "适用限制及边界：观测不等于实际生效/退市，不推断状态",
+      "references": "技术资料核对：SDK instruments资源、Quote字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Instruments.get单标的/多标的不同形状，symbol、name、region、type；快照独立读取",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "标的信息与实时行情；resources/instruments.py及models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK instruments资源、Quote字段。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_csdn": {
+    "summary": "为盘前研究筛选构造五只人工标的和各21根历史，分别触发低成交额、跳空过高和缺数过滤，先核手算再查询。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：筛选规则可重复测试",
+      "方法技术核验：官方screen-premarket-stocks CSV与批量快照日线；本地简化门禁",
+      "可复现示例：五只合成标的21行历史；改变成交额阈值",
+      "适用限制及边界：不冒充官方完整评分、不做买卖指令、不证明竞价新鲜",
+      "技术资料核对：官方Skill与SDK批量方法实际阅读"
+    ],
+    "technical_notes": "方法技术核验：官方screen-premarket-stocks CSV与批量快照日线；本地简化门禁；适用限制及边界：不冒充官方完整评分、不做买卖指令、不证明竞价新鲜。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：筛选规则可重复测试",
+      "method": "方法技术核验：官方screen-premarket-stocks CSV与批量快照日线；本地简化门禁",
+      "example": "可复现示例：五只合成标的21行历史；改变成交额阈值",
+      "limitations": "适用限制及边界：不冒充官方完整评分、不做买卖指令、不证明竞价新鲜",
+      "references": "技术资料核对：官方Skill与SDK批量方法实际阅读"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "按CN_Stock取快照、批量日线返回每标的DataFrame映射、前复权参数",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "按标的池查询及批量K线；resources/quotes.py、resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：官方Skill与SDK批量方法实际阅读。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_zhihu": {
+    "summary": "以可手算的人工盘前价格与日线样本还原筛选原因，解释策略阈值、缺失历史和实际快照权限的独立边界。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：候选名单是否按设置执行",
+      "方法技术核验：合成闸门及官方CSV能力；真实SDK查询分离",
+      "可复现示例：五只模拟标的、变阈值名单",
+      "适用限制及边界：不将合成收益冒充回测或完整Skill评分",
+      "技术资料核对：读取官方screen-premarket-stocks及SDK"
+    ],
+    "technical_notes": "方法技术核验：合成闸门及官方CSV能力；真实SDK查询分离；适用限制及边界：不将合成收益冒充回测或完整Skill评分。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：候选名单是否按设置执行",
+      "method": "方法技术核验：合成闸门及官方CSV能力；真实SDK查询分离",
+      "example": "可复现示例：五只模拟标的、变阈值名单",
+      "limitations": "适用限制及边界：不将合成收益冒充回测或完整Skill评分",
+      "references": "技术资料核对：读取官方screen-premarket-stocks及SDK"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "按标的池快照与选定代码批量前复权日线；缺项需自行对账",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "获取实时行情及批量K线、复权；resources/quotes.py、resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：读取官方screen-premarket-stocks及SDK。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_A_tencent-cloud": {
+    "summary": "从批量K线方法与分块策略入手，使用合成传输序列量化请求尝试数，区分实际账单、用量和数据库处理。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：函数调用不等于计费请求",
+      "方法技术核验：Klines.batch分块返回与本地计量包装",
+      "可复现示例：五个标的按2分批、超时重试和缺项重放",
+      "适用限制及边界：不宣称真实计费公式/套餐、SDK版本差异",
+      "技术资料核对：SDK batch、_batch、BaseClient与quickstart"
+    ],
+    "technical_notes": "方法技术核验：Klines.batch分块返回与本地计量包装；适用限制及边界：不宣称真实计费公式/套餐、SDK版本差异。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：函数调用不等于计费请求",
+      "method": "方法技术核验：Klines.batch分块返回与本地计量包装",
+      "example": "可复现示例：五个标的按2分批、超时重试和缺项重放",
+      "limitations": "适用限制及边界：不宣称真实计费公式/套餐、SDK版本差异",
+      "references": "技术资料核对：SDK batch、_batch、BaseClient与quickstart"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Klines.batch按batch_size拆分且max_workers控制并发，可能部分返回；客户端重试单独设置",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "批量获取K线；resources/klines.py:_run_batch/_fetch_batch_chunk，_base_client.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK batch、_batch、BaseClient与quickstart。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_csdn": {
+    "summary": "用五日合成任务计算每天请求上限、峰值频率和标的数，分离实际接口权限、免费适用条件和无需购买的情形。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：少量自选股是否需要订阅",
+      "方法技术核验：SDK按symbol快照；任务预算和权限核对",
+      "可复现示例：模拟五个工作日、6只股票、两段查询",
+      "适用限制及边界：不臆测免费额度/定价/限额、不保证实时",
+      "技术资料核对：SDK快照按代码查询及权限前提"
+    ],
+    "technical_notes": "方法技术核验：SDK按symbol快照；任务预算和权限核对；适用限制及边界：不臆测免费额度/定价/限额、不保证实时。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：少量自选股是否需要订阅",
+      "method": "方法技术核验：SDK按symbol快照；任务预算和权限核对",
+      "example": "可复现示例：模拟五个工作日、6只股票、两段查询",
+      "limitations": "适用限制及边界：不臆测免费额度/定价/限额、不保证实时",
+      "references": "技术资料核对：SDK快照按代码查询及权限前提"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Quotes.get既接受代码列表也支持DataFrame，快照不是逐笔",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "按标的代码查询；resources/quotes.py与models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK快照按代码查询及权限前提。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_zhihu": {
+    "summary": "以收盘记录与盘中观察两种人工任务对照一周读数，说明选择免费接口、扩展权限或暂缓购买的具体条件。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：少量自选股的真实需求预算",
+      "方法技术核验：官方SDK按代码快照；离线五日预算",
+      "可复现示例：仅收盘与盘中10分钟间隔两案",
+      "适用限制及边界：不编免费配额、响应时效、成本和交易能力",
+      "技术资料核对：读取SDK代码与文档按标的查询"
+    ],
+    "technical_notes": "方法技术核验：官方SDK按代码快照；离线五日预算；适用限制及边界：不编免费配额、响应时效、成本和交易能力。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：少量自选股的真实需求预算",
+      "method": "方法技术核验：官方SDK按代码快照；离线五日预算",
+      "example": "可复现示例：仅收盘与盘中10分钟间隔两案",
+      "limitations": "适用限制及边界：不编免费配额、响应时效、成本和交易能力",
+      "references": "技术资料核对：读取SDK代码与文档按标的查询"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "按指定标的代码返回报价，包括last_price、prev_close及timestamp",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "获取实时行情；resources/quotes.py与models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：读取SDK代码与文档按标的查询。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_B_tencent-cloud": {
+    "summary": "基于按市场与日期分组的日线批量同步任务，说明租约、fencing token及原子发布门禁的差别，用合成双工作者验证。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：双实例抢跑和旧锁恢复",
+      "方法技术核验：SDK批量日线与本地递增令牌、完成条件",
+      "可复现示例：A租约过期B写入，A恢复拒绝",
+      "适用限制及边界：示例单进程模型非分布式保证、交易日期需外部证据",
+      "技术资料核对：SDK Klines.batch及本地状态机"
+    ],
+    "technical_notes": "方法技术核验：SDK批量日线与本地递增令牌、完成条件；适用限制及边界：示例单进程模型非分布式保证、交易日期需外部证据。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：双实例抢跑和旧锁恢复",
+      "method": "方法技术核验：SDK批量日线与本地递增令牌、完成条件",
+      "example": "可复现示例：A租约过期B写入，A恢复拒绝",
+      "limitations": "适用限制及边界：示例单进程模型非分布式保证、交易日期需外部证据",
+      "references": "技术资料核对：SDK Klines.batch及本地状态机"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Klines.batch支持period/count/adjust及按标的DataFrame返回，需核缺项",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "批量日K线；resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK Klines.batch及本地状态机。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_csdn": {
+    "summary": "通过统一前复权日线计算净值曲线、高水位、完整及未恢复水下区间，再用合成序列比较终点表现相近的ETF。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：ETF涨幅相近但恢复时间差异",
+      "方法技术核验：SDK前复权日线；本地高水位及水下区间算法",
+      "可复现示例：同样首尾收益的两组回撤序列以及未恢复末尾",
+      "适用限制及边界：ETF二级市场价格非基金净值，不保证实际收益",
+      "技术资料核对：SDK Klines.get和前复权参数"
+    ],
+    "technical_notes": "方法技术核验：SDK前复权日线；本地高水位及水下区间算法；适用限制及边界：ETF二级市场价格非基金净值，不保证实际收益。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：ETF涨幅相近但恢复时间差异",
+      "method": "方法技术核验：SDK前复权日线；本地高水位及水下区间算法",
+      "example": "可复现示例：同样首尾收益的两组回撤序列以及未恢复末尾",
+      "limitations": "适用限制及边界：ETF二级市场价格非基金净值，不保证实际收益",
+      "references": "技术资料核对：SDK Klines.get和前复权参数"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Klines.get前复权参数forward，返回trade_date、close及timestamp",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K及复权；resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK Klines.get和前复权参数。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_zhihu": {
+    "summary": "用ETF价格代理的高水位和水下持续根数比较相同终点的合成曲线，区分已恢复和仍未恢复的历史区间。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：相同首尾变化不说明路径一致",
+      "方法技术核验：本地回撤区间计算及前复权同窗SDK查询",
+      "可复现示例：六日价序列，未恢复分支",
+      "适用限制及边界：ETF交易价格非实际净值和收益，不能买卖建议",
+      "技术资料核对：SDK日线复权与日期字段"
+    ],
+    "technical_notes": "方法技术核验：本地回撤区间计算及前复权同窗SDK查询；适用限制及边界：ETF交易价格非实际净值和收益，不能买卖建议。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：相同首尾变化不说明路径一致",
+      "method": "方法技术核验：本地回撤区间计算及前复权同窗SDK查询",
+      "example": "可复现示例：六日价序列，未恢复分支",
+      "limitations": "适用限制及边界：ETF交易价格非实际净值和收益，不能买卖建议",
+      "references": "技术资料核对：SDK日线复权与日期字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "ETF代码的前复权交易价格日线使用Klines.get语法，覆盖依权限",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K及复权；resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK日线复权与日期字段。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_C_tencent-cloud": {
+    "summary": "用启动日志和轮询消息的合成样本展示标准流隔离，再说明官方QuantDash MCP工具注册和最小只读查询的验收顺序。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：stdio输出协议被普通日志污染",
+      "方法技术核验：官方MCP qd_server.py stdio与工具、SDK实际对应；自写解析教学",
+      "可复现示例：日志行与JSON响应夹具；错误流替代",
+      "适用限制及边界：教学帧不等于完整MCP实现，未验证真实客户端协议",
+      "技术资料核对：MCP cfcc7fca源码和SDK快入"
+    ],
+    "technical_notes": "方法技术核验：官方MCP qd_server.py stdio与工具、SDK实际对应；自写解析教学；适用限制及边界：教学帧不等于完整MCP实现，未验证真实客户端协议。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：stdio输出协议被普通日志污染",
+      "method": "方法技术核验：官方MCP qd_server.py stdio与工具、SDK实际对应；自写解析教学",
+      "example": "可复现示例：日志行与JSON响应夹具；错误流替代",
+      "limitations": "适用限制及边界：教学帧不等于完整MCP实现，未验证真实客户端协议",
+      "references": "技术资料核对：MCP cfcc7fca源码和SDK快入"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Quotes.get按代码返回报价列表；get_klines的SDK调用与真实工具入口另核官方MCP源码",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "按代码报价与日K线；resources/quotes.py、resources/klines.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：MCP cfcc7fca源码和SDK快入。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_D_csdn": {
+    "summary": "设计本地双击启动器和独立输出目录，先让无密钥的合成报表通过，再核验获权QuantDash日线字段及可读错误。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：非技术同事运行行情报告",
+      "方法技术核验：本地启动器与模拟/真实模式，SDK日线字段",
+      "可复现示例：模拟CSV；解释器检查；缺Key/缺日线停止",
+      "适用限制及边界：不打包密钥、不承诺一次安装适配所有系统",
+      "技术资料核对：SDK klines.get与日期字段"
+    ],
+    "technical_notes": "方法技术核验：本地启动器与模拟/真实模式，SDK日线字段；适用限制及边界：不打包密钥、不承诺一次安装适配所有系统。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：非技术同事运行行情报告",
+      "method": "方法技术核验：本地启动器与模拟/真实模式，SDK日线字段",
+      "example": "可复现示例：模拟CSV；解释器检查；缺Key/缺日线停止",
+      "limitations": "适用限制及边界：不打包密钥、不承诺一次安装适配所有系统",
+      "references": "技术资料核对：SDK klines.get与日期字段"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Klines.get显式不复权与DataFrame列timestamp、OHLC、volume、amount；部分缺列可能有默认值",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "日K线、复权；resources/klines.py:_klines_to_dataframe；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK klines.get与日期字段。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  },
+  "1500_D_tencent-cloud": {
+    "summary": "将同一分钟内多个报价触发事件按规则生成数量、时间范围、代表编号的摘要，并保留高优先级单独处理的路径。",
+    "editorial_status": "passed",
+    "coverage": [
+      "问题实际覆盖：大量同时触发告警需聚合",
+      "方法技术核验：报价快照与本地窗口聚合、新旧事件编号",
+      "可复现示例：30个普通事件加一个高优先事件",
+      "适用限制及边界：不丢原始事件、不声称平台通知能力或证券成交",
+      "技术资料核对：SDK快照源与本地聚合规则"
+    ],
+    "technical_notes": "方法技术核验：报价快照与本地窗口聚合、新旧事件编号；适用限制及边界：不丢原始事件、不声称平台通知能力或证券成交。静态审阅及语法检查，未执行正文命令、不证明账户覆盖或真实收益。",
+    "abstract_coverage": {
+      "problem": "问题实际覆盖：大量同时触发告警需聚合",
+      "method": "方法技术核验：报价快照与本地窗口聚合、新旧事件编号",
+      "example": "可复现示例：30个普通事件加一个高优先事件",
+      "limitations": "适用限制及边界：不丢原始事件、不声称平台通知能力或证券成交",
+      "references": "技术资料核对：SDK快照源与本地聚合规则"
+    },
+    "evidence_scope_reviewed": true,
+    "unsupported_claims_reviewed": true,
+    "capability_evidence": [
+      {
+        "claim": "Quotes.get快照字段与毫秒时间戳；窗口、事件和回执是本地软件",
+        "reference_url": "https://docs.quantdash.net/zh-Hans/sdk/python-quickstart",
+        "location": "按代码查询；resources/quotes.py、models.py；对应0.1.0归档文件真实SHA已重新核验",
+        "verification_notes": "实际读取官方快速入门及对应版本源码。技术资料核对：SDK快照源与本地聚合规则。详见本日technical-evidence/API-REVIEW.md。正文联网、人工断言及目标平台未执行。",
+        "status": "verified"
+      }
+    ]
+  }
+}

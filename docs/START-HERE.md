@@ -1,5 +1,11 @@
 # 新会话先读：QuantDash 当前上下文
 
+## 最新生成：2026-12-25 完整22篇已归档
+
+2026-12-25 完整22篇已由用户授权接续并生成归档：[合稿](../output/2026-12-25/articles.md) · [验收结果](../output/2026-12-25/GENERATION-RESULT.md) · [已用标记Excel](../output/2026-12-25/source_usage_marked.xlsx)。43段Python AST、1段Shell、66组FAQ及150项测试和render通过。仅生成，无平台动作；知乎A持续暂停，原Excel、日程、授权和production_enabled=false保持。下面历史结果不代表本日发布。
+
+本轮只生成；恢复发布先核查当天审定合稿、原ID与哈希、所有持久收据及当前用户授权。前日未知与本日触发记录不得混报或重复提交。
+
 ## 最新恢复：2026-12-24 15点A组CSDN已补发
 
 用户本次明确授权后，原ID2026-12-24_1500_A_csdn按原稿/来源/内容哈希提交一次，后台已发布列表462→463，唯一目标173000844、status=1，草稿仍11且无同标题。后台已发布状态已核实，普通公开页自动回查未确认，原unknown查询保留，不能称匿名HTTP200验收。恢复授权已消费，后续只查询。原失败现场、报告和收据在recoveries/csdn-a-20261224/before及服务器recovery-backups；其他21份当日最终收据、午间及原下午报告未变。详情同目录RESULT.md与当天PUBLICATION-RESULT.md。

@@ -1,5 +1,7 @@
 # QuantDash 云端文章改写与发布
 
+2026-12-25 完整22篇已由用户授权接续并生成归档：[合稿](output/2026-12-25/articles.md) · [验收结果](output/2026-12-25/GENERATION-RESULT.md) · [已用标记Excel](output/2026-12-25/source_usage_marked.xlsx)。43段Python AST、1段Shell、66组FAQ及150项测试和render通过。仅生成，无平台动作；知乎A持续暂停，原Excel、日程、授权和production_enabled=false保持。下面历史结果不代表本日发布。
+
 2026-12-24下午A组CSDN已按用户新授权补发，后台已发布列表唯一确认：[补发结果](output/2026-12-24/recoveries/csdn-a-20261224/RESULT.md)。分类等待补丁已部署，150项测试通过；模型6.3 astra/中要求已记录，任务设置实际切换尚待完成。
 
 2026-12-24两轮真实发布结果：{"unknown": 8, "published": 12, "account_paused": 2}，最终按钮标记19篇。[全天逐篇结果](output/2026-12-24/PUBLICATION-RESULT.md)。知乎A持续暂停，未知/失败只查不重投；原日程、授权与production_enabled=false不变。下文未执行/仅生成是历史时点。

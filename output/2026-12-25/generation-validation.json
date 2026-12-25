@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-25",
+  "status": "complete",
+  "base_commit": "882128093f4e71b3d351253e17a0cad47708d12f",
+  "schedule_timezone": "Asia/Shanghai",
+  "articles": 22,
+  "sources": 16,
+  "platforms": {
+    "csdn": 8,
+    "tencent-cloud": 8,
+    "zhihu": 6
+  },
+  "slots": {
+    "13:00": 11,
+    "15:00": 11
+  },
+  "mode": "title-abstract",
+  "body_chars": 56113,
+  "min_body_chars": 1989,
+  "min_summary_chars": 44,
+  "faq_count": 66,
+  "python_ast_checks": 43,
+  "shell_syntax_checks": 1,
+  "tests_passed": 150,
+  "render_passed": true,
+  "protected_files": 3528,
+  "original_workbook_sha256": "04972fa9fef33c7198e8229080b074e206b13e3a0d62f0c261af36ddd187ff34",
+  "marked_workbook_sha256": "e3b2a5fadc549ec961e393a49b9c668573927f18388d877849e0e95a0f41397a",
+  "articles_json_sha256": "67b2278d90bf21022ce14411ce9614cbee885f77dc00242cf91e7f5bc7e570ca",
+  "articles_md_sha256": "128fae064a2337ddc74684ae4d5b60712e942af290d31df3ded62a3bf12a8418",
+  "plan_sha256": "815d43cb4f7490a8e0d9053179d91dbf24610083d8dc04f3ce3838c0c7ca923d",
+  "inputs_sha256": "09ff12525505135321bf94a4c1f57b56f76d02b22d2dfbd56d2a9e1c5fedf884",
+  "quality_review_sha256": "f7d2f0ddd00fb7a5409f0cc85548c65da82320318875f8b0f24447c5b29be176",
+  "marketlab_links": 22,
+  "skill_links": 1,
+  "live_article_code_executed": false,
+  "platform_drafts_created": 0,
+  "platform_submissions": 0,
+  "platform_preflight_executed": 0,
+  "ssh_actions": 0,
+  "production_enabled": false,
+  "zhihu_a_paused": true,
+  "remaining_sources": {
+    "腾讯云": 124,
+    "Sheet2": 133
+  }
+}

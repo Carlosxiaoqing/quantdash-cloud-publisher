@@ -271,14 +271,14 @@
 腾讯云,271,日线同步中途崩溃，怎样从最后一个成功批次继续？,已使用,否,planned_or_generated,output/2026-12-24,2026-12-24_1500_B_tencent-cloud,tencent_b,published,腾讯云:writing-idea:e637ef6bff55a6e398c571372ff9a191626fe9697f0711fb2508e14b42cf6143
 腾讯云,272,云函数跑行情下载，何时需要拆成队列任务？,已使用,否,planned_or_generated,output/2026-12-24,2026-12-24_1500_C_tencent-cloud,tencent_c,published,腾讯云:writing-idea:e86bcaa65654ebd2b5d9f2d10b84f879e6fa35d4fcb1851e2941636724afc5af
 腾讯云,273,本地股票 MCP 为什么不需要公网服务器？用一个只读快照工具讲明白,已使用,否,planned_or_generated,output/2026-12-24,2026-12-24_1500_D_tencent-cloud,tencent_d,published,腾讯云:writing-idea:6139f536a61408ed230d217a2789f73c0fd486c60b767b23368995e27fb3894a
-腾讯云,274,同一条价格提醒要发到飞书和企业微信，怎样只重试失败的渠道？,未使用,是,,,,,,腾讯云:writing-idea:e8e86b79c95fcadeb48dd0ac9ca912865940c7f1b203e60972c9fef665a7799f
-腾讯云,275,Cloudflare Pages 上的量化实验室，Python 到底运行在哪里？,未使用,是,,,,,,腾讯云:writing-idea:f718e978b16cee79df3701973907de9396154b5a2a639087e2c8bbdc97fa3c5d
-腾讯云,276,行情 API 响应是 200，业务层为什么仍应单独判定成功？,未使用,是,,,,,,腾讯云:writing-idea:e475ca312a9b75efbc87884aeb5fbe44418e875a0a4416d36840569d11ed986d
-腾讯云,277,同一股票代码被多个研究项目引用，如何做可追溯的标的维表？,未使用,是,,,,,,腾讯云:writing-idea:dcfcbffa20a07ea2c78cf87f4118b02cb315695db0fb8726382436668a3e8664
-腾讯云,278,估算行情接口成本，为什么不能只数 Python 函数调用次数？,未使用,是,,,,,,腾讯云:writing-idea:6b8b1fdd526a098887067aac85e901421f5ac81af8b1efef31247d3f4b88464d
-腾讯云,279,行情定时任务遇到两台机器同时抢跑，怎样避免重复写入？,未使用,是,,,,,,腾讯云:writing-idea:b7462c4850b4419c6a6115f95e221bac8a71371e48989803b7204bf484baf61d
-腾讯云,280,MCP 工具在终端正常，接入客户端后为什么第一条消息就解析失败？,未使用,是,,,,,,腾讯云:writing-idea:3aa5fe6341df6d9cdb0411ad00f8e7d1f1356e9d9f505465eca9a2a17f5b8531
-腾讯云,281,如何把盘中报警风暴合并成一条可核查的摘要？,未使用,是,,,,,,腾讯云:writing-idea:d2d7ad4629dec65f2cbcf43ee41ddcdeeed2b63451ea2758744585b15f5c67a3
+腾讯云,274,同一条价格提醒要发到飞书和企业微信，怎样只重试失败的渠道？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_A_tencent-cloud,tencent_a,not_submitted,腾讯云:writing-idea:e8e86b79c95fcadeb48dd0ac9ca912865940c7f1b203e60972c9fef665a7799f
+腾讯云,275,Cloudflare Pages 上的量化实验室，Python 到底运行在哪里？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_B_tencent-cloud,tencent_b,not_submitted,腾讯云:writing-idea:f718e978b16cee79df3701973907de9396154b5a2a639087e2c8bbdc97fa3c5d
+腾讯云,276,行情 API 响应是 200，业务层为什么仍应单独判定成功？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_C_tencent-cloud,tencent_c,not_submitted,腾讯云:writing-idea:e475ca312a9b75efbc87884aeb5fbe44418e875a0a4416d36840569d11ed986d
+腾讯云,277,同一股票代码被多个研究项目引用，如何做可追溯的标的维表？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_D_tencent-cloud,tencent_d,not_submitted,腾讯云:writing-idea:dcfcbffa20a07ea2c78cf87f4118b02cb315695db0fb8726382436668a3e8664
+腾讯云,278,估算行情接口成本，为什么不能只数 Python 函数调用次数？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_A_tencent-cloud,tencent_a,not_submitted,腾讯云:writing-idea:6b8b1fdd526a098887067aac85e901421f5ac81af8b1efef31247d3f4b88464d
+腾讯云,279,行情定时任务遇到两台机器同时抢跑，怎样避免重复写入？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_B_tencent-cloud,tencent_b,not_submitted,腾讯云:writing-idea:b7462c4850b4419c6a6115f95e221bac8a71371e48989803b7204bf484baf61d
+腾讯云,280,MCP 工具在终端正常，接入客户端后为什么第一条消息就解析失败？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_C_tencent-cloud,tencent_c,not_submitted,腾讯云:writing-idea:3aa5fe6341df6d9cdb0411ad00f8e7d1f1356e9d9f505465eca9a2a17f5b8531
+腾讯云,281,如何把盘中报警风暴合并成一条可核查的摘要？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_D_tencent-cloud,tencent_d,not_submitted,腾讯云:writing-idea:d2d7ad4629dec65f2cbcf43ee41ddcdeeed2b63451ea2758744585b15f5c67a3
 腾讯云,282,网页行情每秒刷新一次，如何证明慢请求没有越积越多？,未使用,是,,,,,,腾讯云:writing-idea:c35fa4d49d9a19de5511479adf3b9fec3956eeed4d6563a52b4f0f24dfd8a5b1
 腾讯云,283,同一秒有二十个页面查同一只股票，如何只发起一次上游读取？,未使用,是,,,,,,腾讯云:writing-idea:ad427bcb338c08a7a9da6fe5da54aeece2451e5175ff84a03423ed02de98aa03
 腾讯云,284,历史日线有两份不同结果，怎么同时保留当时所见和最新修订？,未使用,是,,,,,,腾讯云:writing-idea:9d5879396ec52b9d3c13dd53115a7e19398db074eb04ec0ce90ad52f21b394f2
@@ -688,14 +688,14 @@ Sheet2,288,股票工具返回了新行情后，怎样把旧对话里的‘最后
 Sheet2,289,让 AI 对比两个股票 API 的结果，为什么不能把差异自动解释为谁造假？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:37cb45861e66fbf2802914106cf7136e4835a1b4e66aa656d6e91f3aadcc6f77
 Sheet2,290,股票 AI 摘要里没有风险提示不够：怎样验证它没把收盘后结果写成投资建议？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:93caac5ab91f418fe1fe2c775da14f965c69269415219318978faa743172178e
 Sheet2,291,你的团队用共享 Agent 查股票，怎样让它为每个使用者保持独立数据权限？,同名禁选,否,same_title_already_used,,,,,Sheet2:writing-idea:a55e7a248c9564996bba8471c79717fd7a55884f7c0f89e15c9ad66560ce5f8e
-Sheet2,292,换股票数据源前，怎样找出脚本真正依赖的那几列？,未使用,是,,,,,,Sheet2:writing-idea:efdcfd08a79d15a42beb70bff8305f60855efe051f93c21ee598913fdab8fc4b
-Sheet2,293,不安装 Python，如何在量研台把一段行情变成自己的第一张统计表？,未使用,是,,,,,,Sheet2:writing-idea:a895ecadec547c3d49e3f2069a51e3acf5f5b3c4e52159b60a35955296abad24
-Sheet2,294,自选股价格一直在观察线附近，怎样避免手机连续响？,未使用,是,,,,,,Sheet2:writing-idea:2b84be8d720927a0203765fab7b6476a3b0d18dea9deeb8cf3cc1503fe06bc3f
-Sheet2,295,下载了股票 Skill，为什么聊天窗口仍然不能取行情？,未使用,是,,,,,,Sheet2:writing-idea:5cde178fc93845fa2088a19a6f6f9aec10f2ef4c3453b15d9f02dc2a8fec9757
-Sheet2,296,不用真实行情，怎样先确认盘前筛选工具真的按我的条件工作？,未使用,是,,,,,,Sheet2:writing-idea:509080c56214be640a241a59c201c8ba22a1411cb8d9feaed4796400283c065f
-Sheet2,297,只看几只股票要不要买行情 API？用一周任务清单算一遍,未使用,是,,,,,,Sheet2:writing-idea:bdc66436176977a4875dccbb940f198b74963f17e4082bb1e95208664b28405f
-Sheet2,298,两只 ETF 的涨幅差不多，如何比较水下时间？,未使用,是,,,,,,Sheet2:writing-idea:6f11f1ece44779feda4b40f7dfdaa892f6bacef57818a6bd6691731d5984949d
-Sheet2,299,怎样给不会用终端的同事交付一个双击运行的行情小工具？,未使用,是,,,,,,Sheet2:writing-idea:dd1e2be8ef5ad8b28b2d9a22dcf64f85bc3fbe1e72e96427a49ffb4500fda0e5
+Sheet2,292,换股票数据源前，怎样找出脚本真正依赖的那几列？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_A_csdn;2026-12-25_1300_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:writing-idea:efdcfd08a79d15a42beb70bff8305f60855efe051f93c21ee598913fdab8fc4b
+Sheet2,293,不安装 Python，如何在量研台把一段行情变成自己的第一张统计表？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_B_csdn;2026-12-25_1300_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:writing-idea:a895ecadec547c3d49e3f2069a51e3acf5f5b3c4e52159b60a35955296abad24
+Sheet2,294,自选股价格一直在观察线附近，怎样避免手机连续响？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_C_csdn;2026-12-25_1300_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:writing-idea:2b84be8d720927a0203765fab7b6476a3b0d18dea9deeb8cf3cc1503fe06bc3f
+Sheet2,295,下载了股票 Skill，为什么聊天窗口仍然不能取行情？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1300_D_csdn,csdn_d,not_submitted,Sheet2:writing-idea:5cde178fc93845fa2088a19a6f6f9aec10f2ef4c3453b15d9f02dc2a8fec9757
+Sheet2,296,不用真实行情，怎样先确认盘前筛选工具真的按我的条件工作？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_A_csdn;2026-12-25_1500_A_zhihu,csdn_a;zhihu_a,not_submitted;not_submitted,Sheet2:writing-idea:509080c56214be640a241a59c201c8ba22a1411cb8d9feaed4796400283c065f
+Sheet2,297,只看几只股票要不要买行情 API？用一周任务清单算一遍,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_B_csdn;2026-12-25_1500_B_zhihu,csdn_b;zhihu_b,not_submitted;not_submitted,Sheet2:writing-idea:bdc66436176977a4875dccbb940f198b74963f17e4082bb1e95208664b28405f
+Sheet2,298,两只 ETF 的涨幅差不多，如何比较水下时间？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_C_csdn;2026-12-25_1500_C_zhihu,csdn_c;zhihu_c,not_submitted;not_submitted,Sheet2:writing-idea:6f11f1ece44779feda4b40f7dfdaa892f6bacef57818a6bd6691731d5984949d
+Sheet2,299,怎样给不会用终端的同事交付一个双击运行的行情小工具？,已使用,否,planned_or_generated,output/2026-12-25,2026-12-25_1500_D_csdn,csdn_d,not_submitted,Sheet2:writing-idea:dd1e2be8ef5ad8b28b2d9a22dcf64f85bc3fbe1e72e96427a49ffb4500fda0e5
 Sheet2,300,量研台导出的 Excel 过了一周还能看懂吗？,未使用,是,,,,,,Sheet2:writing-idea:bdfe22cda6d4099e9d4b5ddcfed3c6c435950804070e068297481b5f3a228cbb
 Sheet2,301,电脑合盖再打开，盘中异动提醒还可信吗？,未使用,是,,,,,,Sheet2:writing-idea:c1907a7b785f78be99cb38335b5ef650ea634604ed288a8e43a5660f6f2fe46d
 Sheet2,302,该给 AI 一个 Markdown 文件、安装 Skill，还是配置 MCP？,未使用,是,,,,,,Sheet2:writing-idea:2e74ab5bf16c0b6eed597d4cdb94c42bb97938e243d3dedd6b9a1a4e63833ba6

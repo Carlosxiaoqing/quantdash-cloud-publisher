@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:54:25.707421+00:00",
+  "updated_at": "2026-12-25T07:05:04.742182+00:00",
   "note": "used表示已消耗或同名禁选，不等于发布成功。actually_consumed区分实际消费与同名重复记录。失败、驳回、未知和未发布已生成稿全部排除复用。",
   "source_workbook_unchanged": true,
   "records": [
@@ -5614,11 +5614,21 @@
       "row": 274,
       "title": "同一条价格提醒要发到飞书和企业微信，怎样只重试失败的渠道？",
       "source_key": "腾讯云:writing-idea:e8e86b79c95fcadeb48dd0ac9ca912865940c7f1b203e60972c9fef665a7799f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "3e2bf9a64ad2776474d9da65c71112abe64bf84942fe66bbc9b790f4abc0315f",
@@ -5632,11 +5642,21 @@
       "row": 275,
       "title": "Cloudflare Pages 上的量化实验室，Python 到底运行在哪里？",
       "source_key": "腾讯云:writing-idea:f718e978b16cee79df3701973907de9396154b5a2a639087e2c8bbdc97fa3c5d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "1d1fcf6f4ac04cfc9913a600010ee6bd181f544112cc3c7c22cc435abd9111a4",
@@ -5650,11 +5670,21 @@
       "row": 276,
       "title": "行情 API 响应是 200，业务层为什么仍应单独判定成功？",
       "source_key": "腾讯云:writing-idea:e475ca312a9b75efbc87884aeb5fbe44418e875a0a4416d36840569d11ed986d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "29fe821d7ec9d47c768138565fbe4f1990392160d7d012e6043e212c47d3ba7e",
@@ -5668,11 +5698,21 @@
       "row": 277,
       "title": "同一股票代码被多个研究项目引用，如何做可追溯的标的维表？",
       "source_key": "腾讯云:writing-idea:dcfcbffa20a07ea2c78cf87f4118b02cb315695db0fb8726382436668a3e8664",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "4d27feaf1986c3764e4a95bbbacae4328cc2fe1746ff1fdba189529a2456b49f",
@@ -5686,11 +5726,21 @@
       "row": 278,
       "title": "估算行情接口成本，为什么不能只数 Python 函数调用次数？",
       "source_key": "腾讯云:writing-idea:6b8b1fdd526a098887067aac85e901421f5ac81af8b1efef31247d3f4b88464d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_A_tencent-cloud",
+          "account_id": "tencent_a",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "0d7cd05d651efa52b69e33d959a5eef9db20d67768178b822284bdc9ba4cefe5",
@@ -5704,11 +5754,21 @@
       "row": 279,
       "title": "行情定时任务遇到两台机器同时抢跑，怎样避免重复写入？",
       "source_key": "腾讯云:writing-idea:b7462c4850b4419c6a6115f95e221bac8a71371e48989803b7204bf484baf61d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_B_tencent-cloud",
+          "account_id": "tencent_b",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "91d9cddaf1fd4dce97c49d186325d785e22bf68f6a22bab5f6fd8d53331749c9",
@@ -5722,11 +5782,21 @@
       "row": 280,
       "title": "MCP 工具在终端正常，接入客户端后为什么第一条消息就解析失败？",
       "source_key": "腾讯云:writing-idea:3aa5fe6341df6d9cdb0411ad00f8e7d1f1356e9d9f505465eca9a2a17f5b8531",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_C_tencent-cloud",
+          "account_id": "tencent_c",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "c8b14751370e113407f64451431254a57bee9ddfb2bc814073e78f7935f54044",
@@ -5740,11 +5810,21 @@
       "row": 281,
       "title": "如何把盘中报警风暴合并成一条可核查的摘要？",
       "source_key": "腾讯云:writing-idea:d2d7ad4629dec65f2cbcf43ee41ddcdeeed2b63451ea2758744585b15f5c67a3",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_D_tencent-cloud",
+          "account_id": "tencent_d",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "11e9bdc15a6a0a69d8c6c1bb1a3adcb52942b252ba8ef956443a1193cae976c0",
@@ -14497,11 +14577,28 @@
       "row": 292,
       "title": "换股票数据源前，怎样找出脚本真正依赖的那几列？",
       "source_key": "Sheet2:writing-idea:efdcfd08a79d15a42beb70bff8305f60855efe051f93c21ee598913fdab8fc4b",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-25_1300_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "bd44e870f0c812b1fe8d07c212d47fa7e0eecb9ca5e2ffb08a5b0ece31832868",
@@ -14515,11 +14612,28 @@
       "row": 293,
       "title": "不安装 Python，如何在量研台把一段行情变成自己的第一张统计表？",
       "source_key": "Sheet2:writing-idea:a895ecadec547c3d49e3f2069a51e3acf5f5b3c4e52159b60a35955296abad24",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-25_1300_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "b1785a36889adcfad5ab1c147179f1c997cd43e9880cead6b34d6ed2ebd63670",
@@ -14533,11 +14647,28 @@
       "row": 294,
       "title": "自选股价格一直在观察线附近，怎样避免手机连续响？",
       "source_key": "Sheet2:writing-idea:2b84be8d720927a0203765fab7b6476a3b0d18dea9deeb8cf3cc1503fe06bc3f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-25_1300_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "ef9199d5f59d27f8f0d0691b68a17e1483fb3d20e0428bdf434c708a8693ece5",
@@ -14551,11 +14682,21 @@
       "row": 295,
       "title": "下载了股票 Skill，为什么聊天窗口仍然不能取行情？",
       "source_key": "Sheet2:writing-idea:5cde178fc93845fa2088a19a6f6f9aec10f2ef4c3453b15d9f02dc2a8fec9757",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1300_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e30c984c36c78e6c1c39ac0b8d957fddc435a6e074593826239a68b1e9ed3757",
@@ -14569,11 +14710,28 @@
       "row": 296,
       "title": "不用真实行情，怎样先确认盘前筛选工具真的按我的条件工作？",
       "source_key": "Sheet2:writing-idea:509080c56214be640a241a59c201c8ba22a1411cb8d9feaed4796400283c065f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_A_csdn",
+          "account_id": "csdn_a",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-25_1500_A_zhihu",
+          "account_id": "zhihu_a",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "baf3c9c7ac33d147efbccd134fa34ce2077ee19437f0f317630586b784861928",
@@ -14587,11 +14745,28 @@
       "row": 297,
       "title": "只看几只股票要不要买行情 API？用一周任务清单算一遍",
       "source_key": "Sheet2:writing-idea:bdc66436176977a4875dccbb940f198b74963f17e4082bb1e95208664b28405f",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_B_csdn",
+          "account_id": "csdn_b",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-25_1500_B_zhihu",
+          "account_id": "zhihu_b",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "491a76821a543235f15ed4d568377ba9eaaab6bb6b1776b0904ee0893998fcbf",
@@ -14605,11 +14780,28 @@
       "row": 298,
       "title": "两只 ETF 的涨幅差不多，如何比较水下时间？",
       "source_key": "Sheet2:writing-idea:6f11f1ece44779feda4b40f7dfdaa892f6bacef57818a6bd6691731d5984949d",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_C_csdn",
+          "account_id": "csdn_c",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        },
+        {
+          "article_id": "2026-12-25_1500_C_zhihu",
+          "account_id": "zhihu_c",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "6707953f84d7396c9d622bc7ae2b90ee8610524a2025864799199fbef93811fb",
@@ -14623,11 +14815,21 @@
       "row": 299,
       "title": "怎样给不会用终端的同事交付一个双击运行的行情小工具？",
       "source_key": "Sheet2:writing-idea:dd1e2be8ef5ad8b28b2d9a22dcf64f85bc3fbe1e72e96427a49ffb4500fda0e5",
-      "used": false,
-      "actually_consumed": false,
-      "usage_reasons": [],
-      "articles": [],
-      "eligible_for_new_topic": true,
+      "used": true,
+      "actually_consumed": true,
+      "usage_reasons": [
+        "planned_or_generated"
+      ],
+      "articles": [
+        {
+          "article_id": "2026-12-25_1500_D_csdn",
+          "account_id": "csdn_d",
+          "batch_path": "output/2026-12-25",
+          "article_status": "generated",
+          "publication_status": "not_submitted"
+        }
+      ],
+      "eligible_for_new_topic": false,
       "source_mode": "title-abstract",
       "review_standard": "title-abstract-r1",
       "source_abstract_sha256": "e32a82817fad4fc9c3d3b22c330dd6075c5dff815d067ce823e00c3beef1a5d1",
