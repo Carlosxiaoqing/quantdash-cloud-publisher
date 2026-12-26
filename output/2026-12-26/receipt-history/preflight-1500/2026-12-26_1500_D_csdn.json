@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-26_1500_D_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "173103074",
+    "edit_url": "https://editor.csdn.net/md/?articleId=173103074",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "先区分每次请求允许的跨度和账户最早可读日期，早期部分使用已有授权归档，近期部分按共同交易日检查四价后再拼接。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/browser/csdn-20261226071050-ef92bd1f-publish-preflight-20261226T071128Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/remote-drafts/csdn-20261226071050-ef92bd1f.json",
+    "sha256": "834ec45387cf71e3fcde3764f7c413f834fcc35fc70fbead7aa5200580ea93fe",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d",
+  "revision_id": null,
+  "checked_at": "2026-12-26T07:11:29.048650+00:00"
+}

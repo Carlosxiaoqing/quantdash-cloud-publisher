@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_1500_B_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "370012",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370012",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "将多代码快照和单代码历史拆成两个只读工具，分别限定字段、周期、数量与可访问标的，在请求发出前拒绝互相冲突的参数。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-20261226070755-cb3679d0-tencent-cloud-publish-preflight-20261226T070814Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_b/artifacts/remote-drafts/tencent-cloud-20261226070755-cb3679d0.json",
+    "sha256": "9ea5d5b02455630a824f89af56aaffb362feb32c03d374c0d88bb3ead8b0c537",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_b",
+  "revision_id": null,
+  "checked_at": "2026-12-26T07:08:14.948146+00:00"
+}

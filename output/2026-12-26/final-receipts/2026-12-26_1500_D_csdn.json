@@ -1,0 +1,120 @@
+{
+  "article_id": "2026-12-26_1500_D_csdn",
+  "group": "D",
+  "platform": "csdn",
+  "slot": "15:00",
+  "account_id": "csdn_d",
+  "title": "两年日线怎样接到 366 天的适配器？用获权归档做重叠核对",
+  "content_sha256": "6e74c6888acafd14936ee53497929c6cd2b90d50be87274e986645c5bd584cdd",
+  "source_key": "Sheet2:writing-idea:6b5fd0cdc4aefe0de272e56392ac22e15cb872f136684b869c72eca1de8b107b",
+  "source_row": 307,
+  "source_sheet": "Sheet2",
+  "draft_check": {
+    "article_id": "2026-12-26_1500_D_csdn",
+    "account_id": "csdn_d",
+    "checked_at": "2026-12-26T07:23:29.107550+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "draft_tab_count": 1,
+    "draft_matches": [
+      {
+        "articleId": "173103074",
+        "title": "两年日线怎样接到 366 天的适配器？用获权归档做重叠核对",
+        "status": "2",
+        "postTime": "2026-12-26 15:11:10",
+        "isLock": false,
+        "title_matches": true
+      }
+    ],
+    "draft_filter": "draft",
+    "title_visible": true
+  },
+  "diagnostic": {
+    "article_id": "2026-12-26_1500_D_csdn",
+    "checked_at": "2026-12-26T15:20:27.189391+08:00",
+    "file": "csdn-publish-result-error-20261226T071835Z.json",
+    "labels": [
+      "## 1. 把两个时间限制写进不同配置",
+      "          开通会员解锁更高发文额度",
+      "          历史最低价    今日发文已达上限 你今天的发文已达日发文上限，",
+      "          开通墨衍会员可提升日发文上限。"
+    ]
+  },
+  "remaining_state": "draft",
+  "platform_accepted": false,
+  "submission_attempted": true,
+  "publicly_verified_by_anonymous_http": false,
+  "status": "failed",
+  "verification": "creator_draft_daily_limit",
+  "public_url": "",
+  "edit_url": "https://editor.csdn.net/md?articleId=173103074",
+  "final_button_clicked": true,
+  "bridge_phase": "committing",
+  "detail": "CSDN 提示今日发文已达上限。草稿箱 ID 与标题匹配，发布失败，原草稿保留。已点击一次，禁止自动重投。 Traceback (most recent call last):\n  File \"<string>\", line 194, in <module>\n  File \"<string>\", line 181, in run\n  File \"<string>\", line 130, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/publish-draft.stderr\n publish-draft.stderr CSDN publication could not be verified after the final click; url=https://editor.csdn.net/md/?articleId=173103074; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/browser/csdn-publish-result-error-20261226T071835Z.json; last_error=None",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1500_D_csdn",
+    "status": "failed_or_unknown",
+    "exit_code": 1,
+    "detail": "Traceback (most recent call last):\n  File \"<string>\", line 194, in <module>\n  File \"<string>\", line 181, in run\n  File \"<string>\", line 130, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/publish-draft.stderr\n",
+    "checked_at": "2026-12-26T07:19:08.735799+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1500_D_csdn",
+    "account_id": "csdn_d",
+    "platform": "csdn",
+    "phase": "committing",
+    "status": "not_confirmed",
+    "checked_at": "2026-12-26T07:20:08.531966+00:00",
+    "remote_id": "173103074",
+    "edit_url": "https://editor.csdn.net/md?articleId=173103074",
+    "final_button_clicked": true,
+    "stored_status": "publish_status_unknown",
+    "public_url": "",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "not_confirmed",
+      "remote_id": "173103074",
+      "public_url": "",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/remote-drafts/csdn-20261226071050-ef92bd1f.json"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {
+    "article_id": "2026-12-26_1500_D_csdn",
+    "account_id": "csdn_d",
+    "checked_at": "2026-12-26T07:24:53.966620+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 0,
+    "labels": []
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/remote-drafts/csdn-20261226071050-ef92bd1f.json",
+      "platform": "csdn",
+      "status": "publish_status_unknown",
+      "remote_id": "173103074",
+      "edit_url": "https://editor.csdn.net/md?articleId=173103074",
+      "public_url": "",
+      "final_button_clicked": true,
+      "sha256": "834ec45387cf71e3fcde3764f7c413f834fcc35fc70fbead7aa5200580ea93fe",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/pending/csdn-20261226071050-ef92bd1f.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {
+    "publish-draft.stderr": "{\n  \"status\": \"error\",\n  \"message\": \"CSDN publication could not be verified after the final click; url=https://editor.csdn.net/md/?articleId=173103074; diagnostic=/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/artifacts/browser/csdn-publish-result-error-20261226T071835Z.json; last_error=None\"\n}\n"
+  },
+  "checked_at": "2026-12-26T15:25:17.372437+08:00"
+}

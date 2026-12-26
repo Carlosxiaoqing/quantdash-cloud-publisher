@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-26_1500_A_tencent-cloud",
+  "group": "A",
+  "platform": "tencent-cloud",
+  "slot": "15:00",
+  "account_id": "tencent_a",
+  "title": "多个行情任务抢配额时，怎样给交互查询保留容量？",
+  "content_sha256": "8d0f0a6f0330db7309d8bfb5f483ac1d318acb2d8817bfc75da5d258495dbc2e",
+  "source_key": "腾讯云:writing-idea:67e7cb6bd3bf974f536bc63676437c836d536e3030ab1ab909a45d192ee7ab51",
+  "source_row": 286,
+  "source_sheet": "腾讯云",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://cloud.tencent.com/developer/article/2822082",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370011",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 200，文章主标题一致。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1500_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2822082",
+      "public_url": "https://cloud.tencent.com/developer/article/2822082",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226070652-709a1bfa.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-26T07:13:38.659625+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1500_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T07:21:19.565755+00:00",
+    "remote_id": "370011",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370011",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2822082",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "370011",
+      "public_url": "https://cloud.tencent.com/developer/article/2822082",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226070652-709a1bfa.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2822082",
+      "remote_id": "2822082",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_1500_A_tencent-cloud",
+    "public_url": "https://cloud.tencent.com/developer/article/2822082",
+    "checked_at": "2026-12-26T07:23:51.620745+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "expected_title_in_h1": true,
+    "response_sha256": "b49448e6532c02358cbf5be3abb940d0bf51d7f13b348572134e332bcb5ce591"
+  },
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226070652-709a1bfa.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "370011",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370011",
+      "public_url": "https://cloud.tencent.com/developer/article/2822082",
+      "final_button_clicked": true,
+      "sha256": "4de1f63a9c886f67f7fe1ec1f660c676bae028033b39a2878cacedd117775812",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_a/artifacts/pending/tencent-cloud-20261226070652-709a1bfa.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T15:25:17.360441+08:00"
+}

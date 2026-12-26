@@ -1,0 +1,7 @@
+{
+  "article_id": "2026-12-26_1500_D_csdn",
+  "status": "failed_or_unknown",
+  "exit_code": 1,
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 194, in <module>\n  File \"<string>\", line 181, in run\n  File \"<string>\", line 130, in cli\nRuntimeError: publish-draft failed; inspect /home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_d/publish-draft.stderr\n",
+  "checked_at": "2026-12-26T07:19:08.735799+00:00"
+}

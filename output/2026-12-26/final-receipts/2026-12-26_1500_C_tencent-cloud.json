@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-26_1500_C_tencent-cloud",
+  "group": "C",
+  "platform": "tencent-cloud",
+  "slot": "15:00",
+  "account_id": "tencent_c",
+  "title": "行情提醒重启后怎样继续冷却？用 SQLite 保存规则版本与到期时刻",
+  "content_sha256": "a81ba5d01973a58fd944b3e18603ea635261d510c4b55714d7fb19adabd836e5",
+  "source_key": "腾讯云:writing-idea:a3a26efaf215818cd3a02434d0d72d4f5d3d241f6a01be64fe0552435a724f02",
+  "source_row": 288,
+  "source_sheet": "腾讯云",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://cloud.tencent.com/developer/article/2822085",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370015",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 200，文章主标题一致。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1500_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2822085",
+      "public_url": "https://cloud.tencent.com/developer/article/2822085",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226070949-b4015269.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-26T07:16:45.825034+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1500_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T07:23:06.264053+00:00",
+    "remote_id": "370015",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370015",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2822085",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "370015",
+      "public_url": "https://cloud.tencent.com/developer/article/2822085",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226070949-b4015269.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2822085",
+      "remote_id": "2822085",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_1500_C_tencent-cloud",
+    "public_url": "https://cloud.tencent.com/developer/article/2822085",
+    "checked_at": "2026-12-26T07:23:52.239394+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "expected_title_in_h1": true,
+    "response_sha256": "ae644180ee56be411f2ff30d3f77ef0bb81d1e1e9367206a671d323e8d792486"
+  },
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226070949-b4015269.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "370015",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=370015",
+      "public_url": "https://cloud.tencent.com/developer/article/2822085",
+      "final_button_clicked": true,
+      "sha256": "c85a0cf5cac85069dda450cc70c111286d197617ce5fda985dfdcac4820ac20f",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/tencent_c/artifacts/pending/tencent-cloud-20261226070949-b4015269.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T15:25:17.371627+08:00"
+}

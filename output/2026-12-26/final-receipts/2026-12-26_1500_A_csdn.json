@@ -1,0 +1,117 @@
+{
+  "article_id": "2026-12-26_1500_A_csdn",
+  "group": "A",
+  "platform": "csdn",
+  "slot": "15:00",
+  "account_id": "csdn_a",
+  "title": "单股日线能查，整池快照却失败：按参数、授权和覆盖逐层排查",
+  "content_sha256": "dced0300f96415387eb93eff5472f408a7e9f95c34755613f96fff0199154104",
+  "source_key": "Sheet2:writing-idea:cc39e40b296136efe208a2dd80eef924cd6ffd39609fb13e192a8f943a5dbba8",
+  "source_row": 304,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_creator_console_list",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+  "edit_url": "https://editor.csdn.net/md?articleId=173103023",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 521，未独立确认公开页。 创作后台 ID 和标题匹配，状态 1。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1500_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173103023",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_a/artifacts/remote-drafts/csdn-20261226070609-aee5040f.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-26T07:13:10.002089+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1500_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-26T07:20:43.874717+00:00",
+    "remote_id": "173103023",
+    "edit_url": "https://editor.csdn.net/md?articleId=173103023",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173103023",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_a/artifacts/remote-drafts/csdn-20261226070609-aee5040f.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_1500_A_csdn",
+    "account_id": "csdn_a",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+    "checked_at": "2026-12-26T07:23:57.504575+00:00",
+    "verification": "anonymous_http_readonly",
+    "http_status": 521,
+    "final_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+    "error": "Public page returned HTTP 521; body not processed"
+  },
+  "creator_console": {
+    "article_id": "2026-12-26_1500_A_csdn",
+    "account_id": "csdn_a",
+    "checked_at": "2026-12-26T07:24:28.492227+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [
+      {
+        "articleId": "173103023",
+        "title": "单股日线能查，整池快照却失败：按参数、授权和覆盖逐层排查",
+        "username": "weixin_45515140",
+        "status": "1",
+        "postTime": "2026-12-26 15:13:06",
+        "scheduledTime": 0,
+        "isLock": false,
+        "deprecated": false,
+        "title_matches": true
+      }
+    ],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 1,
+    "labels": [
+      "单股日线能查，整池快照却失败：按参数、授权和覆盖逐层排查",
+      "单股日线能查，整池快照却失败：按参数、授权和覆盖逐层排查\n\n原创\nGEO检测\n高质量\n\n2026-12-26 15:13:06",
+      "单股日线能查，整池快照却失败：按参数、授权和覆盖逐层排查\n\n原创\nGEO检测\n高质量\n\n2026-12-26 15:13:06\n\n10\n\n0\n\n0\n\n0\n\n同步多平台\n数据\n编辑\n浏览\n推广"
+    ]
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_a/artifacts/remote-drafts/csdn-20261226070609-aee5040f.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173103023",
+      "edit_url": "https://editor.csdn.net/md?articleId=173103023",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173103023",
+      "final_button_clicked": true,
+      "sha256": "a4dbf25183a980c830e25812ee21f187727fd07add95d6816dcca7fbd4fb1577",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/csdn_a/artifacts/pending/csdn-20261226070609-aee5040f.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T15:25:17.360272+08:00"
+}

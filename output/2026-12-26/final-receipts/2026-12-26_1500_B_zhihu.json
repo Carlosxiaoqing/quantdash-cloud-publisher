@@ -1,0 +1,81 @@
+{
+  "article_id": "2026-12-26_1500_B_zhihu",
+  "group": "B",
+  "platform": "zhihu",
+  "slot": "15:00",
+  "account_id": "zhihu_b",
+  "title": "股票收盘几乎没变，为什么盯盘时却感觉跌了很多？",
+  "content_sha256": "55cdbaafcb38a488cf349238e6ed7a2bec166c3f6747b1c6a62b3a69ace43856",
+  "source_key": "Sheet2:writing-idea:09974dabd9a7b08d38a5c0da55070891f074d01d16e07a61842a5bdbda19ffe6",
+  "source_row": 305,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_adapter_check",
+  "public_url": "https://zhuanlan.zhihu.com/p/2120174139143147788",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2120174139143147788/edit",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "实时适配器确认已发布。",
+  "preflight_status": "publish_controls_validated",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1500_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2120174139143147788",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120174139143147788",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261226070821-61f2d3a1.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-26T07:15:28.901978+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1500_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T07:22:17.804164+00:00",
+    "remote_id": "2120174139143147788",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2120174139143147788/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2120174139143147788",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2120174139143147788",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120174139143147788",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261226070821-61f2d3a1.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120174139143147788",
+      "remote_id": "2120174139143147788",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/zhihu_b/artifacts/remote-drafts/zhihu-20261226070821-61f2d3a1.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2120174139143147788",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2120174139143147788/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120174139143147788",
+      "final_button_clicked": true,
+      "sha256": "7417b141dd708efd023a9c0393557811ff5fc527be2da87feb3de8eea40f9ed3",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/15-00/zhihu_b/artifacts/pending/zhihu-20261226070821-61f2d3a1.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T15:25:17.362395+08:00"
+}

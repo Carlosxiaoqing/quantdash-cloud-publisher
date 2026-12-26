@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-26",
+  "slot": "15:00",
+  "started_at": "2026-12-26T15:05:54.394585+08:00",
+  "status": "completed",
+  "fresh": [
+    "2026-12-26_1500_A_csdn",
+    "2026-12-26_1500_A_tencent-cloud",
+    "2026-12-26_1500_B_csdn",
+    "2026-12-26_1500_B_tencent-cloud",
+    "2026-12-26_1500_B_zhihu",
+    "2026-12-26_1500_C_csdn",
+    "2026-12-26_1500_C_tencent-cloud",
+    "2026-12-26_1500_C_zhihu",
+    "2026-12-26_1500_D_csdn",
+    "2026-12-26_1500_D_tencent-cloud"
+  ],
+  "query_only": [],
+  "local_prior_records": 0,
+  "rendered": 22,
+  "workbook_sources_matched": 16,
+  "group_counts": [
+    3,
+    3,
+    3,
+    2
+  ],
+  "account_paused": [
+    "zhihu_a"
+  ],
+  "transport": "Tailscale proxy:8088, StrictHostKeyChecking=yes, HostKeyAlias=111.229.157.34, ED25519 pin verified",
+  "cloud": {
+    "version": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd",
+    "latest": "53acd5c09a44f2ed1e6edf83eeb5cda63d765780cd5ff65046a5d3ff96d766ad~cecfgver_6b162e910e348194b63600a7f8847bdd"
+  },
+  "preflight_started_at": "2026-12-26T15:06:04.932384+08:00",
+  "preflight": {
+    "2026-12-26_1500_A_csdn": "ready_to_publish",
+    "2026-12-26_1500_A_tencent-cloud": "ready_to_publish",
+    "2026-12-26_1500_A_zhihu": "account_paused",
+    "2026-12-26_1500_B_csdn": "ready_to_publish",
+    "2026-12-26_1500_B_tencent-cloud": "ready_to_publish",
+    "2026-12-26_1500_B_zhihu": "publish_controls_validated",
+    "2026-12-26_1500_C_csdn": "ready_to_publish",
+    "2026-12-26_1500_C_tencent-cloud": "ready_to_publish",
+    "2026-12-26_1500_C_zhihu": "publish_controls_validated",
+    "2026-12-26_1500_D_csdn": "ready_to_publish",
+    "2026-12-26_1500_D_tencent-cloud": "ready_to_publish"
+  },
+  "preflight_completed_at": "2026-12-26T15:11:52.272587+08:00",
+  "commit_started_at": "2026-12-26T15:12:22.647381+08:00",
+  "approved_ids": [
+    "2026-12-26_1500_A_csdn",
+    "2026-12-26_1500_A_tencent-cloud",
+    "2026-12-26_1500_B_csdn",
+    "2026-12-26_1500_B_tencent-cloud",
+    "2026-12-26_1500_B_zhihu",
+    "2026-12-26_1500_C_csdn",
+    "2026-12-26_1500_C_tencent-cloud",
+    "2026-12-26_1500_C_zhihu",
+    "2026-12-26_1500_D_csdn",
+    "2026-12-26_1500_D_tencent-cloud"
+  ],
+  "excluded": {},
+  "commit": {
+    "2026-12-26_1500_A_csdn": "published",
+    "2026-12-26_1500_A_tencent-cloud": "published",
+    "2026-12-26_1500_B_csdn": "published",
+    "2026-12-26_1500_B_tencent-cloud": "published",
+    "2026-12-26_1500_B_zhihu": "published",
+    "2026-12-26_1500_C_csdn": "published",
+    "2026-12-26_1500_C_tencent-cloud": "published",
+    "2026-12-26_1500_C_zhihu": "published",
+    "2026-12-26_1500_D_csdn": "failed_or_unknown",
+    "2026-12-26_1500_D_tencent-cloud": "published"
+  },
+  "commit_completed_at": "2026-12-26T15:19:35.661823+08:00",
+  "query_statuses": {
+    "2026-12-26_1500_D_csdn": "not_confirmed",
+    "2026-12-26_1500_A_csdn": "unknown",
+    "2026-12-26_1500_A_tencent-cloud": "published",
+    "2026-12-26_1500_A_zhihu": "account_paused",
+    "2026-12-26_1500_B_csdn": "unknown",
+    "2026-12-26_1500_B_tencent-cloud": "published",
+    "2026-12-26_1500_B_zhihu": "published",
+    "2026-12-26_1500_C_csdn": "unknown",
+    "2026-12-26_1500_C_tencent-cloud": "published",
+    "2026-12-26_1500_C_zhihu": "published",
+    "2026-12-26_1500_D_tencent-cloud": "published"
+  },
+  "completed_at": "2026-12-26T15:25:17.390078+08:00",
+  "summary": {
+    "status_counts": {
+      "published": 9,
+      "account_paused": 1,
+      "failed": 1
+    },
+    "preflight_passed": 10,
+    "commit_calls": 10,
+    "final_button_clicked": 10,
+    "date": "2026-12-26",
+    "slot": "15:00",
+    "checked_at": "2026-12-26T15:25:17.383505+08:00"
+  }
+}
