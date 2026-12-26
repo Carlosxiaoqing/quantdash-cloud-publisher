@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_1300_A_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "369948",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369948",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "同时记录每次开始、结束和仍在途的请求数，用固定间隔和完成后调度做对照，并以选择代次阻止过期结果回写。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261226050302-f94ac73d-tencent-cloud-publish-preflight-20261226T050318Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226050302-f94ac73d.json",
+    "sha256": "347364ed7443b2316e5d5b9863d77522bbe54a494af24dbdce18334ae3086e48",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_a",
+  "revision_id": null,
+  "checked_at": "2026-12-26T05:03:18.508496+00:00"
+}

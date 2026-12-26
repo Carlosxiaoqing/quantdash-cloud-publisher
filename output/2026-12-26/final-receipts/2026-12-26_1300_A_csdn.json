@@ -1,0 +1,109 @@
+{
+  "article_id": "2026-12-26_1300_A_csdn",
+  "group": "A",
+  "platform": "csdn",
+  "slot": "13:00",
+  "account_id": "csdn_a",
+  "title": "用 pandas 给行情 Excel 加一张说明页：一周后仍能还原导出范围",
+  "content_sha256": "88fa92f7a45900191e234307aa07da229e11b3dd875a4c004b7acd43affa441f",
+  "source_key": "Sheet2:writing-idea:bdfe22cda6d4099e9d4b5ddcfed3c6c435950804070e068297481b5f3a228cbb",
+  "source_row": 300,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173101827",
+  "edit_url": "https://editor.csdn.net/md?articleId=173101827",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "创作后台 ID 和标题匹配，状态 1。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1300_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173101827",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173101827",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/csdn_a/artifacts/remote-drafts/csdn-20261226050218-2491dc0a.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-26T05:08:50.989473+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1300_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T05:15:10.749192+00:00",
+    "remote_id": "173101827",
+    "edit_url": "https://editor.csdn.net/md?articleId=173101827",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173101827",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173101827",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173101827",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/csdn_a/artifacts/remote-drafts/csdn-20261226050218-2491dc0a.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173101827",
+      "verification": "live_public_page"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {
+    "article_id": "2026-12-26_1300_A_csdn",
+    "account_id": "csdn_a",
+    "checked_at": "2026-12-26T05:17:16.551604+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [
+      {
+        "articleId": "173101827",
+        "title": "用 pandas 给行情 Excel 加一张说明页：一周后仍能还原导出范围",
+        "username": "weixin_45515140",
+        "status": "1",
+        "postTime": "2026-12-26 13:08:47",
+        "scheduledTime": 0,
+        "isLock": false,
+        "deprecated": false,
+        "title_matches": true
+      }
+    ],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 1,
+    "labels": [
+      "用 pandas 给行情 Excel 加一张说明页：一周后仍能还原导出范围",
+      "用 pandas 给行情 Excel 加一张说明页：一周后仍能还原导出范围\n\n原创\nGEO检测\n\n2026-12-26 13:08:47",
+      "用 pandas 给行情 Excel 加一张说明页：一周后仍能还原导出范围\n\n原创\nGEO检测\n\n2026-12-26 13:08:47\n\n2\n\n0\n\n0\n\n0\n\n同步多平台\n数据\n编辑\n浏览\n推广"
+    ]
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/csdn_a/artifacts/remote-drafts/csdn-20261226050218-2491dc0a.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173101827",
+      "edit_url": "https://editor.csdn.net/md?articleId=173101827",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173101827",
+      "final_button_clicked": true,
+      "sha256": "4e1359c115733dfc8ae060c0a152c35da8cd9736c8a20c0ce90146ccc22e2381",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/csdn_a/artifacts/pending/csdn-20261226050218-2491dc0a.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T13:17:59.271262+08:00"
+}

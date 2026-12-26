@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-26_1300_C_tencent-cloud",
+  "group": "C",
+  "platform": "tencent-cloud",
+  "slot": "13:00",
+  "account_id": "tencent_c",
+  "title": "一根日线两份收盘价：按交易日和入库时间保存历史版本",
+  "content_sha256": "feff45448d751e511605ff1a5b5452f71d6307294a8dcaa5ca3c858625e2edc5",
+  "source_key": "腾讯云:writing-idea:9d5879396ec52b9d3c13dd53115a7e19398db074eb04ec0ce90ad52f21b394f2",
+  "source_row": 284,
+  "source_sheet": "腾讯云",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://cloud.tencent.com/developer/article/2821984",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369952",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 200，文章主标题一致。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1300_C_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2821984",
+      "public_url": "https://cloud.tencent.com/developer/article/2821984",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226050545-1d520ebf.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c",
+    "revision_id": null,
+    "checked_at": "2026-12-26T05:12:57.455300+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1300_C_tencent-cloud",
+    "account_id": "tencent_c",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T05:16:00.803576+00:00",
+    "remote_id": "369952",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369952",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2821984",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "369952",
+      "public_url": "https://cloud.tencent.com/developer/article/2821984",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226050545-1d520ebf.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2821984",
+      "remote_id": "2821984",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_1300_C_tencent-cloud",
+    "public_url": "https://cloud.tencent.com/developer/article/2821984",
+    "checked_at": "2026-12-26T05:16:48.341899+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "expected_title_in_h1": true,
+    "response_sha256": "594e740716849f388f6aba2f0d925e154b00cbcbcda779779623c88370e71586"
+  },
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226050545-1d520ebf.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "369952",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369952",
+      "public_url": "https://cloud.tencent.com/developer/article/2821984",
+      "final_button_clicked": true,
+      "sha256": "db263693b19a5c18b99f54d14b604f3439da297ec903cb5b04122e26825ba943",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c/artifacts/pending/tencent-cloud-20261226050545-1d520ebf.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T13:17:59.273185+08:00"
+}

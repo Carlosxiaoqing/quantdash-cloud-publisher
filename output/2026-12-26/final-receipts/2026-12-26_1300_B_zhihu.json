@@ -1,0 +1,81 @@
+{
+  "article_id": "2026-12-26_1300_B_zhihu",
+  "group": "B",
+  "platform": "zhihu",
+  "slot": "13:00",
+  "account_id": "zhihu_b",
+  "title": "合上电脑再打开，弹出的“一分钟异动”值得相信吗？",
+  "content_sha256": "2c611b1ff6b3a660436eccc8be3e699d181c30d8d23bdd091b359fffbe797241",
+  "source_key": "Sheet2:writing-idea:c1907a7b785f78be99cb38335b5ef650ea634604ed288a8e43a5660f6f2fe46d",
+  "source_row": 301,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_adapter_check",
+  "public_url": "https://zhuanlan.zhihu.com/p/2120142946347513732",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2120142946347513732/edit",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "实时适配器确认已发布。",
+  "preflight_status": "publish_controls_validated",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1300_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2120142946347513732",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120142946347513732",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261226050424-eb7f8788.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-26T05:11:46.006288+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1300_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T05:15:45.230452+00:00",
+    "remote_id": "2120142946347513732",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2120142946347513732/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2120142946347513732",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2120142946347513732",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120142946347513732",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261226050424-eb7f8788.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120142946347513732",
+      "remote_id": "2120142946347513732",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_b/artifacts/remote-drafts/zhihu-20261226050424-eb7f8788.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2120142946347513732",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2120142946347513732/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120142946347513732",
+      "final_button_clicked": true,
+      "sha256": "bf63607a49b00693dc863ac5c7cfe584568091bf5c2b830c24ceef10d5ac2ae8",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_b/artifacts/pending/zhihu-20261226050424-eb7f8788.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T13:17:59.272712+08:00"
+}

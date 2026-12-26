@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_1300_C_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "369952",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369952",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "对同一交易日追加新版本，查询时先按研究截止时刻过滤可见记录，再选每个业务键的最后一版，同时支持复现旧报告和读取新修订。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-20261226050545-1d520ebf-tencent-cloud-publish-preflight-20261226T050558Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226050545-1d520ebf.json",
+    "sha256": "db263693b19a5c18b99f54d14b604f3439da297ec903cb5b04122e26825ba943",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_c",
+  "revision_id": null,
+  "checked_at": "2026-12-26T05:05:59.093762+00:00"
+}

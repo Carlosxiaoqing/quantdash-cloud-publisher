@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-26_1300_D_tencent-cloud",
+  "group": "D",
+  "platform": "tencent-cloud",
+  "slot": "13:00",
+  "account_id": "tencent_d",
+  "title": "行情 API 的平均延迟和 P95 差多少才值得报警？从截止时间倒推",
+  "content_sha256": "ec5f3d05a62502bbd2c014bb07fca52ec8ad319a1f5ce28ce512b0060ff87308",
+  "source_key": "腾讯云:writing-idea:e384a1c8c2cff665214d34208862f58f624c13a494e2333a48e6198ec70beb7f",
+  "source_row": 285,
+  "source_sheet": "腾讯云",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://cloud.tencent.com/developer/article/2821985",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369953",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 200，文章主标题一致。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1300_D_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2821985",
+      "public_url": "https://cloud.tencent.com/developer/article/2821985",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226050724-83fea241.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_d",
+    "revision_id": null,
+    "checked_at": "2026-12-26T05:14:58.143302+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1300_D_tencent-cloud",
+    "account_id": "tencent_d",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T05:16:30.408851+00:00",
+    "remote_id": "369953",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369953",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2821985",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "369953",
+      "public_url": "https://cloud.tencent.com/developer/article/2821985",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226050724-83fea241.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2821985",
+      "remote_id": "2821985",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_1300_D_tencent-cloud",
+    "public_url": "https://cloud.tencent.com/developer/article/2821985",
+    "checked_at": "2026-12-26T05:16:48.710517+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "expected_title_in_h1": true,
+    "response_sha256": "c960b5979a65cc0996707f29d527aac6f727fbcb286804b7f8659f98ec87a522"
+  },
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226050724-83fea241.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "369953",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369953",
+      "public_url": "https://cloud.tencent.com/developer/article/2821985",
+      "final_button_clicked": true,
+      "sha256": "820a5bb0aa8d397204f6c2105b544e644b1edb701307a311861febd388d9c5bb",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/tencent_d/artifacts/pending/tencent-cloud-20261226050724-83fea241.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T13:17:59.273792+08:00"
+}

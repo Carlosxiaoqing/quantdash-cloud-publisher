@@ -1,0 +1,81 @@
+{
+  "article_id": "2026-12-26_1300_C_zhihu",
+  "group": "C",
+  "platform": "zhihu",
+  "slot": "13:00",
+  "account_id": "zhihu_c",
+  "title": "只是想让 AI 查两个收盘价，真的需要装 MCP 吗？",
+  "content_sha256": "6ab161f6253e4ece7c4357676e6037a76b488e092ae773eebfe87e62518d8e98",
+  "source_key": "Sheet2:writing-idea:2e74ab5bf16c0b6eed597d4cdb94c42bb97938e243d3dedd6b9a1a4e63833ba6",
+  "source_row": 302,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_adapter_check",
+  "public_url": "https://zhuanlan.zhihu.com/p/2120143363106150180",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2120143363106150180/edit",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "实时适配器确认已发布。",
+  "preflight_status": "publish_controls_validated",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_1300_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2120143363106150180",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120143363106150180",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261226050604-33ca2436.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-26T05:13:35.251569+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_1300_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T05:16:13.221459+00:00",
+    "remote_id": "2120143363106150180",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2120143363106150180/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2120143363106150180",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2120143363106150180",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120143363106150180",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261226050604-33ca2436.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120143363106150180",
+      "remote_id": "2120143363106150180",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_c/artifacts/remote-drafts/zhihu-20261226050604-33ca2436.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2120143363106150180",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2120143363106150180/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120143363106150180",
+      "final_button_clicked": true,
+      "sha256": "eed3b6a019f9e513eb9e10c3bc445c996e729e0711f1f0f54b0748cafca0cd09",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/13-00/zhihu_c/artifacts/pending/zhihu-20261226050604-33ca2436.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T13:17:59.273365+08:00"
+}
