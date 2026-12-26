@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_test-080000_D_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "369813",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369813",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "按交易日、数据版本和代码维护分区清单，让下游只检查自己的依赖，并把文件缺失、未提交和零行结果分别记录。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_d/artifacts/browser/tencent-cloud/tencent-cloud-20261226000621-faf6f77c-tencent-cloud-publish-preflight-20261226T000638Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226000621-faf6f77c.json",
+    "sha256": "b73c5e41631c961132630d6b1c267cfaf9f17294f1314966fd343f6475f4db0b",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_d",
+  "revision_id": null,
+  "checked_at": "2026-12-26T00:06:39.321773+00:00"
+}

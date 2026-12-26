@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_test-080000_C_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "369812",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369812",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "在相同标的、频率和请求预算下比较连接建立次数及端到端耗时，同时记录连接被回收的情况，才能判断客户端复用带来了多少节省。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_c/artifacts/browser/tencent-cloud/tencent-cloud-20261226000445-bf4eda83-tencent-cloud-publish-preflight-20261226T000459Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_c/artifacts/remote-drafts/tencent-cloud-20261226000445-bf4eda83.json",
+    "sha256": "266806428e4b34155505d72120b9e285feb8fc81ac86e4a3af7d2df0ec0a8a57",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_c",
+  "revision_id": null,
+  "checked_at": "2026-12-26T00:04:59.360356+00:00"
+}

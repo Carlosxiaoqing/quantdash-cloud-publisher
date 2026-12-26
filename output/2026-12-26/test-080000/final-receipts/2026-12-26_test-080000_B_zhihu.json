@@ -1,0 +1,81 @@
+{
+  "article_id": "2026-12-26_test-080000_B_zhihu",
+  "group": "B",
+  "platform": "zhihu",
+  "slot": "test-080000",
+  "account_id": "zhihu_b",
+  "title": "问 AI “平安涨了多少”，怎样看出它查的是哪家公司？",
+  "content_sha256": "39c574cc370b50bc571c8bb3b5225fad6b42e90477ec2b47c873fe3ddbef32f9",
+  "source_key": "Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec",
+  "source_row": 309,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_adapter_check",
+  "public_url": "https://zhuanlan.zhihu.com/p/2120067201441059287",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2120067201441059287/edit",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "实时适配器确认已发布。",
+  "preflight_status": "publish_controls_validated",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-080000_B_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2120067201441059287",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120067201441059287",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/zhihu_b/artifacts/remote-drafts/zhihu-20261226000323-077bea58.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/zhihu_b",
+    "revision_id": null,
+    "checked_at": "2026-12-26T00:10:31.721396+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-080000_B_zhihu",
+    "account_id": "zhihu_b",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T00:15:06.272369+00:00",
+    "remote_id": "2120067201441059287",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2120067201441059287/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2120067201441059287",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2120067201441059287",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120067201441059287",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/zhihu_b/artifacts/remote-drafts/zhihu-20261226000323-077bea58.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120067201441059287",
+      "remote_id": "2120067201441059287",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/zhihu_b/artifacts/remote-drafts/zhihu-20261226000323-077bea58.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2120067201441059287",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2120067201441059287/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120067201441059287",
+      "final_button_clicked": true,
+      "sha256": "d8ae2917b264dacf3a0ed3ca3c2a69b1d24d109be681b7ab0ecf476f382aba02",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/zhihu_b/artifacts/pending/zhihu-20261226000323-077bea58.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T08:18:21.536943+08:00"
+}

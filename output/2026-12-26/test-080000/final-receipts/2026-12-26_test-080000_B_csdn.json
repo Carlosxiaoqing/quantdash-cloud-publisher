@@ -1,0 +1,117 @@
+{
+  "article_id": "2026-12-26_test-080000_B_csdn",
+  "group": "B",
+  "platform": "csdn",
+  "slot": "test-080000",
+  "account_id": "csdn_b",
+  "title": "给股票问答加一道确认：用 Python 拦住“平安”的歧义查询",
+  "content_sha256": "a2d4a040cfa467f9b40be3fd5f4106f6a782315cbd435a2515f0351ac3c950a5",
+  "source_key": "Sheet2:writing-idea:63241f35a7b0a2ab2c73085faae0bd8bfb7e887d8082a364f0188cd4393b46ec",
+  "source_row": 309,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_creator_console_list",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+  "edit_url": "https://editor.csdn.net/md?articleId=173086355",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 521，未独立确认公开页。 创作后台 ID 和标题匹配，状态 1。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-080000_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173086355",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_b/artifacts/remote-drafts/csdn-20261226000222-17fdcdeb.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-26T00:09:29.594794+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-080000_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-26T00:14:22.550409+00:00",
+    "remote_id": "173086355",
+    "edit_url": "https://editor.csdn.net/md?articleId=173086355",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173086355",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_b/artifacts/remote-drafts/csdn-20261226000222-17fdcdeb.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_test-080000_B_csdn",
+    "account_id": "csdn_b",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+    "checked_at": "2026-12-26T00:17:05.604375+00:00",
+    "verification": "anonymous_http_readonly",
+    "http_status": 521,
+    "final_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+    "error": "Public page returned HTTP 521; body not processed"
+  },
+  "creator_console": {
+    "article_id": "2026-12-26_test-080000_B_csdn",
+    "account_id": "csdn_b",
+    "checked_at": "2026-12-26T00:17:55.102450+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [
+      {
+        "articleId": "173086355",
+        "title": "给股票问答加一道确认：用 Python 拦住“平安”的歧义查询",
+        "username": "quantdash_cc",
+        "status": "1",
+        "postTime": "2026-12-26 08:09:26",
+        "scheduledTime": 0,
+        "isLock": false,
+        "deprecated": false,
+        "title_matches": true
+      }
+    ],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 1,
+    "labels": [
+      "给股票问答加一道确认：用 Python 拦住“平安”的歧义查询",
+      "给股票问答加一道确认：用 Python 拦住“平安”的歧义查询\n\n原创\nGEO检测\n\n2026-12-26 08:09:26",
+      "给股票问答加一道确认：用 Python 拦住“平安”的歧义查询\n\n原创\nGEO检测\n\n2026-12-26 08:09:26\n\n0\n\n0\n\n0\n\n0\n\n同步多平台\n数据\n编辑\n浏览\n推广"
+    ]
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_b/artifacts/remote-drafts/csdn-20261226000222-17fdcdeb.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173086355",
+      "edit_url": "https://editor.csdn.net/md?articleId=173086355",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173086355",
+      "final_button_clicked": true,
+      "sha256": "516766f20c7a06d4372acbc3d8efc35f6ff04a93de90ddae49ed6328e4de5ef4",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_b/artifacts/pending/csdn-20261226000222-17fdcdeb.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T08:18:21.536785+08:00"
+}

@@ -1,0 +1,117 @@
+{
+  "article_id": "2026-12-26_test-080000_C_csdn",
+  "group": "C",
+  "platform": "csdn",
+  "slot": "test-080000",
+  "account_id": "csdn_c",
+  "title": "盘前评分复核：用 CSV 找出横截面排名漂移的原因",
+  "content_sha256": "6381bd73d77ce39c2e401ecfce261a55f20f1b1771d27aaf4f4939013738a108",
+  "source_key": "Sheet2:writing-idea:349b688dff1b846d926181616dfd624e96c51b069f23636c4a1091baa64de2eb",
+  "source_row": 310,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_creator_console_list",
+  "public_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+  "edit_url": "https://editor.csdn.net/md?articleId=173086492",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 521，未独立确认公开页。 创作后台 ID 和标题匹配，状态 1。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-080000_C_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173086492",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_c/artifacts/remote-drafts/csdn-20261226000403-c280fa21.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_c",
+    "revision_id": null,
+    "checked_at": "2026-12-26T00:11:16.287160+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-080000_C_csdn",
+    "account_id": "csdn_c",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-26T00:15:17.444535+00:00",
+    "remote_id": "173086492",
+    "edit_url": "https://editor.csdn.net/md?articleId=173086492",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173086492",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_c/artifacts/remote-drafts/csdn-20261226000403-c280fa21.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_test-080000_C_csdn",
+    "account_id": "csdn_c",
+    "public_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+    "checked_at": "2026-12-26T00:17:05.671037+00:00",
+    "verification": "anonymous_http_readonly",
+    "http_status": 521,
+    "final_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+    "error": "Public page returned HTTP 521; body not processed"
+  },
+  "creator_console": {
+    "article_id": "2026-12-26_test-080000_C_csdn",
+    "account_id": "csdn_c",
+    "checked_at": "2026-12-26T00:18:02.109819+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [
+      {
+        "articleId": "173086492",
+        "title": "盘前评分复核：用 CSV 找出横截面排名漂移的原因",
+        "username": "2601_96694965",
+        "status": "1",
+        "postTime": "2026-12-26 08:11:12",
+        "scheduledTime": 0,
+        "isLock": false,
+        "deprecated": false,
+        "title_matches": true
+      }
+    ],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 1,
+    "labels": [
+      "盘前评分复核：用 CSV 找出横截面排名漂移的原因",
+      "盘前评分复核：用 CSV 找出横截面排名漂移的原因\n\n原创\nGEO检测\n高质量\n\n2026-12-26 08:11:12",
+      "盘前评分复核：用 CSV 找出横截面排名漂移的原因\n\n原创\nGEO检测\n高质量\n\n2026-12-26 08:11:12\n\n0\n\n0\n\n0\n\n0\n\n同步多平台\n数据\n编辑\n浏览\n推广"
+    ]
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_c/artifacts/remote-drafts/csdn-20261226000403-c280fa21.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173086492",
+      "edit_url": "https://editor.csdn.net/md?articleId=173086492",
+      "public_url": "https://blog.csdn.net/2601_96694965/article/details/173086492",
+      "final_button_clicked": true,
+      "sha256": "49f996e1bf87e56d4ba2e44c0c6ab2d4d21c7a7a738ef5e6b70229814b32dd83",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_c/artifacts/pending/csdn-20261226000403-c280fa21.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T08:18:21.537050+08:00"
+}

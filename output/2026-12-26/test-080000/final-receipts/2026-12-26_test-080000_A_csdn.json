@@ -1,0 +1,117 @@
+{
+  "article_id": "2026-12-26_test-080000_A_csdn",
+  "group": "A",
+  "platform": "csdn",
+  "slot": "test-080000",
+  "account_id": "csdn_a",
+  "title": "Python 到价提醒的四段日志：从快照越线到券商成交回报",
+  "content_sha256": "ae46018e8fd1b09d44c4152fa97cda8970bd0b1dd6406b6cab891d2228f908db",
+  "source_key": "Sheet2:writing-idea:f83f7c0e48d4dd814136f6a8f0e1f93178482bd777adf924ea2837b4bc31018d",
+  "source_row": 308,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "reviewing",
+  "verification": "live_creator_console_pending_review",
+  "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+  "edit_url": "https://editor.csdn.net/md?articleId=173086274",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 521，未独立确认公开页。 创作后台 ID 和标题匹配，状态 16。 后台显示待审核，已提交，不重投。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-080000_A_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173086274",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_a/artifacts/remote-drafts/csdn-20261226000059-ffa80339.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_a",
+    "revision_id": null,
+    "checked_at": "2026-12-26T00:07:46.684102+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-080000_A_csdn",
+    "account_id": "csdn_a",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-26T00:13:38.836254+00:00",
+    "remote_id": "173086274",
+    "edit_url": "https://editor.csdn.net/md?articleId=173086274",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173086274",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_a/artifacts/remote-drafts/csdn-20261226000059-ffa80339.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_test-080000_A_csdn",
+    "account_id": "csdn_a",
+    "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+    "checked_at": "2026-12-26T00:17:05.525507+00:00",
+    "verification": "anonymous_http_readonly",
+    "http_status": 521,
+    "final_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+    "error": "Public page returned HTTP 521; body not processed"
+  },
+  "creator_console": {
+    "article_id": "2026-12-26_test-080000_A_csdn",
+    "account_id": "csdn_a",
+    "checked_at": "2026-12-26T00:17:47.898488+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [
+      {
+        "articleId": "173086274",
+        "title": "Python 到价提醒的四段日志：从快照越线到券商成交回报",
+        "username": "weixin_45515140",
+        "status": "16",
+        "postTime": "2026-12-26 08:07:43",
+        "scheduledTime": 0,
+        "isLock": false,
+        "deprecated": false,
+        "title_matches": true
+      }
+    ],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 1,
+    "labels": [
+      "Python 到价提醒的四段日志：从快照越线到券商成交回报",
+      "Python 到价提醒的四段日志：从快照越线到券商成交回报\n\n原创\nGEO检测\n待审核\n\n2026-12-26 08:07:43",
+      "Python 到价提醒的四段日志：从快照越线到券商成交回报\n\n原创\nGEO检测\n待审核\n\n2026-12-26 08:07:43\n\n0\n\n0\n\n0\n\n0\n\n同步多平台\n编辑\n浏览"
+    ]
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_a/artifacts/remote-drafts/csdn-20261226000059-ffa80339.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173086274",
+      "edit_url": "https://editor.csdn.net/md?articleId=173086274",
+      "public_url": "https://blog.csdn.net/weixin_45515140/article/details/173086274",
+      "final_button_clicked": true,
+      "sha256": "cc1cb13927425d00d29d91d651bca636746adb975fc111c0e0f7c312b50e7e9a",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/csdn_a/artifacts/pending/csdn-20261226000059-ffa80339.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T08:18:21.536428+08:00"
+}

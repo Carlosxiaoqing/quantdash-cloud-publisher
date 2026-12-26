@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_test-080000_A_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "369810",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369810",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "把源时间、成功接收时间和失败状态分开存，按使用场景计算报价年龄，超过期限就撤下数值，预警在取数失败时直接暂停。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_a/artifacts/browser/tencent-cloud/tencent-cloud-20261226000200-97c71347-tencent-cloud-publish-preflight-20261226T000219Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226000200-97c71347.json",
+    "sha256": "61c9a130d68f094d42348fbf7679e22dac4bf0f9be5fa53c4dabfc596986b031",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-080000/tencent_a",
+  "revision_id": null,
+  "checked_at": "2026-12-26T00:02:19.645535+00:00"
+}
