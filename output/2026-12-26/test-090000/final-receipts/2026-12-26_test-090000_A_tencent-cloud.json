@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-26_test-090000_A_tencent-cloud",
+  "group": "A",
+  "platform": "tencent-cloud",
+  "slot": "test-090000",
+  "account_id": "tencent_a",
+  "title": "容器内查询股票行情报证书错误：把 TLS 握手和密钥验证分开",
+  "content_sha256": "bf2c2fc63fafef25693fedff80237b4100c5f232240a51945820c0de4f0bd4c3",
+  "source_key": "腾讯云:writing-idea:83365addcc7bc5eaebbc5a977f360cf6593170aeb597a098d303a252f608f3ec",
+  "source_row": 294,
+  "source_sheet": "腾讯云",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://cloud.tencent.com/developer/article/2821791",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369822",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 200，文章主标题一致。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-090000_A_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2821791",
+      "public_url": "https://cloud.tencent.com/developer/article/2821791",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226010122-983a2812.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_a",
+    "revision_id": null,
+    "checked_at": "2026-12-26T01:07:14.929352+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-090000_A_tencent-cloud",
+    "account_id": "tencent_a",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T01:12:41.024092+00:00",
+    "remote_id": "369822",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369822",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2821791",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "369822",
+      "public_url": "https://cloud.tencent.com/developer/article/2821791",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226010122-983a2812.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2821791",
+      "remote_id": "2821791",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_test-090000_A_tencent-cloud",
+    "public_url": "https://cloud.tencent.com/developer/article/2821791",
+    "checked_at": "2026-12-26T01:15:30.101174+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "expected_title_in_h1": true,
+    "response_sha256": "3dae4ca8827f4b539237aad3d96b0725ab29a5c8b4e1e7c91dbb48f751b51680"
+  },
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_a/artifacts/remote-drafts/tencent-cloud-20261226010122-983a2812.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "369822",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369822",
+      "public_url": "https://cloud.tencent.com/developer/article/2821791",
+      "final_button_clicked": true,
+      "sha256": "f7eed4fe0b1064a9448bd2d91ae2780132d5be1f73f9cb40251a7b5fca354731",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_a/artifacts/pending/tencent-cloud-20261226010122-983a2812.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T09:16:35.122536+08:00"
+}

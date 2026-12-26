@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-26_test-090000_B_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "173089959",
+    "edit_url": "https://editor.csdn.net/md/?articleId=173089959",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "先按文本读入并保存原值，只对已知六位股票代码且交易所明确的记录补零，经过元数据核对和人工确认再取行情。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b/artifacts/browser/csdn-20261226010138-393779e3-publish-preflight-20261226T010216Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b/artifacts/remote-drafts/csdn-20261226010138-393779e3.json",
+    "sha256": "afaf4e4eda83ffe4887a8385df5f1138497bc8ed163ea38bd30be099ff0c2306",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b",
+  "revision_id": null,
+  "checked_at": "2026-12-26T01:02:16.696481+00:00"
+}

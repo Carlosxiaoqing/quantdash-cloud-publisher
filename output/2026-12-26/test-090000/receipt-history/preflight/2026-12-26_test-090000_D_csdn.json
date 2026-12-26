@@ -1,0 +1,57 @@
+{
+  "article_id": "2026-12-26_test-090000_D_csdn",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "173090257",
+    "edit_url": "https://editor.csdn.net/md/?articleId=173090257",
+    "settings": {
+      "checks": {
+        "summary": true,
+        "tags": true,
+        "columns": true,
+        "topics": true,
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "observed": {
+        "summary": "先冻结图表传入的实际数据，再把独立查询按上海交易日对齐。分别列出单边日期和共同区间，才能判断差异来自加载范围还是价格。",
+        "tags": [
+          "python",
+          "pandas",
+          "QuantDash",
+          "量化交易",
+          "股票数据",
+          "数据分析"
+        ],
+        "columns": [
+          "量化交易",
+          "股票数据",
+          "python量化"
+        ],
+        "topics": [
+          "IT疑难杂症诊疗室"
+        ],
+        "article_type_original": true,
+        "visibility_public": true,
+        "template_default": true,
+        "multiplatform_no": true
+      },
+      "ai_declaration": "部分内容由AI辅助生成"
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_d/artifacts/browser/csdn-20261226010449-414e3713-publish-preflight-20261226T010528Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_d/artifacts/remote-drafts/csdn-20261226010449-414e3713.json",
+    "sha256": "3ab36dad320266ea3174db83173bde4af47fca98eb31f74be5b4d11996606f15",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_d",
+  "revision_id": null,
+  "checked_at": "2026-12-26T01:05:28.678685+00:00"
+}

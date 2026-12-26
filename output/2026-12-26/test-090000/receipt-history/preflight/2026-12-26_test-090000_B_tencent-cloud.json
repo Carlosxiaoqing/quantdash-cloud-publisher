@@ -1,0 +1,44 @@
+{
+  "article_id": "2026-12-26_test-090000_B_tencent-cloud",
+  "status": "ready_to_publish",
+  "result": {
+    "status": "ready_to_publish",
+    "remote_id": "369824",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369824",
+    "settings": {
+      "checks": {
+        "article_type_original": true,
+        "tags": true,
+        "keywords": true,
+        "summary": true,
+        "summary_within_200": true
+      },
+      "observed": {
+        "article_type": "original",
+        "tags": [
+          "python",
+          "数据分析"
+        ],
+        "keywords": [
+          "量化交易",
+          "股票数据",
+          "API",
+          "QuantDash"
+        ],
+        "summary": "分别记录进程心跳、成功取数和完成计算的时刻，再把轮次编号带到产物中，才能发现只更新心跳却一直交不出结果的任务。"
+      }
+    },
+    "screenshot": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_b/artifacts/browser/tencent-cloud/tencent-cloud-20261226010219-15acce89-tencent-cloud-publish-preflight-20261226T010233Z.png",
+    "final_button_clicked": false,
+    "missing_tags": [],
+    "missing_topics": [],
+    "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_b/artifacts/remote-drafts/tencent-cloud-20261226010219-15acce89.json",
+    "sha256": "89d9968a732720680cdd392d1a883354f25634032722c5a8c60363286896e910",
+    "draft_settings_verified": false,
+    "draft_topics_verified": false,
+    "publish_session_settings_pending": false
+  },
+  "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_b",
+  "revision_id": null,
+  "checked_at": "2026-12-26T01:02:33.886415+00:00"
+}

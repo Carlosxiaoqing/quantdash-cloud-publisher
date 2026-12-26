@@ -1,0 +1,117 @@
+{
+  "article_id": "2026-12-26_test-090000_B_csdn",
+  "group": "B",
+  "platform": "csdn",
+  "slot": "test-090000",
+  "account_id": "csdn_b",
+  "title": "CSV 股票代码丢失前导零：用字段约束生成候选，再校验市场",
+  "content_sha256": "297b3cf13e26caacc334b7e285dcf80baeb328a888e45d2de6dd74df5347af3f",
+  "source_key": "Sheet2:writing-idea:234b0498f8fac4ec358ca8694738d7c689c6a44c5b3d487f42fd7a4b8baf0914",
+  "source_row": 313,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_creator_console_list",
+  "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+  "edit_url": "https://editor.csdn.net/md?articleId=173089959",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 521，未独立确认公开页。 创作后台 ID 和标题匹配，状态 1。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-090000_B_csdn",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "173089959",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b/artifacts/remote-drafts/csdn-20261226010138-393779e3.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b",
+    "revision_id": null,
+    "checked_at": "2026-12-26T01:07:59.509257+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-090000_B_csdn",
+    "account_id": "csdn_b",
+    "platform": "csdn",
+    "phase": "published",
+    "status": "unknown",
+    "checked_at": "2026-12-26T01:12:51.302234+00:00",
+    "remote_id": "173089959",
+    "edit_url": "https://editor.csdn.net/md?articleId=173089959",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "173089959",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b/artifacts/remote-drafts/csdn-20261226010138-393779e3.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "unknown",
+      "verification": "live_not_confirmed"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_test-090000_B_csdn",
+    "account_id": "csdn_b",
+    "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+    "checked_at": "2026-12-26T01:15:33.798268+00:00",
+    "verification": "anonymous_http_readonly",
+    "http_status": 521,
+    "final_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+    "error": "Public page returned HTTP 521; body not processed"
+  },
+  "creator_console": {
+    "article_id": "2026-12-26_test-090000_B_csdn",
+    "account_id": "csdn_b",
+    "checked_at": "2026-12-26T01:16:04.262639+00:00",
+    "source": "creator_console_first_page",
+    "writes_blocked": true,
+    "matches": [
+      {
+        "articleId": "173089959",
+        "title": "CSV 股票代码丢失前导零：用字段约束生成候选，再校验市场",
+        "username": "quantdash_cc",
+        "status": "1",
+        "postTime": "2026-12-26 09:07:56",
+        "scheduledTime": 0,
+        "isLock": false,
+        "deprecated": false,
+        "title_matches": true
+      }
+    ],
+    "list_filter": "all_v3",
+    "http": 200,
+    "page": 1,
+    "items": 20,
+    "title_nodes": 1,
+    "labels": [
+      "CSV 股票代码丢失前导零：用字段约束生成候选，再校验市场",
+      "CSV 股票代码丢失前导零：用字段约束生成候选，再校验市场\n\n原创\nGEO检测\n高质量\n\n2026-12-26 09:07:56",
+      "CSV 股票代码丢失前导零：用字段约束生成候选，再校验市场\n\n原创\nGEO检测\n高质量\n\n2026-12-26 09:07:56\n\n1\n\n0\n\n0\n\n0\n\n同步多平台\n数据\n编辑\n浏览\n推广"
+    ]
+  },
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b/artifacts/remote-drafts/csdn-20261226010138-393779e3.json",
+      "platform": "csdn",
+      "status": "published",
+      "remote_id": "173089959",
+      "edit_url": "https://editor.csdn.net/md?articleId=173089959",
+      "public_url": "https://blog.csdn.net/quantdash_cc/article/details/173089959",
+      "final_button_clicked": true,
+      "sha256": "afaf4e4eda83ffe4887a8385df5f1138497bc8ed163ea38bd30be099ff0c2306",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/csdn_b/artifacts/pending/csdn-20261226010138-393779e3.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T09:16:35.123222+08:00"
+}

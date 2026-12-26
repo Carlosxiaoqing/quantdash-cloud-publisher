@@ -1,0 +1,81 @@
+{
+  "article_id": "2026-12-26_test-090000_C_zhihu",
+  "group": "C",
+  "platform": "zhihu",
+  "slot": "test-090000",
+  "account_id": "zhihu_c",
+  "title": "想试一个新行情入口，为什么最好别把 notebook 里的 ak 全换掉？",
+  "content_sha256": "59bdd5fd8d9dd4b613f94f049c2c110228010933a52737a9a5696d9b32d73a7d",
+  "source_key": "Sheet2:writing-idea:808680dbf427eebc802483ccdecf1119ada53ac0b8461131e09237fd8caef47d",
+  "source_row": 314,
+  "source_sheet": "Sheet2",
+  "publicly_verified_by_anonymous_http": false,
+  "status": "published",
+  "verification": "live_adapter_check",
+  "public_url": "https://zhuanlan.zhihu.com/p/2120082498944353754",
+  "edit_url": "https://zhuanlan.zhihu.com/p/2120082498944353754/edit",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "实时适配器确认已发布。",
+  "preflight_status": "publish_controls_validated",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-090000_C_zhihu",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2120082498944353754",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120082498944353754",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/zhihu_c/artifacts/remote-drafts/zhihu-20261226010412-1392935d.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/zhihu_c",
+    "revision_id": null,
+    "checked_at": "2026-12-26T01:10:47.156377+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-090000_C_zhihu",
+    "account_id": "zhihu_c",
+    "platform": "zhihu",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T01:14:29.814196+00:00",
+    "remote_id": "2120082498944353754",
+    "edit_url": "https://zhuanlan.zhihu.com/p/2120082498944353754/edit",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://zhuanlan.zhihu.com/p/2120082498944353754",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "2120082498944353754",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120082498944353754",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/zhihu_c/artifacts/remote-drafts/zhihu-20261226010412-1392935d.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120082498944353754",
+      "remote_id": "2120082498944353754",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {},
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/zhihu_c/artifacts/remote-drafts/zhihu-20261226010412-1392935d.json",
+      "platform": "zhihu",
+      "status": "published",
+      "remote_id": "2120082498944353754",
+      "edit_url": "https://zhuanlan.zhihu.com/p/2120082498944353754/edit",
+      "public_url": "https://zhuanlan.zhihu.com/p/2120082498944353754",
+      "final_button_clicked": true,
+      "sha256": "7c7a116d1f334c0800281f064b01681c2f27440ffb5bd9c820b2b801b633eb2e",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/zhihu_c/artifacts/pending/zhihu-20261226010412-1392935d.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T09:16:35.123649+08:00"
+}

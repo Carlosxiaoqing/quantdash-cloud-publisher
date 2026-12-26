@@ -1,0 +1,89 @@
+{
+  "article_id": "2026-12-26_test-090000_D_tencent-cloud",
+  "group": "D",
+  "platform": "tencent-cloud",
+  "slot": "test-090000",
+  "account_id": "tencent_d",
+  "title": "股票 API 的价格怎样选类型：用 Decimal、浮点和整数价位做对照",
+  "content_sha256": "619b3890f501d940ead614031fe60ff4dce84259ef3d1748386f906a385e817e",
+  "source_key": "腾讯云:writing-idea:ed793e52a9dfa7d652776530b654327c6e3c100dea72962a6eeaf6d1421583ec",
+  "source_row": 297,
+  "source_sheet": "腾讯云",
+  "publicly_verified_by_anonymous_http": true,
+  "status": "published",
+  "verification": "live_public_page",
+  "public_url": "https://cloud.tencent.com/developer/article/2821797",
+  "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369826",
+  "final_button_clicked": true,
+  "bridge_phase": "published",
+  "detail": "匿名访问 HTTP 200，文章主标题一致。",
+  "preflight_status": "ready_to_publish",
+  "last_pipeline_receipt": {
+    "article_id": "2026-12-26_test-090000_D_tencent-cloud",
+    "status": "published",
+    "result": {
+      "status": "published",
+      "remote_id": "2821797",
+      "public_url": "https://cloud.tencent.com/developer/article/2821797",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226010531-faf2b3d8.json",
+      "missing_tags": [],
+      "missing_topics": []
+    },
+    "server_receipt_directory": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_d",
+    "revision_id": null,
+    "checked_at": "2026-12-26T01:11:56.504001+00:00"
+  },
+  "live_query": {
+    "article_id": "2026-12-26_test-090000_D_tencent-cloud",
+    "account_id": "tencent_d",
+    "platform": "tencent-cloud",
+    "phase": "published",
+    "status": "published",
+    "checked_at": "2026-12-26T01:15:15.339013+00:00",
+    "remote_id": "369826",
+    "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369826",
+    "final_button_clicked": true,
+    "stored_status": "published",
+    "public_url": "https://cloud.tencent.com/developer/article/2821797",
+    "cli_exit_code": 0,
+    "query_result": {
+      "status": "published",
+      "remote_id": "369826",
+      "public_url": "https://cloud.tencent.com/developer/article/2821797",
+      "receipt_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226010531-faf2b3d8.json",
+      "verification": "stored_receipt"
+    },
+    "live_result": {
+      "status": "published",
+      "public_url": "https://cloud.tencent.com/developer/article/2821797",
+      "remote_id": "2821797",
+      "verification": "live_adapter_check"
+    }
+  },
+  "anonymous_http": {
+    "article_id": "2026-12-26_test-090000_D_tencent-cloud",
+    "public_url": "https://cloud.tencent.com/developer/article/2821797",
+    "checked_at": "2026-12-26T01:15:31.036940+00:00",
+    "anonymous_no_cookies": true,
+    "http_status": 200,
+    "expected_title_in_h1": true,
+    "response_sha256": "eaec34646004220df69e1e861b36b3b47e138d22d53a0b8ef988672e253a81dd"
+  },
+  "creator_console": {},
+  "native_receipts": [
+    {
+      "file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_d/artifacts/remote-drafts/tencent-cloud-20261226010531-faf2b3d8.json",
+      "platform": "tencent-cloud",
+      "status": "published",
+      "remote_id": "369826",
+      "edit_url": "https://cloud.tencent.com/developer/article/write-new?draftId=369826",
+      "public_url": "https://cloud.tencent.com/developer/article/2821797",
+      "final_button_clicked": true,
+      "sha256": "525b18f003d00ba684b37ee372431630649e4a51c3f6346de02ab8807e926ae0",
+      "local_file": "/home/ubuntu/pi-workspace/quantdash-daily-publisher/app/artifacts/cloud-publisher/2026-12-26/test-090000/tencent_d/artifacts/pending/tencent-cloud-20261226010531-faf2b3d8.md",
+      "last_error": null
+    }
+  ],
+  "server_errors": {},
+  "checked_at": "2026-12-26T09:16:35.123820+08:00"
+}
